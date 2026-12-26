@@ -51,7 +51,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:n
 <body>
 <canvas id="view" tabindex="0" aria-label="A 3D arcade. Every machine is a game or app in the library. Off the lobby are bookcases of game cases and a wall of posters. Use Find to get to one by name."></canvas>
 <header id="top">
-  <div id="views" role="group" aria-label="View"><a href="index.html" data-to>Shelf</a><a href="steam.html" data-to>Steam</a><a href="arcade.html" aria-current="page">Arcade</a></div>
+  <div id="views" role="group" aria-label="View"><a href="index.html" data-to>Shelf</a><a href="steam.html" data-to>Steam</a><a href="arcade.html" aria-current="page">Arcade</a><a href="../floors/index.html" data-to>Floors</a></div>
   <span class="sp"></span>
   <button id="b-shelf" class="b">Bookshelves</button><button id="b-post" class="b">Posters</button><button id="b-find" class="b">Find a machine</button><button id="b-sound" class="b">Sound on</button><button id="dos" class="b">Back to DOS</button>
 </header>
@@ -64,5 +64,6 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:n
 <div id="stage" hidden><div id="wait"></div><button id="leave">Back to the arcade</button></div>
 <div id="load"><h1>J@ck's Projects</h1><p id="n">The virtual arcade</p><div><span id="load-bar"></span></div><p id="load-line">Opening up</p><nav><a href="index.html" data-to>Shelf view</a><a href="steam.html" data-to>Steam view</a></nav></div>
 <script type="module" src="arcade/js/arcade.js"></script>
+<script src="../floors/hook.js" defer></script>
 </body>
 </html>

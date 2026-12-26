@@ -62,6 +62,10 @@ if 'live.js' not in s: (out / 'manuals/index.html').write_text(s[:i] + '<script 
   };
 })();
 ''' % SITE, encoding='utf8')
+# The floors (floors/) are this site's own and are not copied over. Put their link back in every view, and a button on the arcade's cards.
+FLOORS = {'index.html': '<span class="short">Arcade</span></a>', 'steam.html': '>Arcade</a>', 'arcade.html': '>Arcade</a>'}
+for page, a in FLOORS.items(): swap(page, (a + '</div>', a + '<a href="../floors/index.html" data-to>Floors</a></div>'))
+swap('arcade.html', ('<script type="module" src="arcade/js/arcade.js"></script>', '<script type="module" src="arcade/js/arcade.js"></script>\n<script src="../floors/hook.js" defer></script>'))
 # Lodgepole has a repo of its own
 for p in [here / 'games.json', *out.rglob('*'), *(here / 'dos').rglob('*')]:
     if p.is_file() and p.suffix in ('.json', '.js', '.html', '.css'):

@@ -1,0 +1,860 @@
+{
+ "note": "Remasters that have a repo of their own but are not on the library list yet. Made by scripts/extra.py from the game repos.",
+ "games": [
+  {
+   "categories": [
+    "Racing"
+   ],
+   "tags": [
+    "Kart Racing",
+    "Racing",
+    "Top-Down",
+    "3D",
+    "Arcade"
+   ],
+   "keywords": [
+    "karts",
+    "items",
+    "drifting",
+    "arcade"
+   ],
+   "genres": [
+    "Racing",
+    "Karts"
+   ],
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#2d2a86",
+    "ink": "#ffd21f",
+    "font": "../../JORJ1989F07/games/play-along/fonts/bungee-400-normal.woff2"
+   },
+   "controls": [
+    [
+     "Steer",
+     "Left stick or D-pad",
+     "Arrows"
+    ]
+   ],
+   "features": [
+    "Eight tracks",
+    "Items and drifting",
+    "Keyboard, controller and touch"
+   ],
+   "id": "kart-kingdom-4k",
+   "title": "Kart Kingdom Remastered",
+   "path": "../../JORJ1989F14/games/kart-kingdom-4k/index.html",
+   "kind": "game",
+   "tagline": "Race. Drift. Rule the kingdom. Eight racers and eight tracks, from Meadow Loop to Crown Circuit, rebuilt as real 3D places.",
+   "cover": "../../JORJ1989F14/games/kart-kingdom-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F14/games/kart-kingdom-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "kart-kingdom",
+   "mascot": "kart-kingdom",
+   "repo": "JORJ1989F14"
+  },
+  {
+   "categories": [
+    "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Silhouette"
+   ],
+   "keywords": [
+    "dark forest",
+    "silhouette",
+    "fireflies",
+    "two worlds",
+    "puzzle",
+    "endless runner",
+    "sequel",
+    "medals",
+    "offline"
+   ],
+   "genres": [
+    "Platformer",
+    "Puzzle"
+   ],
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#5b3a56",
+    "ink": "#f6e2ea",
+    "font": "../../JORJ1989F06/games/hollow-woods-2/fonts/im-fell-double-pica-latin-400-normal.woff2",
+    "size": 1.15
+   },
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "A / D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Run",
+     "Stick all the way, or B",
+     "X, or double tap"
+    ],
+    [
+     "Grab, pull, use a lever",
+     "X",
+     "E or Shift"
+    ],
+    [
+     "Climb",
+     "Stick up, down",
+     "W / S"
+    ],
+    [
+     "Crouch, slide",
+     "Stick down",
+     "S"
+    ],
+    [
+     "Zoom",
+     "",
+     "Z"
+    ],
+    [
+     "Mute",
+     "",
+     "M"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "features": [
+    "50 levels in ten worlds",
+    "200 fireflies",
+    "150 medals",
+    "Ghost of your best run",
+    "Endless Runner with 25 maps",
+    "Six story scenes",
+    "Three save slots",
+    "Works offline"
+   ],
+   "id": "hollow-woods-2-4k",
+   "title": "Hollow Woods II Remastered",
+   "path": "../../JORJ1989F15/games/hollow-woods-2-4k/index.html",
+   "kind": "game",
+   "tagline": "Fifty levels, five worlds, and a tear in each one that leads somewhere stranger. Carved out as real 3D ground.",
+   "cover": "../../JORJ1989F15/games/hollow-woods-2-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F15/games/hollow-woods-2-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "hollow-woods-2",
+   "mascot": "hollow-woods-2",
+   "repo": "JORJ1989F15"
+  },
+  {
+   "categories": [
+    "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Silhouette",
+    "Boss Fights"
+   ],
+   "keywords": [
+    "rabbit",
+    "stuffed toy",
+    "sewing",
+    "silhouette",
+    "boss fights",
+    "kingdoms",
+    "hand-drawn",
+    "story"
+   ],
+   "genres": [
+    "Platformer",
+    "Adventure"
+   ],
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#5f7086",
+    "ink": "#fff7e4",
+    "font": "../../JORJ1989F04/games/threadbare/fonts/almendra-latin-700-normal.woff2",
+    "size": 1.15
+   },
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Slide, dash",
+     "",
+     "S, Shift"
+    ],
+    [
+     "Use",
+     "",
+     "E"
+    ],
+    [
+     "Toss",
+     "",
+     "F"
+    ],
+    [
+     "Mend",
+     "",
+     "H"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "features": [
+    "Thirty kingdoms",
+    "A boss for each one",
+    "Sewing box upgrades",
+    "Three save slots",
+    "Hand-drawn silhouettes"
+   ],
+   "id": "threadbare-4k",
+   "title": "Threadbare Remastered",
+   "path": "../../JORJ1989F16/games/threadbare-4k/index.html",
+   "kind": "game",
+   "tagline": "A lost rabbit, a cut thread, a house of thirty kingdoms. All of it stitched from real cloth, felt and buttons in 3D.",
+   "cover": "../../JORJ1989F16/games/threadbare-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F16/games/threadbare-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "threadbare",
+   "mascot": "threadbare",
+   "repo": "JORJ1989F16"
+  },
+  {
+   "categories": [
+    "Adventure"
+   ],
+   "tags": [
+    "Adventure",
+    "3D",
+    "Top-Down",
+    "Boss Fights"
+   ],
+   "keywords": [
+    "pixel art",
+    "16-bit",
+    "retro",
+    "hand-drawn",
+    "dungeons",
+    "two worlds",
+    "boss fights",
+    "puzzles",
+    "cozy",
+    "autumn",
+    "music",
+    "art styles",
+    "top-down",
+    "offline"
+   ],
+   "genres": [
+    "Action adventure",
+    "Pixel art"
+   ],
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#43286e",
+    "ink": "#ffcf5a",
+    "size": 1.1
+   },
+   "controls": [
+    [
+     "Move",
+     "Left stick or D-pad",
+     "W A S D or arrows"
+    ],
+    [
+     "Strike, hold for a spin",
+     "X",
+     "Space or J"
+    ],
+    [
+     "Roll, dash",
+     "B",
+     "Shift or K"
+    ],
+    [
+     "Talk, open, lift",
+     "A",
+     "E, L or Enter"
+    ],
+    [
+     "Tools 1 to 4",
+     "L1, L2, click left stick, click right stick",
+     "1, 2, 3, 4"
+    ],
+    [
+     "Drink a tonic",
+     "Y",
+     "Q"
+    ],
+    [
+     "Change art style",
+     "R1 next, R2 back",
+     "F"
+    ],
+    [
+     "Gear, map, options",
+     "Select, Start",
+     "G, M, Esc"
+    ]
+   ],
+   "features": [
+    "14 levels, 14 bosses",
+    "Two worlds",
+    "15 tools",
+    "24 heart shards",
+    "4 art styles, switch any time",
+    "Its own music for every place, level and boss",
+    "Boss practice",
+    "Gentle damage option"
+   ],
+   "id": "unrung-bell-4k",
+   "title": "The Unrung Bell Remastered",
+   "path": "../../JORJ1989F17/games/unrung-bell-4k/index.html",
+   "kind": "game",
+   "tagline": "Two versions of one valley, fourteen levels and one enormous bell. Every room is now a real 3D place, and sound still brings the colour back.",
+   "cover": "../../JORJ1989F17/games/unrung-bell-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F17/games/unrung-bell-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot7.jpg",
+     "Remastered still 7"
+    ]
+   ],
+   "remasterOf": "unrung-bell",
+   "mascot": "unrung-bell",
+   "repo": "JORJ1989F17"
+  },
+  {
+   "categories": [
+    "Adventure"
+   ],
+   "tags": [
+    "Stealth",
+    "Adventure",
+    "3D",
+    "Animals",
+    "Underground"
+   ],
+   "keywords": [
+    "bat",
+    "cave",
+    "echolocation",
+    "sound",
+    "stealth",
+    "underground",
+    "headphones",
+    "daily cave",
+    "story"
+   ],
+   "genres": [
+    "Adventure",
+    "Stealth"
+   ],
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#1b2536",
+    "ink": "#c9dcf0",
+    "font": "../../JORJ1989F07/games/listening-dark/fonts/crimsonpro-400.woff",
+    "size": 1.15
+   },
+   "controls": [
+    [
+     "Fly",
+     "Left stick",
+     "W A S D or arrows"
+    ],
+    [
+     "Call, hold to call farther",
+     "A or RT",
+     "Space or click"
+    ],
+    [
+     "Glide silently",
+     "LB or LT",
+     "Shift"
+    ],
+    [
+     "Dart",
+     "B, X or RB",
+     "E or right click"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "features": [
+    "Echo that paints the cave",
+    "Story in seven chapters",
+    "A shared cave each day",
+    "Endless descent",
+    "Lost verses to find",
+    "Best with headphones"
+   ],
+   "id": "listening-dark-4k",
+   "title": "The Listening Dark Remastered",
+   "path": "../../JORJ1989F18/games/listening-dark-4k/index.html",
+   "kind": "game",
+   "tagline": "A bat, a flooded cave, and no light but your own voice. Every call now travels over real stone, water and crystal, and throws real shadows.",
+   "cover": "../../JORJ1989F18/games/listening-dark-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F18/games/listening-dark-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "listening-dark",
+   "mascot": "listening-dark",
+   "repo": "JORJ1989F18"
+  },
+  {
+   "categories": [
+    "Arcade and collections",
+    "Action and strategy"
+   ],
+   "tags": [
+    "Shooter",
+    "Maze",
+    "Arcade",
+    "Top-Down",
+    "Plush"
+   ],
+   "keywords": [
+    "teddy",
+    "teddy bear",
+    "plush",
+    "stuffed animals",
+    "toys",
+    "maze",
+    "electric",
+    "shooter",
+    "vacuum",
+    "duck",
+    "fox",
+    "bunny",
+    "frog",
+    "pig",
+    "turtle",
+    "cat",
+    "elephant",
+    "arcade",
+    "retro",
+    "classic",
+    "high score",
+    "kids",
+    "4k",
+    "offline"
+   ],
+   "genres": [
+    "Arcade",
+    "Shooter"
+   ],
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#2b1650",
+    "ink": "#ffd36b",
+    "font": "../../JORJ1989F01/games/shared/hubfonts/archivo-black-latin-400-normal.woff2",
+    "size": 1
+   },
+   "controls": [
+    [
+     "Walk",
+     "Left stick or D-pad",
+     "W A S D or arrows"
+    ],
+    [
+     "Fire, standing still",
+     "A, X, RB or RT",
+     "Space, J or Z"
+    ],
+    [
+     "Aim and fire",
+     "Right stick",
+     "Fire with a direction held"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "P or Esc"
+    ],
+    [
+     "Full screen",
+     "",
+     "F"
+    ]
+   ],
+   "features": [
+    "12 game variations",
+    "Eight kinds of plush animal, a new one every maze",
+    "A new maze every time you leave",
+    "Extra-stuffed toys that take two hits",
+    "Wrap-around shots through the side doors",
+    "A vacuum cleaner that will not leave you alone",
+    "Best score kept for each game",
+    "4K, 1440p or 1080p"
+   ],
+   "id": "plush-voltage-4k",
+   "title": "Plush Voltage Remastered",
+   "path": "../../JORJ1989F19/games/plush-voltage-4k/index.html",
+   "kind": "game",
+   "tagline": "A stuffed bear, a workshop floor full of live wires, and eight kinds of runaway toy. Every one of them now has real fur, and every wall really crackles.",
+   "cover": "../../JORJ1989F19/games/plush-voltage-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F19/games/plush-voltage-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "plush-voltage",
+   "mascot": "plush-voltage",
+   "repo": "JORJ1989F19"
+  },
+  {
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Arcade",
+    "3D",
+    "Ocean",
+    "Lanterns",
+    "Night"
+   ],
+   "keywords": [
+    "lantern",
+    "sea",
+    "night",
+    "oil",
+    "dark"
+   ],
+   "genres": [
+    "Arcade"
+   ],
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#0b2740",
+    "ink": "#cfe6ff",
+    "font": "../library/fonts/spectral-latin-600-normal.woff2"
+   },
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "Arrows or WASD"
+    ],
+    [
+     "Light",
+     "A or RT",
+     "Space or Shift, held"
+    ]
+   ],
+   "features": [
+    "One light to look after",
+    "Levels and high scores",
+    "Keyboard, controller and touch"
+   ],
+   "id": "glimmer-tide-4k",
+   "title": "Glimmer Tide Remastered",
+   "path": "../../JORJ1989F20/games/glimmer-tide-4k/index.html",
+   "kind": "game",
+   "tagline": "One lantern, one small boat, and a sea full of things that prefer the dark. Six different waters now, with real waves, drifting ice and a drowned village.",
+   "cover": "../../JORJ1989F20/games/glimmer-tide-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F20/games/glimmer-tide-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "glimmer-tide",
+   "mascot": "glimmer-tide",
+   "repo": "JORJ1989F20"
+  },
+  {
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Arcade",
+    "3D",
+    "Ocean",
+    "Night",
+    "Lanterns"
+   ],
+   "keywords": [
+    "lighthouse",
+    "lamp",
+    "waves",
+    "night",
+    "storm"
+   ],
+   "genres": [
+    "Arcade"
+   ],
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#10233d",
+    "ink": "#f0a24a",
+    "font": "../library/fonts/spectral-latin-600-normal.woff2"
+   },
+   "features": [
+    "Wave after wave",
+    "One lamp to keep lit",
+    "Best with headphones"
+   ],
+   "id": "tidewright-4k",
+   "title": "Tidewright Remastered",
+   "path": "../../JORJ1989F20/games/tidewright-4k/index.html",
+   "kind": "game",
+   "tagline": "Keep the lamp lit until dawn. A real lighthouse on a real rock, a beam that lights whatever it touches, and the drowned wading in from every side.",
+   "cover": "../../JORJ1989F20/games/tidewright-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F20/games/tidewright-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot1.jpg",
+     "Remastered still 1"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot2.jpg",
+     "Remastered still 2"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot3.jpg",
+     "Remastered still 3"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot4.jpg",
+     "Remastered still 4"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot5.jpg",
+     "Remastered still 5"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot6.jpg",
+     "Remastered still 6"
+    ]
+   ],
+   "remasterOf": "tidewright",
+   "mascot": "tidewright",
+   "repo": "JORJ1989F20"
+  }
+ ]
+}

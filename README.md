@@ -1,6 +1,6 @@
 # J@ck's Projects: the finished library
 
-Every game and app, in three views:
+Every game and app, in three views, and a floor for every game:
 
 - **Arcade**: a 3D hall with a machine for every game and a desk for every app. Walk up and play. The site opens here.
 - **Steam**: banners, screenshots and a list down the side.
@@ -21,6 +21,14 @@ The games are in nine repos, [JORJ1989F01](https://github.com/JORJ1989F/JORJ1989
 This site works by itself. It has its own copy of the library, the instruction books and the DOS prompt (`dos/`). When [JORJ1989F](https://github.com/JORJ1989F/JORJ1989F), the front door, is up as well, its list is read first, so games added there show up here by themselves. Saves, favorites and play time are shared between them.
 
 `python3 make.py ../JORJ1989F` refreshes the library, the DOS prompt and the list from a copy of that repository.
+
+## The floors
+
+`floors/` is a lift through the library with a floor for every game: 196 from the list, and the 8 remasters in JORJ1989F14 to JORJ1989F20 that are not on it yet (`floors/extra.json`). Each floor holds that game's poster, screenshots, box art, how to play, its story, the back of the box, the boxed copy under glass, a trophy, the instruction book open at its first pages, a collector's figure, pin badges and the disc, bunting with its tags, and a machine to play it on. Its mascot walks the floor in threes and waves when you come near.
+
+- Ride with ▲ and ▼ (or Page Up and Page Down), or press F to pick a floor by name. `floors/#apex-rally` opens one game's floor.
+- The mascots are the arcade's own cut-outs from each game (`library/arcade/assets/cast.webp`). A game without one uses the game it was made from, or a cut-out in `floors/art/`.
+- It lives outside `library/`, so `make.py` leaves it alone and puts its link back in every view.
 
 ## Downloads and the old sites
 
