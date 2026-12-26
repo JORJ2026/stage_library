@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-v="0.9 Beta, build 4">
+<head>
+<meta charset="utf-8"><script src="../shared/gamekit.js" data-game="seamrippers-beta" data-move="wasd" data-btn="Jump:Space,Trick:KeyF,Grab:KeyG,Flip:KeyH"></script>
+<script src="../shared/pop.js"></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<title>Seamrippers Beta</title>
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="producer" content="Produced by Jack Orville Rose Jr">
+<meta name="claude:search" content="Seamrippers Beta is a remaster in progress of eight original 3D plush games in one page, rendered at up to 4K. Four are skateboarding games, set around the house after bedtime, on the way home, in dreams and in real weather. Three are snowboarding games: timed runs, a winter tour for eight riders, and five mountains with six events each. The eighth is a downhill street race on skateboards, roller skates and scooters. There are careers, competitions, split-screen skating, replays, a move list, a plush maker, a room builder and a workshop. Plays with a keyboard, a controller or touch.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Seamrippers Beta">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#24447a">
+<link rel="apple-touch-icon" href="art/icon-180.png">
+<link rel="icon" href="art/icon-180.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css?v=0.9.4">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","./js/audio.js":"./js/audio.js?v=0.9.4","./js/bodies.js":"./js/bodies.js?v=0.9.4","./js/clutter.js":"./js/clutter.js?v=0.9.4","./js/dress.js":"./js/dress.js?v=0.9.4","./js/dress2.js":"./js/dress2.js?v=0.9.4","./js/flora.js":"./js/flora.js?v=0.9.4","./js/game.js":"./js/game.js?v=0.9.4","./js/hoop.js":"./js/hoop.js?v=0.9.4","./js/kit.js":"./js/kit.js?v=0.9.4","./js/levels.js":"./js/levels.js?v=0.9.4","./js/levels2.js":"./js/levels2.js?v=0.9.4","./js/levels3.js":"./js/levels3.js?v=0.9.4","./js/levels4.js":"./js/levels4.js?v=0.9.4","./js/life.js":"./js/life.js?v=0.9.4","./js/plush.js":"./js/plush.js?v=0.9.4","./js/render.js":"./js/render.js?v=0.9.4","./js/rooms.js":"./js/rooms.js?v=0.9.4","./js/skater.js":"./js/skater.js?v=0.9.4","./js/skater3.js":"./js/skater3.js?v=0.9.4","./js/skater6.js":"./js/skater6.js?v=0.9.4","./js/stage.js":"./js/stage.js?v=0.9.4","./js/tex.js":"./js/tex.js?v=0.9.4","./js/tricks.js":"./js/tricks.js?v=0.9.4","./js/world.js":"./js/world.js?v=0.9.4","./js/snow/board.js":"./js/snow/board.js?v=0.9.4","./js/snow/course.js":"./js/snow/course.js?v=0.9.4","./js/snow/mountain.js":"./js/snow/mountain.js?v=0.9.4","./js/snow/race.js":"./js/snow/race.js?v=0.9.4","./js/snow/season.js":"./js/snow/season.js?v=0.9.4","./js/snow/slopes5.js":"./js/snow/slopes5.js?v=0.9.4","./js/snow/slopes6.js":"./js/snow/slopes6.js?v=0.9.4","./js/snow/slopes7.js":"./js/snow/slopes7.js?v=0.9.4","./js/snow/slopes8.js":"./js/snow/slopes8.js?v=0.9.4","./js/snow/snow.js":"./js/snow/snow.js?v=0.9.4","./js/snow/street.js":"./js/snow/street.js?v=0.9.4","./js/snow/wheels.js":"./js/snow/wheels.js?v=0.9.4"}}</script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three.module.min.js">
+<link rel="modulepreload" href="./js/audio.js?v=0.9.4">
+<link rel="modulepreload" href="./js/bodies.js?v=0.9.4">
+<link rel="modulepreload" href="./js/clutter.js?v=0.9.4">
+<link rel="modulepreload" href="./js/dress.js?v=0.9.4">
+<link rel="modulepreload" href="./js/dress2.js?v=0.9.4">
+<link rel="modulepreload" href="./js/flora.js?v=0.9.4">
+<link rel="modulepreload" href="./js/game.js?v=0.9.4">
+<link rel="modulepreload" href="./js/kit.js?v=0.9.4">
+<link rel="modulepreload" href="./js/levels.js?v=0.9.4">
+<link rel="modulepreload" href="./js/levels2.js?v=0.9.4">
+<link rel="modulepreload" href="./js/levels3.js?v=0.9.4">
+<link rel="modulepreload" href="./js/levels4.js?v=0.9.4">
+<link rel="modulepreload" href="./js/life.js?v=0.9.4">
+<link rel="modulepreload" href="./js/plush.js?v=0.9.4">
+<link rel="modulepreload" href="./js/render.js?v=0.9.4">
+<link rel="modulepreload" href="./js/rooms.js?v=0.9.4">
+<link rel="modulepreload" href="./js/skater.js?v=0.9.4">
+<link rel="modulepreload" href="./js/stage.js?v=0.9.4">
+<link rel="modulepreload" href="./js/tex.js?v=0.9.4">
+<link rel="modulepreload" href="./js/tricks.js?v=0.9.4">
+<link rel="modulepreload" href="./js/world.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/board.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/course.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/mountain.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/race.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/season.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/slopes5.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/slopes6.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/slopes7.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/slopes8.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/snow.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/street.js?v=0.9.4">
+<link rel="modulepreload" href="./js/snow/wheels.js?v=0.9.4">
+<link rel="preload" as="style" href="./style.css?v=0.9.4">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/bagel-fat-one.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/hanken-grotesk-500.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/hanken-grotesk-600.woff2" crossorigin>
+<link rel="preload" as="image" href="art/sew/logo.webp">
+<!-- /speed -->
+</head>
+<body>
+<canvas id="c" aria-label="Game view"></canvas>
+<div id="split" hidden></div>
+<div id="hud"></div>
+<div id="toast" aria-live="polite"></div>
+<div id="touch" hidden>
+  <div id="zone"></div>
+  <div id="stick"><i></i></div>
+  <div id="pads"><button data-b="sl" class="s1" aria-label="Spin left">Spin<br>left</button><button data-b="grind" class="t">Grind</button><button data-b="sr" class="s2" aria-label="Spin right">Spin<br>right</button><button data-b="flip" class="l">Flip</button><button data-b="grab" class="r">Grab</button><button data-b="jump" class="big">Ollie</button></div>
+  <button id="tpause" aria-label="Pause">II</button>
+</div>
+<main id="ui"></main>
+<div id="hoop" class="boot" role="status">
+  <img id="hp-a" alt=""><img id="hp-b" alt="">
+  <div id="hp-over"><img id="hp-ring" src="art/sew/ring.webp" alt=""><img id="hp-sign" src="art/sew/logo.webp" alt="Seamrippers"><img id="hp-ndl" src="art/sew/needle.webp" alt=""></div>
+  <div id="hp-tag"><span id="hp-say">Threading needles</span><small>Produced by Jack Orville Rose Jr</small></div>
+</div>
+<script src="js/hoop.js?v=0.9.4"></script>
+<script type="module" src="js/game.js?v=0.9.4"></script>
+</body>
+</html>

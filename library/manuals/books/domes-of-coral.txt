@@ -1,0 +1,930 @@
+logo DOMES / OF CORAL
+code domes
+band #F58A72
+frame #0E4F66
+deep #083442
+icon shell
+save The game saves by itself at the start of every wave. There are three slots.
+warn This game has flashing light and a shaking picture. Both can be turned down in Settings, under Help.
+pic m-goals.webp Lamps to Light
+pic m-help.webp How to play, inside the game
+pic m-scores.webp High scores
+pic m-settings.webp Settings
+pic m-slots.webp Save slots
+pic m-watch.webp Choosing a mode, how hard, and what to bring
+pic title.webp The title screen
+pic z0.webp Kelp Gate
+pic z0w0.webp Wave 1, Kelp Gate
+pic z0w1.webp Wave 2, Kelp Gate
+pic z0w2.webp Wave 3, Kelp Gate
+pic z0w3.webp Wave 4, Kelp Gate
+pic z0w4.webp Wave 5, Kelp Gate
+pic z0w5.webp Wave 6, Kelp Gate
+pic z0w6.webp Wave 7, Kelp Gate
+pic z0w7.webp Wave 8, Kelp Gate
+pic z0w8.webp The Twin Reels
+pic z0w9.webp The Marrowbone
+pic z1.webp Glass Gardens
+pic z1w0.webp Wave 1, Glass Gardens
+pic z1w1.webp Wave 2, Glass Gardens
+pic z1w2.webp Wave 3, Glass Gardens
+pic z1w3.webp Wave 4, Glass Gardens
+pic z1w4.webp Wave 5, Glass Gardens
+pic z1w5.webp Wave 6, Glass Gardens
+pic z1w6.webp Wave 7, Glass Gardens
+pic z1w7.webp Wave 8, Glass Gardens
+pic z1w8.webp The Glazier
+pic z1w9.webp The Long Arm
+pic z2.webp Reactor Dome
+pic z2w0.webp Wave 1, Reactor Dome
+pic z2w1.webp Wave 2, Reactor Dome
+pic z2w2.webp Wave 3, Reactor Dome
+pic z2w3.webp Wave 4, Reactor Dome
+pic z2w4.webp Wave 5, Reactor Dome
+pic z2w5.webp Wave 6, Reactor Dome
+pic z2w6.webp Wave 7, Reactor Dome
+pic z2w7.webp Wave 8, Reactor Dome
+pic z2w8.webp Pump Number Nine
+pic z2w9.webp The Clinker
+pic z3.webp Trench Wall
+pic z3w0.webp Wave 1, Trench Wall
+pic z3w1.webp Wave 2, Trench Wall
+pic z3w2.webp Wave 3, Trench Wall
+pic z3w3.webp Wave 4, Trench Wall
+pic z3w4.webp Wave 5, Trench Wall
+pic z3w5.webp Wave 6, Trench Wall
+pic z3w6.webp Wave 7, Trench Wall
+pic z3w7.webp Wave 8, Trench Wall
+pic z3w8.webp Varga's Gulp
+pic z3w9.webp The Ladderback
+pic z4.webp Surface Storm
+pic z4w0.webp Wave 1, Surface Storm
+pic z4w1.webp Wave 2, Surface Storm
+pic z4w2.webp Wave 3, Surface Storm
+pic z4w3.webp Wave 4, Surface Storm
+pic z4w4.webp Wave 5, Surface Storm
+pic z4w5.webp Wave 6, Surface Storm
+pic z4w6.webp Wave 7, Surface Storm
+pic z4w7.webp Wave 8, Surface Storm
+pic z4w8.webp The Gulp Returns
+pic z4w9.webp The Great Haul
+= story Seven Lights
+Commander Pell Reyes keeps the last lit city on the reef. It has seven glass domes, three guns, and one very good scarf.
+Everybody in it is asleep, or ought to be. Nan Tilly is reading them a story and has got to the good part.
+Then the trawlers come, with nets as wide as streets. They fish by light, and there are only seven lights left down here.
+Dot is the voice in your ear. She says the guns are warm.
+-- Who is who
+@ flag Commander Pell Reyes: Runs the three guns. Everyone home, and the lights on.
+@ radio Dot: The voice in your ear. To hear Pell laugh again.
+@ boat Captain Varga: Trawler captain and rival. One big catch, then a quiet life.
+@ lantern Nan Tilly: Oldest turtle in the city. To finish the story she is reading.
+= quest Keep Them Lit
+fig @z0w1 right
+You have three guns and they do not move. The boats do. So you do not chase a boat. You let it swim into the line of a gun, and fire.
+A boat that gets across comes back **lower**. On its last crossing it goes for a dome.
+$ Your aim: hold five places, from Kelp Gate up to Surface Storm, with as many of the seven domes lit as you can.
+~ Kelp Gate
+~ Glass Gardens
+~ Reactor Dome
+~ Trench Wall
+~ Surface Storm
+~ Lights out, everyone safe
+= part Learning the Ropes @z0w3
+The controls, the screen, and your first few minutes.
+# Starting the Game
+Open Domes of Coral from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type {DOMES} and press {Enter}. There is nothing to install.
+screen @title The title screen.
+1 12,22 Light the guns: The story, from the start. Later it says Carry on.
+2 12,33 New watch: Pick a mode, a shell, a charm and a friend.
+3 12,43 Lamps: Your 40 goals.
+4 12,64 High scores, settings, saves: And how to play, further down.
+5 65,86 The city: Seven domes, all lit. Keep it that way.
+# In a Hurry?
+fig @z0w0
+- {J}, {K} and {L} fire the left, center and right gun.
+- {A} and {D} lean the lines they fire along.
+- With a mouse, point and click. The nearest gun does the rest.
+- Shoot a little ahead. Shells take a moment to get there.
+- Hit a boat early, while it is high. It is worth twice as much.
+- Two guns on one boat make a crossfire: more harm, double points.
+- You can shoot down everything they drop.
+$ Choose Calm water for a first go. The boats are a fifth slower and a hit does half the harm.
+# Controls
+| Do this | Keys | Mouse | Controller | Touch |
+| Left gun | {J} | Point and click | [X] | Left third |
+| Center gun | {K} | Point and click | [Y] | Middle third |
+| Right gun | {L} | Point and click | [B] | Right third |
+| Lean the lines | {A} {D} | | Right stick | |
+| Call the whale | {Space} | Right button | | |
+| Pause | {Esc} | | Menu | |
+## Lines or pointing?
+With the keys each gun has a line, and you lean all three together. With a mouse you point at a spot and the gun works it out. Both are good. The keys are better for crossfire, because you can press two at once.
+! Every key and button can be changed under Settings, Controls.
+# On a Phone or Tablet
+fig @z0w2
+On a phone, tap the left, middle or right third of the picture and that gun fires.
+- On a tablet, tap the place you want to hit.
+- You can choose either way for yourself under Settings, Help.
+- The size of the letters follows the screen. Hold it sideways for the widest view.
+- If it runs slowly, choose Laptop under Settings, Picture. It plays exactly the same.
+# Two on One Screen
+fig @m-watch
+Choose two players before you start. You share one score.
+Share the guns out between you. One takes the left and the whale, the other takes the right, and whoever is quicker gets the middle one.
+- Bosses are about a third tougher when there are two of you.
+- Take a side each and keep to it. Most trouble comes from both going for the same thing.
+- There is a goal for beating a boss together.
+# What Is on the Screen
+screen @z0w9 Against a boss. In a wave it is the same, without the bar.
+1 52,97 Score: With your chain beside it.
+2 43,97 Glass: How many pieces you have to mend with.
+3 30,90 The domes: Seven of them, each with its own light and its own name.
+4 50,79 A gun: Left, center and right. A jammed one smokes for a couple of seconds.
+5 60,30 A big boat: Aim at the parts that move.
+6 48,4 The bar: How much is left of it.
+Yellow arrows at the sides show where the next boat will come in. The small lamps over a boat count how many crossings it has left. Dot talks to you from the top left corner.
+# Lead the Boat
+fig @z0w0
+Shells take time to get there, and the boat will not wait. Aim at where it is **going** to be.
+- Watch one boat cross without firing. See the path. It will use the same one next time, only lower.
+- Pick a spot on that path. Fire when the boat is a length or two short of it.
+- The center gun has the shortest way to go. Learn with that one.
+$ Dot puts it best: let it swim into the line. Fire.
+# Passes
+fig @z0w2
+Each boat crosses four times, each time lower. Three on Black water.
+| Crossing | What it means |
+| First | High and far off. Hard to hit, and worth double |
+| Second, third | Lower and easier |
+| Last | It goes for a dome |
+The small lamps over a boat show how many it has left. One lamp means now.
+! It is better to sink one boat on its first crossing than to chip at three.
+# Crossfire
+fig @z0w3
+Hit the same boat from two guns within half a second and it is a crossfire: more harm and double points.
+- Left and right together works best, because the lines cross in the middle.
+- Some boats have armor on one side. Two guns means one of them is on the right side.
+- With the Hand mirror a crossfire scores double again.
+# The Seven Domes
+fig @z1
+Every dome is three things at once: a life, a helper, and one note in the music. When it goes dark you lose all three. You will hear it.
+| Dome | While it is lit |
+| Nursery | Chains last longer |
+| Bakery | Guns load faster |
+| Library | Shows where trawlers will go |
+| Lantern Hall | Shells bend to near targets |
+| Greenhouse | Mends one crack for free |
+| Workshop | New shells come sooner |
+| Bell House | The whale answers sooner |
+A dome takes 8 knocks. After 4 it cracks.
+- You are only beaten when all seven are dark.
+- Decide which ones matter to you. Most people look after the Bakery and Lantern Hall first.
+# Glass
+fig @z1w3
+Broken boats drop glass, and it floats down to you by itself.
+- Between waves, one piece mends one crack.
+- 6 pieces light a dark dome again. You are asked where.
+- Big boats drop two.
+- The Jar of glass charm starts you with six.
+$ Relight the Bakery before you mend anything else. Faster guns pay for the rest.
+# The Whale
+fig @z3w1
+From Trench Wall on, something big is singing. Sink boats to fill the call. After about 26 she answers.
+Call her and she comes across the whole screen. She clears the water and sinks almost anything.
+- Use her on the second or third crossing, when everything is low and together.
+- The Bell House makes her answer sooner, so keep it lit.
+- She hits the big boats hard.
+# New Shells
+fig @z2w2
+Every so often a jelly drifts by holding a crate. Pop the crate and you have new shells for all three guns.
+- **Pearl.** Quick and straight.
+- **Spray.** Three at once, close range.
+- **Anvil.** Slow, heavy, goes through nets.
+- **Seeker.** Turns toward boats.
+- The same kind again makes them stronger.
+- The Workshop makes the jelly come sooner.
+# Your First Flight, Step by Step
+fig @z0
+- Choose Light the guns. Nan says goodnight. Dot asks which gun first. Pell says all of them.
+- **Wave 1.** Three Putters, one at a time, all along the same path.
+- Let the first go by. Just watch.
+- For the second, put the center line across its path with {A} or {D}, and fire {K} as it gets close.
+fig @z0w0
+- They come round again lower, if you missed. That is all right. It is easier now.
+- **Wave 2.** Three from the right, then three from the left. Use the gun on the side they come from.
+fig @z0w1
+- **Wave 3.** The first Netter. Its net eats shells. Aim above the net, at the hull.
+fig @z0w2
+- Between waves, look at the domes. If one is cracked and you have glass, it is mended for you.
+$ Shots coming down? Shoot them. A shot that never lands is as good as a boat you sank.
+# Getting Ready: the New Watch Page
+fig @m-watch
+This page lets you set everything up yourself instead of carrying on with the story.
++ cards Mode: Story, endless, boss rush, score attack or practice.
++ gauge How hard: Calm water, Rough water, Deep water and Black water.
++ bolt What you fire: Pearl, Spray, Anvil and Seeker. More of them open as you clear places.
++ star A charm: One small advantage. There are 5, and goals open them.
++ people Players: One, or two on the same screen.
+- It remembers what you chose last time.
+- Practice is the place to try a new difficulty. Nothing you do there counts, good or bad.
+# Saving and Scores
+fig @m-slots
+There are three save slots, so three people can share one computer.
+- Each slot has its own story and its own goals.
+- To start again from nothing, clear the slot on this page.
+- When the first screen says **Carry on**, there is a story in progress.
+fig @m-scores
+The high scores are kept on this device, with a page for each mode. When you make the list you sign it with three letters.
+# How to Fight a Boss
+fig @z0w9
+There are ten, two in each place. The bar with the name shows how much is left.
+- **Look first.** Spend ten seconds only dodging. Every one of them repeats itself.
+- **Learn the warning.** Anything heavy is shown before it comes: a line, a glow or a cry.
+- **Find the soft part.** If your shots only ring, you are hitting armor.
+- **Stay a little longer each time.** Most hits come from one shot too many.
+- **Things change** as it gets weaker. When they do, go back to only dodging for a moment.
+$ A boss keeps your chain alive while you are hitting it. Arrive with a long one.
+# A Plan for the First Week
+fig @z2w3
+You do not have to do it this way. But if you like a list:
+| Day | Try |
+| 1 | Kelp Gate, on Calm water, as far as The Twin Reels |
+| 2 | The whole of Kelp Gate, and The Marrowbone |
+| 3 | Glass Gardens. Take a charm with you |
+| 4 | Score attack, three times. See how the number moves |
+| 5 | Reactor Dome, and look for what is hidden there |
+| 6 | Trench Wall. It is a big step up. Practice it first |
+| 7 | Surface Storm, and home |
+Then begin again on Rough water. It is a different game when you know what is coming.
+= part What You Will Meet @z1w5
+Ten kinds of boat, and which side to hit them from.
+# The Fishing Fleet
+Points are before your chain is counted.
+| Name | Points | Takes | First seen |
+| Putter | 100 | 1 hit | Kelp Gate |
+| Netter | 180 | 2 hits | Kelp Gate |
+| Lamper | 200 | 2 hits | Glass Gardens |
+| Shellback | 260 | 3 hits | Glass Gardens |
+| Drill | 220 | 1 hit | Kelp Gate |
+| Strewer | 280 | 3 hits | Reactor Dome |
+| Lodestone | 320 | 5 hits | Reactor Dome |
+| Bellows | 300 | 3 hits | Trench Wall |
+| Tug | 240 | 2 hits | Trench Wall |
+| Harpooner | 340 | 3 hits | Trench Wall |
+On Easy they take a quarter less. On Hard and Brutal they take a little more.
+# Who Turns Up Where
+How many of each there are in the eight waves of each place, on Rough water.
+| | Gate | Gardens | Dome | Wall | Storm |
+| Putter | 45 | 14 | 14 | 11 | 23 |
+| Netter | 8 | 3 | – | 2 | 2 |
+| Lamper | – | 18 | 11 | 12 | 14 |
+| Shellback | – | 13 | 4 | 5 | 7 |
+| Drill | 9 | 7 | 11 | 11 | 14 |
+| Strewer | – | – | 9 | 2 | 6 |
+| Lodestone | – | – | 6 | 1 | 4 |
+| Bellows | – | – | – | 2 | 4 |
+| Tug | – | – | – | 7 | 6 |
+| Harpooner | – | – | – | 8 | 9 |
+- A dash means it does not come here by itself.
+- With two players, and on later rounds, there are more.
+# One by One
+## Putter
+fig @z0w0 right
+Small, plain, and in a crowd.
+- **Worth** 100 points, 1 hit
+- **First seen** in wave 1 of Kelp Gate
+- **What to do:** Any gun. Good for starting a chain.
+## Netter
+fig @z0w2 right
+Trails a wide net that eats shells.
+- **Worth** 180 points, 2 hits
+- **First seen** in wave 3 of Kelp Gate
+- **What to do:** Over the net and into the hull. An Anvil goes straight through.
+## Lamper
+fig @z1w0 right
+Has a bright lamp and shoots three at a time.
+- **Worth** 200 points, 2 hits
+- **First seen** in wave 1 of Glass Gardens
+- **What to do:** Early, before the lamp gets low.
+## Shellback
+fig @z1w1 right
+Armor across the front. Slow.
+- **Worth** 260 points, 3 hits
+- **First seen** in wave 2 of Glass Gardens
+- **What to do:** From behind. Use the gun it has already gone past.
+## Drill
+fig @z0w4 right
+Stops over a dome and drops straight down.
+- **Worth** 220 points, 1 hit
+- **First seen** in wave 5 of Kelp Gate
+- **What to do:** It is fast and weak. Center gun, straight up.
+## Strewer
+fig @z2w1 right
+Leaves mines behind it.
+- **Worth** 280 points, 3 hits
+- **First seen** in wave 2 of Reactor Dome
+- **What to do:** Leave one mine until the next boat is over it, then pop it.
+## Lodestone
+fig @z2w0 right
+Pulls your shells toward itself, away from its friends.
+- **Worth** 320 points, 5 hits
+- **First seen** in wave 1 of Reactor Dome
+- **What to do:** Aim wide and let it pull. Or sink it first and have done with it.
+## Bellows
+fig @z3w4 right
+Blows shells away in front of it.
+- **Worth** 300 points, 3 hits
+- **First seen** in wave 5 of Trench Wall
+- **What to do:** From the side.
+## Tug
+fig @z3w1 right
+Pulls a loaded barge on a rope.
+- **Worth** 240 points, 2 hits
+- **First seen** in wave 2 of Trench Wall
+- **What to do:** Sink the tug and the barge drops on whatever is underneath.
+## Harpooner
+fig @z3w0 right
+Throws a harpoon into a dome and pulls.
+- **Worth** 340 points, 3 hits
+- **First seen** in wave 1 of Trench Wall
+- **What to do:** Shoot the rope. Then shoot the boat.
+= part The Five Places @z3w9
+Every wave and every boss, in order.
+# How a Place Is Laid Out
+fig @z2
+| Step | What happens |
+| Waves 1 to 4 or 5 | Boats, with a pause to mend between waves |
+| First boss | A pair, or one with a trick |
+| Three more waves | Harder |
+| Second boss | The big one |
+The music and the game keep the same time. When the music gets busy, so will you.
+! A wave does not wait for ever. If anything is left after a while it comes to find you.
+# Kelp Gate
+fig @z0
+**The tide turns. Watch your shells drift.** The edge of the city, among tall weed. The tide pushes your shells one way, then the other.
+- **Dot:** They circle back lower each time.
+- **Pell:** Then we catch them high.
+## Use the place
+- Look which way the weed leans. Your shells will go that way too.
+- Aim against the tide, more so for a boat a long way up.
++ bell Hidden here: A small bell. Every place has one. Shoot it and it rings.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 3 | Putter | 300 |
+| 2 | 6 | Putter | 600 |
+| 3 | 5 | Putter and Netter | 580 |
+| 4 | 6 | Netter and Putter | 760 |
+| 5 | 8 | Drill, Putter and Netter | 1,120 |
+| 6 | 8 | Putter and Drill | 1,160 |
+| 7 | 10 | Netter, Putter and Drill | 1,400 |
+| 8 | 16 | Putter, Netter and Drill | 2,000 |
+Points are before your chain is counted.
+## Wave 1
+fig @z0w0
+Three Putters. Watch one, then sink two.
+- **3 Putters** from the left, swaying gently
+## Wave 2
+fig @z0w1 right
+Three from one side, three from the other. Swap guns.
+- **3 Putters** from the right, along a curve
+- **3 Putters** from the left, along a curve, after 4.5 seconds
+## Wave 3
+fig @z0w2 right
+Four that weave. Fire at the middle of the weave.
+- **4 Putters** from either side, weaving
+- **1 Netter** from the left, swaying gently, after 6 seconds
+## Wave 4
+fig @z0w3
+Two nets with Putters behind them. The nets are slow, so leave them until second.
+- **2 Netters** from either side, swaying gently
+- **4 Putters** from the right, with a loop in the middle, after 2.5 seconds
+## Wave 5
+fig @z0w4 right
+Drills! They stop, then drop. Be ready with the center gun.
+- **2 Drills** from either side, swaying gently
+- **5 Putters** from the left, along a curve, after 4 seconds
+- **1 Netter** from the right, dipping low halfway, after 8 seconds
+### First boss: The Twin Reels
+fig @z0w8
+" Dot: Two boats, one net. Shoot around it.
+- Two reels with one net stretched between them. The net eats shells.
+- They have no armor. Pick one and stay on it. When one is gone, so is the net.
+- The one that is left fires faster.
+## Wave 6
+fig @z0w5 right
+Loops. Shoot at the top of the loop, where they hardly move.
+- **5 Putters** from either side, with a loop in the middle
+- **3 Drills** from either side, swaying gently, after 5 seconds
+## Wave 7
+fig @z0w6
+Nets, steps and drills. Take the Drills whenever they come.
+- **2 Netters** from either side, weaving
+- **6 Putters** from either side, dropping in steps, after 2 seconds
+- **2 Drills** from either side, swaying gently, after 9 seconds
+## Wave 8
+fig @z0w7 right
+Nineteen boats. Do not try for all of them high up. Choose.
+- **6 Putters** from the left, along a curve
+- **6 Putters** from the right, with a loop in the middle, after 4 seconds
+- **2 Netters** from either side, swaying gently, after 9 seconds
+- **2 Drills** from either side, swaying gently, after 11 seconds
+### Boss: The Marrowbone
+fig @z0w9
+" Varga: Bring me those pretty lamps!
+- A salvage boat with a winch and a jaw.
+- Halfway through it lets down an anchor on a chain. Your shells bounce off it, and every one that does pushes it away and winds it up shorter.
+- Most of its strength is in the winch.
+# Glass Gardens
+fig @z1
+**Shoot through a lens and one shell becomes three.** Nan's glasshouses. There are lenses floating about in the water.
+- **Nan:** Mind my glasshouse, dear.
+- **Pell:** I'll shoot through it, not at it.
+## Use the place
+- Shoot through a lens and one shell becomes three.
+- Find a gun whose line goes through one, and use that gun.
++ bell Hidden here: A bell, behind all that glass.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 5 | Lamper and Putter | 700 |
+| 2 | 2 | Shellback | 520 |
+| 3 | 4 | Shellback and Lamper | 920 |
+| 4 | 8 | Netter, Lamper and Putter | 1,080 |
+| 5 | 8 | Shellback, Drill and Lamper | 1,780 |
+| 6 | 6 | Lamper and Shellback | 1,320 |
+| 7 | 10 | Netter, Shellback and Putter | 1,480 |
+| 8 | 12 | Lamper, Shellback and Drill | 2,660 |
+Points are before your chain is counted.
+## Wave 1
+fig @z1w0
+Lampers. Three shots at a time, so sink them while they are high.
+- **2 Lampers** from either side, swaying gently
+- **3 Putters** from the left, along a curve, after 3 seconds
+## Wave 2
+fig @z1w1 right
+Shellbacks. Wait until it has passed, then hit it from behind.
+- **1 Shellback** from the left, swaying gently
+- **1 Shellback** from the right, swaying gently, after 5 seconds
+## Wave 3
+fig @z1w2 right
+Two and two. Lampers first, they do the harm.
+- **2 Shellbacks** from either side, swaying gently
+- **2 Lampers** from either side, weaving, after 2 seconds
+## Wave 4
+fig @z1w3
+A net in front of Lampers. Go over the net.
+- **1 Netter** from the left, swaying gently
+- **2 Lampers** from the left, swaying gently, after 0.9 seconds
+- **5 Putters** from the right, with a loop in the middle, after 7 seconds
+## Wave 5
+fig @z1w4 right
+Shellbacks dip in the middle. Center gun from below will not do. Use the sides.
+- **2 Shellbacks** from the left, dipping low halfway
+- **3 Drills** from either side, swaying gently, after 4 seconds
+- **3 Lampers** from either side, along a curve, after 8 seconds
+### First boss: The Glazier
+fig @z1w8
+" Dot: Mirrors. Break those first.
+- Three mirrors go round and round the hull.
+- Break all three. It takes about five shells each. Then the hull has nothing to hide behind.
+## Wave 6
+fig @z1w5 right
+Four Lampers looping. Lens.
+- **4 Lampers** from either side, with a loop in the middle
+- **2 Shellbacks** from either side, dropping in steps, after 6 seconds
+## Wave 7
+fig @z1w6
+Nets hiding Shellbacks. A crossfire sees to both.
+- **2 Netters** from either side, swaying gently
+- **2 Shellbacks** from either side, swaying gently, after 1.2 seconds
+- **6 Putters** from either side, weaving, after 8 seconds
+## Wave 8
+fig @z1w7 right
+All sorts. The Drills come last, so do not relax.
+- **3 Lampers** from the left, along a curve
+- **3 Shellbacks** from either side, swaying gently, after 4 seconds
+- **4 Drills** from either side, swaying gently, after 9 seconds
+- **2 Lampers** from the right, dipping low halfway, after 12 seconds
+### Boss: The Long Arm
+fig @z1w9
+" Dot: It plucks domes. Shoot the claw!
+- A crane, with an arm that reaches right down to the domes.
+- When the claw opens over one, everything goes into the claw. The cab can wait.
+# Reactor Dome
+fig @z2
+**Fire on the pulse for heavy shells.** The core gives a pulse every six seconds, and the whole water lights up.
+- **Dot:** The core beats every six seconds.
+- **Pell:** Then so do we.
+## Use the place
+- Fire **on** the pulse and your shells are heavy.
+- Hold back for a second if you need to. A heavy shell is worth two light ones.
++ bell Hidden here: A bell, humming along with the core.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 5 | Lodestone and Putter | 720 |
+| 2 | 5 | Strewer and Putter | 680 |
+| 3 | 5 | Strewer and Drill | 1,220 |
+| 4 | 6 | Lodestone, Lamper and Shellback | 1,440 |
+| 5 | 9 | Strewer, Lodestone and Putter | 1,480 |
+| 6 | 6 | Lamper and Strewer | 1,360 |
+| 7 | 8 | Lodestone, Drill and Shellback | 2,040 |
+| 8 | 11 | Strewer, Lodestone, Lamper and Drill | 2,560 |
+Points are before your chain is counted.
+## Wave 1
+fig @z2w0
+A Lodestone. It pulls. Sink it on the pulse.
+- **1 Lodestone** from the left, swaying gently
+- **4 Putters** from either side, along a curve, after 2.5 seconds
+## Wave 2
+fig @z2w1 right
+A Strewer leaves mines. Pop them under the Putters.
+- **1 Strewer** from the right, swaying gently
+- **4 Putters** from the left, with a loop in the middle, after 5 seconds
+## Wave 3
+fig @z2w2 right
+Mines and Drills. Keep the center gun for the Drills.
+- **2 Strewers** from either side, swaying gently
+- **3 Drills** from either side, swaying gently, after 3 seconds
+## Wave 4
+fig @z2w3
+A Lodestone looking after Lampers. Aim wide.
+- **1 Lodestone** from the left, weaving
+- **3 Lampers** from the left, swaying gently, after 1.2 seconds
+- **2 Shellbacks** from either side, swaying gently, after 8 seconds
+## Wave 5
+fig @z2w4 right
+Three kinds of trouble. The Strewers first.
+- **2 Strewers** from either side, along a curve
+- **1 Lodestone** from the right, dipping low halfway, after 4 seconds
+- **6 Putters** from either side, dropping in steps, after 6 seconds
+### First boss: Pump Number Nine
+fig @z2w8
+" Dot: One valve opens at a time.
+- Pump Number Nine has several valves, and it uses one at a time.
+- Watch for steam. That valve is open. The others only ring.
+## Wave 6
+fig @z2w5 right
+Lampers loop while the mines come down.
+- **4 Lampers** from either side, with a loop in the middle
+- **2 Strewers** from either side, swaying gently, after 5 seconds
+## Wave 7
+fig @z2w6
+Two Lodestones. Your shells will go all over the place. Wait for the pulse.
+- **2 Lodestones** from either side, swaying gently
+- **4 Drills** from either side, swaying gently, after 2 seconds
+- **2 Shellbacks** from either side, along a curve, after 8 seconds
+## Wave 8
+fig @z2w7 right
+The core is your best friend in this one. Six seconds, every time.
+- **2 Strewers** from either side, swaying gently
+- **1 Lodestone** from the left, swaying gently, after 3 seconds
+- **4 Lampers** from either side, weaving, after 5 seconds
+- **4 Drills** from either side, swaying gently, after 10 seconds
+### Boss: The Clinker
+fig @z2w9
+" Dot: It hides behind the core. Wait.
+- It goes round behind the core, where you cannot reach it.
+- Have two guns pointing at the side it is about to come out of. Fire on the pulse if you can.
+# Trench Wall
+fig @z3
+**Shoot the shelves down. Call the whale.** A cliff in the dark, with old stone shelves sticking out of it.
+- **Pell:** How many are left, Dot?
+- **Dot:** Too many. But something big is singing.
+## Use the place
+- Shoot a shelf until it cracks and it falls, and takes a boat or two with it.
+- Fill the call. The whale is listening.
++ bell Hidden here: A bell, a long way down.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 6 | Harpooner and Putter | 840 |
+| 2 | 2 | Tug | 480 |
+| 3 | 8 | Harpooner, Lamper and Drill | 1,940 |
+| 4 | 10 | Tug, Netter and Putter | 1,440 |
+| 5 | 8 | Bellows, Harpooner, Shellback and Drill | 2,160 |
+| 6 | 8 | Lamper, Strewer and Harpooner | 1,900 |
+| 7 | 8 | Tug, Lodestone and Drill | 1,900 |
+| 8 | 11 | Harpooner, Shellback, Bellows, Lamper and Tug | 2,800 |
+Points are before your chain is counted.
+## Wave 1
+fig @z3w0
+A Harpooner, then Putters looping. If it hooks a dome, shoot the rope.
+- **1 Harpooner** from the left, swaying gently
+- **5 Putters** from the right, with a loop in the middle, after 4 seconds
+## Wave 2
+fig @z3w1 right
+Tugs. Sink the tug, not the barge.
+- **1 Tug** from the right, swaying gently
+- **1 Tug** from the left, swaying gently, after 6 seconds
+## Wave 3
+fig @z3w2 right
+Two harpoons, some Lampers, then Drills. Harpoons first.
+- **2 Harpooners** from either side, swaying gently
+- **3 Lampers** from either side, along a curve, after 3 seconds
+- **3 Drills** from either side, swaying gently, after 9 seconds
+## Wave 4
+fig @z3w3
+Barges over nets. Drop one on the other.
+- **2 Tugs** from either side, swaying gently
+- **2 Netters** from either side, weaving, after 2 seconds
+- **6 Putters** from the left, along a curve, after 8 seconds
+## Wave 5
+fig @z3w4 right
+Bellows go in front and spoil your aim. Take them from the side.
+- **1 Bellows** from the left, swaying gently
+- **2 Harpooners** from either side, swaying gently, after 2 seconds
+- **2 Shellbacks** from either side, dipping low halfway, after 8 seconds
+- **3 Drills** from either side, swaying gently, after 10 seconds
+### First boss: Varga's Gulp
+fig @z3w8
+" Varga: Evening, Commander. Nice domes.
+- Captain Varga has a boat like a pelican.
+- The pouch opens to swallow a dome. That is the moment. Fire into it.
+- She would rather you sold her the lamps.
+## Wave 6
+fig @z3w5 right
+Five Lampers looping. Sink those before the Strewers get going.
+- **5 Lampers** from either side, with a loop in the middle
+- **2 Strewers** from either side, swaying gently, after 5 seconds
+- **1 Harpooner** from either side, swaying gently, after 8 seconds
+## Wave 7
+fig @z3w6
+Tugs, and a Lodestone that pulls your shells off them. Aim wide.
+- **2 Tugs** from either side, along a curve
+- **1 Lodestone** from the left, swaying gently, after 3 seconds
+- **5 Drills** from either side, swaying gently, after 5 seconds
+## Wave 8
+fig @z3w7 right
+Everything the trench has, a bit at a time. She will come if you call.
+- **2 Harpooners** from either side, swaying gently
+- **3 Shellbacks** from either side, dropping in steps, after 3 seconds
+- **1 Bellows** from the right, swaying gently, after 7 seconds
+- **4 Lampers** from either side, weaving, after 9 seconds
+- **1 Tug** from either side, swaying gently, after 13 seconds
+### Boss: The Ladderback
+fig @z3w9
+" Dot: It's a whole ladder of buckets.
+- A chain of buckets, one behind the other, from the top of the water to the bottom.
+- Start with the last one. The front is only strong while the rest are there.
+# Surface Storm
+fig @z4
+**Lightning takes the highest boat.** Near the top, where the weather is. The mother ship is up there, blocking out the sky.
+- **Dot:** That's the mother ship. She blocks the sky.
+- **Pell:** One more time, everyone.
+## Use the place
+- Lightning strikes the **highest** boat. So leave a big one high up and let it.
++ bell Hidden here: The last bell.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 8 | Putter and Bellows | 1,000 |
+| 2 | 8 | Harpooner, Strewer and Drill | 2,120 |
+| 3 | 8 | Lodestone, Lamper and Tug | 1,920 |
+| 4 | 13 | Shellback, Netter and Putter | 1,940 |
+| 5 | 11 | Bellows, Harpooner, Drill and Strewer | 2,940 |
+| 6 | 9 | Lamper, Tug and Lodestone | 2,120 |
+| 7 | 12 | Shellback, Harpooner and Drill | 3,160 |
+| 8 | 20 | Putter, Strewer, Bellows, Harpooner, Lamper and Tug | 3,820 |
+Points are before your chain is counted.
+## Wave 1
+fig @z4w0
+Seven Putters and a Bellows. Leave the Bellows up high for the lightning.
+- **7 Putters** from either side, weaving
+- **1 Bellows** from the left, swaying gently, after 4 seconds
+## Wave 2
+fig @z4w1 right
+Harpoons and mines. Ropes first.
+- **2 Harpooners** from either side, swaying gently
+- **2 Strewers** from either side, along a curve, after 2 seconds
+- **4 Drills** from either side, swaying gently, after 7 seconds
+## Wave 3
+fig @z4w2 right
+Two Lodestones, five seconds apart. Between the two you can aim.
+- **2 Lodestones** from either side, swaying gently
+- **4 Lampers** from either side, with a loop in the middle, after 2 seconds
+- **2 Tugs** from either side, swaying gently, after 8 seconds
+## Wave 4
+fig @z4w3
+Shellbacks behind nets, then eight Putters. Save something for the Putters.
+- **3 Shellbacks** from either side, swaying gently
+- **2 Netters** from either side, swaying gently, after 2 seconds
+- **8 Putters** from either side, dropping in steps, after 6 seconds
+## Wave 5
+fig @z4w4 right
+Bellows, harpoons, Drills, mines. Center gun for the Drills, the rest on the sides.
+- **2 Bellows** from either side, swaying gently
+- **2 Harpooners** from either side, weaving, after 2 seconds
+- **5 Drills** from either side, swaying gently, after 6 seconds
+- **2 Strewers** from either side, swaying gently, after 9 seconds
+### First boss: The Gulp Returns
+fig @z4w8
+" Varga: Last chance to sell me a lamp.
+- The same boat, and this time two harpoons.
+- Cut both ropes. Then do what you did before.
+## Wave 6
+fig @z4w5 right
+Five Lampers in a curve. Get them on the first crossing.
+- **5 Lampers** from either side, along a curve
+- **2 Tugs** from either side, swaying gently, after 4 seconds
+- **2 Lodestones** from either side, dipping low halfway, after 8 seconds
+## Wave 7
+fig @z4w6
+Shellbacks loop, so for a moment they show you their backs.
+- **4 Shellbacks** from either side, with a loop in the middle
+- **3 Harpooners** from either side, swaying gently, after 4 seconds
+- **5 Drills** from either side, swaying gently, after 9 seconds
+## Wave 8
+fig @z4w7 right
+One more time, everyone. Six kinds, one after another.
+- **8 Putters** from either side, with a loop in the middle
+- **2 Strewers** from either side, swaying gently, after 3 seconds
+- **1 Bellows** from either side, swaying gently, after 5 seconds
+- **2 Harpooners** from either side, along a curve, after 7 seconds
+- **5 Lampers** from either side, weaving, after 10 seconds
+- **2 Tugs** from either side, swaying gently, after 13 seconds
+### Boss: The Great Haul
+fig @z4w9
+" Dot: The Great Haul. Push her up!
+- The mother ship. She comes down on the city, slowly, and she does not stop.
+- Every hit pushes her back up a little. So never stop hitting her.
+- If the whale is ready, now.
+= part More Ways to Play @z4w9
+Modes, extras, goals and settings.
+# Modes
+fig @m-watch
++ book Story: Five places, ten bosses and an ending. You can begin at any place you have reached.
++ sun Endless: Waves from everywhere, one after another, for as long as you last.
++ skull Boss rush: All ten bosses against the clock.
++ hourglass Score attack: Three minutes. Make them count.
++ compass Practice: Any place, over and over. Nothing you do here is scored.
+## After the ending
+The story goes round again by night, and after that in a storm. Things get quicker each time, and a few of them learn new habits.
+# How Hard?
+| | Calm water | Rough water | Deep water | Black water |
+| Crossings before they strike | 4 | 4 | 4 | 3 |
+| Speed of boats | 80% | 100% | 116% | 120% |
+| Harm to a dome | 50% | 100% | 100% | 100% |
+| Glass from wrecks | 140% | 100% | 90% | 85% |
+| Points | 70% | 100% | 150% | 220% |
+| How often they fire | 60% | 100% | 135% | 155% |
+| How tough they are | 80% | 100% | 115% | 115% |
+| Warning time | 140% | 100% | 85% | 75% |
+- **Calm water.** Slower boats, soft hits
+- **Rough water.** The way it was meant
+- **Deep water.** Faster, and they lead their shots
+- **Black water.** They dodge, trick you and skip a pass
+! There is no shame in Easy. You see every place and the whole story.
+You have three continues in the story and in boss rush. A continue keeps you where you are, and your score starts over.
+# Shells to Start With
+You choose one kind before you start.
++ bolt Pearl: Quick and straight. Yours from the start.
++ fan Spray: Three at once, close range. Yours to start with once you have cleared Kelp Gate.
++ hammer Anvil: Slow, heavy, goes through nets. Yours to start with once you have cleared Glass Gardens.
++ target Seeker: Turns toward boats. Yours to start with once you have cleared Reactor Dome.
+# On the Shelf
+You can carry one on each flight. Meeting goals opens more of them.
+* spare Empty shelf: Nothing extra. Yours from the start.
+* bottle Jar of glass: Start with 6 glass. Opens at 5 goals.
+* spring Spare spring: Jammed guns clear in half the time. Opens at 10 goals.
+* shell Whale shell: Start each place with half a call. Opens at 16 goals.
+* mirror Hand mirror: Crossfire scores double. Opens at 23 goals.
+* candle Night candle: The last dome cannot fall for 5 seconds. Opens at 31 goals.
+! No charm is best. Take the one that covers what you are worst at.
+# Points
+fig @z2w6
+| For this | You get |
+| A boat | Its points, times your chain |
+| On its first crossing | Double |
+| A crossfire | Double |
+| Something they dropped | A little, and it keeps the chain alive |
+Every 5 hits raise the chain, up to x8. It lasts 2 seconds, or longer while the Nursery is lit.
+- First crossing, crossfire, long chain. All three at once is where the records are.
+# Lamps to Light
+fig @m-goals
+There are 40. Tick them off here as the game does.
+## The first evening
+~ **First catch**: Sink one trawler
+~ **Clear water**: Sink 100 trawlers
+~ **Quiet reef**: Sink 500 trawlers
+~ **Nobody fishes here**: Sink 2,000 trawlers
+~ **Early bird**: Sink 25 on their first pass
+~ **Not even close**: Sink 250 on their first pass
+~ **Two at once**: 10 crossfires
+~ **Needle and thread**: 100 crossfires
+~ **On a roll**: Reach a x4 chain
+~ **Unbroken**: Reach a x8 chain
+~ **Umbrella**: Shoot down 200 of their shots
+~ **Roof over the reef**: Shoot down 2,000 of their shots
+~ **Light it again**: Relight a dome
+~ **Glassblower**: Relight 20 domes
+## Getting good
+~ **Cut loose**: Cut 10 harpoon ropes
+~ **Drop it**: Break 10 falling barges
+~ **From behind**: Sink 25 Shellbacks
+~ **Too slow**: Sink 50 Drills
+~ **Chain of bangs**: Sink 20 boats with their own mines
+~ **Three for one**: Split 50 shells in a lens
+~ **On the beat**: Fire 50 shells on the pulse
+~ **Rockfall**: Sink 5 boats with a shelf
+~ **Lightning rod**: Let lightning sink 10 boats
+~ **Old friend**: Call the whale 5 times
+~ **Gate held**: Beat the Marrowbone
+~ **Hands off**: Beat the Long Arm
+~ **Cooled down**: Beat the Clinker
+~ **Off the wall**: Beat the Ladderback
+## For the wall
+~ **Hidden for good**: Beat the Great Haul
+~ **Not a scratch**: Clear a place with every dome whole
+~ **Seven lights**: Clear 5 places with every dome whole
+~ **Down to one**: Clear a place with one dome left
+~ **Five bells**: Find the lost bell in every place
+~ **One credit**: Finish the story without a continue
+~ **Deep water**: Finish the story on Deep water
+~ **Black water**: Finish the story on Black water
+~ **All ten**: Finish the boss rush
+~ **Three good minutes**: Score 300,000 in score attack
+~ **Night shift**: Reach the night reef
+~ **Storm shift**: Reach the storm reef
+# Settings
+fig @m-settings
+Four pages. You can open them from the title or while the game is paused.
+## Picture
+| Picture | Automatic, or Laptop up to 4K |
+| Full screen | On or off |
+| Brightness | Ten steps |
+| Darken scenery behind heavy fire | Makes shots easier to see |
+| Show frame rate | For the curious |
+## Sound
+Music, effects, voices and menus each have their own level.
+## Help
++ hand One hand: Always firing. All you do is move.
++ clock Game speed: Down to half. Goals still count.
++ eye Shot colors: High contrast, for busy screens. Each kind has its own shape as well.
++ target Show my hit area: A dot on the only part of you that can be hit.
++ speech Hints and subtitles: On or off, in three sizes.
++ umbrella Shake and flashes: Turn either right down to nothing.
+# If You Are Stuck
+fig @m-help
+- **You always miss.** You are firing at the boat. Fire at where it is going.
+- **The domes go dark one after another.** Stop shooting boats for a moment and shoot what they are dropping.
+- **You are always out of glass.** Big boats drop two. So take the big ones.
+- **The net eats everything.** Shoot above it.
+- **One gun does all the work.** Press two at once. It is worth the habit.
+| Trouble | Try this |
+| It is slow | Settings, Picture, Laptop |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# What They Say
+A few words from along the way. The ending is left out.
+## Kelp Gate
+- **Pell:** Count the lights for me, Dot.
+- **Dot:** I always do.
+- **Dot:** That net is ours now.
+- **Pell:** He wants the lamps. Why the lamps?
+## Glass Gardens
+- **Nan:** They took my tomatoes, dear.
+- **Pell:** I'm sorry, Nan.
+- **Dot:** Seven years' bad luck. For him.
+- **Nan:** Glass mends. You taught me that.
+## Reactor Dome
+- **Pell:** The reef glows because of this heart.
+- **Dot:** So they follow the glow. To us.
+- **Pell:** Nine down.
+- **Pell:** Our own lights brought them here.
+## Trench Wall
+- **Pell:** Maybe we should leave, Dot.
+- **Dot:** And go where? This is home.
+- **Varga:** You shoot like you're cross.
+- **Pell:** No. We stay.
+## Surface Storm
+- **Nan:** The reef wants to grow, dear. Let it.
+- **Pell:** Not while they can see us.
+- **Varga:** Fine. She's all yours.
+# Words to Know
+| Word | Meaning |
+| Call | What you do to a whale |
+| Crossfire | Two guns, one boat |
+| Glass | Mends cracks and lights domes |
+| Jam | A gun that has been hit. It clears by itself |
+| Lens | Turns one shell into three |
+| Line | Where a gun is pointing |
+| Pass | One crossing of the water |
+| Pulse | The beat of the core, every six seconds |
+| Shelf | A piece of cliff you can drop |
+| Watch | One game |
+# My Best Scores
+The game keeps its own. This page is for the ones you want to remember.
+| Date | Mode | Place | Score |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

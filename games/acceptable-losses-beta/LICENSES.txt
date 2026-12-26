@@ -1,0 +1,33 @@
+Acceptable Losses Beta
+Produced by Jack Orville Rose Jr
+
+The game, story, words, maps, rules, vehicles, buildings, landmarks, effects, sounds and screens were made for this library.
+It is a remaster of Acceptable Losses, which stays where it was, unchanged:
+https://jorj1989f.github.io/JORJ1989F05/games/acceptable-losses/
+
+THREE.JS r180 (vendor/)
+3D graphics. Copyright 2010-2025 three.js authors. MIT License, in vendor/LICENSE-three-r180. https://threejs.org
+
+PHOTOGRAPHED SURFACES (tex/)
+From Poly Haven, https://polyhaven.com, and ambientCG, https://ambientcg.com, released under CC0 1.0 Universal (public domain):
+https://creativecommons.org/publicdomain/zero/1.0/
+Names carried over from the library where they were first used: Ground037, rock_face_03, rock_boulder_cracked, tiger_rock,
+marble_cliff_05, rusty_metal_04 (Seven Lanterns, JORJ1989F09), brushed_concrete (Workbench War, JORJ1989F07). The others were taken from these games' own CC0 sets, where they are listed:
+  sand, crackle, strata, ice                                            Sunless Atlas (JORJ1989F05)
+  dune, mud, pave, turf, corrugated metal                               Dead Mile (JORJ1989F05)
+  gravel, clay, gunmetal                                                Cinderglaze (JORJ1989F08)
+  grit, soil, asphalt, grey rock, dark rock, snow, ash, cinder, crust, bark   Volcano Ring 1974 (JORJ1989F06)
+  painted block                                                         Workbench War (JORJ1989F07)
+All were retoned to each map's own colours, combined and repacked. Paint, sand ripples, craters, marble slabs, oil, water, skies,
+Earth and the planets are drawn in code.
+
+SCANNED ROCKS (mdl/rocks.bin)
+namaqualand_boulder_05, rock_07, rock_09 and moon_rock_05, from Poly Haven. CC0 1.0. Simplified and repacked.
+
+LETTERING (fonts/)
+Barlow and Barlow Condensed, Copyright 2017 The Barlow Project Authors. Saira Stencil One, Copyright the Saira project authors.
+SIL Open Font License 1.1. The license texts are in the fonts folder.
+
+SOUND
+Effects, voices, background sound and the lift music are made in code while you play. The soundtrack is the one made for the first
+Acceptable Losses. It is fetched from this library's own JORJ1989F05 repository; if it cannot be reached, the lift music plays.

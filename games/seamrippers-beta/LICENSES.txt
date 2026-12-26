@@ -1,0 +1,16 @@
+Seamrippers Beta
+Produced by Jack Orville Rose Jr
+
+Everything here was made for this game except the items below. It loads nothing from other servers.
+
+three.js r170            MIT                          vendor/LICENSE-three.txt
+Bagel Fat One            SIL Open Font License 1.1    fonts/LICENSE-bagel-fat-one.txt
+Hanken Grotesk           SIL Open Font License 1.1    fonts/LICENSE-hanken-grotesk.txt
+
+PHOTOGRAPHED SURFACES (tex/)
+From Poly Haven, https://polyhaven.com, and ambientCG, https://ambientcg.com, released under CC0 1.0 Universal (public domain):
+https://creativecommons.org/publicdomain/zero/1.0/
+They were retoned and repacked for this game.
+
+EZ-TREE (some of the bark in tex/ and some of the leaf pictures in tex/leaf/)
+By Daniel Greenheck. MIT License, in vendor/LICENSE-ez-tree.txt. https://github.com/dgreenheck/ez-tree

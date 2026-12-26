@@ -1,0 +1,44 @@
+/* Plush Valley Beta: the graphics samples. Produced by Jack Orville Rose Jr. */
+.picking #lp-over,.picking #lp-tag{opacity:0!important}
+#pick{position:fixed;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:min(2.6vh,22px);padding:max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));box-sizing:border-box;font-family:"PV Nunito",sans-serif;color:#43261d;--k:min(1vw,1.72vh);transition:opacity .35s,transform .35s}
+#pick.gone{opacity:0;transform:translateY(3vh)}
+#pick .hd{align-self:center;padding:calc(var(--k)*.9) calc(var(--k)*2.6);background:#f3e6cd url(../tex/lo/linen_c.webp) center/300px;background-blend-mode:soft-light;box-shadow:0 1px 1px rgba(30,12,4,.5),0 7px 16px rgba(30,12,4,.45);outline:2px dashed #c44a3c;outline-offset:-6px;transform:rotate(-.6deg);text-align:center;max-width:92vw;box-sizing:border-box}
+#pick .hd b{display:block;font:800 max(24px,calc(var(--k)*3.1))/1.05 "PV Gluten","PV Nunito",sans-serif;color:#c23a31;text-shadow:0 1px 0 #fff,0 2px 0 rgba(90,20,10,.25)}
+#pick .hd span{font-size:max(14px,calc(var(--k)*1.35));font-weight:800}
+#pick .row{display:flex;gap:calc(var(--k)*1.5);align-items:stretch;justify-content:center;max-width:100%}
+#pick button{all:unset;box-sizing:border-box;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#pick .sw{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;width:calc(var(--k)*17.6);padding:calc(var(--k)*1.5) calc(var(--k)*1.2) calc(var(--k)*1.3);background:var(--c) url(../tex/weave.webp) center/90px;background-blend-mode:soft-light;box-shadow:0 1px 1px rgba(30,12,4,.5),0 8px 15px rgba(30,12,4,.40);transition:transform .16s,box-shadow .16s;
+ --z:7px;-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(var(--z)*2) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(var(--z)*2) 51% repeat-x;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(var(--z)*2) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(var(--z)*2) 51% repeat-x}
+#pick .row{filter:drop-shadow(0 7px 8px rgba(30,10,4,.42))}
+#pick .s0{--c:#f6e7c8;transform:rotate(-1.1deg)}#pick .s1{--c:#e6efd2;transform:rotate(.7deg)}#pick .s2{--c:#d6e8ee;transform:rotate(-.5deg)}#pick .s3{--c:#f3d9de;transform:rotate(.9deg)}#pick .s4{--c:#e9e0f2;transform:rotate(-.8deg)}
+#pick .sw canvas{width:100%;aspect-ratio:1/.92;display:block;margin:calc(var(--k)*.6) 0 calc(var(--k)*.4)}
+#pick .sw b{font:800 max(18px,calc(var(--k)*2.1))/1.1 "PV Gluten","PV Nunito",sans-serif;color:#5a2a1e}
+#pick .sw span{font-size:max(13px,calc(var(--k)*1.22));line-height:1.28;font-weight:800;margin-top:.35em}
+#pick .sw small{font-size:max(12px,calc(var(--k)*1.06));line-height:1.3;font-weight:700;color:#6d4a3a;margin-top:auto;padding-top:.5em}#pick .sw small u{display:block;text-decoration:none;font:700 max(13px,calc(var(--k)*1.25))/1.3 "PV Barlow","PV Nunito",sans-serif;color:#a13f34}
+#pick .sw em{position:absolute;top:calc(var(--k)*1.7);right:0;font:800 max(11px,calc(var(--k)*.98))/1 "PV Nunito",sans-serif;font-style:normal;color:#fff8ea;background:#c23a31;padding:.5em .8em .5em 1.1em;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,.45em 50%)}
+#pick .sw .pin{position:absolute;top:calc(var(--k)*.7);left:50%;width:calc(var(--k)*1);height:calc(var(--k)*1);margin-left:calc(var(--k)*-.5);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,#e8574a 30%,#9c2820 80%);box-shadow:1px 3px 3px rgba(40,10,4,.5)}
+#pick .sw.on{transform:translateY(calc(var(--k)*-1)) scale(1.045);z-index:2}
+#pick .sw.on::after,#pick .ask.on::after{content:"";position:absolute;inset:calc(var(--k)*.75 + 4px) calc(var(--k)*.55);pointer-events:none;background:repeating-linear-gradient(90deg,#c23a31 0 9px,#0000 9px 15px) 0 0/calc(100% + 15px) 3px,repeating-linear-gradient(90deg,#c23a31 0 9px,#0000 9px 15px) 0 100%/calc(100% + 15px) 3px,repeating-linear-gradient(0deg,#c23a31 0 9px,#0000 9px 15px) 0 0/3px calc(100% + 15px),repeating-linear-gradient(0deg,#c23a31 0 9px,#0000 9px 15px) 100% 0/3px calc(100% + 15px);background-repeat:no-repeat;animation:pick-sew .7s linear infinite}
+@keyframes pick-sew{to{background-position:-15px 0,15px 100%,0 15px,100% -15px}}
+#pick .sw.no{filter:grayscale(.85) brightness(.86);cursor:default}#pick .sw.no span{color:#8a2a20}
+#pick .shake{animation:pick-no .3s}@keyframes pick-no{25%{translate:-6px 0}75%{translate:6px 0}}
+#pick .ft{display:flex;gap:calc(var(--k)*3);align-items:center;justify-content:center;flex-wrap:wrap}
+#pick .ask{position:relative;display:flex;align-items:center;gap:.6em;min-height:44px;padding:0 calc(var(--k)*1.8);font-size:max(14px,calc(var(--k)*1.4));font-weight:800;background:#f3e6cd url(../tex/weave.webp) center/90px;background-blend-mode:soft-light;box-shadow:0 5px 10px rgba(30,12,4,.42)}
+#pick .ask i{width:1.35em;height:1.35em;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff,#d9c4a2 60%,#a98c64);box-shadow:inset 0 0 0 .14em rgba(90,50,20,.35),0 2px 3px rgba(40,10,4,.4);position:relative}
+#pick .ask.yes i{background:radial-gradient(circle at 34% 30%,#ffb3a6,#d8453a 55%,#8f241d)}#pick .ask.yes i::after{content:"";position:absolute;inset:32%;background:radial-gradient(circle,#4a0f0a 0 24%,#0000 26%) 0 0/50% 50%}
+#pick .ask.on::after{inset:4px}
+#pick .how{font-size:max(14px,calc(var(--k)*1.4));font-weight:800;color:#fff3dc;text-shadow:0 1px 3px #1c0a04,0 0 8px #1c0a04}
+#pick kbd{font:700 .95em "PV Barlow",sans-serif;display:inline-block;min-width:1.1em;text-align:center;padding:.14em .5em .18em;margin:0 .18em;color:#43261d;background:linear-gradient(#fff,#f0ddb8);border-radius:5px;box-shadow:0 3px 0 #a8702c,0 4px 5px rgba(20,8,4,.5);text-shadow:none}#pick kbd.o{border-radius:50%;padding:.2em .42em}
+#lp-back{position:fixed;z-index:5;left:max(14px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));font:800 15px "PV Nunito",sans-serif;color:#4a2c22;border:0;padding:0 18px;min-height:44px;background:#f3e6cd url(../tex/weave.webp) center/90px;background-blend-mode:soft-light;box-shadow:0 5px 10px rgba(30,12,4,.42);outline:1.5px dashed rgba(196,74,60,.75);outline-offset:-5px;cursor:pointer}#lp-back[hidden]{display:none}
+@media (orientation:portrait){#pick{--k:min(1.9vw,1.02vh);gap:1.4vh}#pick .row{flex-direction:column;width:min(94vw,560px);gap:1vh}#pick .sw{width:100%;display:grid;grid-template-columns:calc(var(--k)*13) 1fr;grid-template-rows:auto auto auto;text-align:left;align-items:center;column-gap:4vw;padding:1.1vh 4vw}#pick .sw canvas{grid-row:1/4;margin:0;width:100%}#pick .sw b{align-self:end}#pick .sw span{margin-top:0}#pick .sw small{margin:0;padding:0;align-self:start}#pick .sw small u{display:inline;margin-left:.7em}#pick .sw .pin{display:none}#pick .sw em{top:1.4vh}#pick .sw.on{transform:scale(1.02)}#pick .hd{padding:1vh 5vw}#pick .ft{gap:1vh 5vw}}
+@media (orientation:landscape) and (max-height:480px){#pick{gap:1.6vh}#pick .hd{padding:4px 18px}#pick .hd b{display:inline;font-size:18px;margin-right:.6em}#pick .hd span{font-size:12.5px}#pick .row{gap:8px;width:100%}#pick .sw{flex:1 1 0;width:auto;max-width:190px;padding:14px 9px 12px}#pick .sw canvas{aspect-ratio:auto;height:19vh}#pick .sw b{font-size:17px}#pick .sw span,#pick .sw small{font-size:12px}#pick .ask{min-height:44px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){#pick .sw.on::after,#pick .ask.on::after{animation:none}}
+
+.pad-live .mm-pad,.pad-live .mm-act{display:none!important}
+.mm-pad,.mm-act{margin-bottom:var(--pv-lift,0px)}
+.pv-sheet{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:rgba(36,20,24,.5);padding:16px;font-family:"PV Nunito",sans-serif;color:#43261d}
+.pv-sheet form{width:min(560px,94vw);background:#f3e6cd url(../tex/weave.webp) center/90px;background-blend-mode:soft-light;padding:22px 24px;box-shadow:0 10px 26px rgba(20,8,4,.55);outline:2px dashed #c44a3c;outline-offset:-8px}
+.pv-sheet b{font:800 26px/1.1 "PV Gluten",sans-serif;color:#c23a31}.pv-sheet p{font-weight:700;font-size:16px;margin:.4em 0 .8em}
+.pv-sheet textarea{width:100%;height:150px;box-sizing:border-box;font:13px/1.35 ui-monospace,monospace;background:#fffaf0;border:2px solid #c48a5a;padding:10px;color:#43261d;resize:none;-webkit-user-select:text;user-select:text;touch-action:auto}
+.pv-sheet div{display:flex;gap:12px;margin-top:14px}.pv-sheet button{font:800 16px "PV Nunito",sans-serif;border:0;min-height:46px;padding:0 22px;background:#f7cf5a;color:#43261d;box-shadow:0 4px 0 #a8702c;cursor:pointer}.pv-sheet button+button{background:#fffaf0}
+@media (max-width:560px) and (orientation:portrait){#pick .sw u{white-space:nowrap}#pick .sw.s0 b{margin-top:6px}}

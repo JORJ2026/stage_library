@@ -1,0 +1,49 @@
+logo CHONK / & SLIM // vs. the Baddies Beta
+code chonk
+band #1f625c
+frame #2f8f86
+deep #12302c
+icon flag
+save The Beta saves by itself at the start of every part. It has its own save, so the original game's save is left alone.
+
+= story Past Bedtime
+It is past bedtime, and the Baddies have run off with Henry, Sam and Oliver.
+Gran sends Chonk and Slim to fetch them.
+
+= quest Bring The Boys Home
+Walk up the trail, send the Baddies packing and open the cages.
+
+# Before You Start
++ flag Play: Pick Chonk or Slim on the title screen, then press Play.
++ gears Settings: Difficulty, view, picture, sound and music.
++ clock Continue: Start again from the last part you reached.
+
+## Difficulty
+| Setting | What it is like |
+| Easy | Softer hits and slower Baddies |
+| Normal | The trail as it is |
+| Hard | Tougher Baddies that attack more often |
+
+# The Two Dinosaurs
+@ flag Chonk: Big, armored and eats plants. He bonks, roars, slams the ground and throws rocks.
+@ flag Slim: Skinny, fast and eats meat. He scratches, slaps with his tail, pounces and claw storms.
+
+# Using the Controller
+controls
+& Swap dinosaur: Change between Chonk and Slim at any time.
+& Call Gran: When her meter is full, she sends the Baddies to bed.
+
+# Nine Places
+- The forest, on a frosty morning by Gran's house
+- Mushroom hollow, where the mushrooms glow
+- Rammer gulch, all cracked clay and rock
+- Cinder's clearing, still smoking
+- The dunes, where something enormous lies
+- Red canyon
+- Brute pass, with an oasis to rest at
+- The pillar gate
+- The last stand, on an old mosaic
+
+# New In The Beta
+- Every place has its own ground, light, weather and landmarks.
+- The story, the fighting and the music are the same as the original.

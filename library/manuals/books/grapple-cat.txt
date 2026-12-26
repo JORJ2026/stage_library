@@ -1,0 +1,868 @@
+logo GRAPPLE / CAT
+code grap
+band #d98ab0
+frame #6a4a86
+deep #4a1f5e
+icon yarn
+save Your levels, fish and best times are kept in this browser.
+warn Do not try this from your own roof. The cat has had a lot of practice, and the cat is made up.
+pic m-badges.webp The Badges screen
+pic m-levels.webp Choosing a level
+pic m-pause.webp The menu, in the middle of a level
+pic m-settings.webp Settings, from the title screen
+pic map1-1.webp Map of Rooftop Pounce, part 1 of 3
+pic map1-2.webp Map of Rooftop Pounce, part 2 of 3
+pic map1-3.webp Map of Rooftop Pounce, part 3 of 3
+pic map2-1.webp Map of Laundry Lines, part 1 of 3
+pic map2-2.webp Map of Laundry Lines, part 2 of 3
+pic map2-3.webp Map of Laundry Lines, part 3 of 3
+pic map3-1.webp Map of Neon Avenue, part 1 of 4
+pic map3-2.webp Map of Neon Avenue, part 2 of 4
+pic map3-3.webp Map of Neon Avenue, part 3 of 4
+pic map3-4.webp Map of Neon Avenue, part 4 of 4
+pic map4-1.webp Map of Water Tower Heights, part 1 of 4
+pic map4-2.webp Map of Water Tower Heights, part 2 of 4
+pic map4-3.webp Map of Water Tower Heights, part 3 of 4
+pic map4-4.webp Map of Water Tower Heights, part 4 of 4
+pic map5-1.webp Map of Dog Days, part 1 of 4
+pic map5-2.webp Map of Dog Days, part 2 of 4
+pic map5-3.webp Map of Dog Days, part 3 of 4
+pic map5-4.webp Map of Dog Days, part 4 of 4
+pic map6-1.webp Map of Skyline Sprint, part 1 of 4
+pic map6-2.webp Map of Skyline Sprint, part 2 of 4
+pic map6-3.webp Map of Skyline Sprint, part 3 of 4
+pic map6-4.webp Map of Skyline Sprint, part 4 of 4
+pic mir1-1.webp Rooftop Pounce in the mirror, part 1 of 3
+pic mir1-2.webp Rooftop Pounce in the mirror, part 2 of 3
+pic mir1-3.webp Rooftop Pounce in the mirror, part 3 of 3
+pic mir2-1.webp Laundry Lines in the mirror, part 1 of 3
+pic mir2-2.webp Laundry Lines in the mirror, part 2 of 3
+pic mir2-3.webp Laundry Lines in the mirror, part 3 of 3
+pic mir3-1.webp Neon Avenue in the mirror, part 1 of 4
+pic mir3-2.webp Neon Avenue in the mirror, part 2 of 4
+pic mir3-3.webp Neon Avenue in the mirror, part 3 of 4
+pic mir3-4.webp Neon Avenue in the mirror, part 4 of 4
+pic mir4-1.webp Water Tower Heights in the mirror, part 1 of 4
+pic mir4-2.webp Water Tower Heights in the mirror, part 2 of 4
+pic mir4-3.webp Water Tower Heights in the mirror, part 3 of 4
+pic mir4-4.webp Water Tower Heights in the mirror, part 4 of 4
+pic mir5-1.webp Dog Days in the mirror, part 1 of 4
+pic mir5-2.webp Dog Days in the mirror, part 2 of 4
+pic mir5-3.webp Dog Days in the mirror, part 3 of 4
+pic mir5-4.webp Dog Days in the mirror, part 4 of 4
+pic mir6-1.webp Skyline Sprint in the mirror, part 1 of 4
+pic mir6-2.webp Skyline Sprint in the mirror, part 2 of 4
+pic mir6-3.webp Skyline Sprint in the mirror, part 3 of 4
+pic mir6-4.webp Skyline Sprint in the mirror, part 4 of 4
+pic mirror.webp The same level in the mirror
+pic p1-1.webp Rooftop Pounce, part 1
+pic p1-2.webp Rooftop Pounce, part 2
+pic p1-3.webp Rooftop Pounce, part 3
+pic p2-1.webp Laundry Lines, part 1
+pic p2-2.webp Laundry Lines, part 2
+pic p2-3.webp Laundry Lines, part 3
+pic p3-1.webp Neon Avenue, part 1
+pic p3-2.webp Neon Avenue, part 2
+pic p3-3.webp Neon Avenue, part 3
+pic p3-4.webp Neon Avenue, part 4
+pic p4-1.webp Water Tower Heights, part 1
+pic p4-2.webp Water Tower Heights, part 2
+pic p4-3.webp Water Tower Heights, part 3
+pic p4-4.webp Water Tower Heights, part 4
+pic p5-1.webp Dog Days, part 1
+pic p5-2.webp Dog Days, part 2
+pic p5-3.webp Dog Days, part 3
+pic p5-4.webp Dog Days, part 4
+pic p6-1.webp Skyline Sprint, part 1
+pic p6-2.webp Skyline Sprint, part 2
+pic p6-3.webp Skyline Sprint, part 3
+pic p6-4.webp Skyline Sprint, part 4
+pic title.webp The title screen
+= story Home By Dawn
+The window is on the far side of the city. It is the one with the light on.
+The cat had only gone out for a minute. Then there had been a pigeon, and a fire escape, and a second pigeon. Now it is two in the morning on somebody else's roof, and it is a long way down.
+He does, however, have the yarn.
+-- Who is about tonight
+@ cat The cat: Orange, mostly. He has no name that he will answer to.
+@ yarn The yarn: Long enough. It has been to a great many places and only ever wanted to be a sock.
+@ dog The dogs: Seven in the park and two on the skyline. They are only doing their job.
+@ fish The fish: Somebody has left them all over the roofs. It is best not to ask.
+= quest Six Roofs and a Window
+fig @p2-2 right
+Swing from ring to ring across the rooftops and get home before the sun does. Home is the glowing window.
+On the way there are fish. Every one that you find counts towards your paws at the end of the level.
+$ Hold on for the bottom of the swing. Let go near the top. That is the whole game, and it takes a while.
+~ Rooftop Pounce
+~ Laundry Lines
+~ Neon Avenue
+~ Water Tower Heights
+~ Dog Days
+~ Skyline Sprint
+= part Learning to Swing @p1-1
+The controls, the yarn, and what to do when there is no ring.
+# Starting the Game
+fig @title
+Open Grapple Cat from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type its name and press {Enter}.
++ flag Play: Goes on from the level you have reached.
++ map Levels: Any level you have opened, and your medals.
++ moon Endless skyline: As far as you can, on one life.
++ gears Menu: Sound, picture, controls and the way out.
+! Turn the sound on. You can hear a ring catch.
+# Controls
+| Do this | Controller | Keys and mouse |
+| Run | Left stick or D-pad | {A} {D} or arrows |
+| Jump, and leap off a swing | [A] | {Space} |
+| Throw the yarn, hold to swing | [X] or [RT] | Hold click, {Shift} or {K} |
+| Reel in and out | Up and down | {W} {S} or up and down |
+| Back to the last bed | View | {R} |
+| Menu | Start | {Esc} |
+## Aiming the yarn
+With a mouse, the yarn goes where you point. If there is a ring anywhere near, it finds it.
+With keys or a controller, it looks for the best ring in the way you are facing, and a little above you.
+$ You need not be exact. He is a cat. He helps.
+# What Is on the Screen
+screen 0
+1 60,29 Ring: Throw the yarn at one of these.
+2 72,39 Yarn: It really swings, so give it time.
+3 80,52 You: Going up. This is a good moment to let go.
+4 32,76 Roof: A place to stand and think.
+5 78,86 Spikes: No place to stand at all.
+The corner shows the level, your time and the fish you have found.
+# On Foot
+fig @p1-1
+He runs fast and stops nearly at once. Hold jump longer to jump higher.
+- **Fire escapes** are thin. Jump up through them from below and stand on top.
+- **Walls.** Push into one in the air and he slides down it slowly. Jump, and he kicks off the other way.
+- **Chimneys.** Two walls close together. Jump from one to the other, all the way up.
+- **Edges.** You can still jump for a moment after you have run off one.
+! Beds save your place. Lie on every one, even if you are not tired.
+# How to Swing
+fig @p1-2
++ yarn Hold on: Aim at a ring in front of you and above you. Hold the button for as long as you want to hang there.
++ wind Pump: Press left and right **with** the swing, not against it. It works just like a playground.
++ ladder Reel in: Shorter yarn swings faster and higher. Reel out to reach something below.
++ star Let go: Near the top, on the way up. Then find the next ring before you need it.
++ bolt Leap: Press jump as you let go and you go further than you would by just dropping.
+$ Three small swings beat one big one.
+# Letting Go
+fig @p3-2
+Most falls are not from missing a ring. They are from letting go at the wrong moment.
+| Let go here | And you |
+| On the way down | Go into the ground, quickly |
+| At the bottom | Go fast and low. Good for a long flat gap |
+| Halfway up | Go up and along. Usually right |
+| At the top | Go straight up and stop |
+| Past the top | Go backward. Everybody does it once |
+## Practice
+Stand under the first ring of Rooftop Pounce and swing twenty times without going anywhere. It is the best five minutes you can spend.
+# Dogs, Spikes and Pools
+fig @p5-1
++ dog Guard dogs: They walk to the edge of their roof and back. Land on a head and the dog sits down for a while. Or jump right over and say nothing.
++ spikes Bird spikes: No.
++ water Rooftop pools: Also no. Cats do not swim.
++ skull Falling: You are back on your last bed straight away, and the clock keeps going.
+# Your First Ten Minutes
+fig @p1-1
+- Choose Play. You are on a roof in the Old Town, and there is nothing behind you.
+- Run right. Jump for the first fish. Hold the button and see how much higher you go.
+- Hop up the step. Jump the small gap. If you fall, you are back in a moment.
+- Stop at the wide gap. There is a ring over it. Do not jump yet.
+fig @p1-2
+- Stand near the edge and throw the yarn. It catches. Now you are hanging from it, so press right, then left, then right.
+- Feel the bottom of the swing. That is where you are quickest.
+- Next time you come up on the right, let go. You land by the bed.
+fig @p1-3
+- Do the last gap the same way, and press jump as you let go this time. See how much further you go.
+- Walk to the lit window. That is a whole level.
+# A Plan for the First Week
+fig @m-levels
+| Day | Try |
+| 1 | Rooftop Pounce, until you can do it without falling |
+| 2 | Laundry Lines. Spend the whole time in the chimney if you like |
+| 3 | Neon Avenue, and one go at the endless skyline |
+| 4 | Water Tower Heights. Learn to reel |
+| 5 | Dog Days, twice: once stepping on every dog and once touching none |
+| 6 | Skyline Sprint, as far as the first bed on the tall wall |
+| 7 | All of it, from the beginning, before breakfast |
+- Stop while it is still going well.
+- Start each day with the last one you finished, not the next one. It warms up your hands.
+= part The Way Home @p3-2
+Six rooftops, square by square, with every fish.
+# How to Read the Maps
+fig @map1-1
+These maps are drawn from the real levels, square for square. Nothing has been moved.
++ yarn Orange ring: Something to throw the yarn at.
++ fish Fish: One each. They do not come back until you play the level again.
++ bed Bed: Saves your place.
++ spikes Red points: Spikes.
+| Color | What it is |
+| Gray | Roof and wall. You can stand on it and slide down it |
+| Brown line | Fire escape. Jump up through it |
+| Blue | Water |
+- Each shaded patch is five squares across and five high.
+- Maps overlap a little, so the right edge of one is the left edge of the next.
+- The mirror levels are the same maps held up to a mirror.
+# The Rooftops at a Glance
+| | Rooftop | Par | Fish | Beds |
+| 1 | Rooftop Pounce | 40 seconds | 9 | 1 |
+| 2 | Laundry Lines | 60 seconds | 14 | 3 |
+| 3 | Neon Avenue | 55 seconds | 10 | 2 |
+| 4 | Water Tower Heights | 70 seconds | 10 | 3 |
+| 5 | Dog Days | 55 seconds | 7 | 2 |
+| 6 | Skyline Sprint | 80 seconds | 13 | 5 |
+Par is a time to beat, not a limit. Nothing happens if you go over it.
+In all there are 63 fish to find.
+# What Each One Has
+Counted from the levels themselves.
+| | 1 | 2 | 3 | 4 | 5 | 6 |
+| Rings | 3 | 4 | 6 | 8 | 5 | 11 |
+| Fish | 9 | 14 | 10 | 10 | 7 | 13 |
+| Beds | 1 | 3 | 2 | 3 | 2 | 5 |
+| Dogs | – | – | – | – | 7 | 2 |
+| Spikes | – | – | 51 | – | – | 49 |
+| Water | – | – | – | 45 | – | 24 |
+| Squares long | 112 | 130 | 150 | 150 | 150 | 200 |
+- **1** is Rooftop Pounce.
+- **2** is Laundry Lines.
+- **3** is Neon Avenue.
+- **4** is Water Tower Heights.
+- **5** is Dog Days.
+- **6** is Skyline Sprint.
+$ If you are choosing where to practice, look for the rooftop with the most of what troubles you.
+# Rooftop Pounce
+fig @p1-1
+The Old Town, where the roofs are close together. Two rings and nothing sharp. Take your time.
+| About this one | |
+| Where | Old Town |
+| Par | 40 seconds |
+| Length | 112 squares |
+| Fish | 9 |
+$ New here: the yarn.
+## Rooftop Pounce, part 1 of 3
+fig @map1-1
+On this map: 3 fish.
+" Use left and right to run and jump to jump. Hold jump longer to jump higher.
+- Run right. The first fish is a short jump up.
+- Hop onto the next roof. The second fish is above the middle of it, and wants a full jump.
+- The third is over the gap. Take it on the way across.
+## Rooftop Pounce, part 2 of 3
+fig @map1-2
+On this map: 1 ring, 2 fish and 1 bed.
+" Gap too wide? Hold the yarn button to throw your yarn at a hook. Let go to drop.
+" Swing with left and right. Tap jump near the top of a swing to fly off with a boost!
+- The gap here is too wide to jump. That is what the ring is for.
+- Run at it, jump, and throw the yarn as you go up. Swing once right through.
+- The fish hangs at the bottom of the swing, so you get it whether you mean to or not.
+- Lie down on the bed.
+fig @p1-2
+## Rooftop Pounce, part 3 of 3
+fig @map1-3
+On this map: 1 ring and 3 fish.
+" Home is the glowing window. Every fish you find counts toward your paws.
+- One more ring, and a longer swing. Three fish hang along the line you should take.
+- Let go halfway up and press jump as you do.
+- Home is the lit window, on the right.
+fig @p1-3
+### Rooftop Pounce from left to right
+| Square | What is there |
+| 4 | Start |
+| 11 | Fish, one jump up |
+| 23 | Fish, one jump up |
+| 29 to 31 | A gap, 3 squares wide |
+| 30 | Fish, over a drop |
+| 36 | Fish, one jump up |
+| 40 to 42 | A gap, 3 squares wide |
+| 41 | Fish, over a drop |
+| 54 to 62 | A gap, 9 squares wide |
+| 58 | A ring, over a drop |
+| 58 | Fish, over a drop |
+| 65 | Bed |
+| 73 to 90 | A gap, 18 squares wide |
+| 77 | A ring, over a drop |
+| 81 | Fish, over a drop |
+| 86 | A ring, over a drop |
+| 86 | Fish, over a drop |
+| 96 | Fish, one jump up |
+| 107 | on the groundome |
+### All the fish in Rooftop Pounce
+~ 1. Square 11 along, one jump up
+~ 2. Square 23 along, one jump up
+~ 3. Square 30 along, over a drop
+~ 4. Square 36 along, one jump up
+~ 5. Square 41 along, over a drop
+~ 6. Square 58 along, over a drop
+~ 7. Square 81 along, over a drop
+~ 8. Square 86 along, over a drop
+~ 9. Square 96 along, one jump up
+# Laundry Lines
+fig @p2-1
+Somebody has left the washing out. This is where you learn that walls are a kind of floor.
+| About this one | |
+| Where | Old Town |
+| Par | 60 seconds |
+| Length | 130 squares |
+| Fish | 14 |
+$ New here: fire escapes, and the chimney.
+## Laundry Lines, part 1 of 3
+fig @map2-1
+On this map: 1 bed and 4 fish.
+" Fire escapes: jump up through them from below.
+- Hop the gap for the second fish.
+- At the wall, go up the fire escape. Jump straight up through each step.
+- There is a fish on the way and one past the bed. Do not hurry off the edge.
+## Laundry Lines, part 2 of 3
+fig @map2-2
+On this map: 3 rings, 2 beds and 6 fish.
+" Squeeze through the archway, then climb the chimney.
+" Hold left and right into a wall to slide, then jump to kick off. Zig-zag up!
+- Two rings take you down to a lower roof. Let the second swing carry you low.
+- Go **under** the hanging wall. Now you are in the chimney.
+- Jump at one wall, kick to the other, and so on. Two fish are in there, one above the other.
+- The bed at the top is very welcome.
+fig @p2-2
+## Laundry Lines, part 3 of 3
+fig @map2-3
+On this map: 1 ring and 4 fish.
+- One big swing off the high roof. Two fish hang on the way.
+- The bit of fire escape near the end has one on top. Jump up through it.
+- The last fish is on the way to the window. You would have to try to miss it.
+fig @p2-3
+### Laundry Lines from left to right
+| Square | What is there |
+| 4 | Start |
+| 10 | Fish, one jump up |
+| 16 to 18 | A gap, 3 squares wide |
+| 17 | Fish, over a drop |
+| 29 | Fish, on the ground |
+| 34 | Bed |
+| 39 | Fish, on the ground |
+| 42 to 57 | A gap, 16 squares wide |
+| 46 | A ring, over a drop |
+| 49 | Fish, over a drop |
+| 53 | A ring, over a drop |
+| 54 | Fish, over a drop |
+| 60 | Bed |
+| 63 | Fish, on the ground |
+| 71 | Fish, very high up |
+| 71 | Fish, high up |
+| 76 | Bed |
+| 80 | Fish, on the ground |
+| 82 to 99 | A gap, 18 squares wide |
+| 87 | A ring, over a drop |
+| 91 | Fish, over a drop |
+| 95 | A ring, over a drop |
+| 98 | Fish, over a drop |
+| 108 | Fish, on the ground |
+| 114 | Fish, on the ground |
+| 124 | on the groundome |
+### All the fish in Laundry Lines
+~ 1. Square 10 along, one jump up
+~ 2. Square 17 along, over a drop
+~ 3. Square 29 along, on the ground
+~ 4. Square 39 along, on the ground
+~ 5. Square 49 along, over a drop
+~ 6. Square 54 along, over a drop
+~ 7. Square 63 along, on the ground
+~ 8. Square 71 along, very high up
+~ 9. Square 71 along, high up
+~ 10. Square 80 along, on the ground
+~ 11. Square 91 along, over a drop
+~ 12. Square 98 along, over a drop
+~ 13. Square 108 along, on the ground
+~ 14. Square 114 along, on the ground
+# Neon Avenue
+fig @p3-1
+Downtown. There are lights, noodles, and a great many things to keep pigeons off.
+| About this one | |
+| Where | Downtown |
+| Par | 55 seconds |
+| Length | 150 squares |
+| Fish | 10 |
+$ New here: spikes, and a low ceiling.
+## Neon Avenue, part 1 of 4
+fig @map3-1
+On this map: 1 ring, 2 fish and spikes.
+" Bird spikes! Jump over them.
+" A whole roof of spikes. Swing over it.
+- Fish on the ground, fish in the air, then three spikes. Jump the spikes with the second fish.
+- The step up is the last safe place for a while. Look at the ring before you go.
+## Neon Avenue, part 2 of 4
+fig @map3-2
+On this map: 4 rings, 4 fish, 1 bed and spikes.
+" Low ceiling ahead: hold up or down to shorten or lengthen your yarn.
+- A whole roof of spikes, and three rings over it. Swing, let go, throw, swing.
+- Do not try for height here. Low and quick is better. Two fish hang just under the line.
+- After the bed there is a ring **under** a ceiling. Shorten the yarn or you will drag your tail through the spikes.
+fig @p3-2
+## Neon Avenue, part 3 of 4
+fig @map3-3
+On this map: 2 rings, spikes, 2 fish and 1 bed.
+- Bed. Fish. Two spikes on the block. Jump them, do not think about them.
+- Then another field, with two rings. One swing each.
+fig @p3-3
+## Neon Avenue, part 4 of 4
+fig @map3-4
+On this map: 2 fish and spikes.
+- Nearly there. Two more spikes in the middle of the roof.
+- Take the last fish at the top of a jump. Then it is flat all the way home.
+fig @p3-4
+### Neon Avenue from left to right
+| Square | What is there |
+| 4 | Start |
+| 9 | Fish, one jump up |
+| 18 to 20 | Spikes |
+| 19 | Fish, high up |
+| 36 to 53 | Spikes |
+| 39 | A ring, very high up |
+| 42 | Fish, high up |
+| 46 | A ring, very high up |
+| 49 | Fish, high up |
+| 52 | A ring, very high up |
+| 56 | Bed |
+| 61 | Fish, on the ground |
+| 64 to 75 | Spikes |
+| 69 | A ring, very high up |
+| 69 | Fish, high up |
+| 76 to 77 | A gap, 2 squares wide |
+| 80 | Bed |
+| 82 | Fish, on the ground |
+| 92 to 93 | Spikes |
+| 98 to 111 | Spikes |
+| 101 | A ring, very high up |
+| 104 | Fish, high up |
+| 108 | A ring, very high up |
+| 121 to 122 | Spikes |
+| 126 | Fish, on the ground |
+| 132 | Fish, one jump up |
+| 144 | on the groundome |
+### All the fish in Neon Avenue
+~ 1. Square 9 along, one jump up
+~ 2. Square 19 along, high up
+~ 3. Square 42 along, high up
+~ 4. Square 49 along, high up
+~ 5. Square 61 along, on the ground
+~ 6. Square 69 along, high up
+~ 7. Square 82 along, on the ground
+~ 8. Square 104 along, high up
+~ 9. Square 126 along, on the ground
+~ 10. Square 132 along, one jump up
+# Water Tower Heights
+fig @p4-1
+Up by the river, among the water towers. The roofs are too tall to jump, so you go up on the yarn.
+| About this one | |
+| Where | Riverside |
+| Par | 70 seconds |
+| Length | 150 squares |
+| Fish | 10 |
+$ New here: reeling up a wall.
+## Water Tower Heights, part 1 of 4
+fig @map4-1
+On this map: 2 rings, 3 fish and 1 bed.
+" Cats don't swim. Hop over the rooftop pools.
+" Too tall to jump? Hook the yarn above, hold up or down to reel up the wall, then jump.
+- Hop the little pool. He will not thank you if you do not.
+- The wall is too tall. Hook the ring above its edge, hold reel in, and walk up. Jump off at the top.
+- The fish is beside the bed.
+## Water Tower Heights, part 2 of 4
+fig @map4-2
+On this map: 4 rings, 1 bed and 3 fish.
+- A ring over the next pool, with a fish below it.
+- Then another tall wall. Same as before: hook, reel, jump.
+- After the bed, look down. That is a lot of water.
+fig @p4-2
+## Water Tower Heights, part 3 of 4
+fig @map4-3
+On this map: 4 rings, 1 bed and 3 fish.
+- Swing across, touch down for the fish, and go up again. This tower is the tallest.
+- Bed. Then two rings, one after the other, over the widest pool of all.
+- Keep the first swing going until you can see the second ring.
+fig @p4-3
+## Water Tower Heights, part 4 of 4
+fig @map4-4
+On this map: 1 ring and 3 fish.
+- Let go of the last ring late, so that you come down on the roof and not in front of it.
+- One small pool left, right where you want to run. Hop it.
+fig @p4-4
+### Water Tower Heights from left to right
+| Square | What is there |
+| 4 | Start |
+| 10 | Fish, on the ground |
+| 17 to 19 | Water |
+| 25 | A ring, one jump up |
+| 29 | Fish, on the ground |
+| 31 | Bed |
+| 38 to 42 | Water |
+| 40 | A ring, very high up |
+| 40 | Fish, high up |
+| 51 | Fish, on the ground |
+| 58 | A ring, one jump up |
+| 61 | Bed |
+| 66 to 81 | Water |
+| 70 | A ring, very high up |
+| 73 | Fish, high up |
+| 77 | A ring, very high up |
+| 86 | Fish, on the ground |
+| 93 | A ring, one jump up |
+| 97 | Bed |
+| 99 | Fish, on the ground |
+| 102 to 119 | Water |
+| 106 | A ring, very high up |
+| 110 | Fish, very high up |
+| 114 | A ring, very high up |
+| 115 | Fish, high up |
+| 127 to 129 | Water |
+| 133 | Fish, on the ground |
+| 144 | on the groundome |
+### All the fish in Water Tower Heights
+~ 1. Square 10 along, on the ground
+~ 2. Square 29 along, on the ground
+~ 3. Square 40 along, high up
+~ 4. Square 51 along, on the ground
+~ 5. Square 73 along, high up
+~ 6. Square 86 along, on the ground
+~ 7. Square 99 along, on the ground
+~ 8. Square 110 along, very high up
+~ 9. Square 115 along, high up
+~ 10. Square 133 along, on the ground
+# Dog Days
+fig @p5-1
+The park side. It is flat, it is pretty, and it is guarded.
+| About this one | |
+| Where | Park Side |
+| Par | 55 seconds |
+| Length | 150 squares |
+| Fish | 7 |
+$ New here: dogs.
+## Dog Days, part 1 of 4
+fig @map5-1
+On this map: 2 fish and 2 dogs.
+" Guard dog! Land on its head to stun it, or jump right over.
+- The first dog walks up and down in a dip. Wait until it has turned round, then land on its head.
+- The fish is over it. One jump does both.
+- Jump the gap. The second dog is waiting on the other side.
+## Dog Days, part 2 of 4
+fig @map5-2
+On this map: 2 rings, 1 fish, 2 dogs and 1 bed.
+" Or skip the dogs entirely and swing above them.
+- A ring over the gap. Swing.
+- Bed, then two more dogs, one on each step.
+- Or take the second ring and pass over both. The game does not mind.
+fig @p5-2
+## Dog Days, part 3 of 4
+fig @map5-3
+On this map: 3 rings, 1 dog, 1 bed and 2 fish.
+- Bed. A fish at the edge.
+- Two rings, and a very wide gap. Pump the first swing twice before you let go.
+fig @p5-3
+## Dog Days, part 4 of 4
+fig @map5-4
+On this map: 2 fish and 2 dogs.
+- Two dogs left. The last one is right by the window. It would like you to say good night.
+- Two fish, both one jump up.
+fig @p5-4
+### Dog Days from left to right
+| Square | What is there |
+| 4 | Start |
+| 13 | Fish, one jump up |
+| 18 | A dog |
+| 24 to 26 | A gap, 3 squares wide |
+| 31 | Fish, one jump up |
+| 35 | A dog |
+| 42 to 48 | A gap, 7 squares wide |
+| 45 | A ring, over a drop |
+| 51 | Bed |
+| 58 | A dog |
+| 69 | A ring, very high up |
+| 71 | A dog |
+| 73 | Fish, high up |
+| 76 | A ring, very high up |
+| 76 | A dog |
+| 80 to 82 | A gap, 3 squares wide |
+| 85 | Bed |
+| 91 | Fish, on the ground |
+| 94 to 107 | A gap, 14 squares wide |
+| 97 | A ring, over a drop |
+| 104 | A ring, over a drop |
+| 111 | Fish, on the ground |
+| 115 | A dog |
+| 127 | Fish, one jump up |
+| 131 | A dog |
+| 137 | Fish, on the ground |
+| 145 | on the groundome |
+### All the fish in Dog Days
+~ 1. Square 13 along, one jump up
+~ 2. Square 31 along, one jump up
+~ 3. Square 73 along, high up
+~ 4. Square 91 along, on the ground
+~ 5. Square 111 along, on the ground
+~ 6. Square 127 along, one jump up
+~ 7. Square 137 along, on the ground
+# Skyline Sprint
+fig @p6-1
+The last climb, and the longest. Everything you have met so far, one after the other.
+| About this one | |
+| Where | The Skyline |
+| Par | 80 seconds |
+| Length | 200 squares |
+| Fish | 13 |
+$ New here: nothing. You know it all.
+## Skyline Sprint, part 1 of 4
+fig @map6-1
+On this map: 2 rings, 1 fish, spikes and 1 bed.
+- Two spikes with a fish just past them. Jump both together.
+- Two rings to the first bed.
+## Skyline Sprint, part 2 of 4
+fig @map6-2
+On this map: 4 rings, 1 bed, 3 fish, 1 dog and spikes.
+- Over the pool to a dog, then a tall wall with a ring on it. Up you go.
+- From the bed, three rings in a row over a long field of spikes. This is the best bit of the whole game.
+- Two fish hang between the rings. If your swings are even you will get both without trying.
+fig @p6-2
+## Skyline Sprint, part 3 of 4
+fig @map6-3
+On this map: 1 ring, 2 beds, 3 fish, 1 dog and spikes.
+" Last climb! Wall-jump up the chimney.
+- A dog, a dip and a bed. Then the chimney again, taller.
+- Two fish inside. Zig-zag.
+- Another bed at the top, and a ring over spikes.
+fig @p6-3
+## Skyline Sprint, part 4 of 4
+fig @map6-4
+On this map: 2 rings, spikes and 3 fish.
+- Spikes on the block, a fish behind them.
+- Two rings over the last water.
+- And there it is. Somebody left the light on.
+fig @p6-4
+### Skyline Sprint from left to right
+| Square | What is there |
+| 4 | Start |
+| 12 to 14 | A gap, 3 squares wide |
+| 18 to 19 | Spikes |
+| 21 | Fish, one jump up |
+| 24 to 39 | A gap, 16 squares wide |
+| 28 | A ring, over a drop |
+| 35 | A ring, over a drop |
+| 42 | Bed |
+| 46 | Fish, on the ground |
+| 48 to 57 | Water |
+| 52 | A ring, very high up |
+| 52 | Fish, high up |
+| 58 to 59 | A gap, 2 squares wide |
+| 64 | A dog |
+| 69 | A ring, one jump up |
+| 71 | Bed |
+| 72 | Fish, on the ground |
+| 74 to 100 | Spikes |
+| 78 | A ring, very high up |
+| 82 | Fish, very high up |
+| 86 | A ring, very high up |
+| 90 | Fish, very high up |
+| 94 | A ring, very high up |
+| 103 | Bed |
+| 109 | Fish, on the ground |
+| 117 | A dog |
+| 123 | Bed |
+| 130 | Fish, very high up |
+| 130 | Fish, high up |
+| 135 | Bed |
+| 142 to 159 | Spikes |
+| 146 | A ring, very high up |
+| 150 | Fish, very high up |
+| 154 | A ring, very high up |
+| 165 to 166 | Spikes |
+| 169 | Fish, on the ground |
+| 172 to 185 | Water |
+| 175 | A ring, very high up |
+| 179 | Fish, very high up |
+| 182 | A ring, very high up |
+| 190 | Fish, on the ground |
+| 195 | on the groundome |
+### All the fish in Skyline Sprint
+~ 1. Square 21 along, one jump up
+~ 2. Square 46 along, on the ground
+~ 3. Square 52 along, high up
+~ 4. Square 72 along, on the ground
+~ 5. Square 82 along, very high up
+~ 6. Square 90 along, very high up
+~ 7. Square 109 along, on the ground
+~ 8. Square 130 along, very high up
+~ 9. Square 130 along, high up
+~ 10. Square 150 along, very high up
+~ 11. Square 169 along, on the ground
+~ 12. Square 179 along, very high up
+~ 13. Square 190 along, on the ground
+= part After Dark @mirror
+The mirror, the ghost, the endless skyline and the badges.
+# The Mirror World
+fig @mirror
+When you have finished a level you can play it the other way round. Left is right. Nothing else has changed, and that is what makes it hard.
+- Your hands remember the old way. Go slowly at first.
+- Fish, beds and par are the same.
+- There are two badges for it.
+$ If you have a favorite level, do its mirror first.
+# Racing Your Ghost
+Finish a level and the game remembers how you did it. Next time a pale cat runs the same way beside you. That is you.
+- If it is ahead, look at **where** it got ahead.
+- Most of the time is lost standing on beds, deciding.
+- Beat it and it takes on your new time.
+# The Endless Skyline
+No window, no hurry, one life. The city goes on for as long as you do.
+- The gaps get wider the further you go.
+- Never stop swinging to look. The next ring is always ahead and a little up.
+- When you fall it tells you how far you got.
+It is there for when you only want to swing.
+# Making Better Time
+fig @p6-2
+- Do not land unless you have to. A swing is faster than a run.
+- Let go lower and earlier than feels right.
+- Skip the beds once you know the way. They are only for people who might fall.
+- On a tall wall, hook the ring before you get there, so that you arrive already going up.
+| Level | Par | A good first aim |
+| Rooftop Pounce | 40 | 60 |
+| Laundry Lines | 60 | 90 |
+| Neon Avenue | 55 | 85 |
+| Water Tower Heights | 70 | 105 |
+| Dog Days | 55 | 80 |
+| Skyline Sprint | 80 | 120 |
+# Mirror Maps
+The same rooftops, turned round. The start is on the right now, and home is on the left.
+## Rooftop Pounce, mirrored
+fig @mir1-3
+fig @mir1-2
+fig @mir1-1
+## Laundry Lines, mirrored
+fig @mir2-3
+fig @mir2-2
+fig @mir2-1
+## Neon Avenue, mirrored
+fig @mir3-4
+fig @mir3-3
+fig @mir3-2
+fig @mir3-1
+## Water Tower Heights, mirrored
+fig @mir4-4
+fig @mir4-3
+fig @mir4-2
+fig @mir4-1
+## Dog Days, mirrored
+fig @mir5-4
+fig @mir5-3
+fig @mir5-2
+fig @mir5-1
+## Skyline Sprint, mirrored
+fig @mir6-4
+fig @mir6-3
+fig @mir6-2
+fig @mir6-1
+# Twelve Badges
+fig @m-badges
+They light up by themselves.
+~ **Home by dawn**: Finish a district.
+~ **Not one fall**: Finish a level without falling.
+~ **Under par**: Beat the par time on a level.
+~ **Ahead of yourself**: Beat your own ghost.
+~ **The whole city**: Cross all 6 districts.
+~ **Top marks**: Earn the highest medal on every level.
+~ **Wrong way round**: Finish a mirror level.
+~ **Both sides of the glass**: Finish every mirror level.
+~ **Gravity always wins**: Fall 100 times.
+- The ghost only appears when you have finished a level once.
+- Finishing without a single fall is easier on the short ones.
+# Medals
+| Medal | For |
+| Home | Finishing |
+| Quick paws | Finishing within par |
+| Nine lives | Within par, with all the fish, in the same run |
+Keep your own record here. Tick a medal when you have it.
+~ Rooftop Pounce: Home
+~ Rooftop Pounce: Quick paws
+~ Rooftop Pounce: Nine lives
+~ Laundry Lines: Home
+~ Laundry Lines: Quick paws
+~ Laundry Lines: Nine lives
+~ Neon Avenue: Home
+~ Neon Avenue: Quick paws
+~ Neon Avenue: Nine lives
+~ Water Tower Heights: Home
+~ Water Tower Heights: Quick paws
+~ Water Tower Heights: Nine lives
+~ Dog Days: Home
+~ Dog Days: Quick paws
+~ Dog Days: Nine lives
+~ Skyline Sprint: Home
+~ Skyline Sprint: Quick paws
+~ Skyline Sprint: Nine lives
+# Settings and the Menu
+fig @m-pause
+Press {Esc}, or Start on a controller, while you are playing. The game stops while the menu is open.
+| In the menu | What it does |
+| Resume | Carry on |
+| Restart level | This level, from the beginning |
+| Levels | Choose another one |
+| Title screen | Back to the front |
+| Sound | Off, quiet, normal or loud |
+| Look speed | Slow, normal or fast |
+| Up and down | Normal or inverted |
+| Screen shake and blur | On or off |
+| Ghost of your best run | On or off |
+| Controls | A list of every key and button |
+| Take a photo | Saves the view, without the buttons on top |
+| Picture quality | Automatic, high, medium or low |
+| Full screen | Fills the screen |
+| Back to DOS | Leaves the game |
+fig @m-settings
+**Settings** on the title screen opens the same list, without the level.
+- The ghost can be switched off if you would rather be alone.
+- If things feel slow, try Picture quality on Low.
+# Questions
+fig @p2-1
+## Do I need all the fish?
+No. You can get home with none. You need them all, and a good time, for the top medal.
+## Can I run out of yarn?
+No. It has been measured by a cat, so it is however long it needs to be.
+## Is there a way to go back?
+You can walk back as far as you like. Fish you have already taken stay taken.
+## Does falling cost me anything?
+Only time. There are no lives to lose, except on the endless skyline, where you have one.
+## Why is he going the other way?
+You are in the mirror world. Look at the name of the level.
+## What are the shapes on the roofs?
+Mostly water towers, signs and washing. If it is not in the maps in this book, you can run straight past it.
+# If You Are Stuck
+- **You fall straight down when you let go.** You let go at the bottom. Wait half a second.
+- **The yarn goes nowhere.** There is no ring near enough. Get closer, or jump first.
+- **You bang into the wall.** Reel in while you swing toward it.
+- **The chimney.** Do not hold a direction. Tap toward the wall, jump, tap toward the other.
+- **You keep missing one fish.** The lists in this book say how far along it is. Count squares on the map.
+| Trouble | Try this |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Bed | A place to rest that saves your place |
+| Fire escape | Thin steps you can jump up through |
+| Ghost | Your own best run |
+| Leap | A jump as you let go of the yarn |
+| Par | A time worth beating |
+| Paws | What you are given at the end |
+| Pump | Pushing with the swing to go higher |
+| Reel | Make the yarn shorter or longer |
+| Ring | What the yarn catches |
+| Yarn | Your one good idea |
+# My Best Times
+| Level | Par | First time | Best time |
+| Rooftop Pounce | 40 | . | . |
+| Laundry Lines | 60 | . | . |
+| Neon Avenue | 55 | . | . |
+| Water Tower Heights | 70 | . | . |
+| Dog Days | 55 | . | . |
+| Skyline Sprint | 80 | . | . |
+## In the mirror
+| Level | Par | First time | Best time |
+| Rooftop Pounce | 40 | . | . |
+| Laundry Lines | 60 | . | . |
+| Neon Avenue | 55 | . | . |
+| Water Tower Heights | 70 | . | . |
+| Dog Days | 55 | . | . |
+| Skyline Sprint | 80 | . | . |

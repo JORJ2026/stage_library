@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script src="../shared/gamekit.js" data-game="chonk-and-slim-beta" data-move="wasd" data-btn="Fight:Space,Dash:ShiftLeft,Kick:KeyK,Lift:KeyL,Slam:KeyI,Swap:KeyQ" data-step="80"></script>
+<script src="../shared/pop.js"></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><script>/* this game draws into a picture first, so its shaders are built for that, once */globalThis.__spTarget=1</script><!-- /speed-first -->
+<!-- Produced by Jack Orville Rose Jr -->
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<title>Chonk &amp; Slim vs. the Baddies Beta</title>
+<meta name="claude:search" content="A 3D dinosaur fighting game for phone, tablet and computer. Play as Chonk, a fat armored dinosaur who eats plants, or Slim, a skinny raptor who eats meat, and fight through a forest into the desert to rescue three superhero boys from a hunter and an red dragon. First-person and top-down views, boss fights, touch controls. Also called a beat 'em up or brawler.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#12302c">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three.module.min.js">
+<link rel="modulepreload" href="./js/game.js">
+<link rel="modulepreload" href="./js/ui.js">
+<link rel="modulepreload" href="./js/sound.js">
+<link rel="modulepreload" href="./js/story.js">
+<link rel="modulepreload" href="./js/world.js">
+<link rel="modulepreload" href="./js/moves.js">
+<link rel="modulepreload" href="./js/cast.js">
+<link rel="modulepreload" href="./js/props.js">
+<link rel="modulepreload" href="./js/util.js">
+<link rel="modulepreload" href="./js/foes.js">
+<link rel="modulepreload" href="./js/surface.js">
+<link rel="modulepreload" href="./js/view.js">
+<link rel="modulepreload" href="./js/fx.js">
+<link rel="modulepreload" href="./js/post.js">
+<link rel="modulepreload" href="./js/sculpt.js">
+<link rel="modulepreload" href="./js/scenery.js">
+<link rel="preload" as="style" href="./style.css">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/titan-one-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/grandstander-latin-600-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/grandstander-latin-800-normal.woff2" crossorigin>
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
+</head>
+<body>
+<canvas id="view" aria-label="Game picture"></canvas>
+<div id="edgeL" class="edge"></div><div id="edgeR" class="edge"></div>
+<div id="words" aria-hidden="true"></div>
+<div id="bars"><i></i><i></i></div>
+
+<section id="hud" hidden>
+  <div id="top">
+    <button id="swap" aria-label="Swap dinosaur"><img id="faceMe" alt=""><img id="facePal" alt=""><b>Swap</b></button>
+    <div id="life"><strong id="who">Chonk</strong><div class="bar" id="hp"><i></i><em></em></div><div id="goal"></div></div>
+  </div>
+  <div id="boss" hidden><strong></strong><div class="bar"><i></i></div></div>
+  <div id="sys"><button data-k="view" id="viewBtn" aria-label="Change view"></button><button id="pauseBtn" aria-label="Pause"></button></div>
+  <div id="combo"></div>
+  <div id="stick"><i></i></div>
+  <div id="pad">
+    <button data-k="hit" class="hit"></button><button data-k="a1" class="p1"></button><button data-k="a2" class="p2"></button><button data-k="a3" class="p3"></button><button data-k="dash" class="p4"></button>
+    <button data-k="gran" class="gran" aria-label="Call Gran"></button><button data-k="heroes" class="heroes" aria-label="Call the boys" hidden></button>
+  </div>
+</section>
+
+<div id="toast"></div><div id="banner"><b></b><span></span></div><div id="cut"></div>
+<div id="say" hidden><img alt=""><div><strong></strong><p></p></div></div>
+
+<section id="load" class="sheet"><h1><span>Chonk</span> &amp; <span>Slim</span></h1><p>vs. the Baddies</p><div class="bar"><i></i></div><small id="loadMsg">Waking up the dinosaurs</small></section>
+
+<section id="title" class="sheet" hidden>
+  <div class="logo"><h1><span>Chonk</span> &amp; <span>Slim</span></h1><p>vs. the Baddies <b id="beta">Beta</b></p><small id="ver">Version 0.9 · Produced by Jack Orville Rose Jr</small></div>
+  <div class="menu">
+    <div class="pick" role="radiogroup" aria-label="Pick your dinosaur">
+      <button data-dino="chonk" role="radio"><img alt=""><b>Chonk</b><small>Strong. Eats plants.</small></button>
+      <button data-dino="slim" role="radio"><img alt=""><b>Slim</b><small>Fast. Eats meat.</small></button>
+    </div>
+    <button id="go" class="big">Play</button>
+    <div class="row"><button id="cont" hidden>Continue</button><button id="endless">Endless fight</button><button id="how">How to play</button><button id="opts">Settings</button></div>
+    <p class="tip" id="turn">Turn your phone sideways for the big picture.</p>
+  </div>
+</section>
+
+<section id="panel" class="sheet dim" hidden><div class="card"><h2></h2><div class="body"></div><div class="row foot"></div></div></section>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

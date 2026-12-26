@@ -1,0 +1,1763 @@
+logo POCKET / PAWS / ISLAND
+code pock
+band #e0a0b0
+frame #6fa87a
+deep #7a2f4a
+icon rabbit
+save Your island and its tales are kept in this browser.
+pic d-adopt.webp Choosing a fox
+pic d-bag.webp Your bag
+pic d-care.webp A care guide for one rabbit
+pic d-decor.webp Deciding what goes where
+pic d-help.webp How to play, inside the game
+pic d-journal.webp The island journal
+pic d-kitchen.webp The island kitchen
+pic d-pedia.webp The Pet-o-pedia
+pic d-sandbox.webp The sandbox tools
+pic d-settings.webp Settings
+pic d-show.webp Entering the Pet Show
+pic d-store.webp The store
+pic d-wardrobe.webp The wardrobe
+pic do-feed.webp Supper time
+pic do-pet.webp A quiet moment
+pic do-play.webp Play time under the blossom
+pic play.webp By the pond
+pic sp-ape.webp Great & Lesser Ape
+pic sp-axolotl.webp Axolotl
+pic sp-bird.webp Bird
+pic sp-cat.webp Cat
+pic sp-chimp.webp Chimpanzee
+pic sp-chinchilla.webp Chinchilla
+pic sp-deer.webp Deer
+pic sp-dog.webp Dog
+pic sp-fish.webp Fish
+pic sp-fox.webp Fox
+pic sp-frog.webp Frog
+pic sp-guineapig.webp Guinea Pig
+pic sp-hamster.webp Hamster
+pic sp-hedgehog.webp Hedgehog
+pic sp-lemur.webp Lemur & Loris
+pic sp-lizard.webp Lizard
+pic sp-monkey.webp Small Monkey
+pic sp-mouse.webp Mouse
+pic sp-otter.webp Otter
+pic sp-pig.webp Mini Pig
+pic sp-pony.webp Pony & Mini Horse
+pic sp-possum.webp Opossum
+pic sp-rabbit.webp Rabbit
+pic sp-raccoon.webp Raccoon
+pic sp-rat.webp Rat
+pic sp-snake.webp Snake
+pic sp-squirrel.webp Squirrel
+pic sp-turtle.webp Turtle & Tortoise
+pic sp-weasel.webp Weasel & Ferret
+pic title.webp Pick a stamp to begin
+pic v-1.webp The clinic, first thing
+= story The Mayor Would Like a Word
+Mayor Maple has written to you, on good paper, about the teacups.
+Every night, at three in the morning, something knocks them off the shelf. The mayor does not know who it is. You know exactly who it is. She is asleep on your bed with her feet in the air.
+It is a small island. There are stepping stones, a clinic, a great deal of blossom, and nobody who does not have an opinion about your dog. Every sailor owes him a biscuit.
+It is that sort of place. You will want to stay.
+= quest Three Parts to Every Tale
+fig 0 right
+Rescue a kitten. Nurse a raccoon. Let a fawn go free. Every animal on the island has a tale, and every tale has three parts.
+Or go to the sandbox, where the bells never run out and nobody gets hungry unless you want them to.
+$ The third part of a tale is worth waiting for. Do not hurry the second.
+= part Coming Ashore @sp-otter
+The island, the mayor, and your first animal.
+# Viewing the Screen
+screen 1
+1 5,4 Pocket Paws: Back to the start.
+2 38,4 Weather and time: Both of them matter, to somebody.
+3 51,4 Bells: What you have to spend.
+4 7,14 Your animals: Press a face to go and see it.
+5 86,45 Who this is: Name, breed, age, and how well it knows you.
+6 80,57 Needs: Food, water, fun, energy, cleaning and health.
+7 81,68.5 Bond: It starts low. It does not stay low.
+8 83,83 Care: Feed, play, train, perform, dress and the vet.
+# Using the Controller
+controls
+& Turn and zoom the view: Drag, or use the slider beside the card.
+# Every Day on the Island
++ bowl Feed: Then watch. How they eat tells you how they are.
++ ball Play: Especially before three in the morning.
++ medal Train and Perform: Teach a trick, and then let them show it off.
++ hat Dress Up: Only if they do not mind. They will let you know.
++ trophy Pet Show: Clean, calm and in a good mood. That goes for you as well.
++ book Diary and Pet-o-pedia: What has happened, and what is true.
+# At the Clinic
+There is a waiting room, and it is full of worried owners. Take them one at a time.
+- Ask what is wrong, and then look for yourself.
+- Choose a test, if a test would help.
+- Explain what you are going to do. It is the owner who needs calming down.
+## True things from the Pet-o-pedia
+| Animal | Did you know |
+| Rabbit | Most dislike being picked up, but they love you to sit on the floor |
+| Sea otter | Holds hands while asleep, so as not to drift apart |
+| Lemur | Lives only in Madagascar, and belongs there |
+| Fish | Uneaten food makes the water foul |
+! If you find a hurt wild animal in real life, telephone a wildlife rehabilitator.
+fig 2
+# Ways to Play
+fig @title
+Three stamps on the title screen.
++ book Story mode: Every animal has a tale in three parts. Bells are short at first.
++ hand Sandbox: Bells never run out. You choose the weather and the hour, and you can stop everybody's needs from falling.
++ medkit Vet clinic: You are the vet.
+! Each one is saved by itself. Starting a story does not disturb the sandbox.
+# Hands-On Care, Step by Step
+fig @do-feed
+- **Food and water:** hold to pour.
+- **Ball:** drag back, and let go to throw.
+- **Lure:** wiggle it. Slowly, then fast.
+- **Bath:** scrub, rinse, then dry. In that order.
+- **Brush:** along the coat.
+- **Nails:** one paw at a time.
+- **Tricks:** give the reward at the right moment. Too early teaches them to be early.
+- **Vet tools:** put them on the right spot, and hold still.
+- {Space} will do for holding and tapping. {Esc} stops.
+# Things to Do on the Island
+fig @play
+- Tap a fruit tree, and shake it.
+- Pick up shells on the beach.
+- There is an X somewhere, every day. Dig there.
+- At night, watch for shooting stars.
+- The weather changes each day. Some of them like rain, and most do not.
+- Tap something you have put down to move it, turn it or pack it away.
+- Come back every day. A run of days pays extra bells.
+# Walk as Your Pet
+fig @sp-fox
+Press {Esc}, and choose who to be.
+| Key | What it does |
+| {W} {A} {S} {D} or arrows | Walk |
+| {Shift} | Run |
+| {Space} | Jump, or fly if you can |
+| {E} | Shake a tree, dig, pick up, drink, say hello |
+| {Q} | Call your friends |
+| {X} | Sit |
+| {Z} | Nap |
+| {Tab} | Be somebody else |
+On a phone there is a stick and some buttons instead.
+$ Everything is much bigger from down there.
+# Your First Day
+fig @d-adopt
+- Choose **Sandbox** for a look round, or **Story mode** if you would like the mayor to explain.
+- Adopt somebody with one or two stars. The hamster is a kind first animal.
+- Feed it, water it, and throw something.
+- Tap the hamster to choose it. Tap it again to stroke it.
+- Find the X on the beach.
+- Look at the daily tasks in the journal. Do them before bed.
+# A Plan for the First Week
+fig @d-journal
+| Day | Try |
+| 1 | One animal, and the beach |
+| 2 | Its tale, part one |
+| 3 | Cook something |
+| 4 | Teach a trick, and enter the Pet Show |
+| 5 | Walk round the island as your pet |
+| 6 | The clinic |
+| 7 | The third part of the tale |
+# Every Key
+fig @d-help
+| Key | What it does |
+| {F} | Feed |
+| {W} | Water |
+| {P} | Play |
+| {C} | Clean |
+| {S} | Store |
+| {K} | Kitchen |
+| {B} | Bag |
+| {J} | Journal |
+| {E} | Pet-o-pedia |
+| {Tab} | Next animal |
+| {Z} | Go up close |
+| {R} | Put the camera back |
+| {T} | Name tags |
+| {H} | Photo mode |
+| {M} | Music |
+| {?} | Help |
+| {Esc} | Pause, or close |
+# On a Phone
+- One finger looks round. Two fingers slide the view. Pinch to go closer.
+- Tap an animal to choose it, and again to stroke it.
+- **More** has every menu in it.
+- Swipe the card up or down to show or hide the bars.
+# Who to Start With
+fig @d-adopt
+The game marks every animal from one to five for how much looking after it needs. Start low. There is no prize for starting high.
+| How hard | Who |
+| 1 | Mouse, Hamster |
+| 2 | Cat, Dog, Rat, Rabbit, Guinea Pig, Frog, Fish |
+| 3 | Chinchilla, Hedgehog, Mini Pig, Snake, Turtle & Tortoise, Lizard, Bird, Axolotl |
+| 4 | Pony & Mini Horse, Weasel & Ferret, Opossum, Squirrel, Fox |
+| 5 | Chimpanzee, Small Monkey, Great & Lesser Ape, Lemur & Loris, Raccoon, Deer, Otter |
+- Some breeds are harder than others of the same kind. Look at the card before you choose.
+= part The Islanders @sp-rabbit
+Twenty-nine kinds, and everybody's tale.
+# How to Read These Pages
+There is a chapter for each of the 29 kinds of animal, in the order that the game has them.
+- **The table** is the short answer to most questions.
+- **The advice** is what the game's own encyclopedia says about keeping it.
+- **The story** lists every chapter and what you have to do in it. The endings are left for you.
+! The facts are the ones in the game. If you have one of these at home, ask your own vet and not a booklet.
+## Awake at night
+These sleep in the day, and do not like to be woken: hamsters, hedgehogs, raccoons and opossums.
+# Cat
+fig @sp-cat right
+Cats are obligate carnivores: they need animal protein and taurine every day.
+| About this one | |
+| Scientific name | Felis catus |
+| Comes from | Domesticated about 10,000 years ago in the Near East (Fertile Crescent), where wildcats hunted mice in early grain stores. |
+| Life span | 12–18 years (indoor cats often live longer) |
+| Size | 3.5–7 kg for most breeds; Maine Coons can reach 8–11 kg |
+| Eats | Obligate carnivore. Needs animal protein plus taurine, arachidonic acid and vitamin A from meat; cannot thrive on a vegetarian diet. Many cats drink little, so wet food helps hydration. |
+| How hard | 2 out of 5 |
+| Says | Mrrrow! |
+| Price to adopt | 180 bells |
+| Tricks | Sit, High Five, Come, Spin, Jump Through Hoop and Fist Bump |
+Lives in: indoor or safe outdoor enclosure (“catio”), scratching posts, high perches, hiding spots, one litter box per cat plus one.
+- **Company:** Flexible: many enjoy people and other cats if introduced slowly; others prefer to be the only cat.
+- **Nature:** Curious, playful hunters that sleep 12–16 hours a day. Most active at dawn and dusk (crepuscular).
+- **Watch for:** Dental disease, obesity, kidney disease in older cats, urinary blockages (an emergency in males). Lilies, onions, garlic and many human medicines are toxic.
+- Play with a wand toy 2× 10–15 min a day to satisfy hunting instincts.
+- Scoop litter daily.
+- Yearly vet check, vaccines and parasite control.
+- Spay/neuter and microchip.
+! Did you know? A cat’s purr vibrates at 25–150 Hz. Cats have a reflective layer (tapetum lucidum) that makes their eyes glow and helps them see in dim light. Adult cats mostly meow to talk to humans, not to other cats.
+## Story: The Kitten Who Chased the Moon
+Told by Mayor Maple.
+| Chapter | What to do |
+| 1. A Box in the Rain | A cardboard box washed up at the dock during last night’s storm. Inside: a soggy, very offended kitten. She needs warmth, food, and maybe a little dignity. **To finish:** feed the kitten twice (2), dry & groom her and gain her trust with gentle pets (3). |
+| 2. Midnight Zoomies | Every night at 3 a.m., something knocks the mayor’s teacups off the shelf. You know exactly who it is. Burn off that energy! **To finish:** play 3 times, get her to nap and buy a toy or treat at the store. |
+| 3. Moon over the Lighthouse | Tonight the full moon rises over the lighthouse and your cat stares at it like it owes her money. Cook her a feast and show her she’s home. **To finish:** cook a homemade meal, teach 2 tricks and reach 40 bond. |
+### 100 kinds
+Abyssinian, American Bobtail, American Curl, American Shorthair, American Wirehair, Aphrodite Giant, Arabian Mau, Australian Mist, Asian Semi-longhair, Balinese, Bambino, Bengal, Birman, Bombay, Brazilian Shorthair, British Longhair, British Shorthair, Burmese, Burmilla, California Spangled, Chantilly-Tiffany, Chartreux, Chausie, Colorpoint Shorthair, Cornish Rex, Cymric, Cyprus, Devon Rex, Donskoy, Dragon Li, Egyptian Mau, European Shorthair, Exotic Shorthair, Foldex, German Rex, Havana Brown, Highlander, Himalayan, Japanese Bobtail, Javanese, Kanaani, Khao Manee, Kinkalow, Korat, Korean Bobtail, Korn Ja, Kurilian Bobtail, LaPerm, Lykoi, Maine Coon, Manx, Mekong Bobtail, Minskin, Munchkin, Nebelung, Napoleon (Minuet), Norwegian Forest Cat, Ocicat, Ojos Azules, Oregon Rex, Oriental Bicolor, Oriental Longhair, Oriental Shorthair, Persian, Peterbald, Pixie-bob, Ragamuffin, Ragdoll, Raas, Russian Blue, Russian White, Sam Sawet, Savannah, Scottish Fold, Selkirk Rex, Serengeti, Serrade Petit, Siamese, Siberian, Singapura, Snowshoe, Sokoke, Somali, Sphynx, Suphalak, Thai, Thai Lilac, Tonkinese, Toyger, Turkish Angora, Turkish Van, Turkish Vankedisi, Ukrainian Levkoy, York Chocolate, Domestic Shorthair, Domestic Longhair, Tuxedo Domestic, Calico Domestic, Orange Tabby Domestic, Tortoiseshell Domestic.
+# Dog
+fig @sp-dog right
+Dogs thrive on routine, daily walks, play and lots of company.
+| About this one | |
+| Scientific name | Canis familiaris |
+| Comes from | Domesticated from an ancient wolf population at least 15,000 years ago, making dogs the first domesticated animal. |
+| Life span | 10–13 years on average; small breeds often live 14–16+, giant breeds 7–10 |
+| Size | From about 1.5 kg (Chihuahua) to 80+ kg (Mastiff) |
+| Eats | Omnivore with a meat-leaning diet. A complete, balanced dog food suited to age and size. Chocolate, grapes/raisins, xylitol, onions and macadamia nuts are toxic. |
+| How hard | 2 out of 5 |
+| Says | Woof woof! |
+| Price to adopt | 220 bells |
+| Tricks | Sit, Shake Paw, Roll Over, Play Dead, Spin, High Five and Fetch |
+Lives in: indoors with the family, a comfortable bed, secure fenced yard or daily leashed walks.
+- **Company:** Very social pack animals; most hate being left alone for long periods.
+- **Nature:** Depends hugely on breed and upbringing. Early socialization and reward-based training shape a confident dog.
+- **Watch for:** Hip/elbow dysplasia (large breeds), breathing problems in flat-faced breeds, dental disease, obesity, bloat in deep-chested breeds (emergency).
+- Daily exercise matched to the breed: 30 min to 2+ hours.
+- Reward-based training and socialization as a puppy.
+- Vaccines, parasite control, dental care.
+- Spay/neuter, microchip and ID tag.
+! Did you know? A dog’s nose has up to 300 million scent receptors (humans have about 6 million). Dogs can learn the names of hundreds of objects. Each dog’s nose print is unique, like a fingerprint.
+## Story: Rescue at the Lighthouse
+Told by Captain Biscuit.
+| Chapter | What to do |
+| 1. Found on the Beach | A shaggy pup was spotted chasing waves alone near the lighthouse. No collar, big paws, bigger heart. **To finish:** give a proper meal (2), offer fresh water (2) and say hello (2). |
+| 2. Sit, Stay, Sandcastle | The island’s Sandcastle Festival needs a mascot who can sit politely. Time for training! **To finish:** train 3 tricks, play fetch (2) and bath before the festival. |
+| 3. The Foggy Night | Fog rolls in and the lighthouse lamp breaks. Your dog’s barking guides the fishing boats home! **To finish:** cook a hero’s dinner, reach 50 bond and keep mood above 70. |
+### 100 kinds
+Labrador Retriever, Golden Retriever, German Shepherd, French Bulldog, Bulldog, Standard Poodle, Toy Poodle, Beagle, Rottweiler, Dachshund, German Shorthaired Pointer, Pembroke Welsh Corgi, Cardigan Welsh Corgi, Yorkshire Terrier, Australian Shepherd, Boxer, Siberian Husky, Alaskan Malamute, Cavalier King Charles Spaniel, Great Dane, Doberman Pinscher, Miniature Schnauzer, Giant Schnauzer, Shih Tzu, Boston Terrier, Bernese Mountain Dog, Pomeranian, Havanese, Shetland Sheepdog, Brittany, English Springer Spaniel, Cocker Spaniel, Miniature American Shepherd, Border Collie, Rough Collie, Basset Hound, Bloodhound, Chihuahua, Pug, Maltese, Weimaraner, Vizsla, Newfoundland, Saint Bernard, Bichon Frise, Shiba Inu, Akita, Samoyed, Chow Chow, Shar-Pei, Dalmatian, Whippet, Grayhound, Italian Grayhound, Afghan Hound, Saluki, Borzoi, Irish Wolfhound, Scottish Deerhound, Great Pyrenees, Leonberger, Mastiff, Bullmastiff, Cane Corso, Rhodesian Ridgeback, Basenji, Papillon, Pekingese, Lhasa Apso, Japanese Chin, West Highland White Terrier, Scottish Terrier, Jack Russell Terrier, Airedale Terrier, Bull Terrier, Staffordshire Bull Terrier, American Pit Bull Terrier, Cairn Terrier, Border Terrier, Wire Fox Terrier, Soft Coated Wheaten Terrier, Bedlington Terrier, Australian Cattle Dog, Belgian Malinois, Old English Sheepdog, Puli, Komondor, Portuguese Water Dog, Irish Setter, English Setter, Chesapeake Bay Retriever, Nova Scotia Duck Tolling Retriever, Flat-Coated Retriever, Keeshond, Norwegian Elkhound, Schipperke, Xoloitzcuintli, Chinese Crested, Miniature Pinscher, Affenpinscher.
+# Chimpanzee
+fig @sp-chimp right
+Chimpanzees are endangered great apes who live in big families for 50+ years. Real chimps belong in the wild or accredited sanctuaries, never in homes.
+| About this one | |
+| Scientific name | Pan troglodytes (chimpanzee), Pan paniscus (bonobo) |
+| Comes from | Forests and savannas of West and Central Africa; bonobos only south of the Congo River. |
+| Life span | 40–50 years in the wild, 60+ in sanctuaries |
+| Size | Males 40–70 kg; several times stronger than an adult human |
+| Eats | Mostly fruit, plus leaves, seeds, insects and occasionally meat (chimps hunt monkeys cooperatively). |
+| How hard | 5 out of 5 |
+| Says | Ooh-ooh-AH-AH! |
+| Price to adopt | 1500 bells |
+| Tricks | Sign “Food”, Open Puzzle Box, Present Hand for Check-up, Wave and Stack Cups |
+Lives in: large forest territories shared by a community of 20–150.
+- **Company:** Live in complex communities with friendships, politics and grooming alliances. Bonobo groups are led by females.
+- **Nature:** Highly intelligent, emotional and powerful. Even hand-raised chimps become dangerous as adults.
+- **Watch for:** Can catch many human diseases, including colds and COVID-19.
+- Never kept as pets: support accredited sanctuaries.
+- Choose palm-oil-free or certified sustainable products to protect habitat.
+- Avoid photos with baby chimps (they are often poached).
+! Did you know? Chimps and bonobos share about 98–99% of their DNA with humans. Chimps make tools: stripped twigs to “fish” for termites, stones to crack nuts. Jane Goodall’s 1960 discovery of tool use changed how we define humans.
+## Story: The Chimp Who Learned to Trust
+Told by Dr. Jane Banyan.
+| Chapter | What to do |
+| 1. A Crate at the Harbor | Customs officers found a frightened young chimp in a crate at the harbor – rescued from illegal pet traders. Dr. Banyan runs the island’s temporary primate care center and needs your help. **To finish:** offer a forage meal (2), give fresh water (2) and sit nearby and groom gently (3). |
+| 2. Puzzles & Pant-hoots | Chimps are brilliant problem-solvers and get bored fast. Bored chimps get sad – and destructive! **To finish:** play enrichment games (3), buy a puzzle or climbing net and learn 2 cooperative behaviors. |
+| 3. A Family in the Forest | A sanctuary across the sea has a chimp family ready to adopt. Your friend needs to be healthy and confident for the journey. **To finish:** cook a Rainforest Forage Bowl, reach 50 bond and mood above 75. |
+### 5 kinds
+Central Chimpanzee, Eastern Chimpanzee, Western Chimpanzee, Nigeria-Cameroon Chimpanzee, Bonobo.
+# Small Monkey
+fig @sp-monkey right
+Monkeys are wild, highly social and need a troop, trees and a very varied diet. They are kept by zoos and sanctuaries, not as house pets.
+| About this one | |
+| Scientific name | Many species: Saimiri (squirrel monkeys), Cebus/Sapajus (capuchins), Callithrix (marmosets), Saguinus/Leontopithecus (tamarins), Macaca (macaques) and more |
+| Comes from | Central & South America (New World monkeys) and Africa & Asia (Old World monkeys like macaques and vervets). |
+| Life span | 10–25 years in the wild; capuchins up to 45 in care |
+| Size | Pygmy marmoset 100 g to Japanese macaque 11 kg |
+| Eats | Fruit, insects, tree gum and sap (marmosets), leaves (howlers), nuts and seeds. Very varied. |
+| How hard | 5 out of 5 |
+| Says | Eek-eek! *chitter* |
+| Price to adopt | 800 bells |
+| Tricks | Come to Station, Target Touch, Show Teeth for Check-up and Spin |
+Lives in: rainforest canopy, mangroves, savanna edges; Japanese macaques live in snowy mountains.
+- **Company:** Live in troops and suffer badly when isolated.
+- **Nature:** Intelligent, energetic and unpredictable. Pet monkeys often bite as they mature.
+- **Watch for:** Can pass diseases (like herpes B from macaques) to people and vice versa. Need special UV-B lighting and vitamin D3 in captivity.
+- Not suitable as pets in any home.
+- Support rainforest protection.
+- Never pay for monkey selfies or “pet monkey” videos.
+! Did you know? Howler monkeys are the loudest land animals in the New World: calls carry up to 5 km. Japanese macaques bathe in hot springs in winter. Golden lion tamarins were saved from near extinction by zoo breeding and reintroduction.
+## Story: Little Hands, Big Hearts
+Told by Keeper Mango.
+| Chapter | What to do |
+| 1. Tiny Escapees | A tiny monkey slipped out of a storm-damaged wildlife center and is hiding in the mayor’s fruit bowl. Keeper Mango asks you to look after it until the enclosure is fixed. **To finish:** feed bugs, veggies and a little fruit (2), fresh water and earn its trust (2). |
+| 2. Troop Time | Monkeys are never meant to live alone. Lots of play and gentle company keep them healthy. **To finish:** play 3 times, social grooming and buy a climbing toy. |
+| 3. Back to the Canopy | The rainforest enclosure is rebuilt with a whole troop waiting. Time for one last feast together. **To finish:** make a homemade monkey meal, reach 45 bond and a good night’s rest. |
+### 16 kinds
+Common Squirrel Monkey, Black-capped Squirrel Monkey, Central American Squirrel Monkey, White-faced Capuchin, Tufted Capuchin, Common Marmoset, Pygmy Marmoset, Cotton-top Tamarin, Golden Lion Tamarin, Emperor Tamarin, Geoffroy’s Spider Monkey, Black Howler Monkey, Japanese Macaque, Night Monkey (Owl Monkey), Vervet Monkey, Rhesus Macaque.
+# Great & Lesser Ape
+fig @sp-ape right
+Gorillas, orangutans and gibbons are endangered. They need forests, families and protection – sanctuaries and the wild are their only true homes.
+| About this one | |
+| Scientific name | Gorilla, Pongo (orangutans) and family Hylobatidae (gibbons, siamangs) |
+| Comes from | Gorillas: Central Africa. Orangutans: Borneo and Sumatra. Gibbons: Southeast Asian rainforests. |
+| Life span | Gorillas 35–40 years; orangutans 35–45; gibbons 25–40 |
+| Size | Gibbon 5–10 kg; male gorilla up to 200 kg |
+| Eats | Gorillas: leaves, stems and fruit. Orangutans: mostly fruit (they love durian and figs). Gibbons: fruit, leaves, insects. |
+| How hard | 5 out of 5 |
+| Says | *chest thump* / *whooping song* |
+| Price to adopt | 2000 bells |
+| Tricks | Sign “Thank You”, Present Foot, Open Mouth for Dentist and Stack Blocks |
+Lives in: tropical forests; orangutans and gibbons rarely come to the ground.
+- **Company:** Gorillas live in family troops led by a silverback. Orangutans are the most solitary great ape. Gibbons form pairs that sing duets.
+- **Nature:** Gentle but immensely strong.
+- **Watch for:** Vulnerable to human diseases and habitat loss.
+- Never kept as pets.
+- Choose certified sustainable palm oil.
+- Recycle old phones: mining coltan threatens gorilla habitat.
+! Did you know? Orangutan means “person of the forest” in Malay. Gibbons are the fastest tree-living mammals, swinging (brachiating) at up to 55 km/h. The Tapanuli orangutan, described in 2017, is the rarest great ape (fewer than 800 left).
+## Story: Gentle Giants of the Mist
+Told by Ranger Kofi.
+| Chapter | What to do |
+| 1. An Orphan Ape | An orphaned young ape arrived on the island after a long journey from a wildlife rescue. It is huge, shy and very sad. **To finish:** offer leafy browse (2), quiet company (3) and fresh water. |
+| 2. Swinging Lessons | Apes need to climb, swing and build cozy nests every night. Let’s strengthen those long arms! **To finish:** climbing play (3), build a nest and rest (2) and buy a climbing net. |
+| 3. Home in the Reserve | A protected forest reserve has a family group with room for one more. Get your friend strong and confident. **To finish:** cook a forage bowl, reach 55 bond and mood above 75. |
+### 10 kinds
+Western Lowland Gorilla, Mountain Gorilla, Bornean Orangutan, Sumatran Orangutan, Tapanuli Orangutan, Lar Gibbon, Siamang, Northern White-cheeked Gibbon, Western Hoolock Gibbon, Agile Gibbon (Golden).
+# Lemur & Loris
+fig @sp-lemur right
+Lemurs live only in Madagascar and most are endangered. Lorises are venomous and suffer badly in the pet trade. Admire them in sanctuaries and the wild!
+| About them | |
+| Scientific name | Infraorder Lemuriformes and Lorisiformes; tarsiers are family Tarsiidae |
+| Comes from | Lemurs live only on Madagascar. Lorises: South & Southeast Asia. Bushbabies: Africa. Tarsiers: Philippines & Indonesia. |
+| Life span | 15–20 years (mouse lemurs ~8) |
+| Size | Gray mouse lemur 60 g; ruffed lemur 3.5–4.5 kg |
+| Eats | Fruit, leaves, nectar, insects, tree gum. Aye-ayes tap trees to find grubs. |
+| How hard | 5 out of 5 |
+| Says | *purring grunt* / *meow-like call* |
+| Price to adopt | 900 bells |
+| Tricks | Target Touch, Leap to Hand and Scale Training |
+Lives in: madagascar’s forests; many are nocturnal.
+- **Company:** Ring-tailed lemurs live in female-led troops; lorises and aye-ayes are mostly solitary.
+- **Nature:** Shy wild animals with very specific needs.
+- **Watch for:** Slow lorises have a venomous bite (from a gland in their elbow). The pet trade often cuts out their teeth, which is cruel.
+- Never kept as pets.
+- “Tickling” videos of slow lorises show a terrified animal: don’t share them.
+- Support Madagascar forest projects.
+! Did you know? Ring-tailed lemurs have “stink fights”, wafting scent from their tails at rivals. A tarsier’s eye is as big as its brain. Aye-ayes have an extra-long, thin middle finger for fishing out grubs.
+## Story: The Lemur Who Loved the Sun
+Told by Professor Vanilla.
+| Chapter | What to do |
+| 1. Sunbathing Sleepyhead | A sleepy lemur from the island research station needs a temporary keeper. Lemurs love to sit with arms wide open, soaking up the morning sun! **To finish:** feed leaves, veggies and fruit (2), gentle hellos (2) and a cozy nap. |
+| 2. Stink Fights & Silly Leaps | Lemurs leap, scent-mark and play rough with friends. Time to burn energy! **To finish:** leaping play (3), target training and buy a climbing toy. |
+| 3. Madagascar Calling | A breeding program for endangered lemurs has room for your friend. One last feast! **To finish:** make a forage bowl, reach 45 bond and mood above 70. |
+### 9 kinds
+Ring-tailed Lemur, Black-and-white Ruffed Lemur, Red Ruffed Lemur, Coquerel’s Sifaka, Gray Mouse Lemur, Aye-aye, Slow Loris, Senegal Bushbaby, Philippine Tarsier.
+# Mouse
+fig @sp-mouse right
+Fancy mice are social – keep females in pairs or groups.
+| About this one | |
+| Scientific name | Mus musculus (fancy mouse); Acomys (spiny mouse) |
+| Comes from | Fancy mice have been bred as pets for centuries; Japan had mouse fancier guides in the 1700s. |
+| Life span | 1.5–3 years |
+| Size | 20–40 g |
+| Eats | Rodent block/pellets plus small amounts of seeds, grains and vegetables. |
+| How hard | 1 out of 5 |
+| Says | Squeak! |
+| Price to adopt | 40 bells |
+| Tricks | Come, Stand Up and Hoop Jump |
+Lives in: tank or cage with tight bar spacing, deep bedding for burrowing, a wheel (solid, 20 cm+), hides and climbing.
+- **Company:** Females live happily in groups; males usually fight and may need to live alone.
+- **Nature:** Curious, quick and mostly nocturnal.
+- **Watch for:** Respiratory infections, tumors. They hide pain well.
+- Spot-clean daily, full clean weekly.
+- Lots of chew toys for ever-growing teeth.
+- Handle gently by cupping, never by the tail tip.
+! Did you know? Male mice “sing” ultrasonic love songs. Spiny mice can regrow damaged skin without scarring. A mouse can squeeze through a gap the width of a pencil.
+## Story: The Tiny Tenant
+Told by Mrs. Crumb.
+| Chapter | What to do |
+| 1. Who’s in the Pantry? | Mrs. Crumb’s bakery got a fancy mouse surrendered by a family that moved away. It needs a proper home. **To finish:** feed pellets (not cheese!) (2), set up clean bedding and fill the water bottle. |
+| 2. Wheel of Wonder | Mice can run kilometers a night. Give it something to do! **To finish:** buy a wheel or tunnel, run on the wheel (3) and cook a Veggie Confetti Salad. |
+| 3. Mouse Mansion | Build the coziest mouse life on the island. **To finish:** reach 35 bond, mood 70+ and learn to come when called. |
+### 7 kinds
+Fancy Mouse (Pink-eyed White), Agouti Mouse, Black Mouse, Satin Cream Mouse, Pied Mouse, Siamese Mouse, Spiny Mouse.
+# Rat
+fig @sp-rat right
+Rats are brilliant, trainable and affectionate. Always keep at least two.
+| About this one | |
+| Scientific name | Rattus norvegicus domestica |
+| Comes from | Fancy rats descend from brown rats bred in 18th–19th century England and Europe. |
+| Life span | 2–3 years |
+| Size | 250–500 g |
+| Eats | Lab blocks plus fresh veg, a little fruit and cooked grains. Avoid raw beans, green potato and citrus for males. |
+| How hard | 2 out of 5 |
+| Says | *bruxing happily* |
+| Price to adopt | 70 bells |
+| Tricks | Come by Name, Spin, Fetch, Hoop Jump and Basketball |
+Lives in: large multi-level cage, hammocks, hides, dig box.
+- **Company:** Must live with other rats: they are deeply social and get lonely alone.
+- **Nature:** Clever, affectionate and easy to train; many enjoy cuddles.
+- **Watch for:** Respiratory infections (Mycoplasma), tumors. Red tear staining (porphyrin) signals stress or illness.
+- Keep in same-sex pairs or groups.
+- Daily free-roam time out of the cage.
+- Teach tricks with tiny treats.
+! Did you know? Rats “laugh” with ultrasonic chirps when tickled. Happy rats “boggle”: their eyes vibrate in and out. Rats will free a trapped friend even when chocolate is offered instead.
+## Story: The Clever Rat Academy
+Told by Dean Whiskerton.
+| Chapter | What to do |
+| 1. Enrollment Day | A rescued rat has been accepted into the island’s (very small) Academy. First: basic care. **To finish:** balanced meals (2), fresh water (2) and build trust (3). |
+| 2. Puzzle Exams | Rats can learn their names, tricks and even mazes. Exam time! **To finish:** pass 3 trick exams, play-fight & tickle (rats laugh!) (2) and buy a puzzle toy. |
+| 3. Graduation | Cap and gown (tiny). Cook a celebration feast. **To finish:** cook Rice & Veggie Mash, reach 50 bond and groom for photos. |
+### 7 kinds
+Hooded Fancy Rat, Dumbo Rat, Rex Rat, Hairless Rat, Siamese Rat, Black Berkshire Rat, Agouti Rat.
+# Hamster
+fig @sp-hamster right
+Syrian hamsters live alone and need a big enclosure, deep bedding and a solid wheel.
+| About this one | |
+| Scientific name | Mesocricetus auratus (Syrian), Phodopus (dwarfs), Cricetulus griseus (Chinese) |
+| Comes from | Syrian hamsters come from Syria and Turkey; almost all pet Syrians descend from one litter caught in 1930. |
+| Life span | 2–3 years (Roborovski up to 3.5) |
+| Size | Robo 20–25 g; Syrian 100–200 g |
+| Eats | Seed mix or lab blocks, small bits of veg and occasional protein (boiled egg, mealworms). They hoard food in their cheek pouches. |
+| How hard | 1 out of 5 |
+| Says | *cheek-stuffing noises* |
+| Price to adopt | 50 bells |
+| Tricks | Come Out, Stand Up and Tunnel Run |
+Lives in: at least 0.5 m² of floor space, 20 cm+ deep bedding for burrowing, a 28 cm+ wheel for Syrians, a sand bath.
+- **Company:** Syrian hamsters must live alone: adults fight. Dwarfs may pair but often fall out.
+- **Nature:** Nocturnal; can nip if woken suddenly.
+- **Watch for:** “Wet tail” (diarrhea, an emergency), overgrown teeth, diabetes in dwarfs.
+- Do not wake them in the day.
+- Avoid wire-floored wheels.
+- Scatter-feed to encourage foraging.
+! Did you know? Hamsters can run up to 9 km in one night on a wheel. Their cheek pouches stretch back to their shoulders. “Hamster” comes from the German “hamstern”, meaning to hoard.
+## Story: Wheel of Fortune
+Told by Mr. Pockets.
+| Chapter | What to do |
+| 1. Cheeks Full of Dreams | Mr. Pockets runs the general store and has a hamster who keeps “borrowing” sunflower seeds. **To finish:** feed a proper seed mix (2), deep, clean bedding (hamsters love to burrow!) and let it sleep in the day. |
+| 2. Midnight Marathon | Hamsters run up to 9 km a night! Help yours stay fit. **To finish:** buy a wheel, wheel sessions (3) and make a protein crumble. |
+| 3. The Golden Seed | Legend says a golden sunflower seed is hidden on the island... **To finish:** reach 35 bond, mood 70+ and teach it to come out to say hi. |
+### 7 kinds
+Syrian Hamster (Golden), Syrian Hamster (Long-haired), Roborovski Dwarf, Winter White Dwarf, Campbell’s Dwarf, Chinese Hamster, Panda Syrian.
+# Chinchilla
+fig @sp-chinchilla right
+Chinchillas overheat above ~75 °F (24 °C), need dust baths (never water) and unlimited hay.
+| About this one | |
+| Scientific name | Chinchilla lanigera |
+| Comes from | Andes mountains of Chile, living 3,000–5,000 m up. |
+| Life span | 10–20 years |
+| Size | 400–800 g |
+| Eats | Unlimited hay plus a small amount of chinchilla pellets. Very sensitive gut: treats only rarely (a rose-hip or plain oat). |
+| How hard | 3 out of 5 |
+| Says | *happy chirp* |
+| Price to adopt | 240 bells |
+| Tricks | Come, Hop to Hand and Popcorn on Cue |
+Lives in: tall multi-level cage with solid ledges, kept below 75 °F (24 °C) (they overheat easily). Dust bath 2–3 times a week.
+- **Company:** Social; usually happiest in pairs.
+- **Nature:** Crepuscular, bouncy and shy at first. Can “fur slip” (drop a patch of fur) if grabbed.
+- **Watch for:** Heatstroke, dental disease, gut stasis. Never bathe in water: their dense fur stays wet and can grow fungus.
+- Keep the room cool and dry.
+- Offer dust baths for 10 minutes, then remove.
+- Provide pumice and wooden chews.
+! Did you know? Chinchillas have the densest fur of any land animal: about 50–80 hairs grow from each follicle. They can jump up to 1.8 m. Wild chinchillas were hunted almost to extinction for fur.
+## Story: Dust Bath Diaries
+Told by Madame Fluff.
+| Chapter | What to do |
+| 1. The Softest Creature | Chinchillas have the densest fur of any land animal – up to 60 hairs per follicle! Madame Fluff has one needing a home. **To finish:** unlimited hay & pellets (2), a dust bath (NEVER water!) and fresh water. |
+| 2. Popcorn Party | Happy chinchillas “popcorn” – jumping straight up in joy. **To finish:** popcorn play sessions (3), buy a wheel or tunnel and make a Hay Herb Garden. |
+| 3. Cool Summer | A heatwave hits. Chinchillas overheat easily – keep it cool and calm. **To finish:** rest in a cool spot (2), mood 75+ and reach 40 bond. |
+### 7 kinds
+Standard Gray, Beige, White Mosaic, Black Velvet, Violet, Ebony, Sapphire.
+# Rabbit
+fig @sp-rabbit right
+Rabbits need 80% hay, daily greens, lots of space and a bonded friend. They live 8–12 years!
+| About this one | |
+| Scientific name | Oryctolagus cuniculus domesticus |
+| Comes from | Descended from the European rabbit of Spain and Portugal; domesticated in medieval French monasteries. |
+| Life span | 8–12 years |
+| Size | Netherland Dwarf 1 kg; Flemish Giant 7+ kg |
+| Eats | At least 85% unlimited hay or grass, plus leafy greens and a small portion of pellets. Carrots and fruit only as treats. Iceberg lettuce is a poor choice. |
+| How hard | 2 out of 5 |
+| Says | *happy tooth purr* |
+| Price to adopt | 90 bells |
+| Tricks | Come by Name, Spin, Jump Over Bar and Stand Up |
+Lives in: not a hutch alone: at least 3 m × 2 m of space with room to run, jump and stand fully upright, plus hiding places.
+- **Company:** Should live with another neutered rabbit. A lone rabbit gets lonely.
+- **Nature:** Prey animals: most dislike being picked up but love floor-level attention. Happy rabbits “binky” (twist mid-jump).
+- **Watch for:** Gut stasis (not eating for 12 h is an emergency), overgrown teeth, flystrike in summer, uterine cancer in unspayed females.
+- Vaccinate against myxomatosis and RHDV2.
+- Check the rear end daily in warm weather.
+- Provide dig boxes and cardboard to chew.
+! Did you know? Rabbits' teeth never stop growing; hay wears them down. They eat some of their own droppings (caecotrophs) to absorb nutrients. A rabbit can see almost 360° around without turning its head.
+## Story: The Great Binky Contest
+Told by Granny Clover.
+| Chapter | What to do |
+| 1. A Shy New Bun | A rescue rabbit arrives in a carrier, ears flat and nose twitching at a hundred twitches a minute. **To finish:** hay and greens (2), fresh water (2) and let it sniff your hand (2). |
+| 2. Binky Practice | Happy rabbits do “binkies”: jumping and twisting mid-air. The island Binky Contest is soon! **To finish:** zoomie time (3), buy a dig box or tunnel and brush its coat. |
+| 3. Contest Day | Today’s the big day. A happy, healthy bunny always wins hearts. **To finish:** make a Garden Salad, reach 45 bond and mood above 75. |
+### 10 kinds
+Holland Lop, Netherland Dwarf, Lionhead, Flemish Giant, Mini Rex, English Angora, Dutch, Mini Lop, Harlequin, Californian.
+# Guinea Pig
+fig @sp-guineapig right
+Guinea pigs can’t make their own vitamin C – they need fresh veggies and fortified pellets daily, plus a buddy.
+| About this one | |
+| Scientific name | Cavia porcellus |
+| Comes from | Domesticated in the Andes (Peru, Bolivia) about 7,000 years ago. |
+| Life span | 5–8 years |
+| Size | 700–1,200 g |
+| Eats | Unlimited hay, fresh veg and guinea pig pellets. Like humans, they cannot make vitamin C: they need it daily from food (bell pepper is great). |
+| How hard | 2 out of 5 |
+| Says | Wheek wheek! |
+| Price to adopt | 60 bells |
+| Tricks | Come Out, Spin and Push the Ball |
+Lives in: at least 0.7 m² for two (more is better), with hides and soft bedding. No wheels or balls (bad for their backs).
+- **Company:** Must live with at least one other guinea pig.
+- **Nature:** Chatty and gentle. “Wheek!” means excitement (usually about food). “Popcorning” means joy.
+- **Watch for:** Scurvy (vitamin C deficiency), respiratory infections, bladder stones, overgrown teeth.
+- Weigh weekly to spot illness early.
+- Keep indoors or sheltered away from drafts and heat.
+- Long-haired breeds need daily brushing.
+! Did you know? Guinea pigs are neither pigs nor from Guinea. Babies (pups) are born with fur and open eyes, and can run within hours. They “talk” with wheeks, purrs, rumbles and chutts.
+## Story: Wheek Means Welcome
+Told by Chef Paprika.
+| Chapter | What to do |
+| 1. The Fridge Door Fan | A guinea pig was left at the vet clinic. Every time the fridge opens it shouts WHEEK WHEEK! **To finish:** pellets with vitamin C (2), fresh water and gentle chin scratches (2). |
+| 2. Veggie Taste Test | Chef Paprika wants to know: which veggies does our little critic like best? **To finish:** make a Garden Salad, taste-test 2 meals and buy fresh greens or chew sticks. |
+| 3. A Friend for Life | Guinea pigs are herd animals. A bonded friend makes everything better. **To finish:** floor-time play (3), reach 40 bond and mood above 70. |
+### 7 kinds
+American Guinea Pig, Abyssinian, Peruvian, Teddy, Skinny Pig, Silkie (Sheltie), Texel.
+# Hedgehog
+fig @sp-hedgehog right
+African pygmy hedgehogs are nocturnal insect-eaters that need warmth (75–81 °F (24–27 °C)) and a big solid wheel.
+| About this one | |
+| Scientific name | Atelerix albiventris (African pygmy hedgehog) |
+| Comes from | Pet hedgehogs are African pygmy hedgehogs from central and east Africa (not the European hedgehog). |
+| Life span | 3–6 years |
+| Size | 250–600 g |
+| Eats | Insectivore: high-protein hedgehog or cat food plus live insects. No dairy, grapes, raisins or avocado. |
+| How hard | 3 out of 5 |
+| Says | *huff huff* *snuffle* |
+| Price to adopt | 200 bells |
+| Tricks | Come Out and Uncurl on Cue |
+Lives in: large enclosure kept at 72–81 °F (72–81 °F (22–27 °C)), solid wheel (30 cm), hide. Colder temperatures can trigger dangerous hibernation attempts.
+- **Company:** Solitary: house alone.
+- **Nature:** Nocturnal, shy at first; huffs and balls up when nervous.
+- **Watch for:** Wobbly hedgehog syndrome (a nerve disease), obesity, mites, tumors.
+- Keep warm year-round.
+- Clean the wheel daily (they poop while running).
+- Let them sniff you to build trust.
+! Did you know? Hedgehogs “self-anoint”: they lick new smells and spread foamy spit over their spines. An adult has about 5,000–7,000 quills. They are mostly immune to some snake venoms.
+## Story: Prickles in the Night
+Told by Nightwatch Nell.
+| Chapter | What to do |
+| 1. The Spiky Ball | A hedgehog arrived rolled into a tight spiky ball. It huffs and pops if you move too fast. **To finish:** hedgehog kibble (2), fresh water and let it smell you (slowly!) (3). |
+| 2. Midnight Marathon | Hedgehogs can run kilometers every night. Time to set up a proper wheel and dig box. **To finish:** night-time play (3), buy a wheel or dig box and daytime snooze. |
+| 3. Self-anointing Surprise | When hedgehogs smell something new they foam at the mouth and lick it onto their quills. Weird? Yes. Normal? Also yes! **To finish:** make a Hedgehog Hunt Mix, gentle foot bath and reach 40 bond. |
+### 4 kinds
+Salt & Pepper Hedgehog, Albino Hedgehog, Cinnamon Hedgehog, Chocolate Chip Hedgehog.
+# Pony & Mini Horse
+fig @sp-pony right
+Ponies are grazing herd animals: lots of hay, a field, a friend, hoof trims every 6–8 weeks – and no overfeeding of sweet treats!
+| About this one | |
+| Scientific name | Equus ferus caballus |
+| Comes from | Ponies developed in harsh climates (Shetland Isles, Wales, Ireland); the Falabella in Argentina. |
+| Life span | 25–35 years (ponies often outlive horses) |
+| Size | Under 14.2 hands (147 cm); Falabellas under 86 cm |
+| Eats | Grass and hay (about 2% of body weight a day). Ponies are “easy keepers” and get fat on rich grass, which can cause laminitis. |
+| How hard | 4 out of 5 |
+| Says | *whinny* Neeeigh! |
+| Price to adopt | 1200 bells |
+| Tricks | Lead Nicely, Lift Hoof, Bow and Smile |
+Lives in: pasture with shelter, room to roam and at least one equine companion.
+- **Company:** Herd animals: a lone pony is a stressed pony.
+- **Nature:** Clever, sometimes cheeky; respond well to consistent training.
+- **Watch for:** Laminitis (painful hoof disease), colic (emergency), dental issues, obesity.
+- Farrier every 6–8 weeks.
+- Vet dental check yearly.
+- Limit spring grass for laminitis-prone ponies.
+! Did you know? Horses and ponies can sleep standing up thanks to a “stay apparatus” in their legs. Shetland ponies once worked in coal mines. Horses have the largest eyes of any land mammal.
+## Story: The Little Pony Who Could
+Told by Farmer Hazel.
+| Chapter | What to do |
+| 1. Out in the Rain | A small pony was found standing alone in a muddy field. Its hooves are overgrown and its mane is full of burrs. **To finish:** hay & pony nuts (2), fresh water (2) and groom out the mud and burrs. |
+| 2. Show Ring Practice | The island fair has a “Best Groomed Pony” class. Let’s practice walking, trotting and standing nicely. **To finish:** learn 2 ground manners, trotting play (2) and buy a hoof kit or jolly ball. |
+| 3. Fair Day | The big day! A happy pony with a shining coat steals the show. **To finish:** make a Warm Pony Mash, reach 50 bond and mood above 75. |
+### 5 kinds
+Shetland Pony, Falabella, Welsh Pony, Connemara Pony, Palomino Miniature Horse.
+# Mini Pig
+fig @sp-pig right
+“Mini” pigs still grow to 30–70 kg! They are clever, need rooting space, company and a careful low-sugar diet.
+| About this one | |
+| Scientific name | Sus scrofa domesticus |
+| Comes from | Pot-bellied pigs come from Vietnam; Kunekunes from New Zealand (Māori-kept pigs). |
+| Life span | 12–20 years |
+| Size | “Mini” pigs still reach 50–100+ kg |
+| Eats | Mini-pig pellets plus vegetables and grazing. Underfeeding to keep them “mini” is cruel. |
+| How hard | 3 out of 5 |
+| Says | Oink oink! *happy grunts* |
+| Price to adopt | 500 bells |
+| Tricks | Sit, Spin, Find It!, Ring the Bell and Kiss |
+Lives in: outdoor space to root and wallow, warm shelter; check zoning laws.
+- **Company:** Herd animals that need company.
+- **Nature:** Smarter than dogs on many tests; can become pushy without training.
+- **Watch for:** Obesity, overgrown hooves and tusks, sunburn (pink pigs).
+- Expect a big adult: “teacup pigs” are a marketing myth.
+- Provide a rooting box and a mud wallow.
+- Trim hooves regularly.
+! Did you know? Pigs can’t sweat much; they wallow in mud to cool down and protect skin from sun. Pigs can learn to play simple video games with a joystick. A pig’s snout is as sensitive as a human hand.
+## Story: Truffle Trouble
+Told by Farmer Hazel.
+| Chapter | What to do |
+| 1. Not So Mini | Someone sold a “teacup pig” that turned out to be... not teacup. Farmer Hazel asks you to give it a proper home. **To finish:** mini pig pellets (2), fresh water (2) and belly rubs (2). |
+| 2. Rooting Around | Pigs need to root and dig. Let’s give it a proper rooting spot before it digs up the mayor’s garden. **To finish:** rooting play (3), buy a dig box or pool and a good scrub. |
+| 3. The Truffle Hunt | Pigs have amazing noses! The island chef wants help finding truffles in the forest. **To finish:** cook a Veggie Mash, learn “find it!” and reach 45 bond. |
+### 4 kinds
+Kunekune, Juliana, Vietnamese Pot-bellied, Pink Mini Pig.
+# Snake
+fig @sp-snake right
+Snakes need precise heat gradients, humidity and appropriately sized frozen-thawed prey.
+| About this one | |
+| Scientific name | Suborder Serpentes (e.g. Python regius, Pantherophis guttatus) |
+| Comes from | Ball pythons: West Africa. Corn snakes: southeastern USA. Kingsnakes: North America. Boas: Central & South America. |
+| Life span | Corn snakes 15–20 years; ball pythons 20–30+; boas 25–30 |
+| Size | Garter 0.5 m; corn 1.2–1.5 m; boa 2–3 m+ |
+| Eats | Carnivore: whole prey (frozen-thawed rodents) every 1–3 weeks depending on age. Never feed live prey (it can injure the snake). |
+| How hard | 3 out of 5 |
+| Says | *tongue flick* |
+| Price to adopt | 260 bells |
+| Tricks | Calm Handling and Target Training |
+Lives in: secure, escape-proof enclosure with a warm side and a cool side, hides on both sides, correct humidity.
+- **Company:** Solitary: house one snake per enclosure.
+- **Nature:** Most captive-bred species are calm. A hissing or striking snake is scared, not mean.
+- **Watch for:** Stuck shed (low humidity), respiratory infections, mites, burns from unguarded heaters.
+- Use thermostats on all heat sources.
+- Wait 48 h after feeding before handling.
+- Wash hands after handling (Salmonella).
+! Did you know? Snakes “smell” with their tongue, delivering scent to the Jacobson’s organ. Hognose snakes play dead dramatically, even flipping over with their tongue out. Snakes have no eyelids: a clear scale (spectacle) protects each eye.
+## Story: Scales of Trust
+Told by Dr. Sol.
+| Chapter | What to do |
+| 1. Cold-blooded, Warm-hearted | A snake was surrendered to Dr. Sol’s reptile center. People are scared of it. Show them it’s just a noodle. **To finish:** set up clean substrate & heat, fresh water bowl and let it settle (hide!). |
+| 2. Shed Day | Its eyes turn cloudy blue – a shed is coming! Humidity is key. **To finish:** buy a mister or new substrate, raise humidity and feed after the shed. |
+| 3. Snake Ambassador | The island school wants a visit from a “scary” snake. Time to change minds. **To finish:** prepare a proper rodent dinner, reach 30 trust and enrichment exploration (2). |
+### 10 kinds
+Ball Python, Corn Snake, California Kingsnake, Honduran Milk Snake, Western Hognose, Garter Snake, Rosy Boa, Green Tree Python, Banana Ball Python, Boa Constrictor.
+# Turtle & Tortoise
+fig @sp-turtle right
+Turtles and tortoises can live 40–100 years and need UVB lighting, heat and calcium. Aquatic species need big filtered tanks.
+| About this one | |
+| Scientific name | Order Testudines (e.g. Trachemys scripta elegans, Testudo horsfieldii) |
+| Comes from | Sliders: southern USA. Box turtles: eastern USA. Russian tortoise: Central Asia. Sulcata: Sahel of Africa. Hermann’s: southern Europe. |
+| Life span | 20–50 years; sulcatas 70+, so plan for a lifetime pet |
+| Size | Box turtle 15 cm; sulcata up to 75 cm and 50–100 kg |
+| Eats | Aquatic turtles: pellets, greens, some protein. Tortoises: high-fiber weeds, grasses and greens; no fruit for grassland species. |
+| How hard | 3 out of 5 |
+| Says | *slow munching* |
+| Price to adopt | 150 bells |
+| Tricks | Come to Target and Ring the Bell |
+Lives in: UV-B lighting is essential, plus a basking spot. Aquatic turtles need large filtered tanks; tortoises need outdoor pens.
+- **Company:** Solitary.
+- **Nature:** Curious, recognize their keepers, but most dislike being picked up.
+- **Watch for:** Metabolic bone disease (from lack of UV-B and calcium), shell rot, respiratory infections. Can carry Salmonella.
+- Replace UV-B bulbs every 6–12 months.
+- Never release pet turtles: red-eared sliders are invasive worldwide.
+- Wash hands after handling.
+! Did you know? A turtle’s shell is part of its skeleton: ribs and spine are fused to it. Some turtles can breathe through their rear end (cloacal respiration) in winter. Sulcata tortoises are the third-largest tortoise in the world.
+## Story: Slow and Steady
+Told by Old Shellby.
+| Chapter | What to do |
+| 1. The Ancient Visitor | A turtle was found crossing the island road – very slowly. Old Shellby says turtles can outlive people! **To finish:** greens & pellets (2), soaking water and gentle shell scrub. |
+| 2. Sunbathing Science | Turtles need UVB sunlight and warmth to stay healthy. Let’s set up the perfect basking spot. **To finish:** buy a basking rock or UVB lamp, basking naps (2) and enrichment (2). |
+| 3. The Turtle Race | The island holds a “race” every summer. Nobody is fast. Everyone wins. **To finish:** cook a Bug & Greens Bowl, mood above 70 and reach 35 bond. |
+### 6 kinds
+Red-eared Slider, Eastern Box Turtle, Russian Tortoise, Sulcata Tortoise, Painted Turtle, Hermann’s Tortoise.
+# Lizard
+fig @sp-lizard right
+Lizards need a heat gradient, UVB light and calcium-dusted food. Each species has very different needs – research first!
+| About this one | |
+| Scientific name | Suborder Lacertilia (e.g. Pogona vitticeps, Eublepharis macularius) |
+| Comes from | Bearded dragons: Australia. Leopard geckos: Pakistan & India. Crested geckos: New Caledonia. Iguanas: Central & South America. Blue-tongued skinks: Australia/Indonesia. Veiled chameleons: Yemen. |
+| Life span | Leopard gecko 15–20 years; bearded dragon 10–15; iguana 15–20 |
+| Size | Leopard gecko 20 cm; green iguana up to 1.7 m |
+| Eats | Beardies and skinks: omnivores (insects + greens). Leopard geckos: insects only. Crested geckos: fruit-based diet + insects. Iguanas: strictly vegetarian. |
+| How hard | 3 out of 5 |
+| Says | *head bob* |
+| Price to adopt | 180 bells |
+| Tricks | Target Touch and Calm Handling |
+Lives in: species-specific heat gradient, UV-B lighting (except some geckos), humidity and climbing.
+- **Company:** Mostly solitary; males fight.
+- **Nature:** Bearded dragons are famous for being calm; iguanas can be very defensive.
+- **Watch for:** Metabolic bone disease, impaction from loose sand, stuck shed, mouth rot.
+- Dust insects with calcium (+D3 if no UV-B).
+- Measure temperatures with a digital thermometer.
+- Avoid loose sand for juveniles.
+! Did you know? Leopard geckos store fat in their tails; a fat tail means a healthy gecko. Chameleons change color mostly to signal mood and control temperature, not to camouflage. Blue-tongued skinks flash their blue tongue to scare predators.
+## Story: Dragon of the Sunny Rock
+Told by Dr. Sol.
+| Chapter | What to do |
+| 1. Cold-blooded Newcomer | A lizard came to the island in a reptile rescue shipment. It’s cold and sluggish – it needs heat! **To finish:** calcium-dusted bugs (2), misting & water and warm up and rest. |
+| 2. Hunting Practice | Chasing insects keeps lizards fit and sharp. **To finish:** bug-chasing play (3), buy a basking rock and fresh substrate. |
+| 3. The Glowing Scales | With proper UVB and calcium, your lizard is ready for the Island Reptile Fair. **To finish:** make a gut-loaded Bug Bowl, reach 35 bond and mood above 70. |
+### 6 kinds
+Bearded Dragon, Leopard Gecko, Crested Gecko, Green Iguana, Blue-tongued Skink, Veiled Chameleon.
+# Frog
+fig @sp-frog right
+Frogs absorb everything through their skin: dechlorinated water, no soaps or lotions, and gentle handling only.
+| About this one | |
+| Scientific name | Order Anura (e.g. Ceratophrys, Litoria caerulea, Agalychnis callidryas, Dendrobates tinctorius) |
+| Comes from | Pacman frogs: South America. White’s tree frogs: Australia. Red-eyed tree frogs: Central America. Tomato frogs: Madagascar. Dart frogs: South American rainforests. |
+| Life span | 5–15 years (White’s tree frogs can reach 20) |
+| Size | 3 cm (dart frog) to 15 cm (pacman) |
+| Eats | Live insects dusted with calcium and vitamins; large pacman frogs occasionally eat bigger prey. |
+| How hard | 2 out of 5 |
+| Says | Ribbit! *croak* |
+| Price to adopt | 60 bells |
+| Tricks | Hop to Target |
+Lives in: humid terrarium with dechlorinated water. Tree frogs need height; pacman frogs need deep moist substrate.
+- **Company:** Pacman frogs must live alone (they eat tank-mates!).
+- **Nature:** Look, don’t touch: frog skin absorbs oils and chemicals from our hands.
+- **Watch for:** Chytrid fungus has wiped out many wild frogs. Red-leg (bacterial infection), stress from handling.
+- Use dechlorinated water for misting and soaking.
+- Wear gloves (powder-free) if handling is necessary.
+- Never release pets into the wild.
+! Did you know? Wild poison dart frogs get their toxins from the ants they eat; captive-bred ones are harmless. Frogs drink through a “drinking patch” on their belly. Red-eyed tree frogs flash their eyes to startle predators.
+## Story: Rainy Night Chorus
+Told by Maestro Pip.
+| Chapter | What to do |
+| 1. Puddle Jumper | After a storm, a frog hopped into the town hall and refused to leave. Maestro Pip says it has a beautiful voice. **To finish:** live insects (2), dechlorinated water (2) and mist the enclosure. |
+| 2. Hop Training | Frogs need to stretch those powerful legs. **To finish:** hopping play (3), buy a hide or mister and daytime doze. |
+| 3. The Concert | Tonight the island holds the Rainy Night Concert, and your frog is the lead singer. **To finish:** make Earthworm Bites, mood above 70 and reach 30 bond. |
+### 5 kinds
+Pacman Frog, White’s Tree Frog, Red-eyed Tree Frog, Tomato Frog, Blue Poison Dart Frog (captive-bred).
+# Bird
+fig @sp-bird right
+Parrots are flock animals that live for decades and need daily social time.
+| About this one | |
+| Scientific name | Class Aves (parrots: order Psittaciformes) |
+| Comes from | Varies: budgies from Australia, African Grays from Central Africa, macaws from South America, canaries from the Canary Islands. |
+| Life span | Budgies 5–10 years; cockatiels 15–20; large parrots 40–80+ (they can outlive their owners!) |
+| Size | From the 12 g zebra finch to the 1.5 kg macaw |
+| Eats | Species-specific: pellets plus fresh vegetables for parrots; seeds for finches. Avocado, chocolate, caffeine and salt are toxic. Seed-only diets cause disease in parrots. |
+| How hard | 3 out of 5 |
+| Says | Tweet tweet! |
+| Price to adopt | 160 bells |
+| Tricks | Step Up, Wave, Whistle Tune, Turn Around and Talk: “Hello!” |
+Lives in: the biggest cage you can manage, wider than tall for flyers; daily time out of the cage; perches of varied widths; toys to shred.
+- **Company:** Flock animals: most need a bird friend or many hours of human company every day.
+- **Nature:** Intelligent and loud. Bored parrots may pluck their feathers.
+- **Watch for:** Non-stick (PTFE/Teflon) pans release fumes that can kill birds within minutes. Also aerosols, candles and drafts.
+- Provide 10–12 hours of dark, quiet sleep.
+- Rotate foraging toys weekly.
+- Find an avian vet: birds hide illness until they are very sick.
+! Did you know? African Gray parrots can understand concepts like color, shape and “same/different”. Budgies can see ultraviolet light. Pigeons can recognize themselves in a mirror and find their way home over hundreds of kilometres.
+## Story: Songs on the Wind
+Told by Maestro Pip.
+| Chapter | What to do |
+| 1. A Feather at the Window | A little bird keeps tapping on your window. The island pet shelter says it’s been waiting for a home. **To finish:** feed seeds & pellets (2), fresh water daily (2) and talk to it softly (2). |
+| 2. Flock of One | Birds are flock animals – YOU are the flock now. They need company, toys and a varied diet. **To finish:** buy a bell or foraging toy, play & sing together (3) and make Birdie Bread or Chop. |
+| 3. The Island Concert | Maestro Pip invites your bird to sing at the Harvest Concert! **To finish:** practice 3 songs (tricks), reach 45 bond and spa misting before the show. |
+### 12 kinds
+Budgerigar, Cockatiel, Canary, Peach-faced Lovebird, African Gray Parrot, Scarlet Macaw, Zebra Finch, Sun Conure, Sulphur-crested Cockatoo, Rock Pigeon, Blue-and-gold Macaw, Java Sparrow.
+# Fish
+fig @sp-fish right
+Water quality is everything: cycle the tank and do partial water changes weekly.
+| About this one | |
+| Scientific name | Many species, e.g. Carassius auratus (goldfish), Betta splendens, Amphiprion ocellaris (clownfish) |
+| Comes from | Goldfish were bred in China over 1,000 years ago; koi in Japan; many tropical fish come from the Amazon, Asia and coral reefs. |
+| Life span | Neon tetra 5 years; betta 3–5; goldfish 10–20+; koi 25–50+ |
+| Size | From 3 cm (neon tetra) to 60+ cm (koi) |
+| Eats | Species-specific flakes/pellets plus frozen foods. Overfeeding pollutes water: feed only what is eaten in 2 minutes. |
+| How hard | 2 out of 5 |
+| Says | *blub blub* |
+| Price to adopt | 30 bells |
+| Tricks | Follow Finger and Hoop Swim |
+Lives in: a cycled, filtered tank sized for adult fish: bettas 20 L+, goldfish 75 L+ each, koi need ponds. Bowls are not suitable.
+- **Company:** Schooling fish (tetras, corydoras) need groups of 6+. Male bettas must live alone.
+- **Nature:** Ranges from peaceful to territorial (bettas, oscars).
+- **Watch for:** Ammonia and nitrite poisoning (from uncycled tanks), ich (white spot), fin rot.
+- Cycle the tank for 4–6 weeks before adding fish.
+- Test water weekly and change 20–30%.
+- Use a water conditioner to remove chlorine.
+! Did you know? Goldfish can remember things for months, not 3 seconds. All clownfish are born male; the dominant one becomes female. Bettas breathe air from the surface using a “labyrinth organ”.
+## Story: Pond of Wishes
+Told by Grandma Koi.
+| Chapter | What to do |
+| 1. The Murky Pond | Grandma Koi says the island pond used to grant wishes – until it got dirty. Bring it back to life with a new fish friend. **To finish:** water change x2 and feed (just a pinch!) (2). |
+| 2. Bubbles & Balance | Healthy water means happy fish. Learn the nitrogen cycle the fun way. **To finish:** buy a bubbler or water kit, enrichment time (2) and make gel food or a pea snack. |
+| 3. Make a Wish | Under the full moon, the pond is clear as glass. **To finish:** perfect conditions (mood 80+) and reach 30 bond. |
+### 12 kinds
+Fancy Goldfish, Betta (Halfmoon), Clownfish, Guppy, Koi (Kohaku), Angelfish, Neon Tetra, Blue Tang, Oscar, Discus, Molly (Dalmatian), Corydoras Catfish.
+# Axolotl
+fig @sp-axolotl right
+Axolotls are critically endangered in the wild. In tanks they need cool water (61–64 °F (16–18 °C)), no gravel and a good filter.
+| About this one | |
+| Scientific name | Ambystoma mexicanum |
+| Comes from | Only the canals of Lake Xochimilco near Mexico City. |
+| Life span | 10–15 years |
+| Size | 15–30 cm |
+| Eats | Earthworms, axolotl pellets, bloodworms. |
+| How hard | 3 out of 5 |
+| Says | *silent smile* |
+| Price to adopt | 80 bells |
+| Tricks | Follow Finger and Come to Feeding Spot |
+Lives in: cool water (57–68 °F (57–68 °F (14–20 °C))) in a 75 L+ tank with gentle filtration and no gravel they could swallow.
+- **Company:** Solitary; may nip each other’s gills. Keep similar sizes if together.
+- **Nature:** Calm; should not be handled.
+- **Watch for:** Heat stress (above 24 °C), fungus, swallowing gravel.
+- Use a fan or chiller in warm weather.
+- Fine sand or bare bottom only.
+- Test water often.
+! Did you know? Axolotls stay “forever young” (neotenic): they keep their gills and live in water their whole life. They can regrow limbs, parts of the heart, spinal cord and even brain. Their name comes from the Aztec god Xolotl.
+## Story: The Smiling Salamander
+Told by Grandma Koi.
+| Chapter | What to do |
+| 1. A Pink Surprise | A child won an axolotl at a fair (it shouldn’t happen!). It’s in a warm little bowl and needs a proper cool tank. **To finish:** water changes (2), sinking pellets or worms (2) and wave hello through the glass. |
+| 2. Regrowing Wonders | Axolotls can regrow legs, gills and even parts of their heart! Scientists from the mainland want to visit. **To finish:** tank enrichment (2), buy a hide or bubbler and a calm rest. |
+| 3. Back to the Lake | Wild axolotls only live in the canals of one lake in Mexico. A conservation team invites your axolotl to their breeding program. **To finish:** make Earthworm Bites, mood above 70 and reach 30 bond. |
+### 5 kinds
+Wild-type Axolotl, Leucistic Axolotl, Golden Albino Axolotl, Melanoid Axolotl, Copper Axolotl.
+# Raccoon
+fig @sp-raccoon right
+Raccoons are wild, clever and destructive. Real ones belong in licensed rehab, not homes.
+| About this one | |
+| Scientific name | Procyon lotor (and relatives) |
+| Comes from | North and Central America; introduced in Europe and Japan. |
+| Life span | 2–3 years in the wild, up to 20 in care |
+| Size | 5–12 kg |
+| Eats | Omnivore: fruit, nuts, insects, crayfish, frogs, eggs and human trash. |
+| How hard | 5 out of 5 |
+| Says | Chrr-chrr! |
+| Price to adopt | 600 bells |
+| Tricks | Wash Hands, Open Puzzle and Spin |
+Lives in: forests near water, and increasingly cities.
+- **Company:** Mostly solitary, though related females may share areas.
+- **Nature:** Intelligent, dexterous and very destructive in houses; can bite when scared.
+- **Watch for:** Can carry rabies and raccoon roundworm (dangerous to people). Never touch a wild raccoon.
+- Do not keep as a pet.
+- Secure trash and pet food so raccoons do not become dependent on people.
+- Call a licensed wildlife rehabilitator for orphaned kits.
+! Did you know? Raccoons' sensitive front paws have about four times more touch receptors than most mammals. The “washing” behavior (dousing food) helps them feel food better when their paws are wet. They can remember solutions to tasks for up to 3 years.
+## Story: The Midnight Bandit
+Told by Ranger Fern.
+| Chapter | What to do |
+| 1. Trash Panda Trouble | An orphaned raccoon kit was found raiding bins. Ranger Fern has a rehab license and needs your help raising it to be wild again. **To finish:** feed balanced meals (no junk!) (3), provide water for washing food (2) and clean the enclosure. |
+| 2. Little Thief, Big Brain | Raccoons can open latches, jars and even zippers. Keep that brain busy or it’ll find your snacks. **To finish:** give enrichment playtime (3), buy a puzzle or foraging toy and make an Omnivore Platter. |
+| 3. Back to the Woods | A healthy, sassy, nearly grown raccoon. Wildlife belongs in the wild – prepare it for a soft release. **To finish:** peak condition (mood 75+) and rest up for the journey (2). |
+### 6 kinds
+Common Raccoon, Albino Raccoon, Blonde Raccoon, Cinnamon Raccoon, Crab-eating Raccoon, Cozumel Pygmy Raccoon.
+# Weasel & Ferret
+fig @sp-weasel right
+Ferrets are domestic; true weasels and stoats are wild. All are strict carnivores with huge energy.
+| About this one | |
+| Scientific name | Mustela furo (ferret), M. erminea (stoat), M. nivalis (least weasel), M. nigripes (black-footed ferret) |
+| Comes from | Ferrets were domesticated from European polecats over 2,000 years ago for hunting rabbits. Weasels and stoats are wild across the Northern Hemisphere. |
+| Life span | Ferrets 6–10 years; wild weasels 1–3 years |
+| Size | Ferrets 0.7–2 kg; least weasel only 30–60 g |
+| Eats | Strict carnivore with a fast metabolism: ferrets eat many small meals of high-protein, low-fiber food. |
+| How hard | 4 out of 5 |
+| Says | Dook dook! |
+| Price to adopt | 380 bells |
+| Tricks | Come, Weasel War Dance and Tunnel Dash |
+Lives in: ferrets: large multi-level cage plus several hours of supervised free-roam play daily; ferret-proofed room.
+- **Company:** Ferrets love company and usually do best in pairs.
+- **Nature:** Ferrets are playful, curious and do the “weasel war dance” when excited. They sleep 14–18 hours a day.
+- **Watch for:** Ferrets: adrenal disease, insulinoma, swallowed foreign objects, distemper (vaccinate).
+- Ferret-proof gaps and remove rubber items they could swallow.
+- Daily play and enrichment tunnels.
+- Check local laws: ferrets are banned in some states and cities.
+! Did you know? Ferrets make a happy “dook dook” sound when playing. Stoats turn white in winter (ermine) except for a black tail tip. The black-footed ferret was once thought extinct; a captive-breeding program saved it, and one was even cloned in 2020.
+## Story: Ferret Flash and the Lost Sock
+Told by Professor Hob.
+| Chapter | What to do |
+| 1. The Dooking Begins | A ferret has arrived from the shelter, and something in your house is already missing. Settle the little noodle in. **To finish:** feed a high-protein meal (2), play the war dance game (2) and snuggle time (2). |
+| 2. The Great Sock Heist | Seventeen socks are gone. The trail leads under the sofa. Keep the ferret entertained before it steals the curtains. **To finish:** buy a tunnel or toy, burn energy with play (3) and clean the bedding (ferrets get musky!). |
+| 3. Snow-white Stoat | Winter arrives and a wild stoat in ermine white visits the garden. Show it your ferret is well cared for – and leave the wild one wild. **To finish:** cook a Ferret Protein Bowl, reach 40 bond and nap in the hammock. |
+### 8 kinds
+Ferret (Sable), Ferret (Albino), Ferret (Champagne), Stoat (Ermine Winter), Stoat (Summer), Least Weasel, Long-tailed Weasel, Black-footed Ferret.
+# Opossum
+fig @sp-possum right
+Opossums eat thousands of ticks. Wild ones need licensed rehabbers and calcium-rich diets.
+| About this one | |
+| Scientific name | Didelphis virginiana (Virginia opossum) and relatives |
+| Comes from | The Americas. North America’s only marsupial. |
+| Life span | 1–2 years in the wild |
+| Size | 2–6 kg |
+| Eats | Omnivore: insects, snails, fruit, carrion. Eats huge numbers of ticks. |
+| How hard | 4 out of 5 |
+| Says | Hisss... *plays dead* |
+| Price to adopt | 420 bells |
+| Tricks | Climb, Target Touch and Play Possum |
+Lives in: woodland, farmland and suburbs; dens in hollow logs and burrows.
+- **Company:** Solitary and nomadic.
+- **Nature:** Shy and non-aggressive; “plays possum” (faints involuntarily) when terrified.
+- **Watch for:** Their low body temperature makes rabies very rare in opossums.
+- Do not keep as a pet.
+- If you find babies on a dead mother, call a wildlife rehabilitator.
+- Leave them be: they are helpful garden cleaners.
+! Did you know? Opossums have 50 teeth, the most of any North American land mammal. Babies ride in the mother’s pouch, then on her back. They have a prehensile tail for gripping, but adults cannot actually hang from it for long.
+## Story: Playing Possum
+Told by Nurse Clover.
+| Chapter | What to do |
+| 1. Joey in a Pouch | Nurse Clover found a mother opossum hit by a car – but her joey survived. It needs warmth and gentle care. **To finish:** small, frequent feeds (3), let it rest somewhere warm and gentle handling only. |
+| 2. Tick Patrol | Opossums eat thousands of ticks a season! Help your joey build strong bones with calcium-rich foods. **To finish:** cook an Omnivore Platter (calcium!), climbing practice (2) and groom & clean. |
+| 3. Night Wanderer | Grown and strong, it’s time for release near the woodland creek. **To finish:** get it into top shape and hydrate before release (2). |
+### 5 kinds
+Virginia Opossum, Leucistic Opossum, Black-phase Opossum, Short-tailed Opossum, Common Opossum.
+# Deer
+fig @sp-deer right
+Deer are wild herbivores that stress easily. Found fawns are usually NOT abandoned – leave them be.
+| About this one | |
+| Scientific name | Family Cervidae |
+| Comes from | Found on every continent except Antarctica and Australia (introduced there). |
+| Life span | 6–14 years in the wild; reindeer up to 15 |
+| Size | From the 12 kg muntjac to the 200+ kg red deer stag |
+| Eats | Herbivore browser/grazer with a four-chambered stomach: leaves, twigs, grass, acorns, lichen (reindeer). |
+| How hard | 5 out of 5 |
+| Says | *soft bleat* |
+| Price to adopt | 900 bells |
+| Tricks | Calm Approach and Target Touch |
+Lives in: forest edges, meadows, tundra (reindeer).
+- **Company:** Many live in herds; males are often solitary outside the breeding season.
+- **Nature:** Alert prey animals with a strong flight instinct; stags can be dangerous in the rut.
+- **Watch for:** Chronic wasting disease, ticks; hand-raised fawns can become dangerously bold as adults.
+- Never “rescue” a lone fawn: the mother leaves it hidden and returns to feed it.
+- Do not feed wild deer.
+- Reindeer are farmed in some places with special permits.
+! Did you know? Antlers are bone that is regrown every year, among the fastest-growing tissues in animals. Female reindeer are the only female deer that grow antlers. White-tailed fawns have spots for camouflage and almost no scent.
+## Story: The Fawn in the Meadow
+Told by Ranger Fern.
+| Chapter | What to do |
+| 1. Don’t Touch the Fawn! | Hikers report a “lost” fawn. Ranger Fern explains: mothers leave fawns hidden for hours. But this one IS injured. You’re cleared to help. **To finish:** hydrate gently (2), feed appropriate browse (2) and quiet rest – deer stress easily. |
+| 2. Spots and Sprints | The fawn grows fast. It needs space to run and as little human contact as possible so it stays wild. **To finish:** let it run in the meadow (2), prepare a Browse Bowl and tidy the meadow pen. |
+| 3. Autumn Release | The leaves turn gold. A herd grazes at the forest edge. It’s time. **To finish:** strong and healthy (mood 75+) and one last meal. |
+### 8 kinds
+White-tailed Deer, White-tailed Fawn, Fallow Deer, Reindeer, Reeves’s Muntjac, Sika Deer, Red Deer, Axis (Chital) Deer.
+# Squirrel
+fig @sp-squirrel right
+Squirrels are wild in most places; injured ones go to rehabbers. Flying squirrels are nocturnal.
+| About this one | |
+| Scientific name | Family Sciuridae (e.g. Sciurus carolinensis) |
+| Comes from | Every continent except Australia and Antarctica. |
+| Life span | 2–6 years in the wild |
+| Size | 60 g (flying squirrel) to 1 kg (fox squirrel) |
+| Eats | Nuts, seeds, buds, fungi, occasionally insects and eggs. |
+| How hard | 4 out of 5 |
+| Says | Chk-chk-chk! |
+| Price to adopt | 300 bells |
+| Tricks | Come, Find the Nut and Spin |
+Lives in: trees: leaf nests called dreys, or tree holes.
+- **Company:** Mostly solitary, but may share nests in winter for warmth.
+- **Nature:** Busy, nervous, acrobatic.
+- **Watch for:** Wild squirrels can carry parasites; their teeth grow continuously.
+- Do not keep as a pet.
+- Baby squirrels on the ground: call a wildlife rehabilitator.
+- Grow native trees to help them.
+! Did you know? Gray squirrels bury thousands of nuts and forget many, planting forests. Flying squirrels glide up to 45 m using a skin flap called a patagium, and glow pink under UV light. Squirrels can rotate their ankles 180° to climb down head-first.
+## Story: The Great Nut Heist
+Told by Old Man Oakley.
+| Chapter | What to do |
+| 1. Fell from the Drey | A baby squirrel fell from its leafy nest during a storm. Oakley says it needs a rehabber – that’s you! **To finish:** frequent tiny meals (3), lots of naps (2) and keep it calm & warm. |
+| 2. Cache Me If You Can | Your squirrel hides nuts EVERYWHERE. Shoes. Pockets. The mayor’s hat. **To finish:** buy nuts or a foraging box, climbing & foraging play (3) and cook a Forage Mix. |
+| 3. Treetop Freedom | The big oak at the island’s edge is the perfect home for a grown squirrel. **To finish:** healthy & happy and a drink for the road. |
+### 7 kinds
+Eastern Gray Squirrel, Red Squirrel, Fox Squirrel, Black Squirrel, Albino Gray Squirrel, Southern Flying Squirrel, Abert’s Squirrel.
+# Fox
+fig @sp-fox right
+Foxes are wild canids – smelly, nocturnal-ish diggers. Injured foxes go to wildlife rehabbers.
+| About this one | |
+| Scientific name | Vulpes vulpes (red), V. lagopus (arctic), V. zerda (fennec), Urocyon cinereoargenteus (gray) |
+| Comes from | Red foxes span the Northern Hemisphere; arctic foxes the tundra; fennecs the Sahara; gray foxes North and Central America. |
+| Life span | 2–5 years in the wild, 10–14 in care |
+| Size | Fennec 1–1.5 kg; red fox 4–8 kg |
+| Eats | Omnivore: rodents, rabbits, insects, berries. |
+| How hard | 4 out of 5 |
+| Says | *yip-yip* *scream* |
+| Price to adopt | 700 bells |
+| Tricks | Come, Sit and High Five |
+Lives in: dens in forests, tundra, desert and cities.
+- **Company:** Live in pairs or small family groups.
+- **Nature:** Wild, shy and scent-marking (fox urine is very strong!). Russian “domesticated” silver foxes were bred over 60 years in a famous experiment.
+- **Watch for:** Mange, rabies, parasites.
+- Not a pet: very hard to house-train and need huge space.
+- Never feed urban foxes by hand.
+- Call wildlife rescue for sick or injured foxes.
+! Did you know? Fennec foxes have the largest ears for their size of any canid; they shed desert heat. Gray foxes can climb trees. Red foxes may use Earth’s magnetic field to aim pounces.
+## Story: The Fox at the Edge of the Woods
+Told by Ranger Fern.
+| Chapter | What to do |
+| 1. Tangled in a Net | A young fox was found tangled in an old fishing net on the beach. It needs care before going back to the wild. **To finish:** a wild-style meal (2), fresh water (2) and clean the scrapes. |
+| 2. Pouncing Practice | Foxes hunt by leaping high and diving nose-first into the snow. Let’s practice wild skills! **To finish:** pounce play (3), buy a dig box and rest in a den. |
+| 3. Back to the Woods | The scrapes have healed. Wild foxes must stay wary of people, so keep goodbyes short. **To finish:** cook a Forest Fox Feast, mood above 75 and reach 30 bond. |
+### 5 kinds
+Red Fox, Arctic Fox (Winter), Fennec Fox, Silver Fox, Gray Fox.
+# Otter
+fig @sp-otter right
+Otters need huge clean water areas, a family group and tons of fresh fish. The “pet otter” trade is harming wild populations.
+| About this one | |
+| Scientific name | Aonyx cinereus, Lontra canadensis, Enhydra lutris |
+| Comes from | Small-clawed: Southeast Asia. River otter: North America. Sea otter: North Pacific coasts. |
+| Life span | 10–15 years (20 in care) |
+| Size | Small-clawed 3–5 kg; sea otter up to 45 kg |
+| Eats | Fish, crabs, shellfish, frogs. Sea otters eat about 25% of their body weight daily. |
+| How hard | 5 out of 5 |
+| Says | *squeaky chirps* |
+| Price to adopt | 1100 bells |
+| Tricks | Juggle Pebble, Come to Station, Hand-hold and Fetch Ring |
+Lives in: rivers, wetlands, kelp forests.
+- **Company:** Small-clawed otters live in family groups of up to 15.
+- **Nature:** Playful, loud and very messy; bite hard.
+- **Watch for:** Pollution, oil spills, fishing nets.
+- Not pets: otter cafés and pet otters fuel illegal trapping.
+- Keep rivers clean.
+- Support kelp-forest conservation.
+! Did you know? Sea otters hold hands while sleeping so they don’t drift apart (“rafting”). Sea otters have the densest fur of any animal: up to 1 million hairs per square inch. Some otters keep a favorite rock in an armpit pouch for cracking shells.
+## Story: Holding Hands in the River
+Told by Ranger Kofi.
+| Chapter | What to do |
+| 1. The Oily Pup | An otter pup was found after a small oil spill. Its fur needs cleaning to keep it warm. **To finish:** careful washing (2), fresh fish (2) and fresh water. |
+| 2. Swimming School | Otters need to learn to dive, hunt and juggle pebbles (yes, really!). **To finish:** splashing play (3), buy a splash pool or ice block and nap on its back. |
+| 3. A River Family | A wild otter family has been seen in the clean upper river. Time to get strong for release. **To finish:** make an Otter Seafood Platter, mood above 75 and reach 35 bond. |
+### 3 kinds
+Asian Small-clawed Otter, North American River Otter, Sea Otter.
+= part The Clinic @sp-guineapig
+Worried owners, and what to do about them.
+# How a Case Goes
+fig @v-1
+- They come in one at a time and sit down. The owner tells you what is wrong.
+- Take the patient through, and choose a tool.
+- Put the tool on the right spot, and keep it there until it is done.
+- What you find is written down.
+- Choose the illness, and then the treatment.
+- Get it right several times running, and the clinic gets a name for itself.
+$ Look first. It is the only tool that never frightens anybody.
+# The Tests
+| Tool |
+| Visual Exam |
+| Stethoscope |
+| Thermometer |
+| Ear Scope |
+| Mouth & Teeth |
+| X-Ray |
+| Blood Test |
+| Skin Scrape |
+| Weigh |
+| Water Test |
+# Every Illness in the Book
+There are 31. Each one says who can have it, what you will hear at the door, what the tests show, and what puts it right.
+$ If you would rather work it out yourself, stop here. This part has all the answers in it.
+## Ear Mites
+_Cats, dogs, weasels, raccoons, rabbits and foxes_
+Keeps scratching ears and shaking head.
+- **Ear Scope:** Dark, crumbly “coffee-ground” debris; tiny moving white specks!
+- **Visual Exam:** Scratch marks behind the ears.
++ potion Treatment: Anti-parasitic Ear Drops. Ear mites are very contagious – treat every pet in the house.
+## Dental Disease
+_Cats, dogs, raccoons, weasels, opossums, chimpanzees, small monkeys, apes, lemurs and lorises, foxes, mini pigs and otters_
+Bad breath and dropping food.
+- **Mouth & Teeth:** Heavy tartar, red swollen gums.
+- **Visual Exam:** Drooling slightly.
++ potion Treatment: Dental Cleaning. Most dogs and cats over 3 have some dental disease. Brushing helps!
+## Obesity
+_Cats, dogs, hamsters, rats, raccoons, birds, rabbits, guinea pigs, hedgehogs, mini pigs, ponies, lizards, chimpanzees and apes_
+Slow, tired, won’t play much.
+- **Weigh:** 35% above ideal weight!
+- **Visual Exam:** Can’t feel ribs; no waistline.
+- **Stethoscope:** Breathing a little heavy after a short walk.
++ potion Treatment: Weight-loss Diet Plan. Measure food, cut treats and add play. Slow and steady weight loss is safest.
+## Dehydration
+_Cats, dogs, raccoons, weasels, opossums, deer, squirrels, mice, rats, hamsters, chinchillas, chimpanzees, small monkeys, apes, lemurs and lorises, rabbits, guinea pigs, hedgehogs, foxes, ponies, mini pigs, otters, birds, snakes, lizards, turtles and tortoises and frogs_
+Lethargic, sunken eyes.
+- **Visual Exam:** Skin tent stays up when gently pinched; sticky gums.
+- **Blood Test:** Elevated packed cell volume & protein.
++ potion Treatment: Fluid Therapy. Always provide fresh water – and check bottles actually work!
+## Upper Respiratory Infection
+_Cats, rats, mice, chinchillas, birds, snakes, rabbits, guinea pigs, lizards and turtles and tortoises_
+Sneezing with runny eyes/nose.
+- **Stethoscope:** Crackly, wheezy breath sounds.
+- **Thermometer:** Fever!
+- **Visual Exam:** Discharge from eyes and nose.
++ potion Treatment: Antibiotics. Rats are especially prone to respiratory disease; dusty bedding makes it worse.
+## Flea Infestation
+_Cats, dogs, raccoons, opossums, squirrels, weasels, foxes and rabbits_
+Itchy all over, especially near the tail.
+- **Visual Exam:** Black specks that turn red on wet paper – flea dirt!
+- **Skin Scrape:** Bites and some hair loss.
++ potion Treatment: Flea Treatment. Treat the home and bedding too – most of the flea life cycle lives off the pet.
+## Leg Fracture
+_Cats, dogs, raccoons, weasels, opossums, deer, squirrels, mice, rats, hamsters, chinchillas, chimpanzees, small monkeys, apes, lemurs and lorises, rabbits, guinea pigs, foxes, ponies, mini pigs, otters, birds, lizards and frogs_
+Won’t put weight on one leg after a fall.
+- **X-Ray:** Clean break in the lower leg bone.
+- **Visual Exam:** Swelling and limping.
++ potion Treatment: Splint & Cage Rest. Strict cage rest is just as important as the splint.
+## Ringworm (Fungal)
+_Cats, dogs, chinchillas, rats, hamsters, guinea pigs, rabbits, hedgehogs and mini pigs_
+Round, crusty bald patches.
+- **Skin Scrape:** Fungal spores seen under the microscope.
+- **Visual Exam:** Circular patches of hair loss.
++ potion Treatment: Antifungal Wash. Not a worm at all – it’s a fungus, and humans can catch it too.
+## Hairball Blockage
+_Cats and weasels_
+Gagging, not pooping, low appetite.
+- **X-Ray:** Mass of hair in the stomach.
+- **Visual Exam:** Belly a little tense.
++ potion Treatment: Hairball Laxative & Fiber. Regular brushing reduces swallowed hair – especially for long-haired breeds.
+## Bumblefoot
+_Birds, rats, hamsters, chinchillas, mice, rabbits and guinea pigs_
+Limping; red swollen feet.
+- **Visual Exam:** Red, swollen pad with a scab.
+- **X-Ray:** No bone involvement – caught early.
++ potion Treatment: Clean Perches + Foot Soak. Varied perch textures and soft clean bedding prevent it.
+## Swim Bladder Disorder
+_Fish_
+Floating sideways or stuck upside down.
+- **Visual Exam:** Tilted, struggling to stay level.
+- **Water Test:** Water parameters are fine.
++ potion Treatment: Fast 2 Days + Shelled Peas. Often linked to overfeeding or gulping air at the surface.
+## Ich (White Spot)
+_Fish_
+Covered in tiny white grains of salt.
+- **Visual Exam:** Hundreds of white dots on fins and body.
+- **Water Test:** Water slightly cold and recently changed suddenly.
++ potion Treatment: Raise Temp + Ich Medication. Quarantine new fish for 2–4 weeks to avoid introducing ich.
+## Stuck Shed
+_Snakes and lizards_
+Patchy old skin clinging on, especially the tail tip.
+- **Visual Exam:** Retained shed and retained eye caps.
+- **Water Test:** Enclosure humidity measured at only 30%.
++ potion Treatment: Humid Hide + Warm Soak. Ball pythons usually want 55–70% humidity.
+## Mouth Rot (Stomatitis)
+_Snakes, lizards and turtles and tortoises_
+Refusing food; swollen jaw.
+- **Mouth & Teeth:** Cheesy yellow pus along the gums.
+- **Thermometer:** Enclosure too cool – weak immune system.
++ potion Treatment: Antibiotics. Correct temperatures are a snake’s immune system.
+## Overgrown Teeth
+_Chinchillas, hamsters, rats, mice, squirrels, rabbits and guinea pigs_
+Drooling, losing weight, picky eating.
+- **Mouth & Teeth:** Incisors overgrown and curving!
+- **Weigh:** Lost 12% body weight.
++ potion Treatment: Teeth Trim (Burring). Rodent teeth never stop growing – hay and chew toys keep them worn down.
+## Kennel Cough
+_Dogs_
+Honking dry cough after boarding.
+- **Stethoscope:** Lungs mostly clear; harsh tracheal sounds.
+- **Thermometer:** Normal to mild fever.
++ potion Treatment: Rest + Cough Meds. Usually mild; vaccines are available for dogs who board often.
+## Bite Wound
+_Cats, dogs, raccoons, weasels, opossums, deer, squirrels, mice, rats, hamsters, chinchillas, chimpanzees, small monkeys, apes, lemurs and lorises, rabbits, guinea pigs, hedgehogs, foxes, ponies, mini pigs and otters_
+Was in a scuffle and has a sore spot.
+- **Visual Exam:** Small puncture wounds, slightly swollen.
+- **Thermometer:** Mild fever.
++ potion Treatment: Clean & Bandage Wound. Puncture wounds can abscess – they need cleaning even if they look small.
+## Heat Stress
+_Chinchillas, dogs, hamsters, rats, deer, rabbits, guinea pigs, mini pigs and foxes_
+Panting, weak, very warm ears.
+- **Thermometer:** Temperature dangerously high!
+- **Visual Exam:** Bright red gums, wobbly.
++ potion Treatment: Cool Room + Fluids. Chinchillas can overheat above ~75 °F (24 °C) – they can’t sweat!
+## Intestinal Worms
+_Dogs, cats, raccoons, opossums, deer, squirrels, foxes, mini pigs, ponies, chimpanzees, small monkeys, apes and lemurs and lorises_
+Pot-bellied, scooting, poor coat.
+- **Blood Test:** Mild anemia.
+- **Visual Exam:** Rice-like segments near the tail.
+- **Weigh:** Underweight.
++ potion Treatment: Dewormer. Regular deworming keeps pets – and people – healthy.
+## GI Stasis
+_Rabbits and guinea pigs_
+Stopped eating and no droppings since this morning.
+- **Stethoscope:** Very quiet gut sounds!
+- **Visual Exam:** Hunched up, teeth grinding in pain.
+- **X-Ray:** Gas building up in the stomach.
++ potion Treatment: Fluids, Gut Meds & Hay. A rabbit that stops eating is an emergency. Unlimited hay keeps their gut moving.
+## Scurvy (Vitamin C Deficiency)
+_Guinea pigs_
+Stiff, reluctant to move, rough coat.
+- **Visual Exam:** Swollen joints and slight gum bleeding.
+- **Blood Test:** Very low vitamin C.
++ potion Treatment: Vitamin C Supplement. Guinea pigs (like humans!) can’t make their own vitamin C. Bell pepper is a great source.
+## Metabolic Bone Disease
+_Lizards, turtles and tortoises and frogs_
+Weak, shaky legs; jaw feels rubbery.
+- **X-Ray:** Thin, poorly mineralized bones.
+- **Blood Test:** Low calcium.
+- **Visual Exam:** Bowed legs and kinked tail.
++ potion Treatment: UVB Light + Calcium. Reptiles need UVB light to use calcium. UVB bulbs wear out every 6–12 months even if they still glow.
+## Shell Rot
+_Turtles and tortoises_
+Soft, smelly patches on the shell.
+- **Visual Exam:** Pitted, flaky scutes with white fuzzy spots.
+- **Skin Scrape:** Bacteria and fungus under the microscope.
+- **Water Test:** Dirty water and no dry basking spot.
++ potion Treatment: Shell Scrub & Dry Dock. Aquatic turtles need a dry basking area to fully dry their shell every day.
+## Quill Mites
+_Hedgehogs_
+Losing quills and scratching constantly.
+- **Skin Scrape:** Tiny mites visible under the scope.
+- **Visual Exam:** Dandruff-like flakes at the quill bases.
++ potion Treatment: Anti-mite Treatment. Some quill loss is normal “quilling” in babies – itching and flakes are not.
+## Laminitis
+_Ponies and mini pigs_
+Rocking back on heels, won’t walk.
+- **Visual Exam:** Standing with front feet stretched forward.
+- **Thermometer:** Hooves feel hot with a strong pulse.
+- **X-Ray:** Slight rotation of the coffin bone.
++ potion Treatment: Hoof Trim & Soft Bedding. Too much rich grass or sweet treats is the classic cause in ponies.
+## Colic
+_Ponies_
+Pawing the ground, looking at its belly, rolling.
+- **Stethoscope:** Gut sounds are reduced.
+- **Thermometer:** Heart rate high from pain.
+- **Visual Exam:** Sweaty and restless.
++ potion Treatment: Fluids, Gut Meds & Hay. Colic is the #1 emergency in horses. Fresh water and steady hay help prevent it.
+## Heat & Gill Stress
+_Axolotls_
+Gills curled forward; floating and not eating.
+- **Visual Exam:** Gills curled forward and pale.
+- **Water Test:** Water temperature 77 °F (25 °C) – far too warm!
++ potion Treatment: Cool the Tank + Fridge Rest. Axolotls are cold-water animals: aim for 61–64 °F (16–18 °C).
+## Red-leg Infection
+_Frogs and axolotls_
+Red blotches on legs and belly, very sluggish.
+- **Visual Exam:** Red flushing on the underside.
+- **Water Test:** High ammonia from dirty water.
+- **Blood Test:** Bacterial infection.
++ potion Treatment: Antibiotics. Clean water is everything for amphibians.
+## Caught a Human Cold
+_Chimpanzees, small monkeys, apes and lemurs and lorises_
+Coughing and sneezing after meeting lots of visitors.
+- **Stethoscope:** Mild wheezing.
+- **Thermometer:** Fever!
+- **Visual Exam:** Runny nose, tired.
++ potion Treatment: Rest + Cough Meds. Primates can catch human colds and flu – that’s why sanctuary staff wear masks.
+## Stress Over-grooming
+_Chimpanzees, small monkeys, apes, lemurs and lorises and otters_
+Bald patches from pulling out its own fur.
+- **Visual Exam:** Neat bald patches on arms and legs.
+- **Skin Scrape:** No parasites or fungus.
+- **Blood Test:** Normal – this is behavioral.
++ potion Treatment: Enrichment & Social Plan. Lonely or bored primates often over-groom. Friends, puzzles and climbing are the cure.
+## Sunburn
+_Mini pigs, guinea pigs and rabbits_
+Pink, flaky skin on the back and ears.
+- **Visual Exam:** Red, peeling skin on the ears and back.
+- **Thermometer:** Skin feels warm.
++ potion Treatment: Shade + Pet-safe Sunscreen. Light-skinned pigs burn easily – they need shade and a mud wallow.
+= part The Kitchen and the Store @sp-pig
+Recipes that work, and a price list.
+# How to Cook
+- Pick an animal, and the recipes for it come up.
+- Buy what is missing with one button.
+- Each pot makes several servings. The rest keep.
+- A home-made meal makes them fonder of you as well as fuller.
+- Find out what somebody's favorite food is, and keep some by.
+# Every Recipe
+fig @d-kitchen
+There are 32. All of them are plain, because plain is what they need.
+! Never put in onion, garlic, chocolate, grapes, raisins, salt or anything with xylitol. A meal like these is a treat, not a diet. Ask a vet before you cook for a real animal.
+## Chicken & Rice Comfort Bowl
+_For dogs._ Makes 3 servings.
+**You need:** 2 × chicken breast, brown rice, carrot, plain pumpkin purée.
+- 1. Simmer 2 boneless, skinless chicken breasts in plain water for 15–20 min until fully cooked (no salt, onion or garlic).
+- 2. Cook 1 cup brown rice in the chicken broth.
+- 3. Steam 1 diced carrot until soft.
+- 4. Shred the chicken, mix with rice, carrot and 2 tbsp plain pumpkin purée.
+- 5. Cool to room temperature. Keeps 3 days in the fridge.
+! A bland, gentle meal that vets often suggest for upset tummies. Long-term home diets need a vet-formulated supplement.
+## Turkey, Pumpkin & Sweet Potato Stew
+_For dogs._ Makes 4 servings.
+**You need:** 2 × lean ground turkey, sweet potato, plain pumpkin purée, green peas, spinach.
+- 1. Brown 1 lb lean ground turkey in a dry pan, breaking it up; drain the fat.
+- 2. Add 1 diced sweet potato and 2 cups water; simmer 15 min.
+- 3. Stir in ½ cup peas, a handful of chopped spinach and ½ cup pumpkin purée; simmer 5 more min.
+- 4. Cool completely and portion.
+! Freeze single portions in muffin tins for easy weeknight dinners.
+## Salmon & Quinoa Power Bowl
+_For dogs._ Makes 3 servings.
+**You need:** salmon fillet, quinoa, broccoli, blueberries.
+- 1. Bake a salmon fillet at 392 °F (200 °C) / 400°F for 12–15 min; remove ALL bones and skin.
+- 2. Rinse and cook ½ cup quinoa.
+- 3. Steam a few broccoli florets and chop small.
+- 4. Flake salmon over quinoa, add broccoli and a sprinkle of blueberries.
+! Omega-3s in salmon support a shiny coat. Never feed raw salmon to dogs (salmon poisoning risk).
+## Frozen PB & Banana Pupsicles
+_For dogs._ Makes 6 servings.
+**You need:** banana, xylitol-free peanut butter, plain pumpkin purée.
+- 1. Mash 1 ripe banana with 2 tbsp xylitol-free peanut butter (check the label – xylitol is toxic to dogs).
+- 2. Stir in 2 tbsp pumpkin purée and a splash of water.
+- 3. Spoon into ice-cube trays and freeze 4 hours.
+! A treat, not a meal – keep treats under 10% of daily calories.
+## Chicken & Pumpkin Pâté
+_For cats._ Makes 4 servings.
+**You need:** 2 × chicken breast, chicken hearts, plain pumpkin purée, vet cat-diet supplement (taurine).
+- 1. Poach chicken thighs/breast and a few chicken hearts until fully cooked.
+- 2. Blend with a little of the cooking water until smooth.
+- 3. Mix in 1 tsp pumpkin purée and the vet-recommended cat-diet supplement (cats MUST get taurine).
+- 4. Serve at room temperature.
+! Cats are obligate carnivores. A complete home diet must be balanced by a veterinary nutritionist.
+## Sardine & Egg Scramble
+_For cats and weasels._ Makes 2 servings.
+**You need:** sardines in water, egg.
+- 1. Scramble 1 egg in a dry non-stick pan with no butter, milk or salt.
+- 2. Drain sardines packed in water (not oil or brine) and mash.
+- 3. Fold together and cool.
+! A tasty topper – feed alongside a complete diet, not instead of it.
+## Turkey Meatball Bites
+_For cats, dogs and weasels._ Makes 6 servings.
+**You need:** lean ground turkey, egg, rolled oats.
+- 1. Mix ½ lb ground turkey with 1 egg and 2 tbsp oats (cats: skip or halve the oats).
+- 2. Roll into pea-sized balls.
+- 3. Bake at 356 °F (180 °C) / 350°F for 12–15 min until cooked through.
+- 4. Cool and store in the fridge up to 4 days.
+! Great training treats for cats AND dogs.
+## Ferret Protein Bowl
+_For weasels._ Makes 3 servings.
+**You need:** chicken breast, chicken hearts, egg.
+- 1. Cook diced chicken thigh and chicken hearts thoroughly.
+- 2. Hard-boil an egg and chop it.
+- 3. Combine – NO fruit, veg, grains or sugar.
+! Ferrets are obligate carnivores with very short guts; plant matter can cause blockages.
+## Veggie Confetti Salad
+_For hamsters, mice and rats._ Makes 6 servings.
+**You need:** carrot, cucumber, broccoli.
+- 1. Wash all veggies well.
+- 2. Dice carrot, cucumber and broccoli into tiny cubes (about 5 mm).
+- 3. Offer a teaspoon-sized portion alongside the usual pellets.
+- 4. Remove uneaten fresh food after a few hours.
+! Small portions – too much fresh veg can cause diarrhea in small rodents.
+## Oat & Egg Protein Crumble
+_For hamsters, mice and rats._ Makes 8 servings.
+**You need:** rolled oats, egg, green peas.
+- 1. Hard-boil an egg and finely chop it.
+- 2. Lightly toast 3 tbsp rolled oats in a dry pan.
+- 3. Mix with a few mashed peas.
+- 4. Serve a pinch 2–3 times a week.
+! Extra protein is great for growing or nursing rodents.
+## Brown Rice & Veggie Mash
+_For rats._ Makes 5 servings.
+**You need:** brown rice, sweet potato, kale, blueberries.
+- 1. Cook brown rice until very soft.
+- 2. Bake or steam sweet potato and mash.
+- 3. Finely chop kale; add a few blueberries.
+- 4. Mix and serve in a shallow dish – rats love sharing!
+! Rats are social eaters; this makes a great group meal.
+## Hay Herb Garden Mix
+_For chinchillas._ Makes 6 servings.
+**You need:** 2 × Timothy hay (handful), dried rose hips, dried dandelion leaves.
+- 1. Fluff 2 big handfuls of fresh timothy hay into a pile.
+- 2. Crumble 2–3 dried rose hips and a pinch of dried dandelion leaves over it.
+- 3. Hide a few pieces inside the hay for foraging fun.
+! Chinchillas need very low-sugar diets: no fresh fruit, nuts or seeds. Dried herbs only as small treats.
+## Birdie Bread
+_For birds._ Makes 10 servings.
+**You need:** cornmeal, egg, carrot, sweet potato.
+- 1. Mix 1 cup cornmeal with 1 egg (shell crushed fine for calcium, optional) and ½ cup water.
+- 2. Fold in finely grated carrot and mashed sweet potato.
+- 3. Bake in a greased mini-muffin tin at 356 °F (180 °C) / 350°F for 20 min.
+- 4. Cool, then freeze extras.
+! No sugar, salt, avocado, chocolate or caffeine – all are dangerous to birds.
+## Rainbow Chop Mix
+_For birds._ Makes 8 servings.
+**You need:** kale, red bell pepper, sweet potato, quinoa.
+- 1. Finely chop kale and red bell pepper (seeds are fine for parrots).
+- 2. Steam and dice sweet potato.
+- 3. Cook quinoa and cool.
+- 4. Mix everything into tiny confetti and freeze in ice-cube portions.
+! Chop is a fantastic way to get parrots eating veggies.
+## Nut & Squash Forage Mix
+_For squirrels._ Makes 5 servings.
+**You need:** unsalted walnuts, butternut squash, kale.
+- 1. Roast cubes of butternut squash (no oil or salt) until soft.
+- 2. Roughly chop unsalted walnuts.
+- 3. Tear kale into pieces and toss together.
+- 4. Scatter in a foraging box.
+! Rehabbed squirrels need calcium-rich foods; avoid salted or roasted-in-oil nuts.
+## Omnivore Forager Platter
+_For raccoons and opossums._ Makes 4 servings.
+**You need:** egg, chicken breast, blueberries, sweet potato, calcium powder.
+- 1. Hard-boil an egg and quarter it.
+- 2. Cook a small piece of chicken and shred.
+- 3. Steam sweet potato cubes.
+- 4. Arrange with blueberries; dust lightly with calcium powder (critical for opossums).
+! Licensed rehabbers use similar menus. Never feed wild animals bread or milk.
+## Browse Bowl
+_For deer._ Makes 4 servings.
+**You need:** 2 × Timothy hay (handful), apple (seeds removed), carrot, rolled oats.
+- 1. Pile up 2 handfuls of fresh hay.
+- 2. Slice apple (remove core & seeds) and carrot into sticks.
+- 3. Sprinkle a small handful of oats on top.
+! In real life, feeding wild deer spreads disease and is illegal in many areas. Leave wild deer wild!
+## Homemade Gel Fish Food
+_For fish._ Makes 12 servings.
+**You need:** white fish (cod), raw shrimp, green peas, spinach, unflavored gelatin.
+- 1. Blend cod, peeled shrimp, shelled peas and blanched spinach into a smooth paste.
+- 2. Dissolve unflavored gelatin in a little hot water.
+- 3. Mix the gelatin into the paste and pour into a thin layer on a tray.
+- 4. Chill until firm, cut into tiny cubes and freeze.
+! Feed only what your fish finish in 2 minutes – uneaten food fouls the water.
+## Shelled Pea Snack
+_For fish._ Makes 6 servings.
+**You need:** green peas.
+- 1. Boil or microwave frozen peas until soft.
+- 2. Pop off the skins.
+- 3. Mash into fish-mouth-sized bits.
+! A classic fix for goldfish constipation and buoyancy troubles.
+## Frozen-thawed Rodent Dinner
+_For snakes._ Makes 1 servings.
+**You need:** frozen rodent (sized).
+- 1. Pick prey no wider than the widest part of the snake’s body.
+- 2. Thaw in the fridge overnight, then warm in a sealed bag in warm water.
+- 3. Offer with long feeding tongs – never your fingers!
+- 4. Don’t handle your snake for 48 hours after feeding.
+! Never microwave prey, and avoid live feeding – it can injure your snake.
+## Rainforest Forage Bowl
+_For chimpanzees, small monkeys, apes and lemurs and lorises._ Makes 2 servings.
+**You need:** sweet potato, kale, papaya, egg, blueberries.
+- 1. Steam 1 sweet potato until tender and cut into chunks.
+- 2. Hard-boil 1 egg, cool and quarter it (protein!).
+- 3. Tear a big handful of kale, then dice papaya and add a few blueberries.
+- 4. Scatter everything in a forage tray or hide pieces in shredded paper so it takes time to find.
+! Zoo primates eat mostly vegetables and leafy browse. Sugary fruit is kept small because it rots teeth and causes weight gain.
+## Frozen Fruit & Veg Ice Pops
+_For chimpanzees, small monkeys, apes, lemurs and lorises, otters and mini pigs._ Makes 4 servings.
+**You need:** cucumber, mango, green peas.
+- 1. Dice cucumber and a little mango; add a spoonful of peas.
+- 2. Pack into a cup or ice-cube tray and top up with plain water.
+- 3. Freeze overnight and serve on a hot day – the challenge is the fun!
+! Zoos make these “enrichment pops” for apes, otters and bears on hot days.
+## Marmoset Bug & Gum Snack
+_For small monkeys and lemurs and lorises._ Makes 3 servings.
+**You need:** live mealworms, banana, unflavored gelatin.
+- 1. Dissolve 1 tsp plain gelatin in warm water and let it thicken slightly.
+- 2. Mash a small piece of banana into it and set in a shallow dish.
+- 3. Top with a few live mealworms just before serving.
+! Marmosets and tamarins eat tree gum, insects and small amounts of fruit in the wild.
+## Bunny & Cavy Garden Salad
+_For rabbits and guinea pigs._ Makes 2 servings.
+**You need:** kale, red bell pepper, fresh cilantro, dried dandelion leaves.
+- 1. Wash a handful of kale, cilantro and dandelion leaves and pat dry.
+- 2. Slice red bell pepper into strips – a great vitamin C source for guinea pigs!
+- 3. Serve alongside unlimited fresh hay.
+! Introduce new greens slowly. Iceberg lettuce has almost no nutrition – skip it.
+## Hay & Carrot Crunch Cookies
+_For rabbits, guinea pigs, chinchillas and ponies._ Makes 8 servings.
+**You need:** 2 × Timothy hay (handful), carrot, rolled oats, banana.
+- 1. Chop a big handful of hay very finely.
+- 2. Mash ½ banana and grate a small carrot; mix with 2 tbsp oats and the hay.
+- 3. Press into small coins and bake at 302 °F (150 °C) / 300°F for 30–40 min until hard. Cool completely.
+! These are treats – one or two a day at most.
+## Hedgehog Hunt Mix
+_For hedgehogs._ Makes 3 servings.
+**You need:** chicken breast, live mealworms, egg, green peas.
+- 1. Boil a little chicken until fully cooked and shred finely.
+- 2. Scramble 1 egg in a dry pan with no butter or salt.
+- 3. Mix with a few mashed peas and serve with a handful of live mealworms to “hunt”.
+! Hedgehogs gain weight easily – keep mealworms as a garnish, not the meal.
+## Forest Fox Feast
+_For foxes._ Makes 2 servings.
+**You need:** chicken hearts, egg, blueberries, plain pumpkin purée, calcium powder.
+- 1. Gently cook chicken hearts until no longer pink; chop.
+- 2. Add 1 boiled egg, a few blueberries and a spoon of pumpkin.
+- 3. Sprinkle with calcium powder and mix.
+! Wild foxes eat rodents, insects and berries. Rehabbers feed whole-prey diets with calcium.
+## Gut-loaded Bug & Greens Bowl
+_For lizards, frogs and turtles and tortoises._ Makes 3 servings.
+**You need:** live mealworms, collard greens, butternut squash, calcium powder.
+- 1. 24 hours before: feed the insects grated squash and collard greens (“gut-loading”).
+- 2. Lightly dust insects with calcium powder right before feeding.
+- 3. For plant-eaters (iguanas, tortoises) serve finely chopped collards and squash instead.
+! Calcium plus UVB light prevents metabolic bone disease – the #1 reptile health problem.
+## Axolotl Earthworm Bites
+_For axolotls and frogs._ Makes 2 servings.
+**You need:** earthworms.
+- 1. Rinse earthworms in dechlorinated water.
+- 2. Chop into bite-sized pieces (about the width of the axolotl’s head).
+- 3. Offer with soft feeding tongs; remove uneaten food after 15 minutes.
+! Earthworms are a near-perfect axolotl food. Never feed fish caught from the wild (parasites).
+## Warm Pony Mash
+_For ponies._ Makes 2 servings.
+**You need:** rolled oats, carrot, apple (seeds removed), 2 × Timothy hay (handful).
+- 1. Soak chopped hay and a little oats in warm (not hot) water for 15 min.
+- 2. Grate in a carrot and an apple (no core or seeds).
+- 3. Stir and serve lukewarm.
+! Ponies are prone to laminitis – keep sugary treats and rich spring grass limited.
+## Mini Pig Veggie Mash
+_For mini pigs._ Makes 3 servings.
+**You need:** sweet potato, plain pumpkin purée, kale, rolled oats.
+- 1. Boil and mash a sweet potato.
+- 2. Stir in pumpkin purée, chopped kale and a spoon of oats.
+- 3. Scatter some on the ground so your pig can root for it!
+! Pigs must never eat salty human food or meat scraps. Rooting for food keeps them happy.
+## Otter Seafood Platter
+_For otters._ Makes 2 servings.
+**You need:** white fish (cod), raw shrimp, sardines in water.
+- 1. Rinse a whole small white fish, shrimp and sardines in water.
+- 2. Serve raw-fresh (or thawed) in a shallow pool of water.
+- 3. Hide a few shrimp under stones for foraging fun.
+! Otters eat up to a quarter of their body weight every day!
+# In the Shop
+fig @d-store
+Prices are the everyday ones. In the sandbox everything is free.
+## Food
+| Thing | Price |
+| Premium Dog Kibble | 12 bells |
+| Peanut-Butter Biscuit | 6 bells |
+| Grain-free Cat Kibble | 12 bells |
+| Salmon Pâté (Wet Food) | 9 bells |
+| Tuna Flake Treats | 6 bells |
+| High-protein Ferret Kibble | 14 bells |
+| Wildlife Omnivore Chow | 14 bells |
+| Dried Mealworms & Crickets | 8 bells |
+| Fresh Fruit Medley | 7 bells |
+| Browse Pellets | 15 bells |
+| Bag of Acorns | 6 bells |
+| Unsalted Nut Mix | 9 bells |
+| Seed & Pellet Blend | 8 bells |
+| Lab-block Pellets | 8 bells |
+| Timothy Hay Bale | 10 bells |
+| Chinchilla Pellets | 11 bells |
+| Tropical Fish Flakes | 5 bells |
+| Frozen Bloodworms | 8 bells |
+| Frozen-thawed Mouse | 10 bells |
+| Frozen-thawed Rat Pup | 14 bells |
+| Primate Biscuits | 14 bells |
+| Leafy Browse Bundle | 12 bells |
+| Gum Arabic & Nectar Cup | 10 bells |
+| Banana Bunch (treat) | 6 bells |
+| Timothy Rabbit Pellets | 10 bells |
+| Guinea Pig Pellets + Vitamin C | 10 bells |
+| Fresh Leafy Greens | 6 bells |
+| Hedgehog Kibble | 12 bells |
+| Calcium-dusted Crickets | 8 bells |
+| Canid Raw-blend Patties | 14 bells |
+| Turtle & Tortoise Pellets | 10 bells |
+| Reptile Salad (squash & greens) | 8 bells |
+| Sinking Axolotl Pellets | 9 bells |
+| Live Earthworms | 7 bells |
+| Meadow Hay & Pony Nuts | 16 bells |
+| Carrot & Apple Slices | 5 bells |
+| Mini Pig Pellets | 12 bells |
+| Fresh Fish & Crayfish | 16 bells |
+## Toys
+| Thing | Price |
+| Bouncy Ball | 15 bells |
+| Tug Rope | 18 bells |
+| Feather Wand | 16 bells |
+| Puzzle Feeder | 30 bells |
+| Crinkle Tunnel | 22 bells |
+| Silent Spinner Wheel | 28 bells |
+| Bird Bell & Mirror | 12 bells |
+| Foraging Box | 20 bells |
+| Salt & Mineral Lick | 25 bells |
+| Air Bubbler Stone | 18 bells |
+| Climbing Net & Hammock | 32 bells |
+| Frozen Fruit Ice Block | 14 bells |
+| Puzzle Board & Mirror | 26 bells |
+| Dig Box | 20 bells |
+| Apple-wood Chew Sticks | 8 bells |
+| Splash Pool & Slide | 40 bells |
+| Basking Rock & Heat Lamp | 28 bells |
+| Jolly Ball | 22 bells |
+| Cozy Hide & Climbing Branch | 24 bells |
+## Care
+| Thing | Price |
+| Gentle Pet Shampoo | 10 bells |
+| Slicker Brush | 14 bells |
+| Chinchilla Dust Bath | 12 bells |
+| Water-change Kit & Conditioner | 12 bells |
+| Fresh Bedding / Substrate | 10 bells |
+| Humidity Mister | 15 bells |
+| Hoof Pick & Curry Comb | 16 bells |
+| Nail Trimmers | 12 bells |
+| UVB Lamp Refresh | 20 bells |
+| Species Vitamins | 18 bells |
+| Vet First-aid Kit | 35 bells |
+## Decorations
+| Thing | Price |
+| Fluffy Pet Bed | 40 bells |
+| Scratching Tower | 55 bells |
+| Stone Bird Bath | 50 bells |
+| Garden Lamp | 30 bells |
+| Wooden Bench | 35 bells |
+| Mushroom Stool | 25 bells |
+| Fruit Tree Sapling | 45 bells |
+| Garden Fountain | 90 bells |
+| Picnic Blanket | 30 bells |
+| Camping Tent | 70 bells |
+| Flower Bed | 35 bells |
+# Dressing Up and Decorating
+fig @d-wardrobe
+- Something for the head, something for the face and something for the neck, all in the store under Fashion.
+- One thing in each place. Two hats is showing off.
+- Decorations go on the island itself, and the animals walk round them.
+fig @d-decor
+= part Odds and Ends @sp-pony
+The show, walking as your pet, badges and notes.
+# Temperament
+Every one comes with a nature of its own, and it changes how fast the bars go down.
+- **Playful:** Gets bored fast, loves playtime extra.
+- **Lazy:** Tires slowly, walks slowly, naps a lot.
+- **Foodie:** Always hungry, but meals mean more.
+- **Shy:** Bonds slowly – patience pays off.
+- **Social:** Bonds quickly and loves other pets.
+- **Tidy:** Stays clean much longer.
+- **Curious:** Explores constantly.
+- **Brave:** Calm at the vet, rarely gets sick.
+# What They Think of You
+fig @do-pet
+| Bond | You are |
+| 0 | A stranger |
+| 15 | An acquaintance |
+| 35 | A friend |
+| 60 | A best friend |
+| 85 | A soulmate |
+- Feeding, playing and stroking all help.
+- If somebody faints from hunger, they are rushed to the vet, and they think a little less of you afterward. In story mode it costs 80 bells as well.
+# The Pet Show
+fig @d-show
+Once a day, for one animal. It costs 20 bells to go in.
+| Place | Prize |
+| First | 150 bells |
+| Second | 80 bells |
+| Third | 40 bells |
+The judges mark four things.
+- **Happiness.** Play first, and go in while they are still pleased.
+- **Bond.** It cannot be hurried. Take the one who knows you best.
+- **Tricks.** Every one they know counts.
+- **Outfit.** A hat, glasses and something round the neck make three. Wear all three.
+$ The way to win is to put on everything it owns and take it straight from a game of fetch.
+# Growing Up
+They start as babies, grow up, and get old.
+- A baby wants feeding little and often.
+- An old one wants a quiet day and a warm spot.
+- The ones with a moon beside their name are up all night. Let them sleep in.
+# Things to Win
+There are 31. Tick them off as they come.
+~ **New Best Friend:** Adopt your first pet.
+~ **Mini Zoo:** Have 5 different species at once.
+~ **Noah Would Be Proud:** Own 15 different animal types at once.
+~ **Troop Leader:** Own a chimp, a monkey, an ape and a lemur at once.
+~ **Cold-blooded Crew:** Own a snake, turtle, lizard and frog at once.
+~ **Paws on the Ground:** Walk 200 m around the island as one of your pets.
+~ **Hands-on Keeper:** Give 10 baths and 10 meals.
+~ **Barnyard Buddies:** Own a pony and a mini pig at once.
+~ **Home Cook:** Cook your first homemade meal.
+~ **Master Chef:** Cook every recipe at least once.
+~ **Best Friends:** Reach 60 bond with a pet.
+~ **Soulmates:** Reach 85 bond with a pet.
+~ **Star Pupil:** Teach one pet 5 tricks.
+~ **Never Hungry:** Feed pets 100 times.
+~ **Playtime Pro:** Play 100 times.
+~ **Squeaky Clean:** Clean pets 50 times.
+~ **Gentle Hands:** Give 200 pets & scritches.
+~ **Shopaholic:** Buy 50 items.
+~ **Bell Baron:** Earn 5,000 bells in total.
+~ **Treasure Hunter:** Dig up 5 buried treasures.
+~ **Beachcomber:** Collect 10 seashells.
+~ **Wish Upon a Star:** See a shooting star.
+~ **Orchard Keeper:** Shake fruit from 10 trees.
+~ **Pet Couture:** Dress up pets 10 times.
+~ **Showtime:** Perform 10 tricks.
+~ **Best in Show:** Win 1st place at the Pet Show.
+~ **Junior Vet:** Cure 10 patients.
+~ **Chief of Medicine:** Cure 50 patients.
+~ **Storyteller:** Finish a story.
+~ **Bookworm:** Finish 5 stories.
+~ **One Week In:** Reach day 7.
+# Settings
+fig @d-settings
+- Six levels of picture. There is a switch that turns it down by itself if things get slow.
+- **Reduce motion**, a high-contrast look, and bigger buttons.
+- You can save your island to a file, and bring it back somewhere else.
+fig @d-sandbox
+- In the sandbox, the tools can fill every bar at once, or empty them. Nobody knows who would want to do that.
+# Questions
+## Do I lose them if I forget?
+No. If somebody gets very low, they are taken to the vet and come back better.
+## How do I get more bells?
+Daily tasks, shells, treasure, the show, stories and patients.
+## Where is the treasure?
+Under the X. It moves every day.
+## Can I have more than one?
+Yes. They make friends.
+## Why is the mayor so interested in my cat?
+Teacups.
+# If Something Is Wrong
+| Trouble | Try this |
+| It is slow | Settings, Low, or let it lower the picture by itself |
+| I cannot see the island | Press R |
+| The needs fall too fast | Sandbox, and stop them |
+| Nobody will come | Tap the ground. They walk to where you tapped |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Bells | Money, on the island |
+| Bond | How well it knows you |
+| Lure | Something on a string |
+| Night owl | Somebody who is up all night, owl or not |
+| Pet-o-pedia | The true facts |
+| Tale | A story in three parts |
+# My Animals
+Write down who came to stay, and what they were like.
+| Name | Kind | Came on day | What they like |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+# My Patients
+| Patient | What was wrong | What I did | Well again? |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

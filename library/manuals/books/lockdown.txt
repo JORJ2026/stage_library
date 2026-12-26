@@ -1,0 +1,1758 @@
+logo LOCK / DOWN
+code lock
+band #a88f62
+frame #5c6a72
+deep #2d3b45
+icon candle
+warn This game is about a city under siege. It has hunger, loss, prison and danger in the dark.
+save The game is saved at every dawn, in this browser. Settings can save everything to a file, so you can carry it to another computer.
+pic day-1.webp Who did they pick up?
+pic l-apartments.webp Collapsed Block
+pic l-bakery.webp Salt Street Bakery
+pic l-barber.webp Barbershop
+pic l-bookshop.webp Corner Bookshop
+pic l-brewery.webp Old Brewery
+pic l-bridge.webp Broken Bridge
+pic l-bunkerhall.webp The Civic Shelter
+pic l-cannery.webp The Cannery
+pic l-church.webp Church and Bell Tower
+pic l-cinema.webp The Rialto Cinema
+pic l-clinic.webp Night Clinic
+pic l-courthouse.webp The Courthouse
+pic l-crypt.webp Chapel Undercroft
+pic l-ferry.webp Ferry Terminal
+pic l-firehouse.webp Fire Station 4
+pic l-florist.webp The Florist
+pic l-garage.webp Bus Garage
+pic l-glasshouse.webp Botanical Glasshouse
+pic l-gym.webp Riverside Gym
+pic l-hospital.webp Hospital Wing
+pic l-hotel.webp Hotel Meridian
+pic l-laundromat.webp The Laundromat
+pic l-library.webp Municipal Library
+pic l-lighthouse.webp The Old Lighthouse
+pic l-market.webp Market Square
+pic l-metro.webp Flooded Metro
+pic l-observatory.webp The Observatory
+pic l-pharmacy.webp Corner Pharmacy
+pic l-pool.webp Municipal Pool
+pic l-pub.webp The Drowned Lamb
+pic l-roofgardens.webp Rooftop Gardens
+pic l-ropeworks.webp The Ropeworks
+pic l-school.webp The School
+pic l-signalbox.webp The Signal Box
+pic l-tailor.webp Tailor and Alterations
+pic l-theatre.webp Grand Theatre
+pic l-tramdepot.webp Tram Depot
+pic l-warehouse.webp Dock Warehouse
+pic m-advice.webp Asking what to do next
+pic m-bonds.webp Who gets on with whom
+pic m-custom.webp Making a winter of your own
+pic m-feats.webp Feats and renown
+pic m-remap.webp Changing the keys
+pic m-saves.webp Six places to save
+pic m-settings.webp Settings
+pic mode-candle.webp The Long Night
+pic mode-census.webp Census Night
+pic mode-door.webp Hold the Door
+pic mode-hunt.webp Keepsake Hunt
+pic mode-lantern.webp Lantern Relay
+pic mode-ledger.webp Ledger Winter
+pic mode-lightsout.webp Lights Out
+pic mode-longwalk.webp The Long Walk
+pic mode-market.webp Night Market
+pic mode-meal.webp Hot Meal
+pic mode-pod.webp The Pod
+pic mode-signal.webp Signal Run
+pic mode-snow.webp Snowbound
+pic mode-story.webp Story Mode
+pic mode-watch.webp Co-op Night Watch
+pic mode-workshop.webp Practice / Workshop
+pic mode-year.webp A Year Inside
+pic mode2-candle.webp The Long Night
+pic mode2-census.webp Census Night
+pic mode2-door.webp Hold the Door
+pic mode2-hunt.webp Keepsake Hunt
+pic mode2-lantern.webp Lantern Relay
+pic mode2-ledger.webp Ledger Winter
+pic mode2-lightsout.webp Lights Out
+pic mode2-longwalk.webp The Long Walk
+pic mode2-market.webp Night Market
+pic mode2-meal.webp Hot Meal
+pic mode2-pod.webp The Pod
+pic mode2-signal.webp Signal Run
+pic mode2-snow.webp Snowbound
+pic mode2-story.webp Story Mode
+pic mode2-watch.webp Co-op Night Watch
+pic mode2-workshop.webp Practice / Workshop
+pic mode2-year.webp A Year Inside
+pic s-credits.webp The end of a long winter
+pic s-map.webp The five chapters
+pic s-unlocked.webp Everything open
+pic s-walkmenu.webp The Long Walk
+pic s-wardrobe.webp The wardrobe
+pic title.webp The title screen
+= story One Landing, One Pot of Soup
+The river city of Greywater is under siege, and the winter has only just started. In a lopsided apartment block, the people of one landing have knocked on each other's doors and decided to share their soup.
+There is Marta, who still keeps the list of names from the school. There is Dov, who built the stairs. Ines was a courier and knows which fences have holes. Toby draws everyone, in colour. Granny has a notebook with every soup she has named this winter, and a star rating for each. Most have one star.
+" "Honesty," she says,
+" "is the last spice."
+By day they cook, mend and answer the door. By night one of them puts on the soft shoes and goes out.
+= quest Keep the Candle Lit
+fig 5 right
+Bring your landing through the winter, one day at a time.
+**By day** you run the flat. Cook, repair, comfort the sad ones and decide who gets let in.
+**By night** one neighbour slips out to search dark buildings for food, water, fuel and medicine, and tries to be home before dawn.
+$ People matter more than things. A cold, frightened neighbour is no use to anyone, and that includes the one you send out.
+= part The First Winter @l-church
+What to press, what to carry, and when to come home.
+# Viewing the Screen
+screen 0 This is a night out. The day screen shows the whole flat instead.
+1 6,7 Who is out: Health, and small marks for hunger, thirst, cold and mood.
+2 50,13 Your task: What you are trying to do.
+3 88,20 Side jobs: Extra work, for an extra reward.
+4 53,49 The lamp: The circle shows where your throw will land.
+5 74,58 Patrol: The cone is what they can see. Stay out of it.
+6 6,87 Noise and Seen: How loud you are, and how visible.
+7 11,94 Lamp and Pack: Battery left, and how full your bag is.
+# Using the Controller
+controls
+& Put out a lamp: Crouch, aim, then throw. The dark is yours.
+& Throw or swing: A thrown thing bangs, and sends every guard running to look.
+# A Night Out
+## Light
+Floors, walls and closed doors stop light. Open doors and hatches let it through. A lamp you put out stays out, and what they cannot see they cannot chase.
+## Noise
+Walking is louder than creeping, and running is louder than both. If you must make a noise, make it somewhere you are not.
+## Ladders and ledges
+In high wind, hold still on a ladder until the gust has gone. Broken glass and wire are for jumping over, never through.
+! If you are caught you can end up in jail. You can serve the forty-eight hours, take the whole year, or try the door.
+@ s0:74,58,12 Grey Coats: They walk a round and carry a torch. One blows a whistle when alarmed, and every Grey Coat nearby comes.
+@ dog Dogs: Faster than you, but they cannot climb. Get up high.
+@ eye Snipers: They need to see you first. Keep to the dark.
+@ people Gangs: Some can be talked to. Look at what they are carrying before you try.
+# Keeping House
++ bowl Food and Water: Everyone eats, every day. A cooked meal goes further than a tin.
++ fire Heater: It eats fuel, or wood, each night.
++ medkit Care: Bandages and painkillers. Treat a wound early.
++ bed Rest: Whoever was out last night should sleep today.
++ book Comforts: Books, oranges, a harmonica. They fill no stomachs, and you will be glad of them.
++ door The Door: Not everyone who knocks means harm, and not everyone who smiles means well.
+## Hints from the landing
+- Plan the night at dusk. Take an empty bag and one light.
+- Leave heavy things for the second trip.
+- Send the same person twice in a row only if you must.
+# Every Key
+fig @m-remap
+| Do this | Keys |
+| Move left | {Left} {A} |
+| Move right | {Right} {D} |
+| Climb / up | {Up} {W} |
+| Down | {Down} {S} |
+| Interact | {E} {Enter} |
+| Use / throw | {F} {X} |
+| Crouch / hide | {C} {Ctrl} |
+| Flashlight | {Q} {L} |
+| Sprint | {Shift} |
+| Switch survivor | {Tab} |
+| Journal | {I} {J} |
+| Pause | {Escape} {P} |
+| Jump | {Space} |
+| Fast-forward the clock | {T} |
+- Every one of these can be changed, in Settings.
+# Your First Night
+fig @l-pharmacy
+- It is the Corner Pharmacy. It has a patrol that keeps time, which is another way of saying that you can count on him.
+- Walk. Do not run. Look at the **Noise** line while you do it.
+- Stop at a cupboard and hold {E}. Take medicine and bandages first. They are small.
+- When the cone comes your way, stand by something you can hide behind, and press {E}.
+- Crouch with {C}. Some boards squeak. Hop over them.
+- Your bag holds 10 things. A cart holds 4 more.
+- Watch the moon go round in the corner. When it is low, go home, whatever you have.
+$ An empty bag and a whole neighbor is a good night. The other way about is not.
+# Your First Day at Home
+fig @mode-workshop
+- Look at everybody. The marks under each name are hunger, thirst, cold, tiredness and spirits.
+- Water first, then food, then warmth.
+- Cook. One tin and some greens makes more bowls than the tin on its own.
+- Put last night's walker to bed.
+- Give everyone else a job, from the list on the next page.
+- Open the diary with {I}. **What should we do?** gives you three sensible things.
+fig @m-advice
+# Jobs for the Day
+| Job | What it does |
+| Rest | Sleep and recover. |
+| Cook | Turn raw food and water into soup. |
+| Repair | Fix damage, then strengthen the door. |
+| Guard | Stand by the door. Counts at night. |
+| Tend | Treat the sick, comfort the low. |
+| Read and play | Keep spirits up. |
+| Keep watch | Roof lookout. Early warnings. |
+| Filter water | Clean the rain water. |
+- Match the job to the person. Their strong points are in the next part.
+- Somebody should be on **Guard** by dusk.
+# What Everybody Needs
+These go down by about this much each day.
+| Need | Down by |
+| Food | 38 out of 100 |
+| Water | 34 |
+| Rest | 20 |
+- Below 18 they are in trouble, and it shows.
+- A cooked meal gives back 44. The same thing raw gives 22.
+- Cold and low spirits do not kill anybody by themselves. They let the other things do it.
+# A Spell in Jail
+fig @day-1
+Every way to play starts with one. The Grey Coats have picked somebody up for curfew, and you serve the time before you go home to the landing.
+- It is meant to be there. Think of it as the first chapter.
+- If you would rather not, turn off **Start every mode in the pod**, in Settings.
+- There is a chapter about jail near the back of this booklet.
+# A Plan for the First Week
+| Day | Try |
+| 1 | The first night, twice if you like |
+| 2 | Days one to five of the story |
+| 3 | The Long Walk, chapter one |
+| 4 | Hold the Door |
+| 5 | Six more days of the story |
+| 6 | Lights Out |
+| 7 | Keep the last candle lit until dawn |
+$ The game is long. Nobody is counting but the Grey Coats.
+= part The Landing @mode-hunt
+Twenty-nine neighbors, what they are good at, and what to watch for.
+# Knowing Your Neighbors
+fig @m-bonds
+You begin with a few of them. The rest turn up at the door, or you find them in the city.
+- **Good at** is what they do best. Give them that job.
+- **Look out for** is what happens on a bad day.
+- **Carries** is the thing they always have with them.
+- People who eat, work and get through a night together grow fond of one another. The diary draws the lines.
+- Everybody has a story, in a few parts. They tell it on a quiet day, when nothing is wrong.
+# The First Nine
+## Marta “Mouse” Okonkwo-Reyes
+_Former school nurse, left the Unburdened String, 34_
+Kept a jar of plasters for every scraped knee in the district. Still counts heads at night. She kept the Institute’s private files until she read her own.
+- **Good at:** medicine. Steady hands: heals faster.
+- **Look out for:** carries everyone’s worries.
+- **Carries:** first-aid satchel.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Low | Fair | Fair | Very good |
+## Dov Lindqvist
+_Retired carpenter, left the Golden Broom, 58_
+Built half the staircases on this street. His knee now complains about every one of them. He mended Golden Broom floors for six years and left with his hammer.
+- **Good at:** crafting and repair. Sturdy builder: cheaper, stronger work.
+- **Look out for:** slow on that knee.
+- **Carries:** hammer and nails.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Very low | Good | Low | Low | Low |
+## Ines Varga
+_Courier and runner, of the Golden Broom, 19_
+Knew every shortcut in Greywater before the siege. Knows the new ones too. She still runs parcels for the Golden Broom, and counts what they weigh.
+- **Good at:** speed and stealth. Light-footed: quiet and quick.
+- **Look out for:** reckless: frets when kept inside.
+- **Carries:** lockpick set.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Very good | Low | Very good | Very low | Very low |
+## Tobias “Toby” Adeyemi
+_Quiet child with a drawing pad, of the Golden Broom, 9_
+Draws what he sees, and sometimes what he hopes. The second kind uses more orange. His family slept in a Golden Broom house. He kept the little broom.
+- **Good at:** fits through tiny gaps. Lifts everyone just by being there.
+- **Look out for:** fragile and easily scared.
+- **Carries:** crayons.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Very low | Good | Very low | Very low |
+## Granny Beatrix Holloway
+_Sharp-tongued former cook, left the Golden Broom, 76_
+Fed a canteen of two hundred on a budget of nothing. Considers the siege a lateral move. She cooked for a Golden Broom household that never saw its own accounts.
+- **Good at:** cooking: soup from almost anything. Wise: eases others' guilt.
+- **Look out for:** tires quickly.
+- **Carries:** wooden spoon.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Very low | Very low | Low | Very good | Fair |
+## Ravi Castellanos
+_Former bike mechanic, of the Unburdened String, 41_
+Can fix anything with two wheels and most things with none. Prefers to do it tomorrow. He is three rungs up the Unburdened String and short every coin it cost.
+- **Good at:** scavenging luck and mechanics. Finds extra parts.
+- **Look out for:** lazy when spirits are low.
+- **Carries:** wrench and a salvaged bicycle.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Fair | Fair | Low | Very low |
+## Yara Linde
+_Former radio host, left the Unburdened String, 27_
+Used to fill three hours of air a night. Now rations her words like tinned peaches. She read the Architect’s lessons on air, until a caller asked how many rungs there were.
+- **Good at:** radio and negotiation. Charming: better barter prices.
+- **Look out for:** anxious: panics in raids.
+- **Carries:** hand-cranked radio.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Low | Fair | Low | Low |
+## Pavel “Cog” Novak
+_Gentle former factory guard, of the Unburdened String, 46_
+Stood at a factory gate for twenty years and never once raised his voice. Has not started now. He guards the Institute door on Sundays and has begun to wonder about it.
+- **Good at:** strength and defense. Protective: steadies others in raids.
+- **Look out for:** noisy and heavy.
+- **Carries:** iron pipe.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Very good | Very low | Low | Low |
+## The Lamplighter
+_A stranger who arrived with a lit wick, faction unknown_
+Nobody saw which stair they came up. The bulbs flicker politely when they pass. Whatever house the Lamplighter belongs to has not given its name.
+- **Good at:** something different every winter. Odd gifts, chosen by the night.
+- **Look out for:** odd burdens, too.
+- **Carries:** a long brass pole.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Fair | Fair | Fair | Fair |
+# Twenty More
+## Odalys Ferreira-Quinn
+_Paramedic, 31_
+Ran the night ambulance on the east side. Still checks every doorway for who might be breathing behind it.
+- **Good at:** emergency medicine. Triage: patches two people at once.
+- **Look out for:** takes every wound personally.
+- **Carries:** trauma kit.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Fair | Fair | Low | Very good |
+## Wilhelmina “Winnie” Park
+_Retired librarian, 67_
+Knew where every book in the district lived. Now knows where every key, ledger and spare candle lives too.
+- **Good at:** finding things. Cataloguer: spots loot others miss.
+- **Look out for:** shushes at the worst moments.
+- **Carries:** reading glasses and a notebook.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Very low | Very low | Fair | Low | Low |
+## Cassandra “Cass” Moreau
+_Street musician, 23_
+Played the tram stops until the trams stopped. Can hum a patrol route back to you after hearing it once.
+- **Good at:** mimicry and distraction. Quick ear: hears patrols early.
+- **Look out for:** hums when nervous.
+- **Carries:** battered violin.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Good | Low | Good | Very low | Very low |
+## Hector Baptiste
+_Former ferry captain, 52_
+Brought the river ferry through forty winters of fog. Believes every problem is a current you can read.
+- **Good at:** navigation and calm. Steady voice: keeps panic down.
+- **Look out for:** stubborn about his own plan.
+- **Carries:** brass compass.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Good | Low | Low | Low |
+## Eleanor “Nell” Abernathy
+_Bird keeper, 12_
+Raised pigeons on the roof of number six. They still come back to her window, and she still counts them.
+- **Good at:** slips through small gaps. Sees the birds: warns of raiders.
+- **Look out for:** will not leave without the pigeons.
+- **Carries:** a tin of seed.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Good | Very low | Very good | Very low | Very low |
+## Rosalind Chen-Boateng
+_Structural engineer, 44_
+Signed off on half the bridges in Greywater. Looks at a ceiling and tells you how long it has left.
+- **Good at:** reading buildings. Knows which floors will hold.
+- **Look out for:** cannot stop checking beams.
+- **Carries:** chalk and a plumb line.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Fair | Fair | Low | Low |
+## Tomasz “Tom” Wrzesniak
+_Butcher, 38_
+Ran the corner shop on Salt Street. Gentle with children, ferocious with a cleaver and a ledger.
+- **Good at:** butchery and bartering. Hard bargainer: better trade rates.
+- **Look out for:** hates waste, hoards scraps.
+- **Carries:** boning knife.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Very good | Low | Good | Very low |
+## Sunniva Aalto
+_Beekeeper, 29_
+Kept six hives on the car-park roof. The bees left in the first week; she keeps the smoker lit anyway.
+- **Good at:** honey and herbal remedies. Calm hands: soothes the frightened.
+- **Look out for:** hates loud places.
+- **Carries:** beekeeper smoker.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Low | Good | Good | Fair |
+## Kofi Mensah
+_Electrician, 35_
+Wired half the lamps in the district and knows which ones still hum. Believes in grounding and in second chances.
+- **Good at:** wiring and salvage. Splices cables: more battery per cell.
+- **Look out for:** cannot leave a switch alone.
+- **Carries:** insulated pliers.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Fair | Fair | Low | Very low |
+## Miriam Haddad
+_Pharmacist, 61_
+Counted pills for thirty-one years and never once short-changed a patient. Rations medicine the same way.
+- **Good at:** medicine and rationing. Careful dosing: medicine goes further.
+- **Look out for:** distrusts anyone who coughs.
+- **Carries:** pill organizer.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Low | Low | Fair | Very good |
+## Jun Watanabe
+_Repair-shop tinkerer, 26_
+Turned dead phones into lamps and dead lamps into radios. Pockets full of small clever junk.
+- **Good at:** gadgets and traps. Tinkers: builds quick gadgets.
+- **Look out for:** distracted by shiny parts.
+- **Carries:** soldering iron.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Good | Low | Fair | Very low | Very low |
+## Lucille “Lu” Armstrong
+_Night-bus driver, 49_
+Drove route 9 through every one of Greywater’s bad nights. Remembers every street and who lives on it.
+- **Good at:** knows every street. Route sense: shorter walks, fewer patrols.
+- **Look out for:** backseat-drives the whole landing.
+- **Carries:** transit pass and a flashlight.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Fair | Fair | Low | Low |
+## Barnaby Finch
+_Retired stage magician, 71_
+Pulled coins from ears for fifty years. Can still make a guard look the wrong way at the right moment.
+- **Good at:** sleight of hand. Misdirection: guards lose you faster.
+- **Look out for:** cannot resist a showy exit.
+- **Carries:** deck of cards.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Very low | Very good | Low | Very low |
+## Dalia Rahimi
+_Primary-school teacher, 33_
+Taught thirty seven-year-olds to line up in silence. The landing lines up too, when she asks.
+- **Good at:** teaching and morale. Story hour: lifts everyone’s spirits.
+- **Look out for:** overexplains under pressure.
+- **Carries:** chalkboard slate.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Low | Fair | Fair | Fair |
+## Augustin “Gus” Okafor-Lind
+_Rooftop climber, 17_
+Free-climbed the cranes for fun before the siege. Now he does it for the rest of the landing.
+- **Good at:** climbing and vaulting. Parkour: reaches high shelves fast.
+- **Look out for:** shows off, gets loud.
+- **Carries:** climbing rope.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Very good | Fair | Fair | Very low | Very low |
+## Perpetua “Pet” Alvarez
+_Locksmith, 55_
+Opened locked doors for the council and for the people the council locked out. Never asks which is which.
+- **Good at:** locks and safes. Patient picks: opens strongboxes quickly.
+- **Look out for:** cannot leave a lock unopened.
+- **Carries:** lock-pick roll.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Low | Low | Good | Low | Low |
+## Silas Rook
+_Former tax inspector, 40_
+Audited the same firms the Grey Coats now answer to. Reads their tickets and orders like open books.
+- **Good at:** paperwork and bluff. Forged-paper eye: bluffs checkpoints.
+- **Look out for:** cold and quietly unpopular.
+- **Carries:** rubber stamp.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Low | Good | Very low | Very low |
+## Anneliese Brandt
+_Retired seamstress, 82_
+Sewed wedding dresses for three generations. Mends coats and morale with the same quick stitch.
+- **Good at:** mending and sewing. Needle and thread: clothes stay warm.
+- **Look out for:** tires fast and hates being helped.
+- **Carries:** silver thimble and thread.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Very low | Very low | Low | Fair | Fair |
+## Mateo Silva
+_Line cook, 22_
+Fed two hundred covers a night in a basement kitchen. Can stretch a tin of beans over a crowd.
+- **Good at:** cooking at scale. Stretches meals: one can feeds more.
+- **Look out for:** burns easily when rushed.
+- **Carries:** cast-iron pan.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Fair | Low | Very good | Low |
+## Ifeoma “Ife” Balogun
+_Rooftop gardener, 36_
+Grew tomatoes in bathtubs forty floors up. Her seed jar is the most valuable thing on the landing.
+- **Good at:** growing food. Green thumb: windowsill plants yield more.
+- **Look out for:** refuses to waste water.
+- **Carries:** seed jar.
+| Quick | Strong | Quiet | Cooking | Nursing |
+| Fair | Low | Fair | Good | Fair |
+= part The City After Dark @l-ferry
+38 buildings, what is inside, and who got there first.
+# Reading the City
+Every building has a page here with the same facts.
+- **Floors** is how far you have to climb.
+- **Danger** goes from one to three or more. Leave the threes until you know what you are doing.
+- **You may find** begins with what there is most of.
+- **Always there** is the one thing that you can count on.
+! The rooms are different each time. What is on the shelves changes, but the sort of thing does not.
+# Every Building
+## Corner Pharmacy
+fig @l-pharmacy
+Shuttered shelves, a patrol that keeps time.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 8.
+- **You may find:** bandages, medicine, cough syrup, cloth, battery, empty bottle, painkillers.
+- **Always there:** bandages.
+- **Who else:** Grey Coats.
+## Market Square
+fig @l-market
+Open stalls under a watched sky. Traders after dark.
+- **Floors:** 3. **Danger:** 2. **Cupboards:** about 10.
+- **You may find:** raw vegetables, canned food, clean water, herbs, empty bottle, cloth, matches.
+- **Always there:** raw vegetables.
+- **Who else:** strangers, Magpies and dogs.
+## Flooded Metro
+fig @l-metro
+Black water on the platforms. Sound carries.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 10.
+- **You may find:** parts, fuel, battery, canned food, wood, empty bottle, rain water.
+- **Always there:** parts.
+- **Who else:** Magpies and dogs.
+## The School
+fig @l-school
+Small chairs, a cold gym, gaps only a child fits through.
+- **Floors:** 4. **Danger:** 2. **Cupboards:** about 11.
+- **You may find:** wood, cloth, book, wind-up toy, canned food, matches, candle.
+- **Always there:** wood.
+- **Who else:** Grey Coats and strangers.
+## Collapsed Block
+fig @l-apartments
+Half a building. Somebody else’s photographs.
+- **Floors:** 4. **Danger:** 2. **Cupboards:** about 11.
+- **You may find:** canned food, cloth, wood, raw vegetables, book, matches, clean water.
+- **Always there:** canned food.
+- **Who else:** Magpies, strangers and dogs.
+## Hospital Wing
+fig @l-hospital
+The medicine is real. So are the guards.
+- **Floors:** 4. **Danger:** 4. **Cupboards:** about 12.
+- **You may find:** medicine, bandages, antibiotics, cough syrup, painkillers, cloth, battery.
+- **Always there:** medicine.
+- **Who else:** Grey Coats and Magpies.
+## Church and Bell Tower
+fig @l-church
+Wax, wood, and a long ladder to the bell.
+- **Floors:** 4. **Danger:** 3. **Cupboards:** about 9.
+- **You may find:** candle, matches, wood, cloth, canned food, herbs, blanket.
+- **Always there:** candle.
+- **Who else:** strangers and Grey Coats.
+## Broken Bridge
+fig @l-bridge
+A watched crossing. Count the gaps between glances.
+- **Floors:** 3. **Danger:** 5. **Cupboards:** about 8.
+- **You may find:** fuel, parts, canned food, battery, wood, rope, sand.
+- **Always there:** fuel.
+- **Who else:** Grey Coats and dogs.
+## Salt Street Bakery
+fig @l-bakery
+Cold ovens, flour dust, and a smell that has outlasted the bread.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 9.
+- **You may find:** raw vegetables, canned food, clean water, matches, dented pan, empty bottle, cloth.
+- **Always there:** raw vegetables.
+- **Who else:** strangers and dogs.
+## The Laundromat
+fig @l-laundromat
+Rows of dead machines. Somebody left a whole load behind.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 8.
+- **You may find:** cloth, empty bottle, warm clothes, clean water, matches, canned food.
+- **Always there:** cloth.
+- **Who else:** strangers.
+## Municipal Library
+fig @l-library
+Stacks that echo. Winnie would call it a sacred place.
+- **Floors:** 4. **Danger:** 2. **Cupboards:** about 10.
+- **You may find:** book, candle, wood, cloth, matches, wind-up toy.
+- **Always there:** book.
+- **Who else:** Grey Coats and strangers.
+## Bus Garage
+fig @l-garage
+Pits, hoists and a smell of old diesel. Magpies like it too.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 10.
+- **You may find:** fuel, parts, battery, wood, canned food.
+- **Always there:** fuel.
+- **Who else:** Magpies and dogs.
+## Night Clinic
+fig @l-clinic
+A walk-in clinic with its blinds down. The shelves are not all empty.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 9.
+- **You may find:** bandages, medicine, cough syrup, herbs, clean water, cloth.
+- **Always there:** bandages.
+- **Who else:** Grey Coats and strangers.
+## Hotel Meridian
+fig @l-hotel
+Forty rooms, one working lift shaft, and thick carpet that swallows footsteps.
+- **Floors:** 5. **Danger:** 2. **Cupboards:** about 13.
+- **You may find:** cloth, canned food, candle, warm clothes, book, matches, dented pan.
+- **Always there:** cloth.
+- **Who else:** strangers and Magpies.
+## Dock Warehouse
+fig @l-warehouse
+Crates to the ceiling and gulls on the roof. A sniper likes the crane.
+- **Floors:** 3. **Danger:** 4. **Cupboards:** about 12.
+- **You may find:** canned food, wood, raw vegetables, fuel, parts, clean water.
+- **Always there:** canned food.
+- **Who else:** Magpies and dogs.
+## The Rialto Cinema
+fig @l-cinema
+Velvet seats, a torn screen, and a projectionist’s room nobody has opened.
+- **Floors:** 4. **Danger:** 2. **Cupboards:** about 9.
+- **You may find:** cloth, candle, battery, wind-up toy, book, matches.
+- **Always there:** candle.
+- **Who else:** strangers and dogs.
+## Fire Station 4
+fig @l-firehouse
+The engine is gone. The hose tower and the locker room are not.
+- **Floors:** 4. **Danger:** 3. **Cupboards:** about 10.
+- **You may find:** fuel, clean water, bandages, battery, warm clothes, canned food, parts.
+- **Always there:** clean water.
+- **Who else:** Grey Coats and Magpies.
+## Botanical Glasshouse
+fig @l-glasshouse
+Cracked glass, overgrown beds, and a cold green quiet.
+- **Floors:** 3. **Danger:** 2. **Cupboards:** about 10.
+- **You may find:** herbs, raw vegetables, clean water, wood, empty bottle, tea.
+- **Always there:** herbs.
+- **Who else:** strangers and dogs.
+## Tram Depot
+fig @l-tramdepot
+Dead trams in rows. Water on the pit floor and voices in the dark.
+- **Floors:** 3. **Danger:** 4. **Cupboards:** about 10.
+- **You may find:** parts, battery, fuel, canned food, wood, rain water.
+- **Always there:** parts.
+- **Who else:** Magpies and dogs.
+## Corner Bookshop
+fig @l-bookshop
+Paper on every shelf. It burns, and it also keeps people company.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 9.
+- **You may find:** book, candle, matches, wood, cloth.
+- **Always there:** book.
+- **Who else:** strangers.
+## The Florist
+fig @l-florist
+Dry stems, cold water buckets, a ribbon on every nail.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 8.
+- **You may find:** herbs, clean water, empty bottle, cloth, matches.
+- **Always there:** herbs.
+- **Who else:** strangers and dogs.
+## Tailor and Alterations
+fig @l-tailor
+Racks of coats nobody collected. Pins in the floorboards.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 8.
+- **You may find:** cloth, warm clothes, matches, canned food.
+- **Always there:** cloth.
+- **Who else:** strangers.
+## The Drowned Lamb
+fig @l-pub
+A pub with one lamp lit and nobody admitting to it.
+- **Floors:** 3. **Danger:** 2. **Cupboards:** about 9.
+- **You may find:** empty bottle, canned food, matches, raw vegetables, candle, clean water.
+- **Always there:** empty bottle.
+- **Who else:** Magpies, strangers and dogs.
+## Barbershop
+fig @l-barber
+Mirrors, towels and a shelf of tonic nobody should drink.
+- **Floors:** 3. **Danger:** 1. **Cupboards:** about 8.
+- **You may find:** cloth, empty bottle, clean water, herbs, matches.
+- **Always there:** cloth.
+- **Who else:** strangers.
+## Riverside Gym
+fig @l-gym
+Rope, mats and the smell of old effort. The lockers still have things in them.
+- **Floors:** 3. **Danger:** 2. **Cupboards:** about 10.
+- **You may find:** cloth, clean water, canned food, warm clothes, bandages, battery.
+- **Always there:** clean water.
+- **Who else:** Grey Coats and strangers.
+## Municipal Pool
+fig @l-pool
+Drained and echoing. Tiles ring under every step.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 9.
+- **You may find:** cloth, empty bottle, parts, rain water, canned food, battery.
+- **Always there:** parts.
+- **Who else:** Magpies and dogs.
+## The Observatory
+fig @l-observatory
+A dome on a hill. It sees everything, and so can whoever is inside it.
+- **Floors:** 4. **Danger:** 3. **Cupboards:** about 9.
+- **You may find:** battery, parts, book, candle, cloth.
+- **Always there:** battery.
+- **Who else:** Grey Coats and strangers.
+## The Old Lighthouse
+fig @l-lighthouse
+A spiral stair, a dead lamp, and the best view of the front line.
+- **Floors:** 4. **Danger:** 4. **Cupboards:** about 8.
+- **You may find:** fuel, battery, candle, cloth, canned food.
+- **Always there:** fuel.
+- **Who else:** Grey Coats.
+## Ferry Terminal
+fig @l-ferry
+Timetables for boats that are not coming. Chains in the water.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 11.
+- **You may find:** fuel, parts, canned food, wood, warm clothes, empty bottle.
+- **Always there:** fuel.
+- **Who else:** Magpies, Grey Coats and dogs.
+## The Ropeworks
+fig @l-ropeworks
+Coils to the ceiling. Everything you would want to tie or climb.
+- **Floors:** 3. **Danger:** 2. **Cupboards:** about 10.
+- **You may find:** cloth, wood, parts, fuel, canned food.
+- **Always there:** cloth.
+- **Who else:** Magpies and strangers.
+## Old Brewery
+fig @l-brewery
+Copper vats the size of rooms. The cellars go down further than they should.
+- **Floors:** 4. **Danger:** 3. **Cupboards:** about 12.
+- **You may find:** empty bottle, canned food, clean water, wood, fuel, parts.
+- **Always there:** empty bottle.
+- **Who else:** Magpies and dogs.
+## The Cannery
+fig @l-cannery
+Rusted conveyors, a few forgotten pallets, and a rumour about tins.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 12.
+- **You may find:** canned food, parts, raw vegetables, empty bottle, fuel.
+- **Always there:** canned food.
+- **Who else:** Magpies, Grey Coats and dogs.
+## Grand Theatre
+fig @l-theatre
+Velvet, ropes and trapdoors. Everyone hides better here.
+- **Floors:** 4. **Danger:** 2. **Cupboards:** about 11.
+- **You may find:** cloth, candle, warm clothes, wind-up toy, battery, book.
+- **Always there:** cloth.
+- **Who else:** strangers and Grey Coats.
+## The Courthouse
+fig @l-courthouse
+Marble, records and a cellar of confiscated things.
+- **Floors:** 4. **Danger:** 4. **Cupboards:** about 11.
+- **You may find:** book, canned food, medicine, battery, cloth, matches.
+- **Always there:** canned food.
+- **Who else:** Grey Coats and strangers.
+## Chapel Undercroft
+fig @l-crypt
+Cold stone, old candles, and a door that was never meant to be opened.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 8.
+- **You may find:** candle, matches, herbs, cloth, book.
+- **Always there:** candle.
+- **Who else:** strangers and dogs.
+## Rooftop Gardens
+fig @l-roofgardens
+Planters, wind and lanterns. A neighbor’s secret, in plain sight.
+- **Floors:** 3. **Danger:** 2. **Cupboards:** about 9.
+- **You may find:** herbs, raw vegetables, clean water, wood, empty bottle.
+- **Always there:** raw vegetables.
+- **Who else:** strangers and dogs.
+## The Signal Box
+fig @l-signalbox
+Levers, lamps and a long-dead timetable. The batteries are not all dead.
+- **Floors:** 3. **Danger:** 3. **Cupboards:** about 8.
+- **You may find:** battery, parts, fuel, wood, canned food.
+- **Always there:** battery.
+- **Who else:** Grey Coats and Magpies.
+## The Civic Shelter
+fig @l-bunkerhall
+Concrete, bunks and a shelf of ration tins. Whoever left, left in a hurry.
+- **Floors:** 3. **Danger:** 4. **Cupboards:** about 11.
+- **You may find:** canned food, clean water, bandages, medicine, battery, cloth.
+- **Always there:** canned food.
+- **Who else:** Grey Coats and dogs.
+# What Kind of Night
+Some nights have something about them. The banner tells you as you go in.
+- **Heavy Snow:** Colder days, slower roads, more rain water.
+- **Fog Night:** Everyone sees less. Including them.
+- **Blackout:** No lit lamps anywhere. Batteries drain faster.
+- **Scarce Water:** Half the water from every source.
+- **Noisy Floors:** Every step carries further.
+- **Light Sleepers:** Patrols hear better and wake faster.
+- **Double Speed:** Days and nights pass twice as fast.
+- **Long Winter:** The thaw never quite arrives.
+- **Friendly Neighbors:** More visitors bring help.
+# Mind Your Feet
++ boot Broken glass: Cuts you unless you creep (crouch) across or hop over it. Crunches loudly either way. It takes 5 off your health.
++ boot Rusty nails: A plank full of nails. Hop over it; creeping does not help. It takes 7 off your health.
++ boot Live wire: A dangling cable that sparks on and off. Cross while it is dark. It takes 12 off your health.
++ boot Rotten floor: Creaks, then gives way and drops you to the floor below. Cross quickly, or not at all. It takes 9 off your health.
+# Things That Go Wrong
+| It is | What to do |
+| Shelling tremor | Dust falls. A room may become unusable. |
+| Fire | Douse it with water before it spreads. |
+| Cellar flood | Bail the cellar or the damp sets in. |
+| Gas leak | Fix the stove before anything sparks. |
+| Collapsing stair | A stair gives way. Repair with wood. |
+| Cold snap | Fuel and blankets, or shivering. |
+| Night raiders | Barricade, hide, hold, or bargain. |
+| Sniper corridor | Cross only in the safe window. |
+| Illness | Bad water, damp, untreated wounds. |
+| Collapsing platform | Run when the floor starts to speak. |
+| Draft | A gust that hunts small flames. |
+= part Who Is Out There @l-warehouse
+Seventy-five of them, and not all as bad as they look.
+# The Eight Sorts
+## The Grey Coats
+_Curfew wardens_
+The city’s curfew wardens. Long coats, armbands, hand lamps after dark. They walk set rounds and now change floors on the way. Anyone out after six goes on a list, and the lists go to the work brigades.
+$ Watch the lamp and the cone. They are slow to turn around. A closed door breaks their line of sight.
+## The Magpies
+_Scavenger gangs_
+Gangs who strip empty buildings, and full ones if the door is weak. They hear well and want what is in your pack more than they want you.
+$ They wander. A thrown bottle sends them the wrong way. If one grabs at you, keep the pack moving.
+## Magpie raiders
+_At the door_
+On the worst nights the Magpies come to the shelter itself. They test the door, the windows, your nerve.
+$ Barricades, banging pots, and a held door. Sometimes a bargain.
+## Strays
+_Hungry dogs_
+Dogs that used to belong to someone. They cannot see far, but they hear everything and they are fast.
+$ Crouch and keep still. Food can buy you a friend.
+## The long guns
+_Over the river_
+Snipers on the far bank. They watch the bridges, open squares and lit windows. They do not miss twice.
+$ A long gun shows its glint before it fires. Cross in the gaps between glances.
+## List-keepers
+_Census night_
+Grey Coats with clipboards. They knock on every door and write down every name they find.
+$ Be in a different room. Hide, and keep the children quiet.
+## Strangers
+_Not enemies_
+Other people getting through the winter. Some trade, some beg, some are hurt. None of them are a threat unless you make them one.
+$ Talk to them. Kindness is remembered.
+## The cold
+_Everyone’s enemy_
+It gets into the walls and then into people. It takes the old and the small first.
+$ Fuel, blankets, warm food, and everyone in one room on the worst nights.
+# How They Compare
+Bigger numbers are further, faster or worse.
+| | Walks | Runs | Sees | Hits for |
+| Grey Coat | 60 | 124 | 235 | 22 |
+| Magpie | 66 | 128 | 195 | 12 |
+| Magpie raider | 64 | 120 | 200 | 14 |
+| Stray dog | 80 | 138 | 130 | 7 |
+| List-keeper | 56 | 110 | 210 | – |
+| You | 64 | 141 | | |
+- You can outrun all of them, for a while. It is loud, and it does not last.
+# Grey Coats, One by One
+There are 27 kinds.
+- **Grey Coat recruit:** New to the coat. Looks at the floor more than the shadows. _Short-sighted, slow._
+- **Curfew warden:** The ordinary kind. Walks the round, checks the doors.
+- **Lamp warden:** Carries a big lamp. Sees far, and is easy to see coming. _Carries a lamp._
+- **Grey Coat sergeant:** Shouts for the others the moment anything moves. _Sharp-eyed, calls for help._
+- **Whistle warden:** Blows a whistle when alarmed. Every Grey Coat nearby comes. _Calls for help._
+- **Night-shift warden:** Three shifts in a row. Stops to rest his eyes. _Dozes off, hard of hearing._
+- **Old warden:** Searches longer than anyone. Remembers every hiding place. _Searches longer, sharp-eyed._
+- **Messenger:** Runs between posts. Fast, but in a hurry. _Fast, short-sighted._
+- **Doorbreaker:** Kicks doors in for a living. Hits hard. _Hits hard, slow._
+- **Stairwell guard:** Keeps turning around. Never trusts an empty corridor. _Keeps turning round._
+- **Listening post:** Stands still with an ear to the dark. _Sharp-eared, stands guard._
+- **Gas-mask warden:** The mask narrows his eyes but not his ears. _Short-sighted, sharp-eared._
+- **Register clerk:** Would rather write you down than chase you. _Calls for help, slow._
+- **Curfew hunter:** Hunts curfew breakers for a bonus. _Sharp-eyed, fast, searches longer._
+- **Grey Coat captain:** Every warden in the building answers to her. _Sharp-eyed, calls for help, hits hard._
+- **Shaking recruit:** More scared of you than you are of him. Nearly. _Easily scared._
+- **Footprint man:** Follows your trail through dust and snow. _Follows your trail._
+- **Searchlight crew:** Off the searchlight for the night, lamp still in hand. _Carries a lamp, sharp-eyed._
+- **Warden on brandy:** Hums to himself. You can hear him three rooms off. _Short-sighted, hard of hearing, dozes off._
+- **Patient warden:** Will not chase a thrown bottle twice. _Ignores thrown things._
+- **The Pell twins:** They always patrol in pairs and talk across rooms. _Calls for help, keeps turning round._
+- **Night owl:** Sees better in the dark than anyone should. _Sharp-eyed, sharp-eared._
+- **Mess-hall warden:** Thinking about soup. Like everyone. _Slow._
+- **Field engineer:** Deafened by years of generators. _Hard of hearing._
+- **Inspector Varga:** The one everyone warns you about. _Sharp-eyed, searches longer, ignores thrown things, calls for help._
+- **Oilskin warden:** Hood pulled low against the rain. _Short-sighted._
+- **Bell-ringer:** Rings the alarm bell. The whole block wakes. _Calls for help._
+# Magpies, One by One
+There are 22 kinds.
+- **Magpie picker:** Goes through drawers. Mostly looking down.
+- **Magpie lookout:** Watches while the others pick. _Sharp-eyed, calls for help._
+- **Magpie runner:** Grabs and runs. Hard to shake off. _Fast._
+- **Magpie bruiser:** Big hands. Wants your pack. _Hits hard, slow._
+- **Magpie kid:** Too young for this. Runs if you face him. _Easily scared, fast._
+- **Magpie boss:** Wears a black and white feather. Gives the orders. _Calls for help, sharp-eyed, hits hard._
+- **Magpie sneak:** Steals from your pack before you notice. _Sharp-eared, steals from your pack._
+- **Hoarder:** Too much in the sack to move quickly. _Slow, searches longer._
+- **Twitchy Magpie:** Jumps at every sound. _Keeps turning round, sharp-eared._
+- **Lamp-lifter:** Steals lamps, then uses them. Easy to see. _Carries a lamp._
+- **Scrap-man:** Ears full of rust. _Hard of hearing._
+- **The Widow:** Patient, quiet, and not fooled by bottles. _Ignores thrown things, searches longer._
+- **Dog-man:** Learned to follow a trail from his dogs. _Follows your trail._
+- **Silent Magpie:** Never speaks. Never stops listening. _Sharp-eared._
+- **Glass-eye:** One good eye, two heavy fists. _Short-sighted, hits hard._
+- **Singing Magpie:** Sings while he works. You will hear him first. _Hard of hearing, slow._
+- **Fox:** The fastest of them. Wears a fox-fur collar. _Fast, sharp-eyed._
+- **Magpie sisters:** One watches the door, one the stairs. _Calls for help, keeps turning round._
+- **Gambler:** Would rather be playing cards. _Dozes off._
+- **The Magpie Queen:** Old, sharp, and owner of half the city’s stolen silver. _Sharp-eyed, calls for help, ignores thrown things, steals from your pack._
+- **Rat-catcher:** Catches rats for the market. Good at corners. _Sharp-eared, follows your trail._
+- **The Quiet One:** Nobody has seen her face. Many have lost their packs. _Sharp-eared, fast, ignores thrown things._
+# Strays, One by One
+There are 13 kinds.
+- **Mutt:** Hungry and nervous.
+- **Hound:** Follows your scent across floors. _Sharp-eared, follows your trail._
+- **Greyhound:** You cannot outrun her. Do not try. _Fast._
+- **Old dog:** Sleeps through almost anything. _Hard of hearing, slow, dozes off._
+- **Guard dog:** Barks the whole building awake. _Hits hard, sharp-eared, calls for help._
+- **Stray pup:** Mostly curious. Food makes a friend. _Easily scared._
+- **Shepherd:** Trained once. Still remembers how to search. _Sharp-eyed, searches longer._
+- **Terrier:** Small, loud, everywhere. _Sharp-eared, keeps turning round._
+- **Mastiff:** Slow to start. Do not let it finish. _Hits hard, slow._
+- **Pack leader:** Where she goes, the others follow. _Calls for help, follows your trail, fast._
+- **Three-legged dog:** Limps after you, barking. _Slow._
+- **Muzzled dog:** Cannot bite, can still bark you into trouble. _Follows your trail._
+- **Black dog:** Invisible in the dark until it is not. _Sharp-eyed, fast._
+# Raiders, One by One
+There are 7 kinds.
+- **Raider:** Bangs on doors. Wants food.
+- **Raider with an axe:** The door will not hold long against him. _Hits hard._
+- **Smooth talker:** Tries to talk his way in first. _Easily scared._
+- **Raid leader:** Keeps the others brave. Scare her and they scatter. _Calls for help, hits hard._
+- **Young raider:** Will run at the first pot banged. _Easily scared, fast._
+- **Hardened raider:** Has heard every pot banged in the city. _Searches longer, ignores thrown things._
+- **Crowbar man:** Brings his own way in. _Hits hard, slow._
+# List-Keepers, One by One
+There are 6 kinds.
+- **List-keeper:** Knocks, writes, moves on.
+- **Senior list-keeper:** Checks under the beds. _Sharp-eyed, searches longer._
+- **Head-counter:** Counts breaths through doors. _Sharp-eared._
+- **Census lamp-bearer:** Holds the light for the others. _Carries a lamp._
+- **Tired list-keeper:** Last building of a long night. _Dozes off, short-sighted._
+- **Registrar:** Signs every list. Remembers every name. _Sharp-eyed, ignores thrown things, calls for help._
+= part Keeping House @mode-snow
+What to build, what to cook, and what to say at the door.
+# Things to Build
+fig @mode2-workshop
+| Build | It costs | What it does |
+| Workbench | You have it | Craft and build. |
+| Stove | You have it | Cook, boil, brew. |
+| Bed | You have it | Proper rest. |
+| Second bed | 3 wood, 2 cloth | More sleepers rest well. |
+| Water filter | 2 parts, 1 wood | Cleans rain water, no fuel. |
+| Rain catcher | 2 wood, 1 cloth | Collects rain and snow. |
+| Radio | 3 parts | News, rumors, a lullaby. |
+| Heater | 2 parts, 2 wood | Burns fuel or wood for warmth. |
+| Medical corner | 2 wood, 2 cloth | Treatment works better. |
+| Garden box | 3 wood | Herbs and greens, slowly. |
+| Pigeon coop | 2 wood, 1 parts | An egg now and then. |
+| Card table | 1 wood | An evening of bad bluffs. |
+| Fire barrel | 1 parts, 1 wood | Warmth on the roof. Draws eyes at night. |
+| Old upright piano | 3 wood, 2 parts | Hauled up from 3B. Most of the keys work. Morale for the whole floor. |
+| Bookshelf | 3 wood | Read aloud once a day. Eases guilt, and sometimes teaches a recipe. |
+| Roof lookout | 2 wood, 1 rope | Earlier raid warnings, and a look at the street each day. |
+| Garden cold frame | 2 wood, 1 parts, 1 cloth | The garden box grows twice as fast, even in snow. |
+| Clothesline | 1 rope, 1 wood | Rags dry into usable cloth. A little cloth every few days. |
+$ If you can only build one thing in the first week, make it the rain catcher or the heater, whichever you are shorter of.
+# The Cellar Workshop
+Down the last flight. It needs the generator, and the generator needs fuel.
+| Machine | It costs | What it does |
+| Generator | 6 scrap metal, 3 wire, 4 parts | The heart of the cellar. Feed it fuel, then wire things to it. |
+| Battery charger | 2 scrap metal, 2 wire, 2 parts | Powered: every night out starts with a full spare charge. |
+| Heating coil | 4 scrap metal, 2 wire | Powered: the whole flat is warmer. |
+| Water still | 3 scrap metal, 2 cloth, 1 parts | Powered: +2 clean water every dawn. |
+| Grow lamp | 2 scrap metal, 2 wire, 2 wood | Powered: +1 raw vegetables every dawn. |
+## On the bench down there
+| Make | From | You get |
+| Break up wood for scrap and nails | 2 wood | 1 scrap metal |
+| Strip parts into wire | 1 parts | 2 wire |
+| Assemble parts | 3 scrap metal, 1 wire | 1 parts |
+| Render wood into fuel | 3 wood | 1 fuel |
+| Rebuild a battery | 1 scrap metal, 1 wire | 1 battery |
+| Make a clatter jar | 2 scrap metal | 1 clatter jar |
+| Cut bandages | 1 cloth | 1 bandages |
+# On the Stove
+| Make | From | You get |
+| Cook soup | 1 raw vegetables, 1 clean water | 2 soup |
+| Brew tea | 1 herbs, 1 clean water | 2 tea |
+| Boil rain water | 2 rain water, 1 fuel | 2 clean water |
+| Bake bread | 1 flour, 1 clean water, 1 fuel | 2 bread |
+| Make a stew | 1 canned food, 1 raw vegetables, 1 herbs, 1 clean water | 4 soup |
+| Put up preserves | 2 raw vegetables, 1 salt | 2 preserves |
+| Herb broth for the sick | 1 herbs, 1 clean water | 1 cough syrup |
+| Boil ash soap | 1 fuel, 1 herbs | 2 soap |
+| Cook porridge | 1 oats, 1 clean water | 2 soup |
+| Potato and onion roast | 2 potatoes, 1 onions, 1 fuel | 3 soup |
+| Sardine soup | 1 sardines, 1 onions, 1 clean water | 3 soup |
+| Rice and beans | 1 rice, 1 dried beans, 1 clean water | 4 soup |
+| Mushroom broth | 2 cellar mushrooms, 1 stock cubes, 1 clean water | 3 soup |
+| Hot cocoa | 1 cocoa powder, 1 condensed milk, 1 clean water | 3 tea |
+| Honey and herb tea | 1 honey, 1 herbs, 1 clean water | 2 tea, 1 cough syrup |
+| Apple preserves | 2 wrinkled apples, 1 sugar | 3 preserves |
+| Bake biscuits | 1 flour, 1 sugar, 1 lard, 1 fuel | 4 biscuits |
+| Bake crackers | 1 flour, 1 salt, 1 fuel | 3 crackers |
+| Boil fudge | 1 sugar, 1 condensed milk | 1 chocolate |
+| Smoke sausage | 2 raw vegetables, 1 salt, 1 charcoal | 1 smoked sausage |
+| Make charcoal | 2 wood | 2 charcoal |
+| Bank coal for fuel | 1 coal | 2 fuel |
+| Boil and bottle water | 2 rain water, 1 empty bottle, 1 charcoal | 3 clean water |
+| Herbal salve | 1 wax, 1 herbs | 2 herbal salve |
+# At the Workbench
+| Make | From | You get |
+| Cut bandages | 1 cloth | 1 bandages |
+| Pour a candle | 1 cloth, 1 fuel | 1 candle |
+| Sew warm clothes | 3 cloth | 1 warm clothes |
+| Rebuild a battery | 2 parts | 1 battery |
+| String tripwire cans | 1 parts | A cheap alarm by the door. |
+| Herb poultice | 1 herbs, 1 cloth | 2 bandages |
+| Stitch a quilt | 2 cloth | 1 blanket |
+| Fill clatter jars | 1 empty bottle, 1 parts | 2 clatter jar |
+| Braid rope | 2 cloth | 1 rope |
+| Sew draft snakes | 1 cloth | A sock of sand for under each door. Keeps the heat in. |
+| Fold paper stars | 1 book | Toby shows everyone how. They hang on thread all over the flat. |
+| Build a kite | 1 cloth, 1 wood | 1 wind-up toy |
+| Decant lamp oil | 1 lamp oil | 2 fuel |
+| Sterile gauze | 1 cloth, 1 surgical spirit | 3 gauze |
+| Make a splint | 1 plank, 1 tape | 1 splint |
+| Dip candles | 1 wax, 1 twine | 2 candle |
+| Build a storm lantern | 1 tin sheet, 1 glass pane, 1 wire | 1 storm lantern |
+| Pack firecrackers | 1 paraffin, 1 matches, 1 tape | 2 firecracker |
+| Fill sandbags | 2 sand, 1 canvas | Stacked against the door. One more layer of barricade. |
+| Line the walls | 2 wool, 1 tarpaulin | Wool behind tarpaulin. The cold has to work harder. |
+| Knit a jumper | 3 wool | 1 warm clothes |
+| Sew a satchel | 2 leather, 1 twine | Scouts carry one more thing home. Two satchels at most. |
+| Twine into rope | 3 twine | 1 rope |
+| Carve a chess set | 1 plank, 1 crayons | 1 pocket chess |
+| Sort the screw jar | 2 screws, 2 nails | 1 parts |
+| Strip clockwork | 2 clock cogs, 1 springs | 2 parts |
+| Salvage hinges and pipe | 2 hinges, 1 pipe | 1 parts, 2 nails |
+| Pry up old floorboards | nothing | 2 wood, 2 nails |
+# Everything You Can Carry
+There are 118 things. The number is what it is worth in a trade.
+## Food
+| Thing | Worth | What it does |
+| Canned food | 6 | Cold beans. Calories are calories. (food 42) |
+| Raw vegetables | 3 | Raw. Crunchy. Not a meal. (food 20, spirits -2) |
+| Soup | 4 | Hot, and nearly a meal. (food 46, water 18, warmth 6, spirits 2) |
+| Pigeon egg | 3 | A pigeon egg, boiled. (food 30) |
+| Herbs | 3 |  |
+| Tea | 4 | Warm hands, lighter hearts. (water 35, warmth 8, spirits 5) |
+| Flour | 4 |  |
+| Bread | 5 | Real bread. People go quiet over it. (food 34, spirits 2) |
+| Preserves | 5 | A spoonful of somebody else’s summer. (food 18, spirits 4) |
+| Coffee | 6 | Bitter, and wonderful, and gone too fast. (water 20, warmth 6, spirits 4) |
+| Rice | 4 | A handful, soaked. Better cooked. (food 22) |
+| Dried beans | 4 | Soaked overnight, chewed for a long time. (food 20) |
+| Oats | 3 | Dry oats. Porridge would be kinder. (food 18) |
+| Potatoes | 3 | Cold boiled potato. Filling. (food 22) |
+| Onions | 2 | Eaten like an apple. Eyes water. (food 8, spirits -1) |
+| Carrots | 2 | Crunchy and almost sweet. (food 12) |
+| Wrinkled apples | 3 | Wrinkled, but an apple. (food 14, spirits 3) |
+| Honey | 7 | A spoonful. Good for a cough too. (food 10, health 3, spirits 6) |
+| Sugar | 5 | Sweet energy for a cold night. (food 8, spirits 3) |
+| Lard | 4 | On bread it would be a feast. (food 16, warmth 6) |
+| Sardines | 6 | A tin of silver. Somebody hums. (food 36, spirits 2) |
+| Crackers | 4 | Crumbs everywhere. Worth it. (food 18) |
+| Biscuits | 5 | With tea, a small celebration. (food 14, spirits 6) |
+| Dried fruit | 6 | Summer, shrunk and kept. (food 16, spirits 5) |
+| Hard cheese | 8 | Hard, sharp, shared in thin slices. (food 30, spirits 5) |
+| Smoked sausage | 8 | The whole floor can smell it. (food 40, spirits 6) |
+| Condensed milk | 7 | Sweet and thick. Toby licks the lid. (food 20, spirits 8) |
+| Cocoa powder | 7 | Hot cocoa. People sit closer. (warmth 10, spirits 9) |
+| Stock cubes | 4 | Dissolved in hot water, it tastes like a meal. (food 10, warmth 6) |
+| Cellar mushrooms | 3 | From the cellar. Ines swears they are the safe kind. (food 12) |
+## Water
+| Thing | Worth | What it does |
+| Clean water | 3 | Clean water. Small luxury. (water 55, spirits 1) |
+| Rain water | 1 |  |
+## Medicine
+| Thing | Worth | What it does |
+| Medicine | 10 | Breaks a fever. (health 14, breaks a fever) |
+| Bandages | 6 | Closes a wound so it can heal. (health 18, closes a wound) |
+| Antibiotics | 14 | Clears fever and infection. (health 22, helps) |
+| Cough syrup | 7 | Soothes a cough. Breaks a light fever. (health 10, breaks a fever) |
+| Soap | 4 | A wash. Clean hands catch fewer fevers. (health 4, spirits 2) |
+| Painkillers | 8 | Takes the edge off. Does not mend anything. (health 10, spirits 3) |
+| Vitamins | 7 | Small and chalky. Somehow helpful. (health 12) |
+| Iodine | 7 | Stings, then helps. (health 10, closes a wound) |
+| Gauze | 5 | Clean gauze for a wound. (health 12, closes a wound) |
+| Splint | 6 | Holds a bad limb still so it can mend. (health 16) |
+| Aspirin | 7 | Brings a fever down a little. (health 8, spirits 2, breaks a fever) |
+| Herbal salve | 5 | For chapped hands and small cuts. (health 8, warmth 4) |
+| Suture kit | 11 | Marta closes it properly. (health 26, closes a wound) |
+| Surgical spirit | 6 | Cleans a wound before it festers. (health 6) |
+| Throat lozenges | 4 | For a cough that keeps everyone awake. (health 5, breaks a fever) |
+| Thermometer | 6 |  |
+| Eye drops | 5 | For eyes tired from candle smoke. (health 4, spirits 2) |
+## Things to Make Things From
+| Thing | Worth | What it does |
+| Fuel | 5 |  |
+| Wood | 2 |  |
+| Parts | 4 |  |
+| Cloth | 3 |  |
+| Supply crate | 8 |  |
+| Salt | 3 |  |
+| Blanket | 7 |  |
+| Rope | 4 |  |
+| Seeds | 5 |  |
+| Nails | 2 |  |
+| Screws | 2 |  |
+| Wire | 3 |  |
+| Tape | 3 |  |
+| Glue | 3 |  |
+| Tin sheet | 3 |  |
+| Pipe | 3 |  |
+| Springs | 2 |  |
+| Clock cogs | 2 |  |
+| Glass pane | 3 |  |
+| Leather | 5 |  |
+| Wool | 4 |  |
+| Twine | 2 |  |
+| Canvas | 4 |  |
+| Plank | 2 |  |
+| Coal | 4 |  |
+| Charcoal | 3 |  |
+| Wax | 3 |  |
+| Paraffin | 5 |  |
+| Lamp oil | 5 |  |
+| Sand | 1 |  |
+| Tarpaulin | 5 |  |
+| Chain | 3 |  |
+| Hinges | 2 |  |
+| Bucket | 3 |  |
+| Scrap metal | 2 |  |
+## Tools
+| Thing | Worth | What it does |
+| Battery | 5 |  |
+| Matches | 3 |  |
+| Candle | 4 |  |
+| Empty bottle | 1 |  |
+| Loose brick | 0 |  |
+| Dented pan | 3 |  |
+| Clatter jar | 2 |  |
+| Firecracker | 5 |  |
+| Pebbles | 0 |  |
+| Lighter | 8 |  |
+| Flint and steel | 6 |  |
+| Penknife | 7 |  |
+| Scissors | 5 |  |
+| Sewing needle | 4 |  |
+| Crowbar | 8 |  |
+| Storm lantern | 9 |  |
+| Light bulb | 3 |  |
+## Comforts
+| Thing | Worth | What it does |
+| Book | 4 | An hour somewhere else. (spirits 6) |
+| Wind-up toy | 6 | It walks in a circle and falls over. A hit. (spirits 5) |
+| Warm clothes | 9 |  |
+| Music box | 15 |  |
+| Keepsake | 0 |  |
+| Chocolate | 9 | A whole square. Their color comes back all at once. (food 6, spirits 14) |
+| Harmonica | 10 | Three notes and the whole floor hums along. (spirits 4) |
+| Deck of cards | 4 | Rummy by candlelight. Dov cheats, badly. (spirits 5) |
+| Dice | 2 | A game with rules nobody agrees on. (spirits 3) |
+| Postcard | 2 | A sunny seafront. Everyone picks a window in the hotel. (spirits 4) |
+| Family photo | 3 | Somebody’s wedding. We decided they were happy. (spirits 6) |
+| Comic | 4 | A detective with a dog. Toby reads it to the cat. (spirits 6) |
+| Marbles | 3 | Rolling down the hall. Loud, so only by day. (spirits 4) |
+| Pocket chess | 6 | A long game, paused whenever the guns start. (spirits 5) |
+| Crayons | 4 | More suns on the wall. (spirits 4) |
+| Gramophone record | 7 | No gramophone. Granny hums it from the label. (spirits 7) |
+| Perfume | 9 | One spray each. The landing smells of somewhere else. (spirits 9) |
+# Fair Trades
+What people at the door will give you, for what.
+| You give | You get |
+| 2 cloth | 1 medicine |
+| 3 wood | 1 canned food |
+| 2 parts | 2 fuel |
+| 1 canned food | 2 bandages |
+| 1 fuel | 2 raw vegetables |
+| 1 book | 1 canned food |
+| 1 wind-up toy | 1 medicine |
+| 1 candle | 2 matches |
+| 2 clean water | 2 raw vegetables |
+| 2 raw vegetables | 1 battery |
+| 2 empty bottle | 1 clean water |
+| 2 matches | 1 cloth |
+| 1 salt | 3 raw vegetables |
+| 1 coffee | 1 medicine |
+| 1 chocolate | 1 antibiotics |
+| 1 rope | 2 parts |
+| 2 wood | 1 flour |
+| 2 cloth | 1 blanket |
+| 2 canned food | 1 seeds |
+| 1 battery | 1 coffee |
+| 1 smoked sausage | 1 medicine |
+| 1 honey | 2 cough syrup |
+| 1 perfume | 1 antibiotics |
+| 2 coal | 1 flour |
+| 3 nails | 1 parts |
+| 1 crayons | 2 biscuits |
+| 1 tarpaulin | 2 cloth |
+| 2 wire | 1 battery |
+! If you have what they want in twos and threes, wait. Somebody will want it more tomorrow.
+# Who Is at the Door
+fig @mode-door
+25 sorts of knock. These are the choices that you have. What comes of them is for you to find out.
+## Three soft raps at the door.
+A thin stranger stands on the landing, hat in both hands. “Anything. Please. I have a daughter downstairs.”
+- Give a tin of food _(1 canned food)_
+- Give a bowl of soup _(1 soup)_
+- Say there is nothing to spare
+## A cheerful double knock.
+A woman with a pram full of oddments. “I trade fair. Mostly.”
+## A dressing gown at the door.
+Old Mr. Halloran from 5B. “Weather report: overcast, with a chance of overcast.” He lowers his voice. “Also: boots on our street last night.”
+- Thank him
+- Invite him in for tea _(1 tea)_
+## A fist on the door.
+“Toll for the stairwell. Three tins, and we keep walking.”
+- Pay the toll (3 tins) _(3 canned food)_
+- Refuse through the door
+- Let Yara talk to them
+## A very small knock.
+A girl of about ten. “My brother is hot and he will not wake up properly. Do you have medicine?”
+- Give medicine _(1 medicine)_
+- Give cough syrup _(1 cough syrup)_
+- Say you have none
+## A sound from the pantry.
+The neighbor from 6A, with two of your tins under her coat. She does not run. “I have three at home,” she says.
+- Let her keep them
+- Take them back, say nothing
+- Take them back and bar the door to her
+## Nobody at the door.
+On the mat: a parcel in newspaper. A note: “From 4C. We had extra. (We did not, but you know.)”
+- Take it in
+## A quick, practiced knock.
+A tired man with an armband cut from a sock. “I can look at your sick. I need bandages for the next house.”
+- Give a bandage, let him work _(1 bandages)_
+- Nothing to give
+## Something like tuning, outside.
+A man with a violin missing a string. “A tune for a cup of water?”
+- A cup of water for a tune _(1 clean water)_
+- Not today
+## A shape on the stairs.
+Slumped against the wall, a silhouette in a long coat. A uniform, though you could not say whose. Breathing badly.
+- Bandage and water _(1 bandages, 1 clean water)_
+- Help them down to the street door
+- Take the coat and go
+## A gray shape on the landing.
+A cat sits outside the door as if it has an appointment.
+- Let it in
+- Not another mouth
+## A knock you know.
+The stranger from before. Thinner, smiling. “The depot on Mill Street was unlocked. I thought of this floor.”
+- Thank them
+## A very small knock, and a larger one.
+The girl, and her mother. “He is sitting up,” the mother says. “He asked for bread. So I made some.”
+- Take the bread
+## A knock from 6A.
+She has an armful of chair legs. “From my own table. I said I would make it right.” Then, quieter: “They are coming up this stair tomorrow night.”
+- Take the wood, and the warning
+## A dressing gown at the door.
+Mr. Halloran again, holding a jar. “Honey. From before. For the tea next time.” He taps the barometer in his pocket. “Overcast.”
+- Accept the honey
+## Boots on the landing. One pair.
+The long coat, upright now. No words. A crate is set down, a hand touches a cap, and the boots go away again.
+- Open the crate
+## A precise little knock.
+An old man with a jeweler’s loupe on a string. “I mend things. Clocks, radios, flashlights. I take payment in tins or conversation.”
+- A tin for a mended battery _(1 canned food)_
+- Offer conversation
+## Several voices on the landing.
+Four people from the church choir, scarves up to their noses. “We sing on every floor that will have us. We are short of candles.”
+- Give a candle _(1 candle)_
+- Listen, but keep the candles
+## Singing, getting closer.
+The choir, all twelve of them this time, filling the landing. They have learned a new song. They say it is for this floor.
+- Open the door wide
+## A floury knock.
+A woman with flour to her elbows. “I have an oven and no salt. You have salt, I hear. Bread for salt?”
+- Trade a salt for three loaves _(1 salt)_
+- Give salt, take nothing _(1 salt)_
+- No salt to spare
+## A floury knock, again.
+The baker, with a sack over her shoulder. “Paid in full,” she says. “With interest.”
+- Thank her
+## Two knocks, at once.
+Twins, maybe seven, identical down to the missing tooth. “We are playing hide and seek. Can we hide in your flat? Mama said ask.”
+- Let them hide
+- Not today
+## Two knocks, at once.
+The twins again, solemn as owls. “Mama says thank you. Also we found these. Also we are not supposed to tell you where.”
+- Accept with solemnity
+## A knock from downstairs.
+The old man from two floors down, standing straight. “Your nurse. She saved my cough, and the baby’s rash. The building took a collection.”
+- Accept it, for Marta
+## A careful knock from 4C.
+The father from 4C, holding a very small bundle. “She sleeps in it every night. We wanted you to meet her.”
+- Meet her
+= part Every Way to Play @mode-candle
+24 of them, and what each one is for.
+# The Story in Five Chapters
+fig @s-map
+| | Chapter | Days | |
+| 1 | The First Candle | 1 to 5 | A stuck shutter, a patrol, a first choice. |
+| 2 | Thin Soup | 6 to 12 | Hunger, trade, and a platform that will not hold. |
+| 3 | The Long Cold | 13 to 19 | Winter, a fuel crisis, a fire while you are away. |
+| 4 | Quiet Hands | 20 to 26 | Illness, and a gang that searches every room. |
+| 5 | The Thaw | 27 to 30 | A last crossing. Silence, or a signal. |
+- The game saves at every dawn. There are six places to keep a winter.
+fig @m-saves
+# Twenty-Four Modes
+## Story Mode
+fig @mode2-story right
+Five chapters, thirty days. Autosaves at every dawn. Up to 2 can play.
+- Start here. The first night is a lesson.
+## The Long Walk
+fig @mode-longwalk right
+A different journey: Toby walks home alone through fifty levels of the dark city. A puzzle platformer.
+- You are Toby. There is no fighting. There is only jumping, pushing and following the paper stars.
+## All Unlocked
+fig @s-unlocked right
+Every level, site, chapter, mode and item, open from the start. Never touches your saves. Up to 2 can play.
+- For having a look at anything, in any order. It does not count toward your prizes, and it does no harm to your saves.
+## Endless Winter
+fig @mode2-workshop right
+No ceasefire. How many dawns can you count? Up to 2 can play.
+- Build the rain catcher and the garden early. There is no thaw coming to save you.
+## Scavenger Run
+fig @l-pub right
+Night sorties only. Fill the pack, beat the dawn, go again. Up to 2 can play.
+- No home to look after. Go in with an empty bag and come out with a full one.
+## Co-op Night Watch
+fig @mode2-watch right
+2 to 4 players. Fetch the crates, carry the fallen home. Up to 4 can play.
+- Two of you can carry what one of you cannot. Somebody ought to keep the lamp.
+## Hold the Door
+fig @mode2-door right
+Five waves of night visitors. Barricade, bargain, bang pots. Up to 2 can play.
+- Repair between waves. Bang a pot when they are close, and not before.
+## The Long Night
+fig @mode-candle right
+Keep the last candle lit until dawn. Up to 2 can play.
+- Shut the doors. Every open one is a draft.
+## Hot Meal
+fig @mode-meal right
+Five days, a thin pantry, and morale to feed.
+- Serve something hot on the days that matter, and something thin on the days that do not.
+## Lights Out
+fig @mode-lightsout right
+Five streets, a pocket of pebbles, and every lamp a witness. Put them all out and slip away in the dark you made.
+- Crouch, then throw. Work from the far end back toward the way out.
+## Silent Run
+fig @l-theatre right
+Three stealth courses. No tools at all.
+- Nothing to throw, and nothing to put out. Watch, wait and walk.
+## Daily Winter
+fig @l-ropeworks right
+Today’s seeded challenge. Same winter for everyone.
+- You get one winter a day. So does everybody else.
+## Practice / Workshop
+fig @mode-workshop right
+A sandbox shelter: spawn, trigger, experiment. Up to 2 can play.
+- Nobody goes hungry here. Try out every machine before you need one.
+## Custom Scenario
+fig @m-custom right
+Set the winter yourself. Up to 2 can play.
+- Make it as kind or as cruel as you like.
+## Lantern Relay
+fig @mode-lantern right
+One lantern, roof to cellar, hand to hand.
+- Hand it on at each chalk mark. Every leg is against the clock.
+## Ledger Winter
+fig @mode-ledger right
+Fourteen days of deals. Keep the book in the black.
+- Say no to somebody on the first day. It gets easier.
+## Signal Run
+fig @mode-signal right
+Bridge, bell tower, radio dial. Three nights, one message.
+- Three nights, and each needs something different. Keep a battery for the last.
+## Census Night
+fig @mode-census right
+They knock on every door. Be elsewhere.
+- They go from room to room. So do you, the other way about.
+## Keepsake Hunt
+fig @mode-hunt right
+Nine small things and the story they keep.
+- Read the diary first. The clues are in it.
+## Snowbound
+fig @mode-snow right
+A blizzard night. One heater, a little wood, everyone home. Keep them warm until dawn. Up to 2 can play.
+- Everybody in one room, and the heater in that room.
+## Night Market
+fig @mode-market right
+Six nights of stalls and whispers. Trade your way to a fuller pantry.
+- Listen for the rumor. Buy what it says will be dear, before it is.
+## Courier Night
+fig @l-tramdepot right
+Three nights, three neighborhoods, a bag of undelivered letters.
+- Quick feet, and mind who sees you.
+## The Pod
+fig @mode2-pod right
+Forty-eight hours in County. Start with nothing. Trade, cook, play War, get out.
+- Do the five first jobs on the list. Then find somebody to play cards with.
+## A Year Inside
+fig @mode2-year right
+A one-year sentence, nothing but the jail. Intake, classification, transfers, jobs, classes, visits, the parole board, and the day they let you go. Saves every morning.
+- Take the orderly job. Go to the classes. Keep your cell clean.
+# How Hard?
+| | Gentle | Normal | Harsh |
+| How quickly they notice | 60% | 100% | 150% |
+| How far they see | 80% | 100% | 120% |
+| How many patrols | 60% | 100% | 150% |
+| What is on the shelves | 130% | 100% | 75% |
+| How often things go wrong | 70% | 100% | 130% |
+| Warning you get | 150% | 100% | 75% |
+| How much it hurts | 70% | 100% | 125% |
+- **Gentle Story**, in Settings, keeps the sadder things out of it.
+# The Long Walk
+fig @mode-longwalk
+Fifty levels in five chapters. Toby is nine.
+- **1. The Orchard:** Dead trees and frozen furrows at the edge of the city.
+- **2. The Rail Yard:** Rusting wagons, cranes, and boards that do not hold.
+- **3. The Drowned Streets:** Black water where the river came through the houses.
+- **4. The Works:** Chimneys, searchlights, and the Grey Coats on the gantries.
+- **5. The Long Bridge:** Dogs, the last bridge, and the stairs home.
+## What to do about it
+- Jump with Space or Up. Hold a direction to carry your run over gaps.
+- Climb onto ledges by jumping at them.
+- Broken glass and wire: jump over, never through.
+- Walk into a crate to push it. Climb onto it to reach high places.
+- Stand at a lever and press E (or Up) to pull it.
+- A pressure plate holds a gate open only while something heavy sits on it.
+- Moving platforms carry you. Wait for them.
+- Rotten boards fall soon after you step on them. Keep moving.
+- Deep water is deadly. Find another way across.
+- Lifts go up and down. Ride them to high ledges.
+- Dust falling from above means something heavy is next.
+- Stay out of the searchlight. Shelter under roofs while it passes.
+- Low ceilings: a short hop is all you get.
+- Dogs are faster than you, but they cannot climb. Get up high.
+- Rooftops: hop from roof to roof. The street is a long way down.
+- Awnings are springy. Land on one to bounce high.
+- Run! The street is coming down behind you.
+# Lights Out, Street by Street
+fig @mode2-lightsout
+- **1. Corner Pharmacy:** The Grey Coats have power again, and lamps on every floor. They mean to watch the whole street from here.
+- **2. Collapsed Block:** Someone you know sleeps two doors down. Not with that light on her window.
+- **3. Market Square:** The square, lit like a stage. There is a dog tonight.
+- **4. Hospital Wing:** Two guards, four floors, and the last lamps on this side of the river but one street.
+- **5. Church and Bell Tower:** The bell tower. Put these out, and tonight nobody can see across the river.
+- Pebbles are free. Batteries are not.
+- A lamp you put out stays out. Leave the one by the door until last.
+# The Night Market
+fig @mode2-market
+| Stall | Pays best for |
+| The pram lady | cloth, candle, blanket |
+| A man with a jerrycan | wood, coffee, canned food |
+| The baker’s cousin | flour, salt, bread |
+| A nurse off shift | medicine, coffee, blanket |
+| Two quiet brothers | canned food, salt, wood |
+| The violinist, moonlighting | candle, bread, cloth |
+## What you may hear
+- A patrol light sweeps the square. Stalls pack up early: one less deal tonight.
+- Rumor: a convoy is late. Food prices climb tomorrow.
+- Rumor: someone found a warehouse of cloth. Cloth will be cheap tomorrow.
+- Cold snap coming. Blankets and wood will be dear.
+- A quiet night. Prices hold.
+- A pickpocket works the crowd. Hold your button jar tight.
+# Inside
+fig @mode2-year
+Two of the modes are jail. **The Pod** is forty-eight hours. **A Year Inside** is what it says.
+## Five jails
+- **County, Pod C:** Concrete, orange, and a clock that is always slow.
+- **Riverside Gaol:** Victorian brick by the river. Gaslight, creaking boards, and more searches than anywhere.
+- **Northgate Correctional:** Bright, clean and watched. Cameras on every corner: officers notice more.
+- **The Old Armoury:** A stone armory the Grey Coats use for holding. Cold, dark, lantern-lit. Fewer guards.
+- **Harbour Holding:** A dockside warehouse turned holding unit. Crates, chain-link, sodium light. Trades are cheap and contraband is everywhere.
+## How much they trust you
+| Custody | What it means |
+| Intake | County, while they work out what to do with you. |
+| Close custody | Northgate: cameras, four officers, and very little you are allowed to do. |
+| Medium custody | Riverside or Harbour: jobs, classes, glass visits. |
+| Minimum custody | The Old Armoury: two officers, cold stone, contact visits, the good jobs. |
+| Trustee | Trusted. Extra pay, extra good time, the runner job, contact visits. |
+## Jobs
+| Job | Soups a day | |
+| Tier orderly | 0.5 to 1 | Mop, sweep, hand out tissue. Nobody wants it, everybody needs it. |
+| Kitchen | 1 to 2 | Four a.m. starts. You eat better than anyone. |
+| Laundry | 0.75 to 1.5 | Hot, loud, and you hear everything. |
+| Library clerk | 0.75 to 1.5 | Quiet. Classes go faster when you work among books. |
+| Maintenance crew | 1.25 to 2.75 | Pipes, wiring and keys you are not allowed to keep. |
+| Barbershop | 1 to 2 | Everybody comes to you eventually. Tips in soups. |
+| Trustee runner | 2 to 4 | Messages, carts and errands all over the jail. The best job there is. |
+## Classes
+| Class | Sessions | Days off your sentence | |
+| GED class | 24 | 20 | Reading, writing, maths. A diploma at the end. |
+| Anger management | 12 | 7 | Twelve sessions in a circle of plastic chairs. |
+| Recovery group | 16 | 10 | Coffee, stories and one day at a time. |
+| Culinary arts | 20 | 10 | Knife skills with plastic knives. A food handler card at the end. |
+| Carpentry shop | 20 | 10 | Real tools, counted twice a day. |
+| Chapel study | 10 | 5 | Sunday mornings with Deacon and a borrowed book. |
+| Re-entry class | 8 | 5 | Housing, work, how to fill in a form. For the last months. |
+= part Odds and Ends @l-lighthouse
+Advice, prizes, soup, and room to write.
+# Advice From the Landing
+- Crouch to soften your steps. The noise meter never lies.
+- A flashlight shows the way. It also shows you.
+- Thrown bottles are questions. Patrols go to find the answer.
+- Cones of attention glow brighter as suspicion grows.
+- Color is life. Feed it, warm it, keep it company.
+- Jump over squeaky boards and tripwire cans.
+- The plant on the sill blooms when the group is well.
+- Granny stretches every pot of soup by one bowl.
+- A watched door is a stronger door. Assign a guard before dusk.
+- Hide spots hold one person. Choose early.
+- Dogs want food more than they want you.
+- The red glint counts time. Cross when it looks away.
+- Rain water must be filtered or boiled before drinking.
+- A hot stove, a card game, a tune: small things carry mornings.
+- Hand out supplies from the journal: coffee for the tired, chocolate for the withdrawn.
+- The bookshelf can teach recipes. Read aloud once a day.
+- A clatter jar rattles for seconds. Throw it, then move the other way.
+- Blankets and draft snakes keep the cold out without burning fuel.
+- Everyone has a story. Give them a quiet day and they may tell it.
+- The roof lookout gives earlier warnings, and a look at the street.
+- Crouch, then throw, to put out a lamp. The dark you make is yours.
+- Light stops at a closed door. So do the eyes behind it.
+- A guard with a torch sees what the torch sees. Watch where the beam ends.
+# Embers and What They Buy
+fig @s-wardrobe
+Every night and every winter earns you Embers. Spend them in the Wardrobe.
+| To wear | Embers | |
+| Wool scarf | 15 | Loses warmth more slowly. |
+| Lucky coin | 20 | A little more luck in drawers. |
+| Mended glasses | 15 | Spots trouble a moment sooner. |
+| Felt soles | 25 | Softer steps. |
+| Knitted mittens | 10 | Warm hands, steadier work. |
+| Bright ribbon | 10 | A small defiance. Morale sinks more slowly. |
+| To start with | Embers | |
+| Stocked pantry | 25 | Start with 3 extra tins. |
+| Dry kindling | 20 | Start with 4 extra wood. |
+| Nurse’s kit | 30 | Start with medicine and bandages. |
+| An old friend | 35 | The cat is already on the stairs. |
+## Picked up along the way
+- **Deep Pockets:** +3 pack space on every night out.
+- **Night Owl:** +30 seconds before dawn, every night.
+- **Soft Soles:** Everything you do is a third quieter.
+- **Spare Cells:** Start every night with a spare battery.
+- **Field Kit:** Start every night with two bandages.
+- **Magpie Charm:** Two more glinting jackpot cupboards on every site.
+- **Steady Nerves:** Your streak waits half as long again before it fades.
+- **Patch Up:** Everyone heals 40 right now.
+# Achievements
+28 of them.
+~ **Last Candle:** Keep a flame alive until dawn.
+~ **Soup for Six:** Serve soup at six shared meals.
+~ **Quiet Hands:** Finish a sortie without being spotted.
+~ **Neighbor:** Help someone at the door.
+~ **Thaw:** Reach the ceasefire.
+~ **Keeper of Spoons:** Carry home a full pack.
+~ **First Night:** Come home from the first sortie.
+~ **Everyone Home:** Reach the ceasefire with nobody lost.
+~ **Whiskers:** Be adopted by a cat.
+~ **Bloom:** See the window plant flower.
+~ **Old Tune:** Wind the music box.
+~ **Carried Together:** Finish Lantern Relay without a drop.
+~ **Clear Signal:** Send the signal without a retry.
+~ **Not on the List:** A perfect Census Night.
+~ **Old Photograph:** Find all nine keepsakes.
+~ **In the Black:** Balance the Ledger Winter.
+~ **Toy Piano:** Find the hidden tune.
+~ **Dancing Sandwich:** Check the fridge. Twice.
+~ **The Door Held:** Survive Hold the Door.
+~ **A Lit Wick:** Someone new on the stairs.
+~ **Warm Loaf:** Bake bread.
+~ **Upright:** Play the piano three times.
+~ **Their Own Story:** Finish a personal story.
+~ **Everyone’s Story:** Finish four personal stories.
+~ **Snowbound:** Keep everyone warm through Snowbound.
+~ **Fair Prices:** Profit at the Night Market.
+~ **Delivered:** Deliver every letter in Courier Night.
+~ **Every Tune:** Hear every track.
+# Feats
+fig @m-feats
+99 more, for the long evenings.
+~ **On a Roll:** Reach a streak of 5.
+~ **Untouchable:** Reach a streak of 10.
+~ **Greywater Legend:** Reach a streak of 15.
+~ **Lucky Break:** Earn a lucky find from a streak.
+~ **Jackpot:** Open a jackpot cache.
+~ **Magpie’s Envy:** Open 10 jackpot caches.
+~ **Special Delivery:** Search a supply drop.
+~ **Photo Finish:** Get home with under ten seconds to dawn.
+~ **Ghost of Greywater:** Earn an S on a sortie.
+~ **Steady Hands:** Earn five sorties graded A or better.
+~ **Night Owl:** Earn an S on a night at home.
+~ **Personal Best:** Beat your best score on a site or mode.
+~ **Bright Spot:** Join in a spark moment at home.
+~ **Warm Hearth:** Join in 15 spark moments.
+~ **Card Sharp:** Turn over a fortune card.
+~ **Gold Star:** Win a gold medal on The Long Walk.
+~ **Constellation:** Win 10 gold medals on The Long Walk.
+~ **Shooting Star:** Chain 5 paper stars on The Long Walk.
+~ **Faster Than Yesterday:** Beat your own ghost on The Long Walk.
+~ **Cover of Noise:** Live through a night of distant shelling.
+~ **Second Wind:** Catch a second wind out on a sortie.
+~ **Known on the Landing:** Reach renown level 5.
+~ **Known on the Street:** Reach renown level 10.
+~ **Known in Greywater:** Reach renown level 20.
+~ **Errand Runner:** Bring home what a neighbor asked for.
+~ **Everyone Asks You:** Fill 10 requests.
+~ **Kitted Out:** Carry five perks in one chain.
+~ **Outran the Street:** Survive a chapter-end chase on The Long Walk.
+~ **Up and Over:** Bounce off an awning.
+~ **Breathing Room:** Take a breather choice in Hold the Door.
+~ **Not Today:** Break out of the Grey Coat lockup.
+~ **They Know Your Face:** Break out of the lockup five times.
+~ **Spare Light:** Find a matchbox during The Long Night.
+~ **Paper Trail:** Turn a list-keeper away with forged papers.
+~ **Heard It First:** Sell the rumoured hot good at the Night Market.
+~ **Time Served:** Walk out of County Pod C.
+~ **Spread Day:** Cook a spread in your cell.
+~ **War Hero:** Win three games of War in the pod.
+~ **Table One:** Beat Big Lou at War.
+~ **Everybody Knows You:** Meet twelve people in the pod.
+~ **Through the Ceiling:** Escape the pod through the tier 5 vent.
+~ **Regulars:** Have ten visits.
+~ **Seen It All:** Go into a site with every condition at least once.
+~ **Lights Out:** Get through a blackout site without being seen.
+~ **A Rare Find:** Go into an untouched site with something extra in it.
+~ **Mail Call:** Get a letter in the pod.
+~ **Dear Home:** Write a letter home from the pod.
+~ **Yard Fit:** Do push-ups on the bench three times.
+~ **Nothing to See:** Keep your contraband through a shakedown.
+~ **Big Spender:** Spend $20 at the commissary in one stay.
+~ **Spread Party:** Cook a spread with two people close by.
+~ **Clean Tiers:** Finish the mop job twice in one stay.
+~ **Shot-caller:** Reach 60 respect on the pod.
+~ **The Hole:** Spend time in solitary.
+~ **Stood My Ground:** Win a scuffle on the pod.
+~ **Air Mail:** Get a reply to a kite.
+~ **Peacemaker:** Calm three angry people in one stay.
+~ **The Whole Tier:** Get five cells banging with you.
+~ **Model Inmate:** Finish a stay with no heat and no write-ups.
+~ **Pick a Side:** Side with a crew on the pod.
+~ **Favour Owed:** Do a favour for a pod boss.
+~ **In the Thick of It:** Jump into a brawl for your side.
+~ **Everybody’s Friend:** Be friendly with all four crews at once.
+~ **Noodle Curious:** Taste ten flavours of ramen.
+~ **Noodle Scholar:** Taste twenty-five flavours of ramen.
+~ **All Fifty:** Taste every flavour of ramen.
+~ **Pod Cook:** Cook ten different recipes.
+~ **Pod Chef:** Cook thirty different recipes.
+~ **The Whole Cookbook:** Cook every recipe in the pod cookbook.
+~ **Fire Breather:** Eat the Fire Dragon Challenge.
+~ **Nothing but Net:** Make seven of ten shots in the gym.
+~ **Street Ball:** Win a one-on-one game in the gym.
+~ **Not Guilty:** Get a charge dismissed at a hearing.
+~ **Ad-Seg:** Be sent to administrative segregation.
+~ **Sick Call:** Visit the infirmary.
+~ **Wait Your Turn:** Take a tray without cutting the line five times.
+~ **In the Middle of It:** Take part in ten pod plots.
+~ **Everybody’s Business:** Take part in thirty pod plots.
+~ **Soap Opera:** See fifty different pod plots.
+~ **Behind the Glass:** Have a visit in the visiting room.
+~ **Contact:** Have a contact visit.
+~ **Under the Table:** Get something through a contact visit and the strip search.
+~ **Hand on the Glass:** Put your hand on the glass five times.
+~ **Thirty Days:** Do thirty days in A Year Inside.
+~ **A Season Inside:** Do ninety days.
+~ **Halfway:** Reach the halfway mark of a year.
+~ **A Year Inside:** Walk out at the end of a one-year sentence.
+~ **Paroled:** Get parole from the board.
+~ **Diploma:** Finish the GED class.
+~ **Trustee:** Make trustee.
+~ **Lead Hand:** Make Lead at a job.
+~ **Clean Ninety:** Ninety days without a ticket.
+~ **Lifelong Learner:** Finish three programs in one sentence.
+~ **Somebody Waiting:** Walk out with three people still close to you.
+~ **Chain Bus:** Be transferred to another jail.
+~ **First Dark:** Put out a lamp. Crouch, then throw.
+~ **Lamplighter in Reverse:** Put out fifty lamps.
+~ **Bank to Bank:** Darken all five streets.
+~ **Never There:** Darken a street without being seen.
+# What They Call You
+Renown goes up with nearly everything you do well.
+| | You are |
+| 1 | Newcomer |
+| 2 | Stray |
+| 3 | Night Walker |
+| 4 | Stair Counter |
+| 5 | Quiet Feet |
+| 6 | Good Neighbour |
+| 7 | Cupboard Whisperer |
+| 8 | Lamp Bearer |
+| 9 | Door Holder |
+| 10 | Soup Saint |
+| 11 | Rooftop Runner |
+| 12 | Shadow Dancer |
+| 13 | Keeper of Keys |
+| 14 | Patron of Cats |
+| 15 | Ledger Wizard |
+| 16 | River Ghost |
+| 17 | Star Catcher |
+| 18 | The Unseen |
+| 19 | Heart of the Block |
+| 20 | Legend of Greywater |
+# Granny's Soups
+She names them after what they are short of. Most have one star. Give each your own.
+| Soup | My stars |
+| Optimism | . |
+| Yesterday, Reheated | . |
+| Three Onions and a Rumor | . |
+| Boot Leather Surprise (no boots) | . |
+| Gray Day Broth | . |
+| Whatever That Was | . |
+| The Good Tin | . |
+| Seconds | . |
+| Patience | . |
+| Carrot, Singular | . |
+| Sunday (on a Tuesday) | . |
+| Stone Soup, Hold the Stone | . |
+| The Ladle Remembers | . |
+| Seventeen Peas | . |
+| Soup Formerly Known as Stew | . |
+| Tuesday (It Is Not Tuesday) | . |
+| Hope, Thinly Sliced | . |
+| The Baker’s Envy | . |
+# Settings
+fig @m-settings
+- **Visual style**, and how sharp the picture is.
+- **Reduce intensity**, **Gentle Story** and a switch for the unsettling shadows.
+- **Zoom** with {Z}. The whole of it can be made bigger.
+- **Keys** and controller buttons can all be changed.
+- **Save to a file**, or copy a code, and carry a winter to another computer.
+# Questions
+## Why did I start in jail?
+Everybody does. See the chapter called A Spell in Jail, and the switch in Settings.
+## Somebody has died. Can I go back?
+To the last dawn, if you kept a save. There are six places. Use them.
+## How do I put out a lamp?
+Crouch, aim, and throw something at it.
+## How long is a winter?
+Thirty days for the story. A day is about two and a half minutes, and a night about four.
+## Can we play together?
+Yes, on one screen. Modes says how many for each.
+## Is it sad?
+Sometimes. It is mostly soup.
+# If Something Is Wrong
+| Trouble | Try this |
+| It is slow | It lowers the picture by itself. Settings can lower it more |
+| It is too dark | Settings. There is a slider for that |
+| The lights went out, says the screen | Press R. You have everything up to the last dawn |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Ceasefire | The end of the winter, if it comes |
+| Clatter jar | It rattles for a while after you have thrown it |
+| Embers | What you earn, and spend on scarves |
+| Grey Coats | Curfew wardens |
+| Landing | Your floor, and everybody on it |
+| Magpies | People who got to the cupboard first |
+| Renown | How well the city knows you |
+| Sortie | A night out, with a bag |
+# My Winters
+| Mode | Days | Who came home | What went wrong |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+# My Nights Out
+| Building | Who went | What we found | Home by |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

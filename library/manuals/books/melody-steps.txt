@@ -1,0 +1,865 @@
+logo MELODY / STEPS
+code melo
+band #d9a0a8
+frame #6a5aa0
+deep #3c2470
+icon note
+save Your songs, notes and streaks are kept in this browser.
+warn Turn the sound on: the floor listens to it.
+pic m-badges.webp The Badges screen
+pic m-levels.webp Choosing a song
+pic m-pause.webp The menu, in the middle of a song
+pic m-settings.webp Settings, from the title screen
+pic map1-1.webp Chart of First Steps, part 1 of 4
+pic map1-2.webp Chart of First Steps, part 2 of 4
+pic map1-3.webp Chart of First Steps, part 3 of 4
+pic map1-4.webp Chart of First Steps, part 4 of 4
+pic map2-1.webp Chart of Off-Beat Avenue, part 1 of 5
+pic map2-2.webp Chart of Off-Beat Avenue, part 2 of 5
+pic map2-3.webp Chart of Off-Beat Avenue, part 3 of 5
+pic map2-4.webp Chart of Off-Beat Avenue, part 4 of 5
+pic map2-5.webp Chart of Off-Beat Avenue, part 5 of 5
+pic map3-1.webp Chart of Bass Bounce, part 1 of 3
+pic map3-2.webp Chart of Bass Bounce, part 2 of 3
+pic map3-3.webp Chart of Bass Bounce, part 3 of 3
+pic map4-1.webp Chart of Moving Melody, part 1 of 4
+pic map4-2.webp Chart of Moving Melody, part 2 of 4
+pic map4-3.webp Chart of Moving Melody, part 3 of 4
+pic map4-4.webp Chart of Moving Melody, part 4 of 4
+pic map5-1.webp Chart of Syncopation Station, part 1 of 5
+pic map5-2.webp Chart of Syncopation Station, part 2 of 5
+pic map5-3.webp Chart of Syncopation Station, part 3 of 5
+pic map5-4.webp Chart of Syncopation Station, part 4 of 5
+pic map5-5.webp Chart of Syncopation Station, part 5 of 5
+pic map6-1.webp Chart of Vertical Verse, part 1 of 2
+pic map6-2.webp Chart of Vertical Verse, part 2 of 2
+pic map7-1.webp Chart of Static Storm, part 1 of 5
+pic map7-2.webp Chart of Static Storm, part 2 of 5
+pic map7-3.webp Chart of Static Storm, part 3 of 5
+pic map7-4.webp Chart of Static Storm, part 4 of 5
+pic map7-5.webp Chart of Static Storm, part 5 of 5
+pic map8-1.webp Chart of Grand Finale, part 1 of 5
+pic map8-2.webp Chart of Grand Finale, part 2 of 5
+pic map8-3.webp Chart of Grand Finale, part 3 of 5
+pic map8-4.webp Chart of Grand Finale, part 4 of 5
+pic map8-5.webp Chart of Grand Finale, part 5 of 5
+pic mirror.webp The same song in the mirror
+pic p1-1.webp First Steps, part 1
+pic p1-2.webp First Steps, part 2
+pic p1-3.webp First Steps, part 3
+pic p1-4.webp First Steps, part 4
+pic p2-1.webp Off-Beat Avenue, part 1
+pic p2-2.webp Off-Beat Avenue, part 2
+pic p2-3.webp Off-Beat Avenue, part 3
+pic p2-4.webp Off-Beat Avenue, part 4
+pic p2-5.webp Off-Beat Avenue, part 5
+pic p3-1.webp Bass Bounce, part 1
+pic p3-2.webp Bass Bounce, part 2
+pic p3-3.webp Bass Bounce, part 3
+pic p4-1.webp Moving Melody, part 1
+pic p4-2.webp Moving Melody, part 2
+pic p4-3.webp Moving Melody, part 3
+pic p4-4.webp Moving Melody, part 4
+pic p5-1.webp Syncopation Station, part 1
+pic p5-2.webp Syncopation Station, part 2
+pic p5-3.webp Syncopation Station, part 3
+pic p5-4.webp Syncopation Station, part 4
+pic p5-5.webp Syncopation Station, part 5
+pic p6-1.webp Vertical Verse, part 1
+pic p6-2.webp Vertical Verse, part 2
+pic p7-1.webp Static Storm, part 1
+pic p7-2.webp Static Storm, part 2
+pic p7-3.webp Static Storm, part 3
+pic p7-4.webp Static Storm, part 4
+pic p7-5.webp Static Storm, part 5
+pic p8-1.webp Grand Finale, part 1
+pic p8-2.webp Grand Finale, part 2
+pic p8-3.webp Grand Finale, part 3
+pic p8-4.webp Grand Finale, part 4
+pic p8-5.webp Grand Finale, part 5
+pic title.webp The title screen
+= story The Floor Keeps Time
+Somewhere there is a stage with no floor. There is only a beat, and on every beat a bit of floor turns up.
+It does not stay. It comes in on two, slides on three and is gone by four, and the next piece is already on its way.
+A single note is standing on the first key of the piano. It has never been part of a tune before. It has been told that the trick is to listen.
+-- The band
+@ drum Kick and snare: They tell you when.
+@ notes Bass: It tells you where you are in the bar.
+@ note Lead: That is you, eventually.
+= quest Join the Tune
+fig 2 right
+Get to the end of eight songs, from first steps to a grand finale. Platforms appear, slide and vanish in time with the music.
+Pick up the notes on the way. Each one joins in, so the tune grows as you go.
+$ Jump **on** the beat and you jump higher. This is not a figure of speech.
+~ First Steps
+~ Off-Beat Avenue
+~ Bass Bounce
+~ Moving Melody
+~ Syncopation Station
+~ Vertical Verse
+~ Static Storm
+~ Grand Finale
+= part Learning to Count @p1-1
+The controls, the beat, and how to read a chart.
+# Starting the Game
+fig @title
+Open Melody Steps from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type its name and press {Enter}.
++ flag Play: Goes on from the song you have reached.
++ map Levels: Any song you have opened, and your medals.
++ gears Menu: Sound, picture, controls and the way out.
+! Wireless headphones can lag a little, and a little is a lot. If you always seem to be late, try a wire.
+# In a Hurry?
+fig @p1-2
+- {A} and {D} move. {Space} jumps.
+- Four dots at the top show the beat. The bright one is now.
+- Jump **on** the beat and you go higher.
+- An outline is a platform that is not there yet.
+- Red crackle is static. Do not touch it.
+- Notes are to be picked up. They join in.
+- If you fall you go back to the last amp.
+# Controls
+| Do this | Controller | Keys |
+| Move | Left stick or D-pad | {A} {D} or arrows |
+| Jump, higher on the beat | [A] | {Space}, {W} or up |
+| Back to the last amp | View | {R} |
+| Menu | Start | {Esc} |
+That is all. You already know how to press one button. The game is about when.
+- Hold jump for the full height. Tap it for a hop.
+- You can steer in the air.
+- You can still jump for a moment after you have run off an edge.
+# What Is on the Screen
+screen 0
+1 8,4 Level: The piece you are playing.
+2 8,8 Notes: Your time, and the notes you have found.
+3 50,4 The beat: Four dots. The bright one is now.
+4 50,9 Streak: How many jumps in a row were on the beat.
+5 50,50 You: A quaver, or an eighth note. Opinions differ.
+6 77,56 A note: Pick it up and it plays along.
+7 86,71 Outline: A platform that is not there yet. It will be.
+# On the Beat
+fig @p1-3
+A jump counts as on the beat if you press within about a tenth of a second of it, before or after.
+| Your jump | How high |
+| Off the beat | An ordinary jump |
+| On the beat | About a sixth higher |
+Some ledges are placed so that you only just reach them with a jump on the beat.
+## Practice
+- Stand on the first platform and jump in time, over and over, going nowhere.
+- Watch the streak. It goes up by one each time.
+- Now close your eyes and do it. That is what the game is asking for.
+# Streaks and Notes
+fig @p2-2
+A streak is a run of jumps on the beat. One bad one ends it, and there is another along in a second.
+- The longer it gets, the more the band puts into it. A bad jump quiets them down a little.
+- Each note you pick up adds itself to the band. By the end of a song with all of them, there is a good deal going on.
+- If you fall, notes you already have are kept.
+# How to Read the Charts
+fig @map6-1
+The charts in this book are drawn from the real songs. Every platform is where you will find it.
+| On the chart | What it is |
+| Purple bar | Always there |
+| Orange bar | There on the first beats, then gone |
+| Blue bar | Comes in later in the pattern |
+| Pale outline | Where a moving platform goes to |
+| Red points | Static |
+| Green oval | A drum pad |
+| Gold note | A note |
+## The dots
+Under each bar that comes and goes there is a row of dots, one for each step of its pattern. A filled dot means the platform is there. An empty one means it is not.
+$ Two orange, two empty: there on one and two, gone on three and four. Say it as you go.
+# Amps, Pads and Static
+fig @p3-2
++ radio Amp: Touch one and it saves your place. When you fall, you are back there at once.
++ drum Drum pad: Throws you high into the air, on the beat or off it.
++ bolt Static: Ends you. In the later songs it goes on and off.
++ skull Falling: There is nothing underneath. You are back at the amp, and the band plays on.
+! The clock does not stop when you fall. Neither does the drummer.
+# Your First Ten Minutes
+fig @p1-1
+- Choose Play. You are standing on a very long piano key. Nothing will happen until you move.
+- Look at the four dots at the top. Say the numbers with them.
+- Run to the end and jump. The second platform is always there.
+- And the third. No counting yet. Get used to how far you go.
+fig @p1-3
+- Now look at platform 4. Two dots orange, two white. It is there on one and two.
+- Wait on platform 3. Jump on **four**, and you land on it on one.
+- You have two beats. Platform 5 comes in on three. So jump on two.
+- That is the whole song. When you fall, count again from wherever the band is.
+$ If counting gets in the way, hum. It is the same thing.
+# A Plan for the First Week
+fig @m-levels
+| Day | Try |
+| 1 | First Steps, until you get all twelve notes |
+| 2 | Off-Beat Avenue. Count to six |
+| 3 | Bass Bounce, for the pleasure of the pads |
+| 4 | Moving Melody |
+| 5 | Syncopation Station, saying "and" out loud |
+| 6 | Vertical Verse and Static Storm |
+| 7 | Grand Finale, with somebody watching |
+- Play the last song you finished before you start a new one.
+- Ten minutes a day is better than an hour on Sunday. Any drummer will tell you so.
+= part The Program @p5-2
+Eight songs, chart by chart, with every platform and when it is there.
+# Tonight
+fig @m-levels
+| | Song | Tempo | Key | Par |
+| 1 | First Steps | 92 | C major | 40 s |
+| 2 | Off-Beat Avenue | 96 | G mixolydian | 45 s |
+| 3 | Bass Bounce | 100 | D dorian | 48 s |
+| 4 | Moving Melody | 104 | E minor | 55 s |
+| 5 | Syncopation Station | 110 | A harmonic minor | 55 s |
+| 6 | Vertical Verse | 112 | F lydian | 60 s |
+| 7 | Static Storm | 120 | B minor | 58 s |
+| 8 | Grand Finale | 128 | C# minor | 75 s |
+There are 105 notes to find in all.
+Tempo is beats in a minute. At 92 you have two thirds of a second for each beat. At 128 you have less than half.
+# What Each Song Has
+Counted from the songs themselves.
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Platforms | 11 | 11 | 13 | 11 | 13 | 16 | 12 | 17 |
+| That come and go | 6 | 7 | 6 | 4 | 9 | 8 | 7 | 10 |
+| That move | – | – | – | 5 | – | 1 | 1 | 2 |
+| Notes | 12 | 12 | 12 | 13 | 14 | 10 | 13 | 19 |
+| Static | – | 2 | 1 | – | 2 | 1 | 5 | 3 |
+| Pads | – | – | 2 | – | – | 1 | – | 1 |
+| Amps | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 2 |
+- **1** is First Steps.
+- **2** is Off-Beat Avenue.
+- **3** is Bass Bounce.
+- **4** is Moving Melody.
+- **5** is Syncopation Station.
+- **6** is Vertical Verse.
+- **7** is Static Storm.
+- **8** is Grand Finale.
+$ Songs 5 and 8 have the most that comes and goes. Song 1 has the least to go wrong.
+# First Steps
+fig @p1-1
+" Jump on beat 2, the next platform appears on beat 3
+The slowest song, and the kindest. Every piece of floor is there for two beats and away for two.
+| About this song | |
+| Tempo | 92 beats a minute |
+| Key | C major |
+| Par | 40 seconds, or 61 beats |
+| Platforms | 11, and 6 of them come and go |
+| Notes | 12 |
+| Amps | 1 |
+- Stand on the first key for a while. Count one, two, three, four with the dots at the top.
+- Jump on **two**. The next piece comes in on three, just as you land.
+## How to go about it
+- The first two platforms never go away. Use them to get your breath.
+- Platforms 4 and 5 are a pair. When one is there the other is not, so you cannot wait in the middle.
+- Take the notes as you jump. They are placed where a good jump goes.
+## Chart 1 of 4
+fig @map1-1
+3 notes on this chart.
+## Chart 2 of 4
+fig @map1-2
+3 notes on this chart.
+- **4** is there on 1 and 2 of every 4.
+- **5** is there on 3 and 4 of every 4.
+- **6** is there on 1 and 2 of every 4.
+fig @p1-2
+## Chart 3 of 4
+fig @map1-3
+2 notes and 1 amp on this chart.
+- **8** is there on 3 and 4 of every 4.
+- **9** is there on 1 and 2 of every 4.
+fig @p1-3
+## Chart 4 of 4
+fig @map1-4
+3 notes on this chart.
+- **10** is there on 3 and 4 of every 4.
+fig @p1-4
+### When to jump in First Steps
+| Platform | There | From one to the next |
+| 1 | always | A jump |
+| 2 | always | A jump, and up |
+| 3 | always | A jump |
+| 4 | on 1 and 2 of every 4 | A jump |
+| 5 | on 3 and 4 of every 4 | A jump |
+| 6 | on 1 and 2 of every 4 | A jump, and down |
+| 7 | always | A jump, and up |
+| 8 | on 3 and 4 of every 4 | A jump, and up |
+| 9 | on 1 and 2 of every 4 | A jump, and up |
+| 10 | on 3 and 4 of every 4 | A jump, and down |
+| 11 | always | The end |
+# Off-Beat Avenue
+fig @p2-1
+" Three-step patterns, and mind the static
+Now some of the patterns are six beats long, so they do not line up with the drums. And there is static.
+| About this song | |
+| Tempo | 96 beats a minute |
+| Key | G mixolydian |
+| Par | 45 seconds, or 72 beats |
+| Platforms | 11, and 7 of them come and go |
+| Notes | 12 |
+| Amps | 1 |
+- Static is the red crackle on the floor. Jump right over it.
+- For a six-beat pattern, stop listening to the tune and count to six.
+## How to go about it
+- Two patches of static, both on solid floor. Get them out of the way before you start to count.
+- Three platforms take it in turns: one and two, three and four, five and six. Cross them like stairs, on the beat.
+- Later ones are away for only one beat in four. Those are easier than they look.
+## Chart 1 of 5
+fig @map2-1
+2 notes and static on this chart.
+## Chart 2 of 5
+fig @map2-2
+3 notes on this chart.
+- **3** is there on 1 and 2 of every 6.
+- **4** is there on 3 and 4 of every 6.
+- **5** is there on 5 and 6 of every 6.
+fig @p2-2
+## Chart 3 of 5
+fig @map2-3
+3 notes, 1 amp and static on this chart.
+- **5** is there on 5 and 6 of every 6.
+- **6** is there on 1 and 2 of every 6.
+fig @p2-3
+## Chart 4 of 5
+fig @map2-4
+4 notes and static on this chart.
+- **8** is there on 1 to 3 of every 4.
+- **9** is there on 2 to 4 of every 4.
+- **10** is there on 1 and 2, then 4 of every 4.
+fig @p2-4
+## Chart 5 of 5
+fig @map2-5
+1 note on this chart.
+- **10** is there on 1 and 2, then 4 of every 4.
+fig @p2-5
+### When to jump in Off-Beat Avenue
+| Platform | There | From one to the next |
+| 1 | always | A jump |
+| 2 | always | A jump, and up |
+| 3 | on 1 and 2 of every 6 | A jump |
+| 4 | on 3 and 4 of every 6 | A jump, and up |
+| 5 | on 5 and 6 of every 6 | A jump, and down |
+| 6 | on 1 and 2 of every 6 | A jump, and down |
+| 7 | always | A jump, and up |
+| 8 | on 1 to 3 of every 4 | A jump, and up |
+| 9 | on 2 to 4 of every 4 | A jump, and up |
+| 10 | on 1 and 2, then 4 of every 4 | A jump, and down |
+| 11 | always | The end |
+# Bass Bounce
+fig @p3-1
+" Drum pads launch you sky-high
+Low notes, high jumps. There are two drum pads and a long bed of static to go over.
+| About this song | |
+| Tempo | 100 beats a minute |
+| Key | D dorian |
+| Par | 48 seconds, or 80 beats |
+| Platforms | 13, and 6 of them come and go |
+| Notes | 12 |
+| Amps | 1 |
+- A pad throws you up whether you are on the beat or not. Steer on the way down.
+- Do not jump on a pad. Just step on it.
+## How to go about it
+- The first pad is on the way to a high ledge. Hold forward as it throws you.
+- There is a long bed of static under the middle part. It is only there for people who miss.
+- A second pad, just after the amp, throws you up to platform 9.
+- The second half is pairs again, as in First Steps, but quicker.
+## Chart 1 of 3
+fig @map3-1
+5 notes and 1 drum pad on this chart.
+- **4** is there on 1 and 2 of every 4.
+## Chart 2 of 3
+fig @map3-2
+5 notes, 1 amp, static and 1 drum pad on this chart.
+- **5** is there on 3 and 4 of every 4.
+- **6** is there on 1 and 2 of every 4.
+- **7** is there on 3 and 4 of every 4.
+fig @p3-2
+## Chart 3 of 3
+fig @map3-3
+3 notes on this chart.
+- **10** is there on 3 and 4 of every 4.
+- **11** is there on 1 and 2 of every 4.
+fig @p3-3
+### When to jump in Bass Bounce
+| Platform | There | From one to the next |
+| 1 | always | A jump |
+| 2 | always | A short hop, and up a long way |
+| 3 | always | A jump |
+| 4 | on 1 and 2 of every 4 | A jump |
+| 5 | on 3 and 4 of every 4 | A jump, and down |
+| 6 | on 1 and 2 of every 4 | A jump |
+| 7 | on 3 and 4 of every 4 | A jump, and down |
+| 8 | always | A short hop, and up a long way |
+| 9 | always | A jump, and down |
+| 10 | on 3 and 4 of every 4 | A jump, and down |
+| 11 | on 1 and 2 of every 4 | A jump, and down |
+| 12 | always | Straight up, or back, and down |
+| 13 | always | The end |
+# Moving Melody
+fig @p4-1
+" Platforms glide with the groove
+Some of the floor slides from side to side, in time with the song.
+| About this song | |
+| Tempo | 104 beats a minute |
+| Key | E minor |
+| Par | 55 seconds, or 95 beats |
+| Platforms | 11, and 4 of them come and go |
+| Notes | 13 |
+| Amps | 2 |
+- A slow slide takes eight beats there and back. So it is furthest away on five.
+- You move with whatever you are standing on. Jump from the end that is nearest to where you are going.
+## How to go about it
+- The first two sliders are always there. Get used to them.
+- After the amp they slide **and** disappear. Count first, then look.
+- If you miss one, wait for a whole turn. It is only eight beats.
+## Chart 1 of 4
+fig @map4-1
+3 notes on this chart.
+- **2** never goes away. Slides right and back every 8 beats.
+## Chart 2 of 4
+fig @map4-2
+4 notes and 1 amp on this chart.
+- **4** never goes away. Goes up and back every 8 beats.
+- **6** is there on 1 and 2 of every 4. Slides right and back every 4 beats.
+fig @p4-2
+## Chart 3 of 4
+fig @map4-3
+3 notes and 1 amp on this chart.
+- **6** is there on 1 and 2 of every 4. Slides right and back every 4 beats.
+- **7** is there on 3 and 4 of every 4.
+- **9** is there on 1 and 2 of every 4. Goes up and back every 4 beats.
+fig @p4-3
+## Chart 4 of 4
+fig @map4-4
+3 notes on this chart.
+- **9** is there on 1 and 2 of every 4. Goes up and back every 4 beats.
+- **10** is there on 3 and 4 of every 4. Goes down and back every 4 beats.
+fig @p4-4
+### When to jump in Moving Melody
+| Platform | There | From one to the next |
+| 1 | always | A jump |
+| 2 | always | A long jump |
+| 3 | always | A jump |
+| 4 | always | A jump, and up a long way |
+| 5 | always | A short hop, and down |
+| 6 | on 1 and 2 of every 4 | A long jump, and down |
+| 7 | on 3 and 4 of every 4 | A jump, and down |
+| 8 | always | A jump |
+| 9 | on 1 and 2 of every 4 | A jump, and up |
+| 10 | on 3 and 4 of every 4 | A jump, and down |
+| 11 | always | The end |
+# Syncopation Station
+fig @p5-1
+" Steps now move in eighth notes
+The steps now move in half beats, so things change between the numbers. Say "and" out loud. It helps.
+| About this song | |
+| Tempo | 110 beats a minute |
+| Key | A harmonic minor |
+| Par | 55 seconds, or 101 beats |
+| Platforms | 13, and 9 of them come and go |
+| Notes | 14 |
+| Amps | 2 |
+- One and two and three and four and. A platform can come in on an **and**.
+- Most of these are there for two whole beats. Ignore the halves for those.
+## How to go about it
+- The static comes and goes too. It is off for two halves and on for two.
+- Two amps in this one, so nothing is ever far to do again.
+- The one that is there on 1, and then at the end of 3, is a bridge. Jump early or jump late, never in the middle.
+## Chart 1 of 5
+fig @map5-1
+2 notes on this chart.
+- **2** is there on 1 to 2½ of every 4.
+- **3** is there on 3 to 4½ of every 4.
+## Chart 2 of 5
+fig @map5-2
+4 notes, 1 amp and static on this chart.
+- **3** is there on 3 to 4½ of every 4.
+- **4** is there on 1 to 2½ of every 4.
+fig @p5-2
+## Chart 3 of 5
+fig @map5-3
+4 notes on this chart.
+- **6** is there on 1 to 2, then 4 to 4½ of every 4.
+- **7** is there on 2 to 3½ of every 4.
+- **8** is there on 1 to 1½, then 4 to 4½ of every 4.
+fig @p5-3
+## Chart 4 of 5
+fig @map5-4
+3 notes, 1 amp and static on this chart.
+- **10** is there on 1 to 3 of every 4.
+- **11** is there on 2½ to 4½ of every 4.
+fig @p5-4
+## Chart 5 of 5
+fig @map5-5
+2 notes on this chart.
+- **12** is there on 1 to 3 of every 4.
+fig @p5-5
+### When to jump in Syncopation Station
+| Platform | There | From one to the next |
+| 1 | always | A jump |
+| 2 | on 1 to 2½ of every 4 | A jump |
+| 3 | on 3 to 4½ of every 4 | A jump, and up |
+| 4 | on 1 to 2½ of every 4 | A jump, and down |
+| 5 | always | A jump, and up |
+| 6 | on 1 to 2, then 4 to 4½ of every 4 | A jump, and up |
+| 7 | on 2 to 3½ of every 4 | A jump, and up |
+| 8 | on 1 to 1½, then 4 to 4½ of every 4 | A jump, and down |
+| 9 | always | A jump |
+| 10 | on 1 to 3 of every 4 | A jump, and up |
+| 11 | on 2½ to 4½ of every 4 | A jump, and up |
+| 12 | on 1 to 3 of every 4 | A jump, and down |
+| 13 | always | The end |
+# Vertical Verse
+fig @p6-1
+" Climb the chart, don't look down
+This one goes up. It is narrow and very tall, and falling costs more than usual.
+| About this song | |
+| Tempo | 112 beats a minute |
+| Key | F lydian |
+| Par | 60 seconds, or 112 beats |
+| Platforms | 16, and 8 of them come and go |
+| Notes | 10 |
+| Amps | 2 |
+- Zig-zag. Every step is up and to one side.
+- Do not look down. The song is up there.
+## How to go about it
+- The first bit has static on it. Jump it and turn round.
+- There is an amp not quite halfway up, on platform 8, and another on 13.
+- Platform 9 is a lift. It is always there, so ride it to the top before you jump.
+- On platform 10 there is a drum pad. After that the road turns round and goes left, up to the finish in the top corner.
+## Chart 1 of 2
+fig @map6-1
+5 notes, 1 amp and static on this chart.
+- **3** is there on 1 and 2 of every 4.
+- **4** is there on 3 and 4 of every 4.
+- **6** is there on 1 and 2 of every 4.
+- **7** is there on 3 and 4 of every 4.
+- **9** never goes away. Goes up and back every 8 beats.
+## Chart 2 of 2
+fig @map6-2
+7 notes, 2 amps and 1 drum pad on this chart.
+- **7** is there on 3 and 4 of every 4.
+- **9** never goes away. Goes up and back every 8 beats.
+- **11** is there on 1 and 2 of every 4.
+- **12** is there on 3 and 4 of every 4.
+- **14** is there on 1 to 3 of every 4.
+- **15** is there on 2 to 4 of every 4.
+fig @p6-2
+### When to jump in Vertical Verse
+| Platform | There | From one to the next |
+| 1 | always | A short hop, and up a long way |
+| 2 | always | Straight up, or back, and up a long way |
+| 3 | on 1 and 2 of every 4 | Straight up, or back, and up a long way |
+| 4 | on 3 and 4 of every 4 | A jump, and up a long way |
+| 5 | always | A jump, and up a long way |
+| 6 | on 1 and 2 of every 4 | A jump, and up a long way |
+| 7 | on 3 and 4 of every 4 | A short hop, and up a long way |
+| 8 | always | A short hop, and up a long way |
+| 9 | always | A short hop, and up a long way |
+| 10 | always | Straight up, or back, and up a long way |
+| 11 | on 1 and 2 of every 4 | Straight up, or back, and up a long way |
+| 12 | on 3 and 4 of every 4 | Straight up, or back, and up a long way |
+| 13 | always | Straight up, or back, and up a long way |
+| 14 | on 1 to 3 of every 4 | Straight up, or back, and up a long way |
+| 15 | on 2 to 4 of every 4 | Straight up, or back, and up a long way |
+| 16 | always | The end |
+# Static Storm
+fig @p7-1
+" Spikes buzz on and off with the snare
+The floor buzzes. Static goes on and off with the snare drum, on most of the solid floor.
+| About this song | |
+| Tempo | 120 beats a minute |
+| Key | B minor |
+| Par | 58 seconds, or 116 beats |
+| Platforms | 12, and 7 of them come and go |
+| Notes | 13 |
+| Amps | 2 |
+- Listen for the snare. When it hits, the static changes.
+- You can stand where the static is going to be. Just do not stay.
+## How to go about it
+- Go **through** each patch while it is off. You do not need to jump it.
+- At 120 beats a minute you have a second for every two beats. That is plenty.
+- The slider in the second half has a hole in its pattern. Get on as soon as it comes in.
+## Chart 1 of 5
+fig @map7-1
+2 notes and static on this chart.
+## Chart 2 of 5
+fig @map7-2
+4 notes on this chart.
+- **3** is there on 1 and 2 of every 4.
+- **4** is there on 3 and 4 of every 4.
+- **5** is there on 1 and 2 of every 4.
+fig @p7-2
+## Chart 3 of 5
+fig @map7-3
+3 notes, 1 amp and static on this chart.
+- **7** is there on 1 and 2 of every 4. Slides right and back every 4 beats.
+fig @p7-3
+## Chart 4 of 5
+fig @map7-4
+3 notes, 1 amp and static on this chart.
+- **8** is there on 3 and 4 of every 4.
+- **10** is there on 1 to 3 of every 4.
+fig @p7-4
+## Chart 5 of 5
+fig @map7-5
+2 notes on this chart.
+- **10** is there on 1 to 3 of every 4.
+- **11** is there on 2 to 4 of every 4.
+fig @p7-5
+### When to jump in Static Storm
+| Platform | There | From one to the next |
+| 1 | always | A jump |
+| 2 | always | A jump, and up |
+| 3 | on 1 and 2 of every 4 | A jump |
+| 4 | on 3 and 4 of every 4 | A jump |
+| 5 | on 1 and 2 of every 4 | A jump, and down |
+| 6 | always | A jump, and up |
+| 7 | on 1 and 2 of every 4 | A long jump, and up |
+| 8 | on 3 and 4 of every 4 | A jump, and up |
+| 9 | always | A jump, and down |
+| 10 | on 1 to 3 of every 4 | A jump |
+| 11 | on 2 to 4 of every 4 | A jump, and down |
+| 12 | always | The end |
+# Grand Finale
+fig @p8-1
+" Everything you've learned, at 128 bpm
+Everything, at 128 beats a minute. It is the longest song and the best one.
+| About this song | |
+| Tempo | 128 beats a minute |
+| Key | C# minor |
+| Par | 75 seconds, or 160 beats |
+| Platforms | 17, and 10 of them come and go |
+| Notes | 19 |
+| Amps | 2 |
+- Warm up with Static Storm. This is only a little quicker.
+- A streak carries on over solid floor as long as you jump on the beat.
+## How to go about it
+- Static first, then a pad. Let it throw you.
+- A slider with a four-beat gap in it. Wait for the start of the pattern.
+- Then pairs, three of them, climbing. You have been doing those since the first song.
+- After the second amp each platform is away for only one beat in four. Find that beat and jump the rest.
+- The last platform is solid. You can stop counting. You will not want to.
+## Chart 1 of 5
+fig @map8-1
+4 notes and static on this chart.
+- **2** is there on 1 and 2 of every 4.
+- **3** is there on 3 and 4 of every 4.
+## Chart 2 of 5
+fig @map8-2
+4 notes, 1 amp, static and 1 drum pad on this chart.
+- **6** is there on 1 to 4 of every 8. Goes down and back every 4 beats.
+- **7** is there on 5 to 8 of every 8.
+fig @p8-2
+## Chart 3 of 5
+fig @map8-3
+4 notes and static on this chart.
+- **9** never goes away. Slides right and back every 8 beats.
+- **10** is there on 1 and 2 of every 4.
+- **11** is there on 3 and 4 of every 4.
+fig @p8-3
+## Chart 4 of 5
+fig @map8-4
+5 notes, 1 amp and static on this chart.
+- **11** is there on 3 and 4 of every 4.
+- **12** is there on 1 and 2 of every 4.
+- **14** is there on 1 to 3 of every 4.
+fig @p8-4
+## Chart 5 of 5
+fig @map8-5
+2 notes on this chart.
+- **15** is there on 2 to 4 of every 4.
+- **16** is there on 1 and 2, then 4 of every 4.
+fig @p8-5
+### When to jump in Grand Finale
+| Platform | There | From one to the next |
+| 1 | always | A jump, and up |
+| 2 | on 1 and 2 of every 4 | A jump, and up |
+| 3 | on 3 and 4 of every 4 | A jump, and down |
+| 4 | always | A short hop, and up a long way |
+| 5 | always | A short hop, and down |
+| 6 | on 1 to 4 of every 8 | A jump |
+| 7 | on 5 to 8 of every 8 | A jump, and down |
+| 8 | always | A jump |
+| 9 | always | A long jump |
+| 10 | on 1 and 2 of every 4 | A jump, and up |
+| 11 | on 3 and 4 of every 4 | A jump, and up |
+| 12 | on 1 and 2 of every 4 | A jump, and down |
+| 13 | always | A jump, and up |
+| 14 | on 1 to 3 of every 4 | A jump, and up |
+| 15 | on 2 to 4 of every 4 | A jump, and up |
+| 16 | on 1 and 2, then 4 of every 4 | A jump, and down |
+| 17 | always | The end |
+= part Encore @mirror
+The mirror, the ghost, medals, badges and what to do when you are stuck.
+# The Mirror World
+fig @mirror
+When you have finished a song you can play it backward: the stage is the other way round, and the music is not.
+- Patterns, notes and par are the same.
+- It is a good test of whether you were listening or only remembering.
+- The badge for it is called Play It Backwards.
+# Racing Your Ghost
+Finish a song and the game remembers how you did it. Next time you will see yourself, a little pale, on the same stage.
+- Look at where it waits. That is where your time is.
+- If the two of you jump at the same instant, both of you are right.
+- Beat it and it takes on your new time.
+# Keeping Time
+fig @p7-2
+- Tap your foot. It is better at this than your eyes are.
+- Count out loud for the first song in each sitting.
+- Breathe out on one.
+- When you are lost, stand still on something purple for four beats and listen.
+- It is better to be late on purpose than early by mistake.
+| Tempo | One beat lasts | Four beats |
+| 92 | 0.65 seconds | 2.6 seconds |
+| 96 | 0.63 seconds | 2.5 seconds |
+| 100 | 0.60 seconds | 2.4 seconds |
+| 104 | 0.58 seconds | 2.3 seconds |
+| 110 | 0.55 seconds | 2.2 seconds |
+| 112 | 0.54 seconds | 2.1 seconds |
+| 120 | 0.50 seconds | 2.0 seconds |
+| 128 | 0.47 seconds | 1.9 seconds |
+# The Drummer's Page
+fig @p8-2
+This is what the drums play in each song. One bar is sixteen small steps. Read it from left to right, four steps to a beat.
+A filled dot is a hit.
+## First Steps, 92 beats a minute
+| Kick | ●··· ●··· ●··· ●··· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ●·●· ●·●· ●·●· ●·●· |
+## Off-Beat Avenue, 96 beats a minute
+| Kick | ●··· ●··· ●··· ●··· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ●·●· ●·●· ●·●· ●·●· |
+## Bass Bounce, 100 beats a minute
+| Kick | ●··· ··●· ··●· ···· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ●·●● ●·●· ●·●● ●·●· |
+## Moving Melody, 104 beats a minute
+| Kick | ●··· ●··· ●··· ●··· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ··●· ··●· ··●· ··●· |
+## Syncopation Station, 110 beats a minute
+| Kick | ●··● ··●· ··●· ·●·· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ●●●● ●●●● ●●●● ●●●● |
+## Vertical Verse, 112 beats a minute
+| Kick | ●··· ●··· ●··· ●··· |
+| Snare | ···· ●··● ···· ●··· |
+| Hat | ●·●· ●·●· ●·●· ●·●· |
+## Static Storm, 120 beats a minute
+| Kick | ●··· ●··· ●··· ●··· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ●·●● ●·●● ●·●● ●·●● |
+## Grand Finale, 128 beats a minute
+| Kick | ●··· ●··· ●··· ●··· |
+| Snare | ···· ●··· ···· ●··· |
+| Hat | ●·●· ●·●· ●·●· ●·●· |
+- Tap the kick with your foot and the snare with your hand.
+- In Static Storm the static changes with the snare. That is why it is worth knowing.
+# Questions
+fig @p4-2
+## Do I need to know anything about music?
+No. If you can count to four you are ready, and if you cannot, the dots will do it for you.
+## Can I play with the sound off?
+You can. The dots still work. It is a bit like dancing in a library.
+## Does it matter which jump is on the beat?
+Any of them. Each one on the beat goes higher and adds to your streak.
+## Do the notes come back if I fall?
+You do not lose the ones you have.
+## Do I need them all?
+Not to finish. You need them, and a good time, for the top medal.
+## Why is the platform there on the screen but I fall through it?
+That is the outline. It is showing you where it is going to be.
+# Medals
+| Medal | For |
+| Played | Finishing |
+| In tempo | Finishing within par |
+| Standing ovation | Within par, with every note, in the same run |
+~ First Steps: Played
+~ First Steps: In tempo
+~ First Steps: Standing ovation
+~ Off-Beat Avenue: Played
+~ Off-Beat Avenue: In tempo
+~ Off-Beat Avenue: Standing ovation
+~ Bass Bounce: Played
+~ Bass Bounce: In tempo
+~ Bass Bounce: Standing ovation
+~ Moving Melody: Played
+~ Moving Melody: In tempo
+~ Moving Melody: Standing ovation
+~ Syncopation Station: Played
+~ Syncopation Station: In tempo
+~ Syncopation Station: Standing ovation
+~ Vertical Verse: Played
+~ Vertical Verse: In tempo
+~ Vertical Verse: Standing ovation
+~ Static Storm: Played
+~ Static Storm: In tempo
+~ Static Storm: Standing ovation
+~ Grand Finale: Played
+~ Grand Finale: In tempo
+~ Grand Finale: Standing ovation
+# Badges
+fig @m-badges
+They light up by themselves.
+~ **First number**: Finish a song.
+~ **Not one fall**: Finish a level without falling.
+~ **Under par**: Beat the par time on a level.
+~ **Ahead of yourself**: Beat your own ghost.
+~ **The whole set**: Finish all 8 songs.
+~ **Top marks**: Earn the highest medal on every level.
+~ **Play it backwards**: Finish a mirror song.
+~ **Both sides of the glass**: Finish every mirror level.
+~ **Gravity always wins**: Fall 100 times.
+There are twelve altogether. The rest you can find by yourself.
+# The Menu
+fig @m-pause
+Press {Esc}, or Start on a controller, while you are playing. The game stops while the menu is open.
+| In the menu | What it does |
+| Resume | Carry on |
+| Restart level | The same song, from the top |
+| Levels | Choose another one |
+| Title screen | Back to the front |
+| Sound | Off, quiet, normal or loud |
+| Look speed | Slow, normal or fast |
+| Up and down | Normal or inverted |
+| Screen shake and blur | On or off |
+| Ghost of your best run | On or off |
+| Controls | A list of every key and button |
+| Take a photo | Saves the view, without the buttons on top |
+| Picture quality | Automatic, high, medium or low |
+| Full screen | Fills the screen |
+| Back to DOS | Leaves the game |
+fig @m-settings
+**Settings** on the title screen opens the same list, without the song.
+- If you turn the sound down, turn it down only a little. The music is how you know when to jump.
+# If You Are Stuck
+- **You always land on nothing.** You are jumping when the platform appears. Jump one beat before.
+- **You are always a little late.** Press on the beat, not after you have heard it.
+- **The six-beat ones.** Watch the platform go round once without moving. Then count from when it comes in.
+- **The high ledge.** You need to be on the beat for that one.
+- **The slider.** Jump when it is coming toward you, not when it is close.
+| Trouble | Try this |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Amp | A loudspeaker. Saves your place |
+| Bar | Four beats |
+| Beat | One dot at the top of the screen |
+| Chart | A map of a song |
+| Off beat | The bit between the numbers. Say "and" |
+| Pad | A drum that throws you |
+| Par | A time worth beating |
+| Pattern | When a platform is there and when it is not |
+| Static | Red, buzzing, not for you |
+| Streak | Jumps on the beat, one after another |
+| Tempo | How fast it goes |
+# My Best Nights
+| Song | Par | First time | Best time | Best streak |
+| First Steps | 40 | . | . | . |
+| Off-Beat Avenue | 45 | . | . | . |
+| Bass Bounce | 48 | . | . | . |
+| Moving Melody | 55 | . | . | . |
+| Syncopation Station | 55 | . | . | . |
+| Vertical Verse | 60 | . | . | . |
+| Static Storm | 58 | . | . | . |
+| Grand Finale | 75 | . | . | . |

@@ -1,0 +1,2430 @@
+logo ZOO / GARDEN
+code zoog
+band #b5533a
+frame #5f8a5c
+deep #14472a
+icon fox
+save Your habitats, stories and vet career are kept in this browser.
+pic d-achievements.webp Achievements
+pic d-attributes.webp What this one is like
+pic d-beds.webp Beds, from plain to grand
+pic d-feed.webp What there is to eat
+pic d-help.webp How to play, inside the game
+pic d-kitchen.webp The kitchen
+pic d-petpedia.webp The encyclopedia
+pic d-play.webp Things to play with
+pic d-settings.webp Settings
+pic d-shortcuts.webp The list of keys
+pic d-stats.webp Your record as a keeper
+pic d-store.webp The store
+pic d-vet.webp A check-up for your own animal
+pic d-wardrobe.webp The wardrobe
+pic do-pet.webp Stroking, by hand
+pic picker.webp Choosing a red panda
+pic play.webp A red panda at home
+pic sp-ape.webp Great Apes & Gibbons
+pic sp-axolotl.webp Axolotl
+pic sp-beardie.webp Bearded Dragon
+pic sp-bird.webp Birds
+pic sp-capybara.webp Capybara
+pic sp-cat.webp Cats
+pic sp-chinchilla.webp Chinchillas
+pic sp-deer.webp Deer
+pic sp-degu.webp Degus
+pic sp-dog.webp Dogs
+pic sp-fennec.webp Fennec Fox
+pic sp-fish.webp Fish
+pic sp-fox.webp Foxes
+pic sp-frog.webp Frogs
+pic sp-gerbil.webp Gerbils
+pic sp-glider.webp Sugar Glider
+pic sp-guineapig.webp Guinea Pigs
+pic sp-hamster.webp Hamsters
+pic sp-hedgehog.webp Hedgehogs
+pic sp-kinkajou.webp Kinkajou
+pic sp-lemur.webp Lemurs & Prosimians
+pic sp-lizard.webp Lizards
+pic sp-meerkat.webp Meerkat
+pic sp-monkey.webp Monkeys
+pic sp-mouse.webp Mice
+pic sp-otter.webp Otters
+pic sp-possum.webp Opossums & Possums
+pic sp-rabbit.webp Rabbits
+pic sp-raccoon.webp Raccoon
+pic sp-rat.webp Rats
+pic sp-redpanda.webp Red Panda
+pic sp-skunk.webp Skunk
+pic sp-snake.webp Snakes
+pic sp-squirrel.webp Squirrels
+pic sp-tortoise.webp Tortoises & Turtles
+pic sp-wallaby.webp Wallabies
+pic sp-weasel.webp Weasels & Ferrets
+pic sp-wildcat.webp Exotic Cats
+pic title.webp The title screen
+pic v-1.webp A patient on the table
+pic v-2.webp The findings so far
+pic v-ex0.webp The visual exam
+pic v-ex3.webp Taking a temperature
+= story Before the Gates Open
+It is early, and there is dew on everything. In half an hour somebody will want bamboo, and somebody else will want fish, and Admiral will want to know who you are, in a voice that is not quite your aunt's.
+Admiral is a parrot. He knows most of a sentence. He has been keeping the end of it for somebody that he trusts.
+There are three hundred and one animals here. You need not learn all of their names today. They already know yours.
+= quest Right Food, Right Warmth, Right Water
+fig 2 right
+Choose an animal, and give it a place that suits it. A snake wants a warm end and a cool end. A fish wants clean water. A red panda wants bamboo, a tree, and for you to go away for a bit.
+There are 36 species, and each one has its own story in five parts.
+$ The habitat comes first. An animal in the right place needs much less looking after.
+= part Learning the Ropes @sp-redpanda
+The gates, the bars, and what everybody would like for breakfast.
+# Choosing an Animal
+screen 0
+1 8,12 Habitats: Show only jungle, aquarium, terrarium, pasture and so on.
+2 7,29 Beginner: Start with these. Nobody will think less of you.
+3 21,34.5 Stars: How hard they are to keep. Five stars is expert.
+4 45,42 The animal: Drag to turn it round.
+5 88,55 What it needs: Life span, food, temperature and when it is awake.
+6 88,72 Did you know: Something to tell the visitors.
+7 91,32 Status: The lit circle says how it is doing in the wild. Some of these are very rare. This is a dream zoo, and not a shopping list.
+# Using the Controller
+controls
+& Quick actions: The first nine buttons on the dock.
+# Making a Home
+| Habitat | Who lives there | What matters |
+| Jungle | Red panda, parrots | Height, leaves and shade |
+| Aquarium | Fish, from guppies to discus | Clean water, and small meals |
+| Terrarium | Snakes | A warm end and a cool end |
+| Pasture | Deer | Grass, and company |
+| Bedding box | Hamsters, mice | Deep bedding, a wheel and a hide |
+fig 1
++ thermo Warmth: Look at the numbers on its card, and match them.
++ water Water: To drink, to swim in, or to wash one's supper in.
++ bowl Food: The right sort, and then the right amount.
++ question Things to Do: Hide food in a puzzle. A bored raccoon is everybody's problem.
+# The Zoo Vet
+Somebody is not eating. That is all that you know.
+- Choose your tests. Each one costs time and money.
+- Read the X-ray. Look at both sides, and see what is different.
+- Decide, treat, and see how they are in the morning.
+- Do it well and your reputation grows. Then people bring you the hard ones.
+## Hints
+- Feed fish only what they can eat in two minutes.
+- Playing dead is not a trick that an opossum does. It is fright. Go away quietly.
+- Earn full trust before you ask a parrot for a secret.
+fig 3
+# Ways to Play
+fig @title
++ hand Sandbox: Everything is free. Any animal, unlimited coins, and the weather is up to you. You can stop the bars going down, or stop anybody falling ill.
++ book Story: Each kind of animal has a story in five parts. Do what each part asks, and earn coins for the next.
++ medkit Zoo vet: A row of patients, a table of instruments, and a reputation to look after.
+The title screen has two sets of animals. **Exotic animals** is the usual one. **Cats and dogs too** adds a hundred breeds of each.
+! Each way to play keeps its own animals and its own coins. You can have all three going at once.
+# Reading the Bars
+fig @play
+| Bar | What brings it back up |
+| Hunger | The right food. The store puts a tick on what suits your animal |
+| Thirst | Fresh water |
+| Energy | Sleep. Leave it alone |
+| Fun | Toys, puzzles, training |
+| Hygiene | Brushing, a bath, a clean home |
+| Social | Stroking, and your company |
+| Health | All of the others, and the vet |
+- The more stars an animal has, the faster its bars go down, the fussier it is about its home, and the more often it is ill.
+- Point at a bar to see how fast it is changing.
+$ Health follows the rest. If it is falling, look for the short bar that is pulling it down.
+# The Right Home
+fig @sp-frog
+An animal that is too hot, too cold or in dirty water goes downhill whatever you feed it. Open **Habitat** and look at three things.
++ thermo Temperature: Each animal has a range that it likes. It is in the table in its chapter.
++ water Damp: Frogs and geckos like a good misting. Chinchillas do not.
++ fish Water: For fish and axolotls. Change some of it, a little and often.
+- Story chapters sometimes ask for a number of hours with the home just right. Set it once, and then leave it.
+# Hands-On Care
+fig @do-pet
+Most jobs are done by hand. A tool follows your mouse or your finger.
+- **Feed:** pick something with a tick beside it. A right click on the animal gives it something quickly.
+- **Pet:** click, or stroke slowly.
+- **Play:** choose a toy and throw it. Fish and snakes would rather you did not.
+- **Brush:** along the coat, from head to tail. The B key goes straight to the brush.
+- **Bath:** lather, then rinse until the bubbles have gone.
+- **Train:** little and often. Bored animals learn nothing, and neither do tired ones.
+- If you are in a hurry, every job has a **Skip**.
+! Some animals sleep in the day. Wake one and it will be grumpy, and it is entitled to be.
+# Your First Day
+fig @picker
+- Choose **New sandbox**. Nothing can go wrong there.
+- Press **Beginner** in the list, and pick somebody with one or two stars.
+- Drag to turn it round, read its card, and take it home.
+- Fill the food and water. Then stop, and watch what it does.
+- Open **Habitat**. Put the temperature in the middle of what it likes.
+- Play one game. Give it one good brush.
+- Now try **New story** with the same kind of animal. You will know what you are doing.
+$ One animal, looked after, is worth more than six that are not.
+# A Plan for the First Week
+| Day | Try |
+| 1 | One easy animal in the sandbox |
+| 2 | Its story, up to the third part |
+| 3 | A meal from the kitchen |
+| 4 | A fish. Learn about water |
+| 5 | The first three patients in Zoo vet |
+| 6 | Somebody with four stars |
+| 7 | Finish a story |
+# Every Key
+fig @d-shortcuts
+| Key | What it does |
+| {1} to {9} | The actions on the dock |
+| {Tab} | Next animal |
+| {Space} | Pause |
+| {B} | Brush |
+| {L} | Lights |
+| {N} | Names above their heads |
+| {H} | Hide everything but the animal |
+| {P} | Take a picture |
+| {C} | The camera goes round by itself |
+| {V} | Move the camera freely |
+| {R} | Put the camera back. So does a double click |
+| Arrows or {W} {A} {S} {D} | Turn |
+| {+} {-} | Closer, further |
+| {?} | This list, in the game |
+| {Esc} | Close |
+# Who to Start With
+fig @picker
+The game marks every animal from one to five for how much looking after it needs. Start low. There is no prize for starting high.
+| How hard | Who |
+| 1 | Gerbils |
+| 2 | Mice, Rats, Fish, Hamsters, Cats, Dogs, Rabbits, Guinea Pigs |
+| 3 | Weasels & Ferrets, Opossums & Possums, Birds, Snakes, Hedgehogs, Axolotl, Bearded Dragon, Skunk, Lizards, Tortoises & Turtles, Frogs, Degus |
+| 4 | Raccoon, Squirrels, Chinchillas, Sugar Glider, Capybara, Monkeys, Lemurs & Prosimians, Kinkajou, Wallabies, Foxes, Meerkat |
+| 5 | Deer, Fennec Fox, Red Panda, Great Apes & Gibbons, Otters, Exotic Cats |
+- Some breeds are harder than others of the same kind. Look at the card before you choose.
+= part The Animals @sp-fennec
+Thirty-eight kinds, one at a time, with their stories.
+# How to Read These Pages
+There is a chapter for each of the 38 kinds of animal, in the order that the game has them.
+- **The table** is the short answer to most questions.
+- **The advice** is what the game's own encyclopedia says about keeping it.
+- **The story** lists every chapter and what you have to do in it. The endings are left for you.
+! The facts are the ones in the game. If you have one of these at home, ask your own vet and not a booklet.
+## Awake at night
+These sleep in the day, and do not like to be woken: raccoon, opossums & possums, mice, rats, hamsters, chinchillas, hedgehogs, fennec fox, sugar glider, skunk, kinkajou, wallabies, foxes and exotic cats.
+# Raccoon
+fig @sp-raccoon right
+Brilliant, dexterous and mischievous. Needs huge amounts of enrichment (puzzle feeders, water play), an omnivore diet and secure spaces. Legal to keep only in some places and usually needs a permit.
+| About this one | |
+| Scientific name | Procyon lotor (family Procyonidae) |
+| Comes from | North and Central America; introduced to Europe and Japan |
+| Life span | 10–15 years in captivity |
+| Size | 40–70 cm body plus a 20–40 cm ringed tail; 4–9 kg |
+| Lives in | A room indoors |
+| Likes it | 54–82 °F (12–28 °C) |
+| How hard | 4 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Forest edges, wetlands and cities. Raccoons are mostly nocturnal, extremely dexterous omnivores. Their front paws have thousands of touch receptors, which is why they “wash” and feel food in water.
+- **You can:** feed, water, pet, play, brush, clean, train and bathe.
+- **Company:** Loosely social. Related females share areas, and males are more solitary.
+- **Things to do:** Puzzle feeders, shallow water tubs to forage in, climbing structures, digging boxes, frozen treats.
+- **Watch for:** Obesity, dental disease, roundworm (Baylisascaris), canine distemper, rabies risk in wild animals.
+- **For real:** Legal only in some places and often needs a permit. Adults can be destructive and nippy, and they need a raccoon-proofed room plus outdoor space.
+! Did you know? Raccoons' front paws have up to four times more touch receptors than their hind paws – they “see” with their hands.
+## Story: The Midnight Bandit
+A storm knocks a tiny raccoon kit out of an attic nest. The wildlife center is full, so they hand the orphan – and a permit – to you.
+| Chapter | What to do |
+| 1. Bottle Baby | The kit is cold and hungry. Keep it fed, watered and close. **To finish:** feed it 3 times, give it water twice and pet it 3 times. |
+| 2. Tiny Hands | Raccoons “see” with their paws. Give Bandit things to touch, wash and solve. **To finish:** play with it 4 times, buy something and reach a bond of 25. |
+| 3. The Great Pantry Heist | Bandit raided the kitchen! Channel that genius: cook a proper forage meal and keep the den clean. **To finish:** cook a meal, serve a home-made meal twice and clean up 3 times. |
+| 4. Check-up | Raccoons can carry roundworm and distemper. A vet visit keeps everyone safe. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Masked & Marvelous | Prove Bandit is thriving: a strong bond and a happy week. **To finish:** reach a bond of 60, look after it for 3 days and train it 3 times. |
+### 7 kinds
+Common Raccoon, Albino Raccoon, Blonde Raccoon, Melanistic Raccoon, Cinnamon Raccoon, Crab-eating Raccoon, Cozumel Pygmy Raccoon.
+# Weasels & Ferrets
+fig @sp-weasel right
+Obligate carnivores with very fast metabolisms – they need meat-based food available often. Playful, curious, and prone to chewing hazards. Ferrets sleep up to 18 hours a day.
+| About them | |
+| Scientific name | Family Mustelidae; the domestic ferret is Mustela furo |
+| Comes from | Wild weasels across the Northern Hemisphere; ferrets were domesticated in Europe over 2,000 years ago |
+| Life span | 6–10 years (ferrets) |
+| Size | Least weasel 15–20 cm and 30–60 g (the smallest carnivore); ferret 35–50 cm and 0.7–2 kg |
+| Lives in | A room indoors |
+| Likes it | 50–79 °F (10–26 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Weasels and stoats are fierce, fast hunters of rodents and rabbits. Ferrets were bred to flush rabbits from burrows.
+- **You can:** feed, water, pet, play, brush, clean, train and bathe.
+- **Company:** Wild species are solitary. Ferrets are playful and usually happiest in pairs or groups.
+- **Things to do:** Tunnels, ball pits, digging boxes, scent trails and several hours of supervised free-roaming a day.
+- **Watch for:** Ferrets: adrenal disease, insulinoma, lymphoma, intestinal foreign bodies and deadly estrus in unspayed females. They sleep 14–18 hours a day.
+- **For real:** Ferrets are legal in most places but banned in California, Hawaii and New York City. Wild weasels are not pets.
+! Did you know? Ferrets do a “weasel war dance” – sideways hops and back-arching – when they’re happy.
+## Story: The Dooking Dynamo
+A rescue charity calls: a ferret named Noodle was found living in a storm drain. Thin, scared and full of untapped zoomies.
+| Chapter | What to do |
+| 1. Out of the Drain | Noodle is underweight. Meat-rich meals, little and often. **To finish:** feed it 4 times, give it water twice and clean up once. |
+| 2. The Weasel War Dance | Ferrets need hours of play. Tunnels, wands, chase! **To finish:** play with it 5 times, buy something and pet it 3 times. |
+| 3. Duck Soup Day | Cook the legendary ferret “duck soup” for a picky eater. **To finish:** cook a meal, serve a home-made meal and give it a bath. |
+| 4. Vet Wisdom | Ferrets are prone to adrenal disease and insulinoma. Schedule a check. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Business of Ferrets | Show the charity a bonded, healthy ferret. **To finish:** reach a bond of 60, train it 3 times and look after it for 3 days. |
+### 10 kinds
+Least Weasel, Long-tailed Weasel, Stoat (Summer Coat), Ermine (Winter Stoat), Sable Ferret, Albino Ferret, Champagne Ferret, Panda Ferret, American Mink, European Polecat.
+# Opossums & Possums
+fig @sp-possum right
+Gentle, nocturnal marsupials. Need a calcium-balanced omnivore/insectivore diet to avoid metabolic bone disease, climbing branches and dark hideaways. “Playing possum” is an involuntary fear response.
+| About them | |
+| Scientific name | Didelphis virginiana (American opossums); Trichosurus and Pseudocheirus (Australian possums) |
+| Comes from | Virginia opossum: North and Central America. Brushtail and ringtail possums: Australia |
+| Life span | 2–4 years (Virginia opossum) |
+| Size | Virginia opossum 35–50 cm plus a bare prehensile tail; 2–6 kg |
+| Lives in | A room indoors |
+| Likes it | 57–82 °F (14–28 °C) |
+| How hard | 3 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+North America’s only marsupial. Opossums “play dead” when threatened, eat ticks, carrion and fruit, and are highly resistant to rabies. Australian possums are tree-dwelling and unrelated.
+- **You can:** feed, water, pet, play, brush and clean.
+- **Company:** Solitary and nomadic.
+- **Things to do:** Climbing branches, pouches and hides, scatter-feeding insects, fruit and vegetables.
+- **Watch for:** Metabolic bone disease from a poor calcium:phosphorus diet, obesity, dental disease. They live only 2–4 years.
+- **For real:** Usually only licensed wildlife rehabilitators may keep them. Australian possums are protected native wildlife.
+! Did you know? Virginia opossums are North America’s only marsupial and can eat thousands of ticks a season.
+## Story: Pouch of Seven
+A mother opossum was hit by a car; her joeys survived in her pouch. You take in the smallest one, who promptly plays dead.
+| Chapter | What to do |
+| 1. Tiny Joey | Keep the joey warm, fed and calm. **To finish:** feed it 3 times, give it water twice and keep its home just right for 4 hours. |
+| 2. Bones of Steel | Captive possums get metabolic bone disease without calcium. Cook a balanced calcium plate. **To finish:** cook a meal, serve a home-made meal twice and buy something. |
+| 3. Night Owl | Possums are nocturnal. Respect sleep, enrich their nights. **To finish:** play with it 3 times, clean up twice and pet it 3 times. |
+| 4. Tick Eater | Possums groom off thousands of ticks. Groom and check health. **To finish:** brush it twice, take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Ambassador | A calm, bonded possum is ready for the classroom. **To finish:** reach a bond of 55 and look after it for 3 days. |
+### 6 kinds
+Virginia Opossum, Leucistic Opossum, Black-phase Opossum, Cinnamon Opossum, Common Brushtail Possum, Common Ringtail Possum.
+# Deer
+fig @sp-deer right
+Wild ungulates that need acres of fenced space, browse (leaves, twigs) rather than bread or corn, herd companions and specializt vets. Bucks become dangerous in rut. Usually requires a game-farm licence.
+| About this one | |
+| Scientific name | Family Cervidae |
+| Comes from | Every continent except Antarctica and Australia (introduced there) |
+| Life span | 10–20 years |
+| Size | From Reeves’s muntjac (10–18 kg) to red deer stags (up to 240 kg) |
+| Lives in | Pasture |
+| Likes it | 5–86 °F (-15–30 °C) |
+| How hard | 5 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Browsing and grazing ruminants. Males of most species grow and shed antlers every year; reindeer are the only species where females also grow them. Fawns hide motionless while their mother feeds.
+- **You can:** feed, water, pet, brush, clean and walk.
+- **Company:** Herds, especially females and young. Males often live apart outside the rut.
+- **Things to do:** Large paddocks, browse branches, salt licks, shelter and companions of their own species.
+- **Watch for:** Chronic wasting disease, parasites, hoof problems. Bucks in rut can be dangerous; hand-reared bucks are the most dangerous of all.
+- **For real:** Needs licences in most countries and a large, high-fenced pasture. Never approach wild fawns.
+! Did you know? Antlers are the fastest-growing bone in the animal kingdom – up to 2.5 cm a day.
+## Story: The Fawn in the Fern
+A fawn has been alone in your meadow for two days and the licensed rehabber says the doe isn’t coming back. You have a pasture, a fence and a lot to learn.
+| Chapter | What to do |
+| 1. Leave It Be? | Usually fawns should be left alone – but this one is truly orphaned. Feed and water carefully. **To finish:** feed it 3 times, give it water 3 times and keep its home just right for 4 hours. |
+| 2. No Bread, Please | Deer need browse, not bread or corn. Buy proper browse and cook a browse bundle. **To finish:** buy something, cook a meal and serve a home-made meal twice. |
+| 3. Walks in the Woods | Exercise and gentle grooming build trust. **To finish:** take it for 3 walks, brush it twice and pet it 3 times. |
+| 4. Hoof Care | Ungulates need specializt vets. Get a check-up. **To finish:** take it to the vet, clean up 3 times and keep it in a great mood for 6 hours. |
+| 5. Sanctuary | A thriving deer earns you a sanctuary licence. **To finish:** reach a bond of 55 and look after it for 4 days. |
+### 12 kinds
+White-tailed Doe, White-tailed Buck, White-tailed Fawn, Fallow Deer, White Fallow Deer, Sika Deer, Reeves’s Muntjac, Reindeer, Mule Deer, Chital (Axis Deer), Key Deer, Red Deer Stag.
+# Birds
+fig @sp-bird right
+Highly social and intelligent. Parrots need hours of interaction, foraging toys and a pellet-based diet with fresh “chop”; seed-only diets cause disease. Avoid avocado, chocolate, caffeine, salt and non-stick pan fumes.
+| About them | |
+| Scientific name | Class Aves: parrots (Psittaciformes), finches and canaries (Passeriformes), doves, owls, corvids |
+| Comes from | Worldwide; most pet parrots come from Australia, Africa and South America |
+| Life span | 5–80 years depending on species |
+| Size | Zebra finch 10 cm; hyacinth macaw 100 cm |
+| Lives in | Aviary |
+| Likes it | 61–86 °F (16–30 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+Parrots are flock animals that fly kilometres every day and spend hours foraging. Many are as intelligent as young children, and corvids use tools.
+- **You can:** feed, water, pet, play, clean, train and mist.
+- **Company:** Highly social. A lone parrot needs hours of daily interaction.
+- **Things to do:** Foraging toys, shreddable materials, daily out-of-cage flight, bathing, training and puzzle feeders.
+- **Watch for:** Feather plucking, psittacosis, fatty liver from seed-only diets, egg binding, toxic fumes from non-stick (PTFE) pans.
+- **For real:** Large parrots can outlive their owners (60–80 years). Wild-caught birds and many species are restricted under CITES. Owls and ravens need special licences.
+! Did you know? African gray parrots can learn hundreds of words and understand concepts like color and number.
+## Story: The Parrot Who Knew Too Much
+Your late great-aunt left you her house, her debts... and a 40-year-old parrot named Admiral who keeps repeating a mysterious phrase.
+| Chapter | What to do |
+| 1. New Flock | Admiral is grieving. Feed, talk and stay close. **To finish:** feed it 3 times, give it water twice and pet it 4 times. |
+| 2. Seeds Are Junk Food | A seed-only diet is unhealthy. Make a rainbow chop. **To finish:** cook a meal, serve a home-made meal twice and buy something. |
+| 3. Bright Minds | Parrots need foraging and training every day. **To finish:** play with it 4 times, train it 3 times and mist its home twice. |
+| 4. Avian Vet | Feather health check and beak trim. **To finish:** take it to the vet, clean up 3 times and keep it in a great mood for 6 hours. |
+| 5. The Phrase | Earn Admiral’s full trust to hear the secret. **To finish:** reach a bond of 65, train it 3 times and look after it for 3 days. |
+### 24 kinds
+Budgerigar (Green), Budgerigar (Sky Blue), Cockatiel, African Gray Parrot, Scarlet Macaw, Blue-and-Gold Macaw, Hyacinth Macaw, Sulphur-crested Cockatoo, Galah, Peach-faced Lovebird, Sun Conure, Green-cheeked Conure, Eclectus (Male), Eclectus (Female), Rainbow Lorikeet, Blue-fronted Amazon, Monk Parakeet, Canary, Zebra Finch, Gouldian Finch, Diamond Dove, Rock Pigeon, Barn Owl, Common Raven.
+# Squirrels
+fig @sp-squirrel right
+Hyperactive climbers that need tall enclosures, rodent blocks plus vegetables (nuts as treats only – too many cause calcium deficiency) and things to gnaw. Flying squirrels are nocturnal and very social.
+| About them | |
+| Scientific name | Family Sciuridae: tree squirrels, flying squirrels, chipmunks, ground squirrels and prairie dogs |
+| Comes from | Every continent except Australia and Antarctica |
+| Life span | 6–12 years in captivity |
+| Size | Southern flying squirrel 50–110 g; Indian giant squirrel up to 2 kg |
+| Lives in | Garden |
+| Likes it | 41–86 °F (5–30 °C) |
+| How hard | 4 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Scatter-hoarders that bury thousands of nuts a year and help plant forests. Flying squirrels glide on a skin membrane (patagium); prairie dogs live in huge “towns” with complex alarm calls.
+- **You can:** feed, water, pet, play, clean and handle gently.
+- **Company:** Tree squirrels are mostly solitary. Prairie dogs and ground squirrels are colonial.
+- **Things to do:** Climbing branches, nest boxes, whole nuts to crack, digging substrate for ground species.
+- **Watch for:** Metabolic bone disease (they need calcium and UVB), overgrown incisors, injuries from falls.
+- **For real:** Native wild squirrels are usually protected. Rescued babies should go to a wildlife rehabilitator. Prairie dog trade was restricted in the US after a 2003 monkeypox outbreak.
+! Did you know? Squirrels plant thousands of trees each year by forgetting where they buried nuts.
+## Story: Nutty Professor
+A baby squirrel falls from a drey into your garden, eyes still closed. The rehabber can’t take it until it’s weaned – so you’re the foster parent.
+| Chapter | What to do |
+| 1. Eyes Closed | Keep the kit warm and well fed. **To finish:** feed it 3 times, give it water twice and pet it twice. |
+| 2. Not Just Nuts | Too many nuts weaken bones. Cook a balanced veg bowl. **To finish:** cook a meal and serve a home-made meal twice. |
+| 3. Parkour | Squirrels need climbing and foraging. **To finish:** play with it 5 times, buy something and clean up twice. |
+| 4. Pre-release Check | A vet must clear her before release. **To finish:** take it to the vet, keep it in a great mood for 6 hours and handle it gently twice. |
+| 5. Soft Release | Strong, wild and happy. **To finish:** look after it for 3 days and reach a bond of 45. |
+### 11 kinds
+Eastern Gray Squirrel, Black Squirrel, Albino Gray Squirrel, Eurasian Red Squirrel, American Red Squirrel, Fox Squirrel, Southern Flying Squirrel, Eastern Chipmunk, Thirteen-lined Ground Squirrel, Black-tailed Prairie Dog, Indian Giant Squirrel.
+# Mice
+fig @sp-mouse right
+Tiny, quick and social (females do best in groups). Need deep bedding to burrow, a solid wheel, lab blocks as the staple and fresh veg as extras. Ammonia from dirty bedding causes respiratory disease.
+| About this one | |
+| Scientific name | Mus musculus (fancy mouse); Acomys (spiny mice); Micromys (harvest mice); Peromyscus (deer mice) |
+| Comes from | House mice originally from Asia, now worldwide alongside humans |
+| Life span | 1.5–3 years |
+| Size | 7–10 cm body; 20–40 g |
+| Lives in | Bedding box |
+| Likes it | 64–79 °F (18–26 °C) |
+| How hard | 2 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Mostly nocturnal and highly curious. Mice talk to each other in ultrasonic calls, and males “sing” to females.
+- **You can:** feed, water, pet, play, clean and handle gently.
+- **Company:** Females live happily in groups. Adult males usually fight and are kept alone or with neutered companions.
+- **Things to do:** Deep bedding to burrow in, solid exercise wheels (at least 20 cm), climbing ropes, cardboard tubes, scatter feeding.
+- **Watch for:** Respiratory infections, tumors, barbering (fur chewing) and ringtail in low humidity. They live 1.5–2.5 years.
+- **For real:** Legal almost everywhere. Buy from ethical breeders or rescues. Avoid pine and cedar bedding.
+! Did you know? Mice “sing” ultrasonic love songs too high-pitched for humans to hear.
+## Story: Small World
+You win a “mystery prize” at the school fair: two fancy mice in a tiny box. They deserve a much bigger world.
+| Chapter | What to do |
+| 1. Rescue From the Box | Give them food, water and a proper home. **To finish:** feed it 3 times, give it water 3 times and buy something. |
+| 2. Deep Bedding | Mice love to burrow. Keep things clean to protect their lungs. **To finish:** clean up 3 times and play with it 3 times. |
+| 3. Millet Chef | Cook a foraging mix. **To finish:** cook a meal, serve a home-made meal twice and handle it gently twice. |
+| 4. Wellness Check | Ask a vet about mycoplasma prevention. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Science Fair | Show off a thriving, trusting mouse. **To finish:** reach a bond of 50 and look after it for 3 days. |
+### 14 kinds
+Agouti Fancy Mouse, Black Fancy Mouse, Pink-eyed White Mouse, Champagne Mouse, Broken Marked Mouse, Siamese Mouse, Satin Fawn Mouse, Long-haired Mouse, Rex Mouse, Dutch Mouse, Brindle Mouse, Spiny Mouse, Harvest Mouse, Deer Mouse.
+# Rats
+fig @sp-rat right
+Affectionate, clever and trainable – they learn names and tricks. Must live in pairs or groups. Prone to respiratory infections (Mycoplasma) and tumors, so clean bedding and a lab-block diet matter.
+| About them | |
+| Scientific name | Rattus norvegicus (fancy rat); Rattus rattus (black rat) |
+| Comes from | Originally northern China and Mongolia; now worldwide |
+| Life span | 2–3 years |
+| Size | 20–25 cm body plus an equal-length tail; 250–600 g |
+| Lives in | Bedding box |
+| Likes it | 64–79 °F (18–26 °C) |
+| How hard | 2 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Extremely intelligent and social. Rats laugh in ultrasound when tickled, free trapped friends in experiments and can learn their names.
+- **You can:** feed, water, pet, play, clean, train and handle gently.
+- **Company:** Must live in same-sex groups of two or more. A single rat becomes depressed.
+- **Things to do:** Multi-level cages, hammocks, foraging boxes, puzzle toys, daily free-range time, “digging” for peas in water.
+- **Watch for:** Mycoplasma respiratory disease, mammary tumors in females, bumblefoot. They live 2–3 years.
+- **For real:** Legal almost everywhere. Dumbo, rex and hairless rats are color and coat varieties of the same species.
+! Did you know? Rats laugh when tickled – at a pitch only bat detectors can pick up.
+## Story: Rat Race
+A lab-retirement program offers you a rat named Pip. She’s never seen sunlight, grass or a treat. Let’s change that.
+| Chapter | What to do |
+| 1. First Treat | Earn Pip’s trust with food and gentle hands. **To finish:** feed it 3 times, pet it 3 times and handle it gently twice. |
+| 2. Shunk Chef | Rat keepers swear by “shunk” mixes. Cook one! **To finish:** cook a meal, serve a home-made meal twice and give it water twice. |
+| 3. Clicker Genius | Rats learn tricks fast. Train Pip. **To finish:** train it 4 times, play with it 3 times and buy something. |
+| 4. Breathe Easy | Rats are prone to respiratory infections. Clean & check. **To finish:** clean up 3 times, take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Shoulder Rat | The ultimate bond. **To finish:** reach a bond of 70 and train it 3 times. |
+### 14 kinds
+Agouti Rat, Black Hooded Rat, Berkshire Rat, Dumbo Rat, Rex Rat, Hairless Rat, Siamese Rat, Russian Blue Rat, Husky Rat, Capped Rat, Black Rat, Pink-eyed White Rat, Manx (Tailless) Rat, Fawn Irish Rat.
+# Fish
+fig @sp-fish right
+Water quality is everything: cycle the tank before adding fish, test ammonia/nitrite/nitrate and do regular partial water changes. Match temperature to the species (goldfish and koi are cold-water; marine fish need salt water).
+| About this one | |
+| Scientific name | Ray-finned fishes (Actinopterygii): goldfish and koi, livebearers, characins, cichlids, labyrinth fish, marine reef fish |
+| Comes from | Freshwater and marine habitats worldwide; goldfish come from China and bettas from Thailand |
+| Life span | 2–40 years depending on species |
+| Size | Neon tetra 3 cm; silver arowana 90 cm |
+| Lives in | Aquarium |
+| Likes it | 72–82 °F (22–28 °C) |
+| How hard | 2 out of 5 |
+| Awake | By day |
+Each species has its own water chemistry (pH, hardness, salinity) and temperature. Goldfish were domesticated in China over 1,000 years ago from the Prussian carp.
+- **You can:** feed, clean, change the water and play.
+- **Company:** Schooling species (tetras, corydoras) need groups of 6 or more. Male bettas must live alone.
+- **Things to do:** Live plants, caves and driftwood, varied foods, appropriate current, dim-to-bright lighting cycles.
+- **Watch for:** Ammonia/nitrite poisoning (“new tank syndrome”), ich (white spot), fin rot, swim-bladder problems and dropsy.
+- **For real:** Cycle the tank for 4–6 weeks before adding fish. Never release fish into the wild: lionfish and goldfish have become invasive.
+! Did you know? Goldfish can remember things for months, not three seconds.
+## Story: The Little Lake
+Your neighbor is moving away and leaves you a dusty tank and a lone fish in a bowl. It’s time to build an underwater world.
+| Chapter | What to do |
+| 1. Out of the Bowl | Bowls are too small. Feed carefully and do a water change. **To finish:** feed it 3 times and change the water once. |
+| 2. The Nitrogen Cycle | Good bacteria turn ammonia into nitrate. Keep the water clean. **To finish:** clean up twice, change the water twice and keep its home just right for 6 hours. |
+| 3. Aquascaping | Buy decor or plants and keep your fish entertained. **To finish:** buy 2 things and play with it twice. |
+| 4. Fish Doctor | A fish vet check helps spot ich and fin rot early. **To finish:** take it to the vet and cook a meal. |
+| 5. Club Showcase | Keep a healthy tank for a few days. **To finish:** look after it for 3 days and keep it in a great mood for 8 hours. |
+### 26 kinds
+Common Goldfish, Comet Goldfish, Oranda Goldfish, Ryukin Goldfish, Black Moor Goldfish, Veiltail Betta (Red), Halfmoon Betta (Royal Blue), Koi Betta, Fancy Guppy, Neon Tetra, Freshwater Angelfish, Discus, Oscar, Clownfish (Ocellaris), Blue Tang, Yellow Tang, Mandarin Dragonet, Figure-8 Pufferfish, Dalmatian Molly, Red Wag Platy, Kohaku Koi, Showa Koi, Silver Arowana, Flowerhorn Cichlid, Red Lionfish, Bronze Corydoras.
+# Hamsters
+fig @sp-hamster right
+Solitary (Syrians must live alone), nocturnal and need a large enclosure with 15+ cm of bedding and a wheel at least 28 cm across for Syrians. Waking them causes stress and bites. Watch for “wet tail” in young hamsters.
+| About them | |
+| Scientific name | Subfamily Cricetinae: Mesocricetus auratus (Syrian), Phodopus (dwarf hamsters), Cricetulus griseus (Chinese) |
+| Comes from | Syrian hamster: northern Syria and southern Turkey. Dwarf hamsters: Central Asian steppes |
+| Life span | 2–3 years |
+| Size | Roborovski 4–5 cm; Syrian 13–18 cm |
+| Lives in | Bedding box |
+| Likes it | 64–79 °F (18–26 °C) |
+| How hard | 2 out of 5 |
+| Awake | At night |
+Solitary burrowers that run several kilometres a night and stuff food into stretchy cheek pouches to carry home. All pet Syrian hamsters descend from a litter captured in 1930.
+- **You can:** feed, water, pet, play, clean and handle gently.
+- **Company:** Syrian hamsters must live alone and will fight to the death. Some dwarf pairs can share space but often fall out.
+- **Things to do:** Floor space of at least 0.5 m², 20+ cm of burrowing bedding, a solid wheel of 28 cm or more for Syrians, sand baths, scatter feeding.
+- **Watch for:** Wet tail (diarrhea), diabetes in Campbell’s and winter whites, overgrown teeth, cheek-pouch impaction. They live 2–3 years.
+- **For real:** Legal almost everywhere. Small “starter” cages cause stress behaviors such as bar biting.
+! Did you know? A hamster’s cheek pouches stretch all the way to its shoulders.
+## Story: Cheeks McGee
+A pet store “starter cage” was a disaster: tiny wheel, no bedding. You rescue Cheeks, a grumpy Syrian hamster, and promise better.
+| Chapter | What to do |
+| 1. Upgrade | Big enclosure, deep bedding, proper wheel. Start with the basics. **To finish:** feed it 3 times, give it water twice and buy something. |
+| 2. Night Shift | Hamsters are nocturnal – let him sleep, play at night. **To finish:** play with it 4 times and clean up twice. |
+| 3. Cheek Stuffer | Cook a forage scatter for maximum hoarding. **To finish:** cook a meal and serve a home-made meal twice. |
+| 4. Wet Tail Watch | A vet check catches problems early. **To finish:** take it to the vet, handle it gently 3 times and keep it in a great mood for 6 hours. |
+| 5. Hand Tame | Cheeks trusts you at last. **To finish:** reach a bond of 55 and look after it for 3 days. |
+### 12 kinds
+Syrian Golden Hamster, Syrian Black Bear Hamster, Long-haired Teddy Bear Hamster, Syrian Cream Hamster, Syrian Banded Hamster, Syrian Cinnamon Hamster, Campbell’s Dwarf Hamster, Winter White Dwarf, Winter White (Sapphire), Winter White (Pearl), Roborovski Dwarf Hamster, Chinese Hamster.
+# Snakes
+fig @sp-snake right
+Ectotherms need a heat gradient (warm side and cool side), correct humidity for shedding and appropriately sized frozen-thawed prey every 1–3 weeks. Never feed live prey and never handle for 48 h after a meal.
+| About them | |
+| Scientific name | Suborder Serpentes: pythons, boas, colubrids (corn, king, milk, garter, hognose) |
+| Comes from | Ball pythons from West Africa; corn snakes from the south-eastern US; boas from Central and South America |
+| Life span | 10–30+ years |
+| Size | Rough green snake 60–80 cm; reticulated python up to 6+ m |
+| Lives in | Terrarium |
+| Likes it | 75–90 °F (24–32 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+Ectotherms that regulate their temperature by moving between warm and cool spots. They smell with their forked tongue and Jacobson’s organ, and constrictors kill by stopping blood flow.
+- **You can:** feed, water, handle gently, clean and mist.
+- **Company:** Solitary. Housing snakes together risks cannibalism and stress.
+- **Things to do:** A thermal gradient, several hides, climbing branches for arboreal species, a humidity box, a varied feeding schedule.
+- **Watch for:** Respiratory infections, mites, stuck shed (dysecdysis), regurgitation, burns from unguarded heaters, inclusion body disease in boids.
+- **For real:** Many morphs are bred in captivity. Large constrictors need licences in many regions; Florida restricts reticulated and Burmese pythons.
+! Did you know? Snakes smell with their tongues, flicking scent particles onto the Jacobson’s organ in the roof of the mouth.
+## Story: The Shed of Secrets
+A reptile rescue receives a neglected python that hasn’t eaten in months and has stuck shed. They ask you to rehab her.
+| Chapter | What to do |
+| 1. Heat Gradient | Get the temperature and humidity right first. **To finish:** keep its home just right for 6 hours and give it water twice. |
+| 2. Stuck Shed | Mist the enclosure to help her shed. **To finish:** mist its home 3 times and clean up twice. |
+| 3. First Meal | Offer appropriately sized frozen-thawed prey. **To finish:** feed it twice, buy something and cook a meal. |
+| 4. Respiratory Check | Make sure there’s no infection. **To finish:** take it to the vet and handle it gently 3 times. |
+| 5. Perfect Shed | Healthy and calm. **To finish:** look after it for 4 days and keep it in a great mood for 6 hours. |
+### 20 kinds
+Ball Python (Normal), Ball Python (Pastel), Ball Python (Albino), Ball Python (Piebald), Ball Python (Banana), Ball Python (Axanthic), Corn Snake (Normal), Corn Snake (Amelanistic), Corn Snake (Snow), Corn Snake (Anerythristic), California Kingsnake, Honduran Milk Snake, Boa Constrictor, Western Hognose, Eastern Garter Snake, Green Tree Python, Rosy Boa, Kenyan Sand Boa, Reticulated Python, Rough Green Snake.
+# Chinchillas
+fig @sp-chinchilla right
+The densest fur of any land mammal (~60 hairs per follicle). Overheat above ~77 °F (25 °C), so keep them cool. Never bathe in water – they need dust baths. Unlimited hay plus plain pellets; fruit and nuts cause digestive problems.
+| About them | |
+| Scientific name | Chinchilla lanigera (long-tailed chinchilla) |
+| Comes from | High Andes of northern Chile |
+| Life span | 15–20 years |
+| Size | 25–35 cm plus tail; 400–600 g |
+| Lives in | Bedding box |
+| Likes it | 50–73 °F (10–23 °C) |
+| How hard | 4 out of 5 |
+| Awake | At night |
+| In the wild | Endangered |
+Crepuscular rock-dwellers living in colonies at 3,000–5,000 m. Their fur has about 60 hairs per follicle, the densest of any land mammal, and they “fur slip” to escape predators.
+- **You can:** feed, water, pet, play, clean, dust bath and handle gently.
+- **Company:** Colonial. They do best in compatible pairs.
+- **Things to do:** Tall multi-level cages, daily dust baths in fine chinchilla sand, safe wood to chew, out-of-cage time in a cool room.
+- **Watch for:** Heat stroke above 77 °F (25 °C), dental malocclusion, gut stasis. They can live 15–20 years.
+- **For real:** The wild species is Endangered after the fur trade. All pets are captive-bred.
+! Did you know? Chinchillas have around 60 hairs per follicle – humans have 1–2.
+## Story: Dust Bath Diaries
+Someone abandoned a chinchilla in a cardboard box on a hot day. She’s overheating – move fast, keep it cool.
+| Chapter | What to do |
+| 1. Too Hot! | Chinchillas overheat above ~77 °F (25 °C). Keep her cool. **To finish:** keep its home just right for 6 hours, give it water twice and feed it twice. |
+| 2. Never Water | Get a dust bath house – water baths ruin their fur. **To finish:** buy something and give it 2 dust baths. |
+| 3. Hay Day | Unlimited hay and a herb forage. **To finish:** cook a meal, serve a home-made meal twice and clean up twice. |
+| 4. Teeth Check | Chinchilla teeth grow forever. See a vet. **To finish:** take it to the vet, play with it 3 times and keep it in a great mood for 6 hours. |
+| 5. Popcorn! | A happy, bonded chinchilla. **To finish:** reach a bond of 55 and look after it for 3 days. |
+### 10 kinds
+Standard Gray, Beige, White (Wilson), Black Velvet, Ebony, Violet, Sapphire, Mosaic, Brown Velvet, Pink White.
+# Hedgehogs
+fig @sp-hedgehog right
+Insectivores that need a high-protein, low-fat diet plus insects, a solid wheel (they run kilometres a night) and warmth – below ~68 °F (20 °C) they may attempt dangerous hibernation. Anointing (frothy spit on spines) is normal.
+| About them | |
+| Scientific name | Atelerix albiventris (African pygmy / four-toed hedgehog) |
+| Comes from | Central and East African savanna |
+| Life span | 4–6 years |
+| Size | 15–22 cm; 250–600 g |
+| Lives in | Bedding box |
+| Likes it | 72–82 °F (22–28 °C) |
+| How hard | 3 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Nocturnal insectivores that cover kilometres a night. They “self-anoint” by frothing at the mouth and spreading the saliva over their spines when they meet new smells.
+- **You can:** feed, water, pet, play, clean, handle gently and bathe.
+- **Company:** Solitary. Adults should be housed alone.
+- **Things to do:** A large solid wheel, tunnels, digging boxes, live insects to hunt, a warm hide.
+- **Watch for:** Wobbly hedgehog syndrome, obesity, mites, dental disease, hibernation attempts below 72 °F (22 °C) that can be fatal.
+- **For real:** Banned in some places (for example California, Hawaii and Georgia without a permit). European hedgehogs are wild and protected.
+! Did you know? A hedgehog has 5,000–7,000 quills, each replaced about once a year.
+## Story: Prickles & Patience
+A hedgehog named Bramble huffs and puffs at everyone. The rescue says he needs a patient human.
+| Chapter | What to do |
+| 1. Huff & Puff | Warmth, food and gentle presence. **To finish:** feed it 3 times, keep its home just right for 4 hours and give it water twice. |
+| 2. Midnight Marathon | A big solid wheel for night running. **To finish:** buy something, play with it 3 times and clean up twice. |
+| 3. Bug Buffet | Cook a protein bowl. **To finish:** cook a meal and serve a home-made meal twice. |
+| 4. Quill Check | Mites cause quill loss; see a vet. **To finish:** take it to the vet, handle it gently 3 times and give it a bath. |
+| 5. Uncurled | Trust achieved. **To finish:** reach a bond of 55 and look after it for 3 days. |
+### 5 kinds
+Salt & Pepper, Albino, Cinnamon, Snowflake, Chocolate.
+# Fennec Fox
+fig @sp-fennec right
+Tiny desert foxes with enormous ears for shedding heat. Extremely energetic, vocal, escape artists and diggers. Need a protein-rich diet with insects, warmth and an exotics vet. Not truly domesticated.
+| About this one | |
+| Scientific name | Vulpes zerda |
+| Comes from | Sahara Desert and North Africa |
+| Life span | 10–14 years |
+| Size | 24–41 cm; 0.7–1.6 kg |
+| Lives in | A room indoors |
+| Likes it | 68–90 °F (20–32 °C) |
+| How hard | 5 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+The smallest canid. Its huge ears (up to 15 cm) shed heat and hear prey under the sand; furry soles protect its feet from hot sand. Fennecs can go long periods without free water.
+- **You can:** feed, water, pet, play, brush, clean, train and walk.
+- **Company:** Family groups of a mated pair and offspring.
+- **Things to do:** Deep digging pits, puzzle feeders, warm basking areas, room to run. They are very vocal and active at night.
+- **Watch for:** Kidney and liver disease, dental disease, skin issues, stress from inappropriate handling.
+- **For real:** Exotic-animal permits are often required. They are escape artists that dig and jump fences.
+! Did you know? A fennec fox’s ears can be 15 cm long – about a third of its body length.
+## Story: Sahara Sprint
+An exotic animal sanctuary asks you to raise a fennec kit, Zuri, rejected by her mother. She is tiny, loud and very fast.
+| Chapter | What to do |
+| 1. Tiny Kit | Warmth and frequent meals. **To finish:** feed it 4 times, keep its home just right for 4 hours and give it water twice. |
+| 2. Zoomies | Fennecs need huge amounts of exercise. **To finish:** play with it 5 times, take it for 2 walks and buy something. |
+| 3. Desert Chef | Cook a protein-rich desert plate. **To finish:** cook a meal, serve a home-made meal twice and brush it twice. |
+| 4. Exotic Vet | Find a vet who knows foxes. **To finish:** take it to the vet, clean up twice and keep it in a great mood for 6 hours. |
+| 5. Specialist | A bonded, trained fennec. **To finish:** reach a bond of 60, train it 3 times and look after it for 3 days. |
+### 3 kinds
+Cream Fennec, Red Fennec, Platinum Fennec.
+# Sugar Glider
+fig @sp-glider right
+Tiny gliding marsupials that bond deeply and must live in pairs or colonies – a lone glider can become depressed. Need a carefully balanced diet (nectar/protein mix plus insects and produce) with calcium, and a tall cage.
+| About this one | |
+| Scientific name | Petaurus breviceps (and the closely related Krefft’s glider) |
+| Comes from | Northern and eastern Australia, New Guinea |
+| Life span | 10–15 years |
+| Size | 16–21 cm plus tail; 95–160 g |
+| Lives in | Bedding box |
+| Likes it | 72–86 °F (22–30 °C) |
+| How hard | 4 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Nocturnal marsupials that glide up to 50 m between trees and feed on sap, gum, nectar and insects.
+- **You can:** feed, water, pet, play, clean and handle gently.
+- **Company:** Live in colonies of up to 7 adults. A lone glider can self-mutilate from stress.
+- **Things to do:** A tall cage of at least 1 m, pouches, branches, a glider-safe wheel, gum and insect foraging.
+- **Watch for:** Hind-leg paralysis from calcium deficiency, obesity, stress and self-harm. Diets must be carefully balanced.
+- **For real:** Illegal to keep in parts of Australia and some US states; Alaska, California, Hawaii and Massachusetts ban them.
+! Did you know? Sugar gliders can glide up to 50 metres using a membrane called the patagium.
+## Story: Pocket Pals
+Your friend’s sugar glider lost its cage-mate and is lonely. They ask you to adopt it and give it the attention it craves.
+| Chapter | What to do |
+| 1. Lonely Glider | Spend time, food and warmth. **To finish:** feed it 3 times, pet it 4 times and handle it gently twice. |
+| 2. Balanced Diet | Cook a honey-protein mix with calcium. **To finish:** cook a meal, serve a home-made meal twice and give it water twice. |
+| 3. Night Flights | Tall cage, branches and a wheel. **To finish:** buy something, play with it 4 times and clean up twice. |
+| 4. Health First | Vet check for calcium & teeth. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Bonding Pouch | Complete trust. **To finish:** reach a bond of 70 and look after it for 3 days. |
+### 5 kinds
+Standard Gray, Leucistic, Mosaic, Platinum, Black Beauty.
+# Axolotl
+fig @sp-axolotl right
+Fully aquatic salamanders that stay “forever young” (neoteny). Need cool water (61–64 °F (16–18 °C) ideal; over 72 °F (22 °C) is dangerous), a cycled tank, no gravel they could swallow, and worms or sinking pellets. Very delicate skin – avoid handling.
+| About this one | |
+| Scientific name | Ambystoma mexicanum |
+| Comes from | Lake Xochimilco canals, Mexico City |
+| Life span | 10–15 years |
+| Size | 15–30 cm |
+| Lives in | Aquarium |
+| Likes it | 57–68 °F (14–20 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+| In the wild | Critically endangered |
+A salamander that stays a gilled aquatic “larva” all its life (neoteny). Axolotls can regrow limbs, spinal cord and even parts of the heart and brain.
+- **You can:** feed, clean and change the water.
+- **Company:** Solitary. Cannibalism is possible between different-sized individuals.
+- **Things to do:** Cool, still water (57–68 °F (14–20 °C)), a fine sand floor or bare bottom (gravel causes impaction), hides, low flow.
+- **Watch for:** Heat stress, fungal infections, impaction from swallowing gravel, ammonia burns.
+- **For real:** Critically Endangered in the wild but very common in captivity. Banned in California and some other places.
+! Did you know? Axolotls can regrow limbs, spinal cord and even parts of their heart and brain.
+## Story: Smile of the Lake
+Wild axolotls are critically endangered in Mexico’s Lake Xochimilco. A conservation breeder sends you a juvenile to raise as part of an education program.
+| Chapter | What to do |
+| 1. Cool It | Keep water between 14 and 68 °F (20 °C) – buy a chiller if needed. **To finish:** keep its home just right for 6 hours and buy something. |
+| 2. Clean Water | Axolotls are sensitive to ammonia. **To finish:** change the water twice and clean up twice. |
+| 3. Worm Chef | Prepare earthworms – their perfect food. **To finish:** feed it 3 times, cook a meal and serve a home-made meal. |
+| 4. Gill Check | Curled gills mean stress. Vet visit. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Conservation Hero | Healthy and smiling. **To finish:** look after it for 4 days. |
+### 6 kinds
+Wild Type, Leucistic, Golden Albino, Melanoid, Copper, Lavender.
+# Bearded Dragon
+fig @sp-beardie right
+Diurnal desert lizards that need a basking spot around 100–108 °F (38–42 °C), a strong UVB tube and calcium-dusted insects plus leafy greens. Without UVB they develop metabolic bone disease. Generally calm and handleable.
+| About this one | |
+| Scientific name | Pogona vitticeps (central bearded dragon) |
+| Comes from | Arid woodlands and deserts of central Australia |
+| Life span | 10–15 years |
+| Size | 40–60 cm; 300–600 g |
+| Lives in | Terrarium |
+| Likes it | 79–100 °F (26–38 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Semi-arboreal lizards that bask on branches and fence posts. They puff up their spiny “beard” and wave an arm to communicate, and can change color to regulate temperature.
+- **You can:** feed, water, pet, handle gently, clean, mist and bathe.
+- **Company:** Solitary. Males are territorial and should never share an enclosure.
+- **Things to do:** A basking spot of 100–108 °F (38–42 °C), strong UVB (T5 HO), varied insects and greens, digging substrate, supervised time outdoors.
+- **Watch for:** Metabolic bone disease from poor UVB or calcium, impaction, adenovirus, obesity, yellow fungus.
+- **For real:** Legal in most places. Australia has banned the export of its native wildlife since 1960; pets elsewhere are captive-bred.
+! Did you know? Bearded dragons wave an arm to signal submission, and puff a black beard when stressed.
+## Story: Dragon Sun
+A bearded dragon was kept with no UVB light and is weak. The rescue asks you to bring his strength back.
+| Chapter | What to do |
+| 1. Let There Be Light | Buy a UVB lamp and keep the basking temps right. **To finish:** buy something and keep its home just right for 6 hours. |
+| 2. Calcium Crunch | Calcium-dusted insects and fresh greens. **To finish:** feed it 3 times, cook a meal and serve a home-made meal twice. |
+| 3. Bath Time | Warm baths help hydration and shedding. **To finish:** give it 2 baths, mist its home twice and clean up twice. |
+| 4. Bone Check | X-rays will show recovery from MBD. **To finish:** take it to the vet and handle it gently 3 times. |
+| 5. Head Bob | A strong dragon again. **To finish:** look after it for 3 days, keep it in a great mood for 6 hours and reach a bond of 45. |
+### 6 kinds
+Normal (Sandfire), Red Morph, Citrus Morph, Hypo Translucent, Leatherback, Zero.
+# Capybara
+fig @sp-capybara right
+The world’s largest rodent: semi-aquatic, deeply social (must have company) and needs a swimming pond, lots of grass hay and vitamin C. Their teeth grow constantly. Famously calm with other animals.
+| About this one | |
+| Scientific name | Hydrochoerus hydrochaeris (lesser capybara: H. isthmius) |
+| Comes from | South America, east of the Andes |
+| Life span | 8–12 years |
+| Size | 1–1.3 m; 35–66 kg |
+| Lives in | Pasture |
+| Likes it | 64–90 °F (18–32 °C) |
+| How hard | 4 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+The world’s largest rodent. Semi-aquatic, it can hold its breath for 5 minutes. Famously calm, other animals often sit on them. They eat their own droppings to digest grass.
+- **You can:** feed, water, pet, brush, clean, bathe and walk.
+- **Company:** Groups of 10–20 led by a dominant male.
+- **Things to do:** A swimming pool, grazing pasture, companions of their own kind, mud wallows.
+- **Watch for:** Dental overgrowth, skin problems if they can’t swim, vitamin C deficiency (like guinea pigs).
+- **For real:** Needs a pool and pasture, and should not be kept alone. Permits are needed in many regions.
+! Did you know? Capybaras can hold their breath underwater for up to five minutes.
+## Story: The Chillest Neighbour
+A petting farm closes down and its capybara needs a home with a pond. You dig the pond yourself.
+| Chapter | What to do |
+| 1. Big Rodent, Big Appetite | Hay, greens and water – lots. **To finish:** feed it 4 times and give it water 3 times. |
+| 2. Vitamin C | Cook a garden feast with peppers. **To finish:** cook a meal and serve a home-made meal twice. |
+| 3. Pool Party | Capybaras need water and company. **To finish:** give it 2 baths, buy something and pet it 4 times. |
+| 4. Teeth & Toes | Vet check. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Zen Master | The calmest friend. **To finish:** reach a bond of 55, look after it for 3 days and take it for 2 walks. |
+### 3 kinds
+Capybara, Golden Capybara, Lesser Capybara.
+# Red Panda
+fig @sp-redpanda right
+Endangered and kept only by accredited zoos in real life – this is a dream-pet simulation. They eat mostly bamboo, need cool temperatures (they suffer above ~25 °C), tall trees and quiet.
+| About this one | |
+| Scientific name | Ailurus fulgens (Himalayan) and Ailurus styani (Chinese). A 2020 genetic study suggested these are two species. |
+| Comes from | Eastern Himalayas and south-western China |
+| Life span | 8–14 years |
+| Size | 50–64 cm plus a 28–48 cm tail; 3–6 kg |
+| Lives in | Garden |
+| Likes it | 32–72 °F (0–22 °C) |
+| How hard | 5 out of 5 |
+| Awake | By day |
+| In the wild | Endangered |
+Not a bear and not a raccoon; the red panda is the only living member of its family. It eats bamboo leaves, uses a “false thumb” (enlarged wrist bone) to grip, and wraps its tail around itself for warmth.
+- **You can:** feed, water, pet, play, brush and clean.
+- **Company:** Solitary except during the breeding season.
+- **Things to do:** Tall trees, fresh bamboo daily, cool temperatures (under 24 °C), scent enrichment.
+- **Watch for:** Heat stress, dental disease, canine distemper.
+- **For real:** Endangered. They are kept only in accredited zoos and conservation breeding programs and are not pets.
+! Did you know? Red pandas have a false “thumb” – an extended wrist bone – for gripping bamboo.
+## Story: Firefox of the Forest
+In this dream simulation, a zoo’s red panda cub needs a hand-rearing keeper. That’s you.
+| Chapter | What to do |
+| 1. Cub Care | Feed, keep cool and quiet. **To finish:** feed it 3 times and keep its home just right for 6 hours. |
+| 2. Bamboo Breakfast | Cook bamboo & fruit. **To finish:** cook a meal, serve a home-made meal twice and give it water twice. |
+| 3. Treetop Life | Climbing enrichment. **To finish:** play with it 3 times, buy something and brush it twice. |
+| 4. Zoo Vet | Health check. **To finish:** take it to the vet, clean up twice and keep it in a great mood for 6 hours. |
+| 5. Conservation | Ready for the program. **To finish:** look after it for 4 days and reach a bond of 45. |
+### 2 kinds
+Himalayan Red Panda, Chinese Red Panda.
+# Skunk
+fig @sp-skunk right
+Pet skunks (legal only in some places) are curious, stubborn and prone to obesity. They need a vegetable-heavy omnivore diet, lots of digging enrichment and patient training.
+| About this one | |
+| Scientific name | Mephitis mephitis (striped skunk) |
+| Comes from | North America |
+| Life span | 8–12 years |
+| Size | 50–80 cm including tail; 1.5–5 kg |
+| Lives in | A room indoors |
+| Likes it | 54–82 °F (12–28 °C) |
+| How hard | 3 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Nocturnal omnivores that warn with foot-stamps and tail-raising before spraying a sulphur-based musk accurately up to 3 m. They eat many insect pests.
+- **You can:** feed, water, pet, play, brush, clean and train.
+- **Company:** Mostly solitary; females may share dens in winter.
+- **Things to do:** Foraging trays, dig boxes, puzzle feeders, blankets to burrow in.
+- **Watch for:** Obesity, metabolic bone disease, canine distemper, rabies in wild animals. There is no approved rabies vaccine for skunks.
+- **For real:** Legal as pets in only some US states, and only when descented as kits. In the UK descenting has been banned since 2006.
+! Did you know? Skunks stamp their feet and do handstands as a warning before they spray.
+## Story: Scent of Adventure
+A descented pet skunk named Pepper was surrendered for being “too stubborn”. You know better.
+| Chapter | What to do |
+| 1. Stubborn Start | Food, water and patience. **To finish:** feed it 3 times, give it water twice and pet it 3 times. |
+| 2. Veggie Power | Skunks get obese fast. Cook a veggie plate. **To finish:** cook a meal and serve a home-made meal twice. |
+| 3. Dig Dig Dig | Foraging boxes and play. **To finish:** play with it 4 times, buy something and clean up twice. |
+| 4. Shelter Check | Vet visit. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Mascot | Trained and loved. **To finish:** train it 4 times and reach a bond of 55. |
+### 5 kinds
+Classic Black & White, Chocolate, Albino, Lavender, Cinnamon.
+# Cats
+fig @sp-cat right
+Obligate carnivores: they need taurine and animal protein, fresh water (fountains encourage drinking), a clean litter box, scratching posts and daily play. Lilies, onions, garlic and chocolate are toxic.
+| About them | |
+| Scientific name | Felis catus |
+| Comes from | Domesticated in the Near East about 9,500 years ago from the African wildcat (Felis lybica) |
+| Life span | 12–20 years |
+| Size | Singapura about 2 kg; Maine Coon up to 11 kg |
+| Lives in | A room indoors |
+| Likes it | 59–86 °F (15–30 °C) |
+| How hard | 2 out of 5 |
+| Awake | By day |
+| In the wild | Domestic |
+Obligate carnivores that stalk and pounce, and are most active at dawn and dusk (crepuscular). Purring may help bones heal, and adult cats meow mostly to talk to humans.
+- **You can:** feed, water, pet, play, brush, clean and train.
+- **Company:** Flexible: from solitary to colonies of related females.
+- **Things to do:** Daily play that mimics hunting, vertical space, scratching posts, window perches, food puzzles, clean litter trays (one per cat plus one).
+- **Watch for:** Kidney disease, diabetes, dental disease, urinary blockage in males, hyperthyroidism, breed-specific conditions.
+- **For real:** Indoor or catio-only living protects wildlife and the cat. Spaying or neutering, microchipping and vaccinations are recommended.
+! Did you know? Cats spend 30–50% of their waking time grooming.
+## Story: Nine Lives
+A scruffy stray keeps showing up at your back door at 3 a.m. Tonight, she brings a kitten.
+| Chapter | What to do |
+| 1. Back Door Visitor | Earn trust with food and space. **To finish:** feed it 3 times, give it water twice and pet it twice. |
+| 2. Hunter’s Heart | Play satisfies the hunting instinct. **To finish:** play with it 4 times and buy something. |
+| 3. Taurine Chef | Cook a heart-healthy pâté. **To finish:** cook a meal, serve a home-made meal twice and brush it twice. |
+| 4. Spay & Check | Vet visit for vaccines and a health check. **To finish:** take it to the vet, clean up 3 times and keep it in a great mood for 6 hours. |
+| 5. Pillow Queen | Fully bonded. **To finish:** reach a bond of 60 and look after it for 3 days. |
+### 100 kinds
+Abyssinian, Aegean, American Bobtail, American Curl, American Shorthair, American Wirehair, Arabian Mau, Asian, Australian Mist, Balinese, Bambino, Bengal, Birman, Bombay, Brazilian Shorthair, British Longhair, British Shorthair, Burmese, Burmilla, California Spangled, Chantilly-Tiffany, Chartreux, Chausie, Colorpoint Shorthair, Cornish Rex, Cymric, Cyprus, Devon Rex, Donskoy, Dragon Li, Egyptian Mau, European Shorthair, Exotic Shorthair, German Rex, Havana Brown, Highlander, Himalayan, Japanese Bobtail, Javanese, Khao Manee, Korat, Korean Bobtail, Kurilian Bobtail, LaPerm, Lykoi, Maine Coon, Manx, Mekong Bobtail, Minskin, Munchkin, Nebelung, Norwegian Forest Cat, Ocicat, Ojos Azules, Oriental Bicolor, Oriental Longhair, Oriental Shorthair, Persian, Peterbald, Pixie-bob, Ragamuffin, Ragdoll, Russian Blue, Russian White, Savannah, Scottish Fold, Selkirk Rex, Serengeti, Siamese, Siberian, Singapura, Snowshoe, Sokoke, Somali, Sphynx, Thai, Tonkinese, Toyger, Turkish Angora, Turkish Van, Ukrainian Levkoy, York Chocolate, Napoleon (Minuet), Sam Sawet, Raas, Suphalak, Thai Lilac, European Burmese, Tiffanie, Aphrodite Giant, Toybob, Mandalay, Foldex, Domestic Shorthair (Tabby), Domestic Longhair, Orange Tabby, Calico, Tuxedo, Tortoiseshell, Ceylon.
+# Dogs
+fig @sp-dog right
+Social pack animals that need daily walks, training, play and companionship. Feed a complete diet sized for the breed. Grapes/raisins, chocolate, xylitol, onions/garlic and macadamia nuts are toxic.
+| About them | |
+| Scientific name | Canis familiaris |
+| Comes from | Domesticated from gray wolves more than 15,000 years ago; the oldest domestic animal |
+| Life span | 8–16 years |
+| Size | Chihuahua 1.5 kg; English Mastiff over 100 kg |
+| Lives in | A room indoors |
+| Likes it | 41–86 °F (5–30 °C) |
+| How hard | 2 out of 5 |
+| Awake | By day |
+| In the wild | Domestic |
+Dogs read human pointing and facial expressions better than chimpanzees do. Breeds were selected for herding, hunting, guarding, retrieving and companionship.
+- **You can:** feed, water, pet, play, brush, clean, train, walk and bathe.
+- **Company:** Highly social. They need company and do poorly left alone for long periods.
+- **Things to do:** Daily walks, sniffing (“sniffaris”), training games, chew toys, dog sports matched to the breed’s job.
+- **Watch for:** Breed-specific: hip dysplasia, breathing problems in flat-faced breeds (BOAS), bloat in deep-chested breeds, back disease in long-backed breeds.
+- **For real:** Some breeds are restricted by local breed-specific laws. Socialization in the first 3–14 weeks is crucial.
+! Did you know? A dog’s nose has up to 300 million scent receptors – we have about 6 million.
+## Story: Good Boy Gets a Job
+A shelter dog with endless energy is about to be overlooked again. You take him home – and discover he might be a search-and-rescue natural.
+| Chapter | What to do |
+| 1. Gotcha Day | Settle in with food, water and love. **To finish:** feed it 3 times, give it water twice and pet it 3 times. |
+| 2. Walkies | Exercise burns off nervous energy. **To finish:** take it for 3 walks and play with it 3 times. |
+| 3. Kitchen Rewards | Cook healthy training treats. **To finish:** cook a meal, serve a home-made meal twice and buy something. |
+| 4. Basic Obedience | Sit, stay, come – and a vet check. **To finish:** train it 5 times, take it to the vet and give it a bath. |
+| 5. Certified Hero | Strong bond, strong skills. **To finish:** reach a bond of 70, train it 3 times and look after it for 3 days. |
+### 100 kinds
+Labrador Retriever, Golden Retriever, German Shepherd, French Bulldog, Bulldog, Standard Poodle, Toy Poodle, Beagle, Rottweiler, German Shorthaired Pointer, Dachshund, Pembroke Welsh Corgi, Cardigan Welsh Corgi, Australian Shepherd, Yorkshire Terrier, Boxer, Cavalier King Charles Spaniel, Doberman Pinscher, Great Dane, Miniature Schnauzer, Siberian Husky, Bernese Mountain Dog, Shih Tzu, Boston Terrier, Pomeranian, Havanese, Shetland Sheepdog, Brittany, English Springer Spaniel, Cocker Spaniel, Miniature American Shepherd, Border Collie, Vizsla, Basset Hound, Chihuahua, Belgian Malinois, Weimaraner, Maltese, Rough Collie, Newfoundland, Rhodesian Ridgeback, Shiba Inu, West Highland White Terrier, Bichon Frise, Bloodhound, Akita, Saint Bernard, Bullmastiff, Samoyed, Dalmatian, Alaskan Malamute, Whippet, Grayhound, Italian Grayhound, Papillon, Pug, Great Pyrenees, Chow Chow, Shar-Pei, Jack Russell Terrier, Airedale Terrier, Scottish Terrier, Bull Terrier, Staffordshire Bull Terrier, American Pit Bull Terrier, American Staffordshire Terrier, Cane Corso, English Mastiff, Irish Wolfhound, Irish Setter, Afghan Hound, Saluki, Borzoi, Basenji, Pharaoh Hound, Australian Cattle Dog, Old English Sheepdog, Bearded Collie, Portuguese Water Dog, Lagotto Romagnolo, Komondor, Puli, Leonberger, Tibetan Mastiff, Lhasa Apso, Pekingese, Japanese Chin, Brussels Griffon, Affenpinscher, Miniature Pinscher, Rat Terrier, Norwich Terrier, Cairn Terrier, Soft Coated Wheaten Terrier, Bedlington Terrier, Chinese Crested, Xoloitzcuintli, Keeshond, Norwegian Elkhound, Labradoodle.
+# Great Apes & Gibbons
+fig @sp-ape right
+Apes are endangered, highly intelligent, very strong and live for decades. In real life they belong only in accredited sanctuaries and zoos, so treat this as a dream-pet simulation. They need family groups, huge climbing spaces, a fiber-rich browse-and-vegetable diet and constant enrichment.
+| About them | |
+| Scientific name | Family Hominidae (great apes) and Hylobatidae (gibbons) |
+| Comes from | Equatorial Africa (chimpanzees, bonobos, gorillas); Borneo and Sumatra (orangutans); South-East Asia (gibbons) |
+| Life span | 35–60 years |
+| Size | Lar gibbon 5–7 kg; adult chimpanzee 40–60 kg with 3–5× human pulling strength; gorilla silverback up to 200 kg |
+| Lives in | Jungle |
+| Likes it | 64–86 °F (18–30 °C) |
+| How hard | 5 out of 5 |
+| Awake | By day |
+| In the wild | Endangered |
+Our closest relatives: chimpanzees share about 98.7% of our DNA. Apes use tools, learn culture from each other and can learn sign language. Gibbons swing through trees (brachiation) at up to 55 km/h.
+- **You can:** feed, water, pet, play, brush, clean, train and handle gently.
+- **Company:** Complex lifelong societies: chimp communities, gorilla family troops and gibbon pair-bonds that sing duets.
+- **Things to do:** Accredited sanctuaries provide large forested islands, social groups, tool-use puzzles, foraging and climbing.
+- **Watch for:** Very vulnerable to human diseases (colds, flu, COVID-19, Ebola in the wild). Captive apes suffer severe psychological harm when kept alone.
+- **For real:** Apes are not pets. Keeping them is illegal or tightly restricted in most countries, and babies in the pet trade are taken by killing their mothers. Adult chimps are dangerously strong. In this game they are shown in a sanctuary-style habitat for education.
+! Did you know? Chimpanzees share about 98.7% of their DNA with humans and make tools, such as stripped twigs for “fishing” termites.
+## Story: The Sanctuary of Giants
+A circus has been shut down, and a young chimpanzee named Kito has nowhere to go. You run a tiny sanctuary, so this dream simulation lets you show the world how apes should live.
+| Chapter | What to do |
+| 1. Rescued | Kito is frightened and underweight. Offer food, water and quiet company. **To finish:** feed it 3 times, give it water twice and pet it 3 times. |
+| 2. Brain Food | Apes need puzzles. Buy a forage tube and play. **To finish:** buy something, play with it 4 times and reach a bond of 30. |
+| 3. Browse Buffet | Cook the browse scatter so Kito forages like a wild chimp. **To finish:** cook a meal, serve a home-made meal twice and brush it 3 times. |
+| 4. Health Check | Apes catch human colds, so get a careful vet check. **To finish:** take it to the vet, clean up 3 times and keep it in a great mood for 6 hours. |
+| 5. Family | A bonded, thriving ape. **To finish:** reach a bond of 70, train it 3 times and look after it for 3 days. |
+### 11 kinds
+Common Chimpanzee, Juvenile Chimpanzee, Bonobo, Bornean Orangutan, Sumatran Orangutan, Western Lowland Gorilla (Silverback), Mountain Gorilla, Lar Gibbon (White-handed), Siamang, Pileated Gibbon, Hoolock Gibbon.
+# Monkeys
+fig @sp-monkey right
+Monkeys are wild animals with complex social lives. Many carry diseases that can pass to people, and most countries restrict keeping them. They need companions of their own species, primate biscuits with vegetables and insects, vitamin D3 or UV light (New World monkeys especially), and endless foraging.
+| About them | |
+| Scientific name | New World monkeys (Platyrrhini: marmosets, tamarins, capuchins, squirrel, spider, owl and titi monkeys) and Old World monkeys (Cercopithecidae: macaques, vervets, patas) |
+| Comes from | Central and South America; Africa; Asia |
+| Life span | 10–40 years |
+| Size | Pygmy marmoset about 100 g (the smallest monkey); rhesus macaque 5–12 kg |
+| Lives in | Jungle |
+| Likes it | 68–86 °F (20–30 °C) |
+| How hard | 4 out of 5 |
+| Awake | By day |
+Clever, active, social primates. Capuchins crack nuts with stone tools, Japanese macaques bathe in hot springs, and owl monkeys are the only nocturnal monkeys.
+- **You can:** feed, water, pet, play, brush, clean, train and handle gently.
+- **Company:** Live in troops with strict hierarchies. Marmosets and tamarins raise babies cooperatively.
+- **Things to do:** Large complex enclosures, troop-mates, foraging puzzles, gum feeders (marmosets), varied fresh produce and insects.
+- **Watch for:** Metabolic bone disease (New World monkeys need vitamin D3), diabetes, herpes B virus (macaques, deadly to humans), tuberculosis, stress behaviors.
+- **For real:** Primates are banned or need strict permits in many countries and US states. They bite, carry diseases and suffer without their troop. Leading welfare groups oppose keeping them as pets.
+! Did you know? Squirrel monkeys have the largest brain-to-body ratio of any primate, even bigger than ours.
+## Story: Little Hands, Big Hearts
+Customs officers seized a tiny squirrel monkey from smugglers. The rescue center asks you to rehabilitate her before she joins a monkey troop.
+| Chapter | What to do |
+| 1. Smuggled | She is cold and scared. Warmth, food and gentleness. **To finish:** feed it 3 times, keep its home just right for 4 hours and give it water twice. |
+| 2. Forage Time | Monkeys spend all day searching for food. Give her toys. **To finish:** play with it 4 times, buy something and clean up twice. |
+| 3. Kabob Chef | Cook a fruit-and-veg kabob. **To finish:** cook a meal and serve a home-made meal twice. |
+| 4. Zoonoses | Monkeys and humans share diseases, so get a vet check. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Ready for the Troop | Strong and social. **To finish:** reach a bond of 55 and look after it for 3 days. |
+### 16 kinds
+Common Squirrel Monkey, Black-capped Squirrel Monkey, Common Marmoset, Pygmy Marmoset, Cotton-top Tamarin, Golden Lion Tamarin, Emperor Tamarin, Tufted Capuchin, White-faced Capuchin, Black-handed Spider Monkey, Owl Monkey (Night Monkey), Coppery Titi Monkey, Vervet Monkey, Rhesus Macaque, Japanese Macaque (Snow Monkey), Patas Monkey.
+# Lemurs & Prosimians
+fig @sp-lemur right
+Lemurs live only in Madagascar, and almost all species are threatened. Lorises, galagos and tarsiers are nocturnal specializts, and slow lorises have a toxic bite. All need warmth, climbing structures, leafy browse with limited fruit, and the company of their own kind.
+| About them | |
+| Scientific name | Infraorder Lemuriformes (lemurs, aye-aye, lorises, galagos) and tarsiers (Tarsiiformes) |
+| Comes from | Lemurs only on Madagascar; lorises and tarsiers in South-East Asia; galagos in Africa |
+| Life span | 15–30 years |
+| Size | Gray mouse lemur 60 g; ruffed lemur 3–4.5 kg |
+| Lives in | Jungle |
+| Likes it | 64–86 °F (18–30 °C) |
+| How hard | 4 out of 5 |
+| Awake | By day |
+Lemurs are the most threatened mammal group on Earth. Ring-tails sunbathe and hold “stink fights”; aye-ayes tap trees and hook grubs with a thin middle finger; slow lorises are the only venomous primates; tarsier eyes are each as big as their brain.
+- **You can:** feed, water, pet, play, brush, clean and handle gently.
+- **Company:** Many lemurs live in female-led troops. Lorises and tarsiers are more solitary.
+- **Things to do:** Climbing networks, sunning spots, gum and insect feeders, nocturnal lighting cycles for night species.
+- **Watch for:** Diabetes and obesity from fruit-heavy diets, iron storage disease, dental disease.
+- **For real:** Nearly all lemurs are threatened. Slow loris “tickle” videos show a stressed animal; their teeth are often cut out for the pet trade. They belong in accredited conservation programs only.
+! Did you know? Ring-tailed lemurs have “stink fights”, rubbing scent on their tails and waving them at rivals.
+## Story: Madagascar Dreams
+A conservation zoo asks you to hand-rear a ring-tailed lemur whose mother couldn’t care for her.
+| Chapter | What to do |
+| 1. Sunbather | Lemurs love warmth, so keep the habitat right and feed her. **To finish:** keep its home just right for 6 hours and feed it 3 times. |
+| 2. Stink Fights | Ring-tails wave smelly tails at rivals! Play and climb. **To finish:** play with it 4 times and buy something. |
+| 3. Less Fruit | Cook a low-sugar kabob. **To finish:** cook a meal, serve a home-made meal twice and brush it twice. |
+| 4. Zoo Vet | Health check. **To finish:** take it to the vet, clean up twice and keep it in a great mood for 6 hours. |
+| 5. Conservation | Ready for the group. **To finish:** reach a bond of 50 and look after it for 3 days. |
+### 9 kinds
+Ring-tailed Lemur, Black-and-white Ruffed Lemur, Red Ruffed Lemur, Coquerel’s Sifaka, Gray Mouse Lemur, Slow Loris, Senegal Bushbaby (Galago), Aye-aye, Philippine Tarsier.
+# Rabbits
+fig @sp-rabbit right
+Rabbits need unlimited hay (80% of the diet), fresh leafy greens, a small amount of pellets, lots of space and a bonded rabbit friend. Their teeth never stop growing. Gut stasis is an emergency, and they should never be kept in a hutch alone.
+| About them | |
+| Scientific name | Oryctolagus cuniculus (European rabbit) |
+| Comes from | Iberian Peninsula originally; domesticated by French monks around 600 AD |
+| Life span | 8–12 years |
+| Size | Netherland Dwarf 0.9 kg; Flemish Giant 7+ kg |
+| Lives in | Bedding box |
+| Likes it | 50–75 °F (10–24 °C) |
+| How hard | 2 out of 5 |
+| Awake | By day |
+| In the wild | Domestic |
+Crepuscular grazers whose teeth never stop growing. They “binky” (leap and twist) when happy and eat their soft night droppings (caecotrophs) for nutrients.
+- **You can:** feed, water, pet, play, brush, clean and handle gently.
+- **Company:** Very social. Neutered pairs or groups are ideal, and a single rabbit gets lonely.
+- **Things to do:** Unlimited hay, a run of at least 3 × 2 m, dig boxes, tunnels, cardboard castles, daily free-roam time.
+- **Watch for:** Dental overgrowth, gut stasis (an emergency), uterine cancer in unspayed does (up to 80% by age 5), myxomatosis and RHDV2 (vaccinate).
+- **For real:** Hutches alone are not enough. Rabbits are the third most-surrendered pet; consider adopting from a rescue.
+! Did you know? A happy rabbit does a “binky”, a joyful leap and twist in mid-air.
+## Story: Hop to It
+After Easter a rescue is overflowing with rabbits bought on impulse. You adopt Clover, a shy bun who hides in the corner.
+| Chapter | What to do |
+| 1. Hay is Life | Rabbits need unlimited hay and water. **To finish:** feed it 3 times, give it water twice and clean up twice. |
+| 2. Bunny Trust | Sit quietly and let Clover come to you. **To finish:** pet it 4 times, handle it gently twice and reach a bond of 25. |
+| 3. Forage Salad | Cook a bunny forage salad. **To finish:** cook a meal and serve a home-made meal twice. |
+| 4. Teeth & Tummy | Vet check for teeth and gut health. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Binky! | A happy rabbit jumps for joy. **To finish:** play with it 3 times, reach a bond of 55 and look after it for 3 days. |
+### 10 kinds
+Holland Lop, Netherland Dwarf, Flemish Giant, Lionhead, Mini Rex, Dutch, English Angora, Mini Lop, Californian, Harlequin.
+# Guinea Pigs
+fig @sp-guineapig right
+Guinea pigs cannot make their own vitamin C, so they need fresh peppers and greens daily plus unlimited hay. They are very social (keep at least two), “popcorn” when happy and “wheek” loudly at mealtimes. Never use exercise wheels or balls.
+| About them | |
+| Scientific name | Cavia porcellus |
+| Comes from | Domesticated in the Andes about 5,000 years ago; no longer found wild |
+| Life span | 5–7 years |
+| Size | 20–25 cm; 0.7–1.2 kg |
+| Lives in | Bedding box |
+| Likes it | 63–75 °F (17–24 °C) |
+| How hard | 2 out of 5 |
+| Awake | By day |
+| In the wild | Domestic |
+Grazing rodents that “popcorn” when happy, “wheek” loudly for food and purr and rumble to communicate.
+- **You can:** feed, water, pet, play, brush, clean and handle gently.
+- **Company:** Herd animals. Keep at least two; living alone is illegal in Switzerland.
+- **Things to do:** A cage of at least 0.7 m² for two, hidey houses, fresh grass and hay, floor time, tunnels.
+- **Watch for:** Scurvy without daily vitamin C, dental problems, bladder stones, respiratory infections, fungal skin disease.
+- **For real:** Legal everywhere. They need daily vitamin C from peppers or leafy greens.
+! Did you know? Guinea pigs “popcorn” by jumping straight up when excited.
+## Story: Wheek Wheek!
+A family moving abroad can’t take their guinea pig, Biscuit. He wheeks every time the fridge opens.
+| Chapter | What to do |
+| 1. New Home | Food, water and a cozy hide. **To finish:** feed it 3 times, give it water 3 times and buy something. |
+| 2. Vitamin C | Cook the pepper plate. **To finish:** cook a meal and serve a home-made meal twice. |
+| 3. Floor Time | Play, tunnels and gentle handling. **To finish:** play with it 3 times, handle it gently 3 times and clean up twice. |
+| 4. Check-up | Vet visit for teeth & scurvy check. **To finish:** take it to the vet, brush it twice and keep it in a great mood for 6 hours. |
+| 5. Popcorning | Happy and bonded. **To finish:** reach a bond of 50 and look after it for 3 days. |
+### 8 kinds
+American, Abyssinian, Peruvian, Teddy, Skinny Pig, Silkie (Sheltie), Texel, Himalayan.
+# Otters
+fig @sp-otter right
+Otters need a large pool of clean water, live in close family groups, eat fish and crustaceans (around 25% of their body weight a day) and are loud and destructive. Keeping them as pets fuels illegal trade in Asia, so this is a simulation only.
+| About them | |
+| Scientific name | Subfamily Lutrinae: Aonyx cinereus, Lontra canadensis, Lutra lutra |
+| Comes from | South and South-East Asia; North America; Europe, Asia and North Africa |
+| Life span | 10–15 years |
+| Size | Asian small-clawed 1–5 kg; river otters 5–14 kg |
+| Lives in | Pasture |
+| Likes it | 41–86 °F (5–30 °C) |
+| How hard | 5 out of 5 |
+| Awake | By day |
+Semi-aquatic hunters with the densest fur of any animal and no blubber. They hold rocks, slide down mud banks, and Asian small-clawed otters forage with nimble paws.
+- **You can:** feed, water, pet, play, brush, clean and bathe.
+- **Company:** Asian small-clawed otters live in families of up to 15. Eurasian otters are solitary.
+- **Things to do:** Large clean pools, live fish, natural riverbanks, family groups.
+- **Watch for:** Kidney and bladder stones, dental disease, stress in captivity.
+- **For real:** The pet otter trade in Japan and Indonesia is driving declines of the Vulnerable Asian small-clawed otter. Otters are not pets, and many countries ban keeping them.
+! Did you know? Sea and river otters hold hands while sleeping so they don’t drift apart (sea otters), and many juggle pebbles.
+## Story: River Rescue
+A flood washes an orphaned otter pup onto your riverbank. In this dream simulation you raise him until he can be released.
+| Chapter | What to do |
+| 1. Waterlogged | Warm him up and feed little and often. **To finish:** feed it 4 times and give it water twice. |
+| 2. Swim School | Otter pups must learn to swim, so bath and play. **To finish:** give it 2 baths, play with it 4 times and buy something. |
+| 3. Ice Block Chef | Cook a fish ice block. **To finish:** cook a meal, serve a home-made meal twice and brush it twice. |
+| 4. Release Exam | Vet clearance for release. **To finish:** take it to the vet, clean up 3 times and keep it in a great mood for 6 hours. |
+| 5. Back to the River | Wild and free. **To finish:** look after it for 4 days and reach a bond of 40. |
+### 3 kinds
+Asian Small-clawed Otter, North American River Otter, Eurasian Otter.
+# Kinkajou
+fig @sp-kinkajou right
+Kinkajous, or “honey bears”, are nocturnal rainforest relatives of the raccoon. They have prehensile tails and very long tongues for nectar. They need a fruit-heavy diet low in citrus, tall climbing spaces, and patient night-time interaction. They can bite when woken.
+| About this one | |
+| Scientific name | Potos flavus |
+| Comes from | Rainforests from southern Mexico to Brazil |
+| Life span | 20–25 years |
+| Size | 40–60 cm plus tail; 1.4–4.6 kg |
+| Lives in | A room indoors |
+| Likes it | 68–86 °F (20–30 °C) |
+| How hard | 4 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+A nocturnal relative of raccoons, nicknamed the “honey bear”. It uses a 17 cm tongue to lick nectar and has a prehensile tail and reversible hind feet for climbing head-first down trunks.
+- **You can:** feed, water, pet, play, brush, clean and handle gently.
+- **Company:** Small family groups that sleep together but forage alone.
+- **Things to do:** Tall climbing setups, nectar and fruit puzzles, a dark daytime sleeping box.
+- **Watch for:** Dental disease and diabetes from sugary foods, obesity, injuries if woken in the day (they can bite hard).
+- **For real:** Exotic-animal permits are often required. They are not cuddly by day and bite when disturbed.
+! Did you know? Kinkajous have a 13 cm tongue for licking nectar and honey.
+## Story: Honey Bear Nights
+A kinkajou named Mango was surrendered by an owner who didn’t realise kinkajous are awake all night.
+| Chapter | What to do |
+| 1. Night Owl | Feed and water, and let her sleep in the day. **To finish:** feed it 3 times, give it water twice and clean up twice. |
+| 2. Sweet Tooth | Cook a fruit nectar. **To finish:** cook a meal and serve a home-made meal twice. |
+| 3. Climbing Gym | Play and handle at night. **To finish:** play with it 4 times, handle it gently twice and buy something. |
+| 4. Vet | Dental check after all that fruit. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Tail Hug | Full trust. **To finish:** reach a bond of 55 and look after it for 3 days. |
+### 2 kinds
+Kinkajou, Golden Kinkajou.
+# Lizards
+fig @sp-lizard right
+Every lizard needs a heat gradient, the right UVB light, the right humidity and gut-loaded, calcium-dusted insects or greens to match its species. Crested geckos eat fruit-based diets; iguanas are strict herbivores; chameleons drink from droplets, not bowls.
+| About them | |
+| Scientific name | Suborder Lacertilia (Sauria): geckos, iguanas, skinks, chameleons, agamas, tegus |
+| Comes from | Worldwide in warm regions |
+| Life span | 10–20 years |
+| Size | Leopard gecko 20–25 cm; green iguana up to 2 m |
+| Lives in | Terrarium |
+| Likes it | 75–93 °F (24–34 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+Leopard geckos store fat in their tail; crested geckos were thought extinct until 1994; chameleons have independently moving eyes and ballistic tongues; tegus are unusually able to raise their own body temperature.
+- **You can:** feed, water, handle gently, clean, mist and bathe.
+- **Company:** Mostly solitary. Males fight.
+- **Things to do:** Correct heat and UVB gradients, climbing for arboreal species, digging substrate for burrowers, live-insect hunting.
+- **Watch for:** Metabolic bone disease, stuck shed, impaction, mouth rot, egg binding, dehydration (chameleons must drink from droplets).
+- **For real:** Green iguanas are among the most abandoned reptiles and are invasive in Florida. Buy captive-bred and research adult size first.
+! Did you know? Leopard geckos store fat in their tails and can drop them to escape predators.
+## Story: Cold-Blooded Companion
+You win a leopard gecko at a reptile show raffle and realise you know nothing about lizards. Time to learn!
+| Chapter | What to do |
+| 1. Heat & Light | Set up warmth, humidity and UVB. **To finish:** keep its home just right for 6 hours and buy something. |
+| 2. Bug Hunt | Feed dusted insects. **To finish:** feed it 3 times and give it water twice. |
+| 3. Shed Day | Mist to help shedding. **To finish:** mist its home 3 times and clean up twice. |
+| 4. Reptile Vet | Health check. **To finish:** take it to the vet, handle it gently 3 times and cook a meal. |
+| 5. Club Founder | A healthy lizard. **To finish:** look after it for 3 days and keep it in a great mood for 6 hours. |
+### 10 kinds
+Leopard Gecko, Leopard Gecko (Tangerine), Leopard Gecko (Mack Snow), Crested Gecko, Green Iguana, Blue-tongued Skink, Veiled Chameleon, Panther Chameleon, Uromastyx, Argentine Black & White Tegu.
+# Tortoises & Turtles
+fig @sp-tortoise right
+Tortoises can outlive their owners. They need strong UVB, a warm basking area, a high-fiber diet of weeds, grasses and flowers with added calcium, and regular warm soaks. A sulcata can reach 70 kg, so plan for a heated outdoor enclosure.
+| About them | |
+| Scientific name | Order Testudines: tortoises (Testudinidae) and box turtles (Terrapene) |
+| Comes from | Africa (sulcata, leopard), Central Asia (Russian), Mediterranean Europe (Hermann’s), South America (red-footed), eastern US (box turtle) |
+| Life span | 40–100+ years |
+| Size | Russian tortoise 15–20 cm; sulcata up to 80 cm and 100 kg |
+| Lives in | Terrarium |
+| Likes it | 75–93 °F (24–34 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+Long-lived grazers. The shell is part of the skeleton (fused ribs and spine) and has nerves. Sulcatas dig burrows up to 3 m long.
+- **You can:** feed, water, handle gently, clean, mist and bathe.
+- **Company:** Mostly solitary. Males can be aggressive to each other.
+- **Things to do:** Outdoor grazing pens, burrows and hides, basking spots, varied weeds and flowers, shallow soaking dishes.
+- **Watch for:** Shell pyramiding (poor humidity or protein), metabolic bone disease, respiratory infections, shell rot, bladder stones.
+- **For real:** Tortoises can live 50–100+ years. Many species are protected under CITES and need paperwork. Never take wild box turtles.
+! Did you know? Some tortoises live more than 180 years. Jonathan the Seychelles giant tortoise hatched around 1832.
+## Story: The 100-Year Friend
+Your grandmother leaves you her tortoise, Mrs. Pebbles. She is 62 years old, and she will probably outlive you too.
+| Chapter | What to do |
+| 1. Inheritance | Warmth, UVB and water. **To finish:** keep its home just right for 6 hours and give it water twice. |
+| 2. Weeds & Flowers | Cook a meadow platter. **To finish:** feed it twice, cook a meal and serve a home-made meal twice. |
+| 3. Soak | Warm baths help hydration. **To finish:** give it 3 baths, clean up twice and buy something. |
+| 4. Shell Check | Vet check for shell health. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Legacy | Slow and steady wins. **To finish:** look after it for 4 days. |
+### 6 kinds
+Sulcata Tortoise, Russian Tortoise, Hermann’s Tortoise, Leopard Tortoise, Red-footed Tortoise, Eastern Box Turtle.
+# Frogs
+fig @sp-frog right
+Frogs absorb water and chemicals through their skin, so always use dechlorinated water, keep humidity high and avoid handling. Feed dusted insects of the right size. Captive-bred poison dart frogs are not toxic, because their poison comes from wild insects.
+| About them | |
+| Scientific name | Order Anura |
+| Comes from | Worldwide except Antarctica: South America (pacman, dart frogs), Australia (White’s), Central America (red-eyed), Madagascar (tomato) |
+| Life span | 5–20 years |
+| Size | Dart frogs 3–5 cm; pacman 10–15 cm |
+| Lives in | Terrarium |
+| Likes it | 70–82 °F (21–28 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+Frogs drink and breathe partly through their skin, which makes them sensitive to pollution. Wild dart frogs get their toxins from the insects they eat, so captive-bred ones are harmless.
+- **You can:** feed, water, clean and mist.
+- **Company:** Most are solitary; some dart frogs can be kept in groups.
+- **Things to do:** Bioactive planted vivariums, misting, live insects dusted with calcium and vitamins, leaf litter.
+- **Watch for:** Chytrid fungus (which has wiped out over 90 species worldwide), red-leg bacterial infection, impaction, toxic-out from dirty water.
+- **For real:** Buy captive-bred only. Never release pet frogs or tadpoles.
+! Did you know? Many frogs drink through a “drinking patch” of skin on their belly.
+## Story: The Rainforest in a Box
+A school science teacher retires and leaves you her frog. Build a perfect mini-rainforest.
+| Chapter | What to do |
+| 1. Humidity | Mist and keep the habitat right. **To finish:** mist its home 3 times and keep its home just right for 6 hours. |
+| 2. Bug Buffet | Feed dusted insects. **To finish:** feed it 3 times and give it water twice. |
+| 3. Clean Water | Frogs absorb everything through their skin. **To finish:** clean up 3 times and buy something. |
+| 4. Amphibian Vet | Chytrid screening. **To finish:** take it to the vet and cook a meal. |
+| 5. Teacher | A thriving frog. **To finish:** look after it for 3 days and keep it in a great mood for 6 hours. |
+### 7 kinds
+Pacman Frog (Cranwell’s), Albino Pacman Frog, White’s Tree Frog, Red-eyed Tree Frog, Blue Poison Dart Frog, Yellow-banded Poison Dart Frog, Tomato Frog.
+# Wallabies
+fig @sp-wallaby right
+Wallabies are crepuscular grazing marsupials. They need large grassy paddocks with high fencing, other wallabies, grass hay and macropod pellets, and a vet who knows “lumpy jaw”, which is a serious mouth infection. Joeys are carried in the pouch for about 7 months.
+| About them | |
+| Scientific name | Genus Notamacropus (Macropus): Bennett’s (red-necked) and tammar wallabies |
+| Comes from | Eastern Australia and Tasmania; south-western Australia and Kangaroo Island |
+| Life span | 12–15 years |
+| Size | 60–90 cm plus tail; 5–20 kg |
+| Lives in | Pasture |
+| Likes it | 32–86 °F (0–30 °C) |
+| How hard | 4 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Hopping marsupials. Hopping is energy-efficient at speed, and the tail acts as a fifth limb when grazing. A female can pause a pregnancy (embryonic diapause).
+- **You can:** feed, water, pet, brush, clean and walk.
+- **Company:** Loose groups called mobs.
+- **Things to do:** Large grassy paddocks, shelter, companions, browse branches.
+- **Watch for:** Lumpy jaw (a deadly bacterial jaw infection), toxoplasmosis, stress-related muscle damage (capture myopathy).
+- **For real:** Needs exotic-animal permits and a large secure pasture. A feral colony lives in Hawaii, and others have lived wild in the UK.
+! Did you know? Wallabies can pause a pregnancy (embryonic diapause) until conditions are right.
+## Story: Pouch Pals
+A joey was found in the pouch of a road-killed mother, so you become her pouch parent.
+| Chapter | What to do |
+| 1. Pouch | Warmth, food and water. **To finish:** feed it 3 times, give it water twice and pet it 3 times. |
+| 2. Hopping Lessons | Walks and space. **To finish:** take it for 3 walks and brush it twice. |
+| 3. Grazing Feast | Cook the grazing feast. **To finish:** cook a meal, serve a home-made meal twice and buy something. |
+| 4. Jaw Check | Vet check for lumpy jaw. **To finish:** take it to the vet, clean up twice and keep it in a great mood for 6 hours. |
+| 5. Mob Life | Strong legs, happy heart. **To finish:** reach a bond of 50 and look after it for 3 days. |
+### 3 kinds
+Bennett’s Wallaby, Albino Bennett’s Wallaby, Dama (Tammar) Wallaby.
+# Foxes
+fig @sp-fox right
+Foxes are not domesticated, even the Russian “domesticated” silver foxes. They mark territory with strong-smelling urine, dig, chew and need large secure outdoor enclosures, a taurine-rich carnivore diet and an exotic vet.
+| About them | |
+| Scientific name | Genus Vulpes: red, Arctic (sometimes Alopex), corsac |
+| Comes from | Northern Hemisphere; Arctic tundra; Central Asian steppes |
+| Life span | 10–14 years |
+| Size | 2–14 kg |
+| Lives in | Garden |
+| Likes it | -4–82 °F (-20–28 °C) |
+| How hard | 4 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+The red fox has the widest range of any wild carnivore. Arctic foxes turn white in winter. Foxes pounce nose-first into snow and may use Earth’s magnetic field to aim.
+- **You can:** feed, water, pet, play, brush, clean, train and walk.
+- **Company:** Pairs and family groups in the breeding season.
+- **Things to do:** Huge dig-proof enclosures, digging pits, scent trails, varied whole-prey diets.
+- **Watch for:** Mange, distemper, rabies risk, strong urine marking.
+- **For real:** A Soviet experiment that began in 1959 bred unusually tame silver foxes, but foxes remain wild animals. Permits are usually needed.
+! Did you know? Red foxes use the Earth’s magnetic field to aim their pounces.
+## Story: Fox in the Garden
+A fox cub with an injured paw keeps visiting your garden. The rescue agrees to let you nurse him.
+| Chapter | What to do |
+| 1. Limping Visitor | Feed and water carefully. **To finish:** feed it 3 times and give it water twice. |
+| 2. Wildness | Play, but don’t let him get too tame. **To finish:** play with it 3 times, buy something and clean up twice. |
+| 3. Hunter’s Plate | Cook a protein-rich plate. **To finish:** cook a meal and serve a home-made meal twice. |
+| 4. Paw Check | Vet visit. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Release | Wild and healthy. **To finish:** look after it for 3 days and take it for 2 walks. |
+### 4 kinds
+Red Fox, Arctic Fox (Winter), Silver Fox, Corsac Fox.
+# Exotic Cats
+fig @sp-wildcat right
+Small wild cats such as servals and caracals are powerful, spray to mark territory, and need whole-prey carnivore diets plus huge, secure enclosures. Permits are required in most places, and they rarely settle in a typical home.
+| About them | |
+| Scientific name | Family Felidae: serval (Leptailurus), caracal, ocelot (Leopardus pardalis), bobcat (Lynx rufus) |
+| Comes from | Africa and the Middle East (serval, caracal); the Americas (ocelot, bobcat) |
+| Life span | 12–20 years |
+| Size | 8–18 kg |
+| Lives in | A room indoors |
+| Likes it | 50–90 °F (10–32 °C) |
+| How hard | 5 out of 5 |
+| Awake | At night |
+| In the wild | Least concern |
+Servals have the longest legs relative to body size of any cat and catch birds by leaping up to 3 m. Caracals swat birds out of the air. Ocelots are nocturnal rainforest hunters.
+- **You can:** feed, water, pet, play, brush, clean and train.
+- **Company:** Solitary and territorial.
+- **Things to do:** Large outdoor enclosures with climbing, whole-prey diets, pools and hiding spots.
+- **Watch for:** Taurine deficiency on poor diets, urinary problems, declawing complications. They spray-mark territory.
+- **For real:** The US Big Cat Public Safety Act (2022) covers big cats; small wild cats are regulated by state and need permits. Accredited sanctuaries warn they are not house pets.
+! Did you know? Servals have the longest legs relative to body size of any cat and catch birds in mid-air.
+## Story: Spots in the Shadows
+A serval kitten was confiscated from an illegal breeder. The big-cat sanctuary needs a foster carer.
+| Chapter | What to do |
+| 1. Confiscated | Food, water, calm. **To finish:** feed it 3 times, give it water twice and pet it twice. |
+| 2. Pounce! | Wild cats need hunting play. **To finish:** play with it 5 times and buy something. |
+| 3. Prey Model | Cook a carnivore meal. **To finish:** cook a meal, serve a home-made meal twice and brush it twice. |
+| 4. Big-cat Vet | Health check. **To finish:** take it to the vet, clean up 3 times and keep it in a great mood for 6 hours. |
+| 5. Ambassador | Bonded and trained. **To finish:** reach a bond of 55, train it 3 times and look after it for 3 days. |
+### 4 kinds
+Serval, Caracal, Ocelot, Bobcat.
+# Gerbils
+fig @sp-gerbil right
+Desert rodents that hardly smell, drink little and love to dig tunnels, so give them a deep tank of bedding. Keep same-sex pairs. Never pick one up by the tail, because the skin can slip off (“tail slip”).
+| About them | |
+| Scientific name | Meriones unguiculatus (Mongolian gerbil); Pachyuromys duprasi (fat-tailed) |
+| Comes from | Steppes of Mongolia and northern China; northern Sahara |
+| Life span | 3–4 years |
+| Size | 10–12 cm plus tail; 50–100 g |
+| Lives in | Bedding box |
+| Likes it | 64–79 °F (18–26 °C) |
+| How hard | 1 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Desert burrowers that drum their back feet to warn each other. They produce very little urine, so their cages smell less than most rodents'.
+- **You can:** feed, water, pet, play, clean and handle gently.
+- **Company:** Live in family groups. Keep same-sex pairs introduced young.
+- **Things to do:** A deep tank (not a wire cage) with 20+ cm of burrowing bedding, sand baths, cardboard to shred.
+- **Watch for:** Tail degloving if picked up by the tail, epileptic-like seizures (often outgrown), tumors of the scent gland.
+- **For real:** Illegal in California (and New Zealand without a permit) because of invasive risk.
+! Did you know? Gerbils thump their back feet to warn their family of danger.
+## Story: The Great Tunnel Engineers
+A class pet gerbil needs a summer home. You promise to build her the best tunnel city ever.
+| Chapter | What to do |
+| 1. Deep Bedding | Food, water and a clean tank. **To finish:** feed it 3 times, give it water twice and clean up twice. |
+| 2. Dig Dig | Toys and digging. **To finish:** play with it 4 times and buy something. |
+| 3. Seed Chef | Cook a seed mix. **To finish:** cook a meal, serve a home-made meal twice and handle it gently twice. |
+| 4. Check-up | Vet visit. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Tunnel City | A happy gerbil. **To finish:** reach a bond of 45 and look after it for 3 days. |
+### 4 kinds
+Mongolian Gerbil (Agouti), Black Gerbil, Pink-eyed White Gerbil, Fat-tailed Gerbil.
+# Degus
+fig @sp-degu right
+Chilean rodents that are active by day and very social. Degus cannot handle sugar (they become diabetic easily), so feed hay, degu pellets and dried herbs, with no fruit. They need dust baths, a wheel and lots of things to chew.
+| About them | |
+| Scientific name | Octodon degus |
+| Comes from | Central Chile |
+| Life span | 6–9 years |
+| Size | 25–31 cm including tail; 170–300 g |
+| Lives in | Bedding box |
+| Likes it | 61–75 °F (16–24 °C) |
+| How hard | 3 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Diurnal, social burrowers with a large vocal repertoire. They can see ultraviolet light, and their urine trails glow under UV.
+- **You can:** feed, water, pet, play, clean, dust bath and handle gently.
+- **Company:** Colonies. Keep at least two.
+- **Things to do:** Large multi-level cages, a solid wheel, sand baths, plenty of chewing material.
+- **Watch for:** Diabetes on sugary foods (no fruit!), dental disease, cataracts. They can live 7–9 years.
+- **For real:** Illegal in some US states, including Alaska, California, Connecticut, Georgia and Utah.
+! Did you know? Degus can see ultraviolet light, and their urine glows under UV.
+## Story: Sugar-Free Squad
+A degu called Pico was fed sugary treats and is pre-diabetic. Put him on a healthy new plan.
+| Chapter | What to do |
+| 1. No Sugar! | Hay, pellets and water. **To finish:** feed it 3 times and give it water twice. |
+| 2. Dust Day | Dust baths keep the coat healthy. **To finish:** give it 2 dust baths, buy something and clean up twice. |
+| 3. Herb Chef | Cook a sugar-free herb hay. **To finish:** cook a meal and serve a home-made meal twice. |
+| 4. Glucose Check | Vet visit. **To finish:** take it to the vet, play with it 3 times and keep it in a great mood for 6 hours. |
+| 5. Fit & Chatty | Bonded. **To finish:** reach a bond of 50 and look after it for 3 days. |
+### 2 kinds
+Common Degu (Agouti), Blue Degu.
+# Meerkat
+fig @sp-meerkat right
+Meerkats live in mobs of up to 50 and become stressed and aggressive when kept alone. They dig constantly, need sun lamps, and eat insects, eggs and small vertebrates. In practice they are best left to zoos.
+| About this one | |
+| Scientific name | Suricata suricatta |
+| Comes from | Kalahari and other dry regions of southern Africa |
+| Life span | 12–14 years |
+| Size | 24–35 cm plus tail; 0.6–1 kg |
+| Lives in | Garden |
+| Likes it | 64–93 °F (18–34 °C) |
+| How hard | 4 out of 5 |
+| Awake | By day |
+| In the wild | Least concern |
+Mongooses that take turns as sentries on raised spots. They are immune to some scorpion venom and teach pups to handle scorpions step by step.
+- **You can:** feed, water, pet, play, clean and handle gently.
+- **Company:** Mobs of up to 50 led by a dominant breeding pair.
+- **Things to do:** Large digging enclosures, heat lamps, sentry posts, live insects.
+- **Watch for:** Tuberculosis, stress and aggression if kept singly or in small groups, territorial biting.
+- **For real:** Single “pet” meerkats suffer badly. Welfare groups strongly discourage keeping them, and many places need a zoo licence.
+! Did you know? Meerkat sentries make different alarm calls for eagles and jackals.
+## Story: Sentinel Duty
+A zoo’s meerkat mob rejected one young male. In this simulation you keep him company until a new mob is ready.
+| Chapter | What to do |
+| 1. Outcast | Food, water and company. **To finish:** feed it 3 times, give it water twice and pet it 3 times. |
+| 2. Dig & Forage | Meerkats dig all day. **To finish:** play with it 4 times and buy something. |
+| 3. Bug Plate | Cook an insect bowl. **To finish:** cook a meal, serve a home-made meal twice and clean up twice. |
+| 4. Zoo Vet | Health check. **To finish:** take it to the vet and keep it in a great mood for 6 hours. |
+| 5. Sentry | Ready for the mob. **To finish:** reach a bond of 50 and look after it for 3 days. |
+= part The Zoo Vet @sp-otter
+Look, listen, test, and only then decide.
+# How a Case Goes
+fig @v-1
+A patient comes in, and the owner tells you what is wrong. It is usually true and never enough.
+- Read the note at the top left. It says who they are, and what is worrying their person.
+- Do the **quick** tests first. Looking, feeling, listening and taking a temperature are five minutes each.
+- Each finding goes on the list at the top right. Two that point the same way are worth more than five that do not.
+- Now pick **one** slow test to make sure.
+- Press **Make a diagnosis**, choose what fits, and then choose the treatment.
++ question Hint: It tells you what one of the useful tests would show. It costs 15 coins.
++ bone Calming treat: Five coins. For a patient who will not keep still.
+$ Tests cost time. The fewer you need, the better your reputation.
+# What a Healthy One Looks Like
+fig @v-ex0
+You cannot see what is wrong until you know what is right.
+| Test | Nothing wrong |
+| Visual exam | Bright, alert, and the coat or skin looks normal |
+| Palpation | Nothing odd to feel |
+| Stethoscope | Heart and lungs sound normal |
+| Temperature | In the normal range for the kind |
+| Otoscope | Ears and mouth look healthy |
+| Skin scrape | No parasites, no fungus |
+| Fecal test | No parasites |
+| Blood panel | Everything within the usual limits |
+| X-ray | Nothing broken, nothing swollen |
+| Water test | No ammonia, no nitrite, a little nitrate |
+- A normal result is not a waste. It crosses something off.
+# The Tests
+| Test | Takes |
+| Visual exam | 5 minutes |
+| Palpation | 5 minutes |
+| Stethoscope | 5 minutes |
+| Temperature | 5 minutes |
+| Otoscope | 8 minutes |
+| Water test, for fish | 8 minutes |
+| Skin scrape or tape | 12 minutes |
+| Fecal test | 12 minutes |
+| Blood panel | 20 minutes |
+| X-ray | 20 minutes |
+# Every Illness in the Book
+There are 56. Each one says who can have it, what you will hear at the door, what the tests show, and what puts it right.
+$ If you would rather work it out yourself, stop here. This part has all the answers in it.
+## Obesity
+_Mammals and birds_
+It is slowing down and seems a lot heavier lately.
+- **Visual exam:** Rounded body, no visible waist.
+- **Palpation (feeling with your hands):** Ribs hard to feel under fat pads.
+- **Blood panel:** Mildly raised cholesterol & triglycerides.
+- **Ultrasound:** Thick fat layers around organs.
++ potion Treatment: Calorie-controlled diet plan & daily exercise.
+## Dental disease
+_Dogs, cats, meat eaters, marsupial, hedgehogs, great apes and gibbons, monkeys, lemurs and prosimians, kinkajou, otters and exotic cats_
+It has terrible breath and is chewing on one side.
+- **Otoscope (ears and mouth):** Heavy tartar, red inflamed gums, one loose tooth.
+- **Visual exam:** Drooling slightly.
+- **X-ray:** Root abscess on a molar.
++ potion Treatment: Dental cleaning & extraction under anesthesia.
+## Dental malocclusion
+_Rodents, chinchillas and rabbits_
+It is drooling and dropping food.
+- **Otoscope (ears and mouth):** Overgrown, misaligned incisors and sharp molar spurs.
+- **Visual exam:** Wet chin (“slobbers”), weight loss.
+- **X-ray:** Elongated tooth roots.
++ potion Treatment: Tooth trim/burr under sedation + more hay & chews.
+## Ear mites
+_Cats, dogs, weasels and ferrets, fennec fox, raccoon, skunk, rabbits, foxes and exotic cats_
+It keeps shaking its head and scratching its ears.
+- **Otoscope (ears and mouth):** Dark, crumbly “coffee-ground” debris in the ear canals.
+- **Skin scrape or tape:** Otodectes mites seen moving under the microscope.
+- **Visual exam:** Scratches behind the ears.
++ potion Treatment: Selamectin/ivermectin ear-mite treatment.
+## Flea infestation
+_Cats, dogs, weasels and ferrets, raccoon, opossums and possums, squirrels, skunk, red panda, fennec fox, hedgehogs, capybara, rabbits, foxes, exotic cats, otters and kinkajou_
+It is scratching constantly.
+- **Visual exam:** Flea dirt (black specks) along the back; red bumps.
+- **Skin scrape or tape:** Flea dirt turns red on wet paper – digested blood.
+- **Blood panel:** Mild anemia.
++ potion Treatment: Species-safe flea treatment for pet AND home.
+## Upper respiratory infection
+_Cats, fennec fox, red panda and exotic cats_
+It is sneezing with runny eyes and won’t eat.
+- **Visual exam:** Eye and nasal discharge, squinting.
+- **Temperature:** Fever: 104 °F (39.9 °C).
+- **Stethoscope:** Upper-airway congestion; lungs clear.
++ potion Treatment: Supportive care, steam, eye drops ± antibiotics.
+## Mycoplasma respiratory disease
+_Rats and mice_
+It is sniffling with red stains around the eyes and nose.
+- **Visual exam:** Red porphyrin staining around eyes/nose, hunched.
+- **Stethoscope:** Rattling, crackling lung sounds.
+- **X-ray:** Patchy lung opacity.
++ potion Treatment: Doxycycline + enrofloxacin, ammonia-free bedding.
+## Wet tail (proliferative ileitis)
+_Hamsters_
+It has a soaked, smelly rear end and is hunched.
+- **Visual exam:** Wet, matted tail area; lethargic.
+- **Fecal test:** Watery diarrhea, Lawsonia bacteria suspected.
+- **Palpation (feeling with your hands):** Tender, gassy abdomen; dehydrated skin tent.
+- **Ultrasound:** Thickened intestinal walls.
++ potion Treatment: Fluids, antibiotics & isolation – urgent.
+## Heat stroke
+_Chinchillas, dogs, red panda, rodents, rabbits and guinea pigs_
+It is lying flat, panting, with red ears.
+- **Temperature:** Hyperthermia: 105 °F (40.8 °C)!
+- **Visual exam:** Bright red ears, lying stretched out, drooling.
+- **Stethoscope:** Very rapid heart rate.
++ potion Treatment: Gradual cooling, fluids, cool room (no ice baths).
+## Gut stasis
+_Chinchillas, capybara, deer, rodents, rabbits, guinea pigs and degus_
+It hasn’t eaten or pooped since yesterday.
+- **Palpation (feeling with your hands):** Firm, doughy, gassy gut.
+- **Stethoscope:** Very few gut sounds.
+- **Fecal test:** Tiny, dry droppings.
+- **Ultrasound:** Gas-distended intestines with poor motility.
++ potion Treatment: Gut motility drugs, fluids, pain relief & hay.
+## Ich (white spot)
+_Fish_
+It has little white dots and keeps flashing against rocks.
+- **Visual exam:** Salt-grain white spots on body and fins.
+- **Skin scrape or tape:** Ichthyophthirius trophonts on a skin swab.
+- **Water test:** Temperature recently dropped; parameters otherwise OK.
++ potion Treatment: Slowly raise temperature + ich medication.
+## Fin rot
+_Fish_
+It has ragged, melting fins.
+- **Visual exam:** Frayed, milky fin edges.
+- **Water test:** Ammonia 1.0 ppm, nitrite 0.5 ppm – poor water quality!
+- **Skin scrape or tape:** Bacterial colonies at fin margins.
++ potion Treatment: Large water changes + antibacterial treatment.
+## Swim bladder disorder
+_Fish_
+It is floating sideways and struggling to swim down.
+- **Visual exam:** Lists to one side, belly-up tendency.
+- **Palpation (feeling with your hands):** Swollen belly.
+- **Water test:** Water parameters fine.
+- **X-ray:** Displaced swim bladder.
+- **Ultrasound:** Swim bladder misshapen.
++ potion Treatment: Fast 2–3 days, then shelled peas; keep water warm.
+## Dropsy
+_Fish_
+It looks bloated and its scales stick out like a pinecone.
+- **Visual exam:** Pinecone scales, bulging eyes.
+- **Palpation (feeling with your hands):** Fluid-filled abdomen.
+- **Water test:** Nitrate very high.
+- **Ultrasound:** Free fluid throughout the body cavity.
++ potion Treatment: Isolate, Epsom salt bath, antibiotics (guarded prognosis).
+## Infectious stomatitis (mouth rot)
+_Reptiles_
+It has a swollen mouth and won’t eat.
+- **Otoscope (ears and mouth):** Cheesy yellow pus along the gums.
+- **Visual exam:** Swollen lip margins.
+- **Blood panel:** Elevated white cells.
++ potion Treatment: Oral cleaning, antibiotics & corrected temperatures.
+## Retained shed (dysecdysis)
+_Reptiles_
+It has patchy skin that won’t come off, especially on the tail and eyes.
+- **Visual exam:** Patchy old skin, retained eye caps.
+- **Skin scrape or tape:** Dry, layered keratin.
++ potion Treatment: Warm humid soak, raise humidity, gentle removal.
+## Respiratory infection
+_Reptiles_
+It is wheezing and resting with its mouth open.
+- **Visual exam:** Open-mouth breathing, bubbles at nostrils.
+- **Stethoscope:** Clicking and wheezing.
+- **X-ray:** Fluid in the lung.
++ potion Treatment: Raise temperatures + injectable antibiotics.
+## Metabolic bone disease
+_Bearded dragon, opossums and possums, squirrels, sugar glider, hedgehogs, birds, lizards, tortoises and turtles, frogs and monkeys_
+It seems weak in the legs and its jaw looks rubbery.
+- **Palpation (feeling with your hands):** Soft, rubbery jaw; swollen limbs.
+- **X-ray:** Thin, poorly mineralised bones and old fractures.
+- **Blood panel:** Low calcium, high phosphorus.
+- **Ultrasound:** Not much help – bones need X-rays.
++ potion Treatment: Calcium + vitamin D3, UVB lighting, diet correction.
+## Gut impaction
+_Bearded dragon, axolotl, snakes, lizards, tortoises and turtles and frogs_
+It is bloated and hasn’t pooped in a long time.
+- **Palpation (feeling with your hands):** Firm mass in the lower abdomen.
+- **X-ray:** Dense swallowed substrate.
+- **Visual exam:** Lethargic, swollen belly.
+- **Ultrasound:** Dense mass blocking the gut.
++ potion Treatment: Warm soaks, fluids, remove loose substrate.
+## Heat & gill stress
+_Axolotl_
+It has gills curled forward and keeps floating.
+- **Visual exam:** Gill filaments curled forward, pale.
+- **Water test:** Water is 75 °F (24 °C) – far too warm!
+- **Skin scrape or tape:** Slime coat sloughing.
++ potion Treatment: Cool water to 61–64 °F (16–18 °C), water change, reduce flow.
+## Feather-destructive behavior
+_Birds_
+It is pulling out its own feathers.
+- **Visual exam:** Bald patches on chest and legs; head feathers normal (can’t reach).
+- **Skin scrape or tape:** No mites; skin healthy.
+- **Blood panel:** Normal.
++ potion Treatment: Enrichment plan, foraging, diet review & more social time.
+## Psittacosis (Chlamydia)
+_Birds_
+It has lime-green droppings and fluffed-up feathers.
+- **Visual exam:** Fluffed, sleepy, eye discharge.
+- **Fecal test:** Lime-green urates.
+- **Blood panel:** PCR positive for Chlamydia psittaci.
++ potion Treatment: Doxycycline course (zoonotic – wear a mask!).
+## Bumblefoot (pododermatitis)
+_Birds, rats, mice, hamsters, chinchillas, rabbits and guinea pigs_
+It is limping and has a swollen foot.
+- **Visual exam:** Red, swollen footpad with a scab.
+- **Palpation (feeling with your hands):** Hot, painful foot.
+- **X-ray:** Soft-tissue swelling; bone OK.
++ potion Treatment: Soft perches/bedding, wound care & antibiotics.
+## Adrenal gland disease
+_Weasels and ferrets_
+It is losing fur on its tail and is very itchy.
+- **Visual exam:** Symmetrical hair loss on tail and hips.
+- **Palpation (feeling with your hands):** Enlarged adrenal gland felt.
+- **Blood panel:** Elevated sex hormones.
+- **Ultrasound:** Enlarged left adrenal gland.
++ potion Treatment: Deslorelin hormone implant.
+## Insulinoma
+_Weasels and ferrets_
+It was staring into space and pawing at its mouth.
+- **Blood panel:** Very low blood glucose (2.5 mmol/L).
+- **Visual exam:** Weak hind legs, drooling.
+- **Palpation (feeling with your hands):** Nothing abnormal.
++ potion Treatment: Prednisolone + small frequent high-protein meals.
+## Kennel cough
+_Dogs and fennec fox_
+It has a honking cough after staying at a boarding kennel.
+- **Stethoscope:** Lungs clear; cough triggered by tracheal pressure.
+- **Temperature:** Normal temperature.
+- **Visual exam:** Bright and alert apart from cough.
++ potion Treatment: Rest, cough suppressant ± antibiotics.
+## Parvovirus
+_Dogs, raccoon and fennec fox_
+It is vomiting and has bloody diarrhea.
+- **Fecal test:** Positive parvovirus SNAP test.
+- **Blood panel:** Very low white cell count.
+- **Temperature:** Fever: 104 °F (40.1 °C).
+- **Ultrasound:** Fluid-filled, inflamed intestines.
++ potion Treatment: Hospitalise: IV fluids, anti-nausea, isolation.
+## Hip dysplasia
+_Dogs_
+It has been limping on the back legs and “bunny hopping”.
+- **Palpation (feeling with your hands):** Hip laxity (positive Ortolani sign).
+- **X-ray:** Shallow hip sockets, arthritis.
+- **Visual exam:** Reluctant to jump, muscle loss on thighs.
++ potion Treatment: Pain relief, weight control & physiotherapy.
+## Chronic kidney disease
+_Cats_
+It is drinking and peeing a lot and losing weight.
+- **Blood panel:** High creatinine & SDMA.
+- **Palpation (feeling with your hands):** Small, irregular kidneys.
+- **Visual exam:** Thin, dull coat.
+- **Ultrasound:** Small kidneys with poor internal structure.
++ potion Treatment: Renal diet, fluids & blood-pressure control.
+## Hairball
+_Cats_
+It keeps retching but nothing comes up.
+- **Palpation (feeling with your hands):** Mild stomach discomfort.
+- **X-ray:** Soft mass in the stomach.
+- **Visual exam:** Long coat, lots of shedding.
++ potion Treatment: Hairball paste, grooming & fiber.
+## Distemper
+_Raccoon, weasels and ferrets, dogs, skunk, fennec fox, red panda, foxes and otters_
+It has crusty eyes, a fever and is twitching.
+- **Visual exam:** Thick eye/nose discharge, hardened footpads.
+- **Temperature:** Fever: 105 °F (40.3 °C).
+- **Blood panel:** Viral PCR positive.
++ potion Treatment: Intensive supportive care & isolation (prevent with vaccines).
+## Raccoon roundworm (Baylisascaris)
+_Raccoon_
+It has a pot belly and a dull coat.
+- **Fecal test:** Baylisascaris eggs seen – zoonotic!
+- **Palpation (feeling with your hands):** Distended abdomen.
+- **Visual exam:** Dull coat.
++ potion Treatment: Pyrantel dewormer & strict sanitation.
+## Intestinal worms
+_Mammals, birds and reptiles_
+It is eating loads but losing weight.
+- **Fecal test:** Roundworm & hookworm eggs.
+- **Visual exam:** Slightly thin, scruffy coat.
+- **Palpation (feeling with your hands):** Mildly bloated belly.
++ potion Treatment: Broad-spectrum dewormer.
+## Sarcoptic mange
+_Fennec fox, squirrels, dogs, raccoon, opossums and possums, capybara, red panda and foxes_
+It has crusty bald patches and itches like crazy.
+- **Skin scrape or tape:** Sarcoptes mites on deep skin scrape.
+- **Visual exam:** Crusty, thickened bald skin on ears and elbows.
++ potion Treatment: Selamectin/ivermectin course + medicated baths.
+## Wobbly hedgehog syndrome
+_Hedgehogs_
+It keeps falling over when it walks.
+- **Visual exam:** Wobbly, uncoordinated gait.
+- **X-ray:** No fractures.
+- **Blood panel:** Normal bloodwork.
++ potion Treatment: Supportive care & physical therapy (no cure).
+## Quill mites
+_Hedgehogs_
+It is losing quills and its skin is flaky.
+- **Skin scrape or tape:** Caparinia mites seen.
+- **Visual exam:** Bald spots, dandruff at quill bases.
++ potion Treatment: Selamectin spot-on & bedding change.
+## Ringworm (fungal)
+_Mammals_
+It has round, scaly bald spots.
+- **Skin scrape or tape:** Fungal hyphae on culture; glows under UV lamp.
+- **Visual exam:** Circular scaly lesions.
++ potion Treatment: Antifungal treatment & environment cleaning.
+## Foot rot
+_Deer and capybara_
+It is limping and there’s a foul smell from the foot.
+- **Visual exam:** Swelling between the toes, foul odor.
+- **Palpation (feeling with your hands):** Hot, painful foot.
+- **X-ray:** No bone involvement.
++ potion Treatment: Clean & trim, antibiotics and dry ground.
+## Dehydration
+_Mammals, birds and reptiles_
+It seems weak and its eyes look sunken.
+- **Visual exam:** Sunken eyes, dry gums.
+- **Palpation (feeling with your hands):** Skin tents slowly.
+- **Blood panel:** High PCV & total protein.
++ potion Treatment: Fluid therapy & fix the water supply.
+## Limb fracture
+_Mammals and birds_
+It fell and won’t put weight on one leg.
+- **Visual exam:** Holding one limb up.
+- **Palpation (feeling with your hands):** Crepitus and severe pain on one leg.
+- **X-ray:** Clean break across the lower limb bone.
++ potion Treatment: Splint or surgical pinning + strict rest.
+## Food toxicity
+It ate something it shouldn’t have and is vomiting.
+- **Visual exam:** Drooling, restless, vomiting.
+- **Stethoscope:** Racing heart rate.
+- **Blood panel:** Abnormal liver/kidney values.
+- **Temperature:** Slightly elevated temperature.
++ potion Treatment: Induce vomiting / activated charcoal & supportive care.
+## Conjunctivitis
+_Cats, dogs, rodents, birds, meat eaters and marsupial_
+It has red, weepy, crusty eyes.
+- **Visual exam:** Red, swollen conjunctiva with discharge.
+- **Otoscope (ears and mouth):** No foreign body behind the eyelids.
+- **Temperature:** Normal temperature.
++ potion Treatment: Antibiotic eye drops & gentle cleaning.
+## Egg binding
+_Birds and bearded dragon_
+It is straining, fluffed up and sitting on the floor.
+- **Palpation (feeling with your hands):** A firm egg can be felt in the abdomen.
+- **X-ray:** Fully shelled egg that hasn’t passed.
+- **Ultrasound:** Egg stuck near the vent.
+- **Blood panel:** Low calcium.
++ potion Treatment: Calcium injection, warmth & humidity (assist removal if needed).
+## Coccidiosis
+_Rodents, birds, weasels and ferrets, dogs and cats_
+It has diarrhea and is losing weight.
+- **Fecal test:** Coccidia oocysts seen on flotation.
+- **Visual exam:** Thin, dirty hindquarters.
+- **Palpation (feeling with your hands):** Mildly dehydrated.
++ potion Treatment: Toltrazuril/ponazuril course & thorough cleaning.
+## Scale rot (blister disease)
+_Reptiles_
+It has discolored, blistered belly scales.
+- **Visual exam:** Brown-red blisters on ventral scales.
+- **Skin scrape or tape:** Bacterial infection in the scale pockets.
+- **Blood panel:** Mild infection markers.
++ potion Treatment: Dry clean substrate, antiseptic soaks & antibiotics.
+## Urinary stones / cystitis
+_Cats, dogs, rodents and weasels and ferrets_
+It keeps straining to pee and there’s blood in it.
+- **Palpation (feeling with your hands):** Small, painful bladder.
+- **X-ray:** Bright stones in the bladder.
+- **Ultrasound:** Thickened bladder wall with sludge.
+- **Blood panel:** Mildly raised kidney values.
++ potion Treatment: Pain relief, urinary diet, more water ± stone removal.
+## Ammonia burn
+_Fish and amphibians_
+It is gasping at the surface with red, inflamed gills.
+- **Visual exam:** Red, inflamed gills, clamped fins, gasping.
+- **Water test:** Ammonia 2.0 ppm – toxic! Tank not cycled.
+- **Skin scrape or tape:** Excess slime coat.
++ potion Treatment: Immediate 50% water change, water conditioner, cycle the tank.
+## Type 2 diabetes
+_Great apes and gibbons and monkeys_
+It is drinking a lot and has gained weight on a sugary diet.
+- **Blood panel:** High blood glucose and HbA1c.
+- **Visual exam:** Overweight, increased thirst.
+- **Palpation (feeling with your hands):** Thick fat layers.
++ potion Treatment: Low-sugar diet, more activity ± insulin.
+## Marmoset wasting syndrome
+_Monkeys and lemurs and prosimians_
+It is losing weight and fur despite eating.
+- **Visual exam:** Thin, patchy hair loss on tail.
+- **Fecal test:** Chronic diarrhea.
+- **Blood panel:** Low albumin, anemia.
++ potion Treatment: High-protein diet, gluten-free, supportive care.
+## Snuffles (Pasteurella)
+_Rabbits_
+It is sneezing with white nasal discharge and a crusty front paws.
+- **Visual exam:** Thick white nasal discharge, matted forepaws from wiping.
+- **Stethoscope:** Snuffling upper airway.
+- **Otoscope (ears and mouth):** Ear canal inflamed.
++ potion Treatment: Antibiotics (enrofloxacin) & nebulising.
+## Vitamin C deficiency (scurvy)
+_Guinea pigs and primates_
+It is reluctant to move and has swollen joints.
+- **Palpation (feeling with your hands):** Painful, swollen joints.
+- **Otoscope (ears and mouth):** Bleeding gums.
+- **Blood panel:** Low vitamin C.
+- **Visual exam:** Rough coat, hunched.
++ potion Treatment: Vitamin C supplement & fresh peppers daily.
+## Chytrid fungus
+_Frogs_
+It is shedding skin constantly and sitting in its water dish.
+- **Skin scrape or tape:** Chytrid fungus zoospores on skin swab (PCR positive).
+- **Visual exam:** Excess shedding, lethargy, abnormal posture.
++ potion Treatment: Itraconazole baths & strict quarantine.
+## Red-leg syndrome
+_Frogs_
+It has red, inflamed thighs and belly.
+- **Visual exam:** Reddened skin on legs and belly.
+- **Blood panel:** Bacterial septicaemia (Aeromonas).
+- **Water test:** Dirty water dish.
++ potion Treatment: Antibiotic baths & clean enclosure.
+## Shell rot
+_Tortoises and turtles_
+It has soft, smelly pits on its shell.
+- **Visual exam:** Soft, discolored pits in the scutes.
+- **Skin scrape or tape:** Bacterial/fungal infection of the shell.
+- **X-ray:** Shell bone intact.
++ potion Treatment: Debride, antiseptic treatment & dry substrate.
+## Shell pyramiding
+_Tortoises and turtles_
+It has lumpy, raised shell scutes.
+- **Visual exam:** Pyramid-shaped raised scutes.
+- **X-ray:** Uneven bone growth.
+- **Blood panel:** Low calcium : phosphorus ratio.
++ potion Treatment: Correct humidity, high-fiber diet, UVB & calcium.
+## Lumpy jaw
+_Wallabies_
+It has a swelling on its jaw and drools.
+- **Palpation (feeling with your hands):** Firm swelling on the lower jaw.
+- **X-ray:** Bone infection in the jaw.
+- **Otoscope (ears and mouth):** Pus around the molars.
++ potion Treatment: Surgical debridement & long antibiotic course.
+= part The Kitchen and the Store @sp-capybara
+What to cook, what to buy, and what it costs.
+# How to Cook
+fig @d-kitchen
+- Open **Kitchen** and choose who it is for.
+- The recipe turns bright when you have everything. If you do not, it shows you what to buy.
+- Press **Cook**. The meal goes into your cupboard until you serve it.
+- A home-made meal fills them up, cheers them up, and is good for their health, all at once.
+- Stories count cooking and serving separately. Do both.
+# Every Recipe
+There are 54. All of them are plain, because plain is what they need.
+! Never put in onion, garlic, chocolate, grapes, raisins, salt or anything with xylitol. A meal like these is a treat, not a diet. Ask a vet before you cook for a real animal.
+## Chicken, Rice & Pumpkin Bowl
+_For dogs._ Fills 55, cheers 18, health 3.
+**You need:** chicken breast, white rice, pumpkin purée (plain), carrots.
+- 1. Boil chicken breast until no pink remains; shred, discarding skin and fat.
+- 2. Cook white rice until soft.
+- 3. Steam and dice carrots.
+- 4. Mix 2 parts chicken : 1 part rice, stir in a spoon of plain pumpkin. Cool before serving.
+! A classic bland meal for upset tummies. For everyday feeding add a vet-recommended vitamin–mineral premix.
+## Turkey & Sweet Potato Stew
+_For dogs._ Fills 60, cheers 20, health 4.
+**You need:** lean ground turkey, sweet potato, green beans, fish oil.
+- 1. Brown lean turkey with no oil or seasoning; drain fat.
+- 2. Boil cubed sweet potato until fork-tender.
+- 3. Add chopped green beans for the last 5 minutes.
+- 4. Combine, cool and drizzle a little fish oil.
+! No onion, garlic, grapes, raisins, xylitol or macadamia nuts – ever.
+## Beef & Oat Power Patties
+_For dogs._ Fills 50, cheers 24, health 2.
+**You need:** lean ground beef, rolled oats, eggs, spinach.
+- 1. Mix lean beef, rolled oats, a beaten egg and finely chopped spinach.
+- 2. Form small patties.
+- 3. Bake at 356 °F (180 °C) (350 °F) for 20 minutes until cooked through.
+- 4. Cool and break into training-size pieces.
+! Great freezer-friendly reward. Count treats as part of daily calories.
+## Chicken & Heart Pâté
+_For cats and exotic cats._ Fills 60, cheers 22, health 4.
+**You need:** chicken thigh (bone-in), chicken hearts, chicken liver, taurine supplement, vet vitamin–mineral premix.
+- 1. Lightly poach boneless chicken thigh and hearts (hearts are rich in natural taurine).
+- 2. Add a small amount of liver (no more than ~5–10% of the meal).
+- 3. Blend with a little cooking water.
+- 4. Stir in taurine and the vet premix once cooled (heat destroys taurine).
+! Cats are obligate carnivores – taurine deficiency causes heart disease and blindness. Never use onion or garlic.
+## Salmon & Egg Supper
+_For cats, exotic cats and otters._ Fills 55, cheers 26, health 3.
+**You need:** salmon (boneless), eggs, pumpkin purée (plain), taurine supplement.
+- 1. Bake boneless salmon until flaky.
+- 2. Hard-boil the egg (never feed raw egg white to cats).
+- 3. Mash salmon and egg with a teaspoon of pumpkin.
+- 4. Add taurine when cool.
+! Fish-heavy diets aren’t ideal long-term – rotate proteins.
+## Raccoon Forage Medley
+_For raccoon._ Fills 58, cheers 30, health 3.
+**You need:** chicken breast, eggs, sweet potato, blueberries, crickets.
+- 1. Boil and dice chicken and egg.
+- 2. Roast sweet potato cubes.
+- 3. Toss with blueberries and crickets.
+- 4. Hide pieces in a shallow water dish or puzzle feeder – raccoons love to “wash” and feel food.
+! Keep sugary fruit and grains low; obesity is common in captive raccoons.
+## Riverbank Fish & Greens
+_For raccoon._ Fills 52, cheers 26, health 3.
+**You need:** sardines in water, zucchini, apple (seeds removed), peas.
+- 1. Rinse sardines packed in water.
+- 2. Dice zucchini and seedless apple.
+- 3. Mix with thawed peas.
+- 4. Serve scattered for foraging.
+! Sardines provide omega-3s and calcium from soft bones.
+## Ferret “Duck Soup”
+_For weasels and ferrets._ Fills 62, cheers 24, health 5.
+**You need:** chicken thigh (bone-in), chicken liver, eggs, low-sodium broth (no onion), taurine supplement.
+- 1. Boil chicken thigh with skin until soft.
+- 2. Add a little liver and an egg; simmer 5 minutes.
+- 3. Blend into a thick soup with low-sodium broth (no onion).
+- 4. Add taurine when cool. Serve warm.
+! Famous among ferret keepers for picky, sick or elderly ferrets. Ferrets cannot digest fiber, fruit or sugar well.
+## Ferret Meat Mince
+_For weasels and ferrets._ Fills 55, cheers 20, health 3.
+**You need:** lean ground turkey, chicken hearts, eggs.
+- 1. Lightly cook ground turkey and chopped hearts.
+- 2. Mix in a scrambled egg.
+- 3. Cool and portion into small meals.
+! Small and frequent meals suit their very fast metabolism.
+## Opossum Calcium Plate
+_For opossums and possums._ Fills 55, cheers 20, health 5.
+**You need:** chicken breast, butternut squash, blueberries, mealworms, calcium carbonate powder.
+- 1. Boil and chop chicken.
+- 2. Steam butternut squash.
+- 3. Mix with blueberries and a few mealworms.
+- 4. Dust generously with calcium – opossums need a high calcium-to-phosphorus ratio.
+! Metabolic bone disease is the #1 problem in captive opossums.
+## Winter Browse Bundle
+_For deer and wallabies._ Fills 55, cheers 20, health 4.
+**You need:** 2 × willow and maple browse, apple (seeds removed), carrots, rolled oats.
+- 1. Bundle fresh willow/maple browse and hang it at head height.
+- 2. Slice a few apples and carrots.
+- 3. Offer a small handful of oats only as a treat.
+- 4. Always provide deer pellets & fresh water too.
+! Never feed bread or large amounts of corn – it causes fatal rumen acidosis.
+## Parrot Rainbow “Chop”
+_For birds._ Fills 55, cheers 26, health 5.
+**You need:** red bell pepper, broccoli, sweet potato, quinoa, kale.
+- 1. Finely dice red pepper, broccoli and kale.
+- 2. Steam and cube sweet potato.
+- 3. Cook quinoa and cool.
+- 4. Mix everything – chop freezes well in ice-cube trays.
+! Never feed avocado, chocolate, caffeine, alcohol, salt, or apple seeds. Avoid non-stick (PTFE) pan fumes.
+## Birdie Veggie Bread
+_For birds._ Fills 45, cheers 28, health 3.
+**You need:** eggs, rolled oats, carrots, spinach.
+- 1. Blend oats into flour.
+- 2. Mix with beaten eggs, grated carrot and chopped spinach.
+- 3. Bake in a small tin at 356 °F (180 °C) for 20–25 min.
+- 4. Cool and serve small cubes.
+! A sugar-free, salt-free bird bread. Store refrigerated up to 3 days.
+## Finch Egg Food
+_For birds._ Fills 48, cheers 22, health 4.
+**You need:** eggs, white millet, spirulina powder.
+- 1. Hard-boil an egg and mash it finely including the shell (crushed shell adds calcium).
+- 2. Mix with soaked millet.
+- 3. Sprinkle a pinch of spirulina.
+! Classic breeding-season protein boost for finches and canaries.
+## Lorikeet Fruit Nectar
+_For birds, sugar glider and kinkajou._ Fills 45, cheers 30, health 2.
+**You need:** papaya, mango, bee pollen.
+- 1. Blend fresh papaya and mango.
+- 2. Stir in a pinch of bee pollen.
+- 3. Serve the same day and remove after a few hours (it spoils fast).
+! Lorikeets are nectarivores – their brush-tipped tongues aren’t built for hard seed.
+## Squirrel Veg & Nut Bowl
+_For squirrels._ Fills 50, cheers 28, health 3.
+**You need:** sweet potato, kale, acorns (leached), walnuts (unsalted), calcium carbonate powder.
+- 1. Steam sweet potato.
+- 2. Chop kale and mix in.
+- 3. Add 1–2 acorns or walnuts only (nuts are treats).
+- 4. Dust with calcium.
+! Too many nuts and seeds = calcium deficiency and metabolic bone disease.
+## Rat “Shunk” Mix
+_For rats, mice and gerbils._ Fills 50, cheers 24, health 3.
+**You need:** rolled oats, brown rice, peas, broccoli, eggs.
+- 1. Mix rolled oats and cooked brown rice.
+- 2. Add peas and finely chopped broccoli.
+- 3. Add a little cooked egg for protein.
+- 4. Feed alongside lab blocks.
+! Rats need low-fat, low-protein adult diets; avoid sugary and citrus-heavy foods for males.
+## Sick-Rat Recovery Mash
+_For rats and mice._ Fills 45, cheers 26, health 5.
+**You need:** rolled oats, banana, plain unsweetened yogurt.
+- 1. Cook oats into soft porridge with water.
+- 2. Mash in a little banana.
+- 3. Stir in a teaspoon of plain yogurt.
+- 4. Serve lukewarm.
+! Soft, high-calorie food for elderly or recovering rodents.
+## Mouse Millet Crunch
+_For mice and gerbils._ Fills 42, cheers 26, health 2.
+**You need:** white millet, rolled oats, carrots, mealworms.
+- 1. Mix millet and oats.
+- 2. Add finely grated carrot.
+- 3. Add 1–2 mealworms per mouse.
+! Scatter-feed to encourage natural foraging.
+## Hamster Mini Omelette
+_For hamsters._ Fills 40, cheers 26, health 3.
+**You need:** eggs, broccoli, carrots.
+- 1. Scramble an egg with no oil, butter or salt.
+- 2. Mix in tiny pieces of broccoli and carrot.
+- 3. Offer a fingernail-sized portion.
+! Dwarf hamsters are prone to diabetes – keep sugary fruit and corn very limited.
+## Hoarder’s Forage Scatter
+_For hamsters._ Fills 45, cheers 30, health 2.
+**You need:** white millet, pumpkin seeds (unsalted), dandelion greens, mealworms.
+- 1. Mix millet, a few unsalted pumpkin seeds and dried dandelion.
+- 2. Add a mealworm or two.
+- 3. Scatter in the bedding to encourage foraging.
+! Hamsters love to stuff their cheek pouches and hoard.
+## Chinchilla Herb & Hay Forage
+_For chinchillas and degus._ Fills 45, cheers 28, health 4.
+**You need:** 2 × Timothy hay, rose hips, dried hibiscus flowers.
+- 1. Fluff a big pile of fresh timothy hay.
+- 2. Hide a single rose hip and a few dried hibiscus petals in it.
+- 3. Refresh hay daily.
+! No fresh fruit, nuts, seeds or raisins – their gut is built for dry, fibrous food.
+## Home-made Fish Gel Food
+_For fish and axolotl._ Fills 48, cheers 22, health 3.
+**You need:** raw shrimp, spinach, frozen peas, spirulina powder, unflavoured gelatin.
+- 1. Blend raw shrimp, blanched spinach and peeled peas.
+- 2. Add spirulina.
+- 3. Dissolve gelatin in a little hot water, mix in, pour thinly onto a tray.
+- 4. Chill, cut into tiny cubes. Freeze extras.
+! Feed only what your fish eat in ~2 minutes – leftovers foul the water.
+## Goldfish Pea Snack
+_For fish._ Fills 30, cheers 18, health 4.
+**You need:** frozen peas.
+- 1. Thaw frozen peas.
+- 2. Pop off the skins.
+- 3. Mash into tiny pieces.
+! Fibre helps fancy goldfish with swim-bladder trouble.
+## Perfect Prey Prep (guide)
+_For snakes._ Fills 85, cheers 10, health 3.
+**You need:** low-sodium broth (no onion).
+- 1. Thaw frozen prey in the fridge overnight – never microwave.
+- 2. Seal in a bag and warm in warm (not hot) water to ~99 °F (37 °C).
+- 3. Offer with long tongs at night.
+- 4. Remove uneaten prey after a few hours.
+! Snakes eat whole prey only – no cooked meals. Prey should be about as wide as the snake’s thickest point.
+## Bearded Dragon Salad
+_For bearded dragon._ Fills 48, cheers 22, health 5.
+**You need:** collard greens, dandelion greens, butternut squash, red bell pepper, calcium carbonate powder.
+- 1. Finely chop collard and dandelion greens.
+- 2. Grate butternut squash and a little bell pepper.
+- 3. Lightly mist with water.
+- 4. Serve with calcium-dusted insects.
+! Avoid spinach and iceberg lettuce as staples; never feed avocado or fireflies.
+## Gut-loaded Bug Bowl
+_For bearded dragon, hedgehogs, lizards, frogs and meerkat._ Fills 50, cheers 28, health 4.
+**You need:** crickets, carrots, calcium carbonate powder.
+- 1. Gut-load crickets on carrot and greens for 24 hours.
+- 2. Dust with calcium powder.
+- 3. Offer in a smooth bowl so they can’t escape.
+! What your feeder insects eat, your pet eats.
+## Hedgehog Protein Bowl
+_For hedgehogs._ Fills 52, cheers 24, health 3.
+**You need:** chicken breast, eggs, green beans, mealworms.
+- 1. Boil and finely dice unseasoned chicken.
+- 2. Add chopped hard-boiled egg.
+- 3. Mix in a few cooked green beans and 2–3 mealworms.
+! Hedgehogs are prone to obesity and fatty liver – keep it lean.
+## Fennec Desert Plate
+_For fennec fox, foxes and meerkat._ Fills 58, cheers 28, health 3.
+**You need:** chicken hearts, lean ground turkey, crickets, blueberries, taurine supplement.
+- 1. Lightly cook turkey and chopped hearts.
+- 2. Add a handful of crickets.
+- 3. Toss in a few blueberries.
+- 4. Add taurine when cool.
+! Fennecs need animal protein and taurine like cats.
+## Glider Honey-Protein Mix
+_For sugar glider._ Fills 50, cheers 30, health 4.
+**You need:** eggs, raw honey, plain unsweetened yogurt, bee pollen, calcium carbonate powder.
+- 1. Whisk a cooked, cooled egg with a spoon of honey and plain yogurt.
+- 2. Add a pinch of bee pollen and calcium.
+- 3. Serve a teaspoon per glider with fresh fruit & veg and insects.
+! Inspired by popular staple diets (HPW / BML). Calcium balance prevents hind-leg paralysis.
+## Axolotl Worm Ribbons
+_For axolotl._ Fills 50, cheers 22, health 4.
+**You need:** earthworms.
+- 1. Rinse earthworms (from a pesticide-free source).
+- 2. Cut into bite-size pieces.
+- 3. Offer with tongs or drop in front of the axolotl.
+! Earthworms are a nearly complete axolotl diet. Remove leftovers within an hour.
+## Capybara Garden Feast
+_For capybara._ Fills 60, cheers 26, health 4.
+**You need:** 2 × Timothy hay, romaine lettuce, melon, red bell pepper.
+- 1. Pile up fresh grass hay.
+- 2. Add romaine and a few bell pepper strips (vitamin C!).
+- 3. A slice of melon as a treat.
+! Capybaras, like humans and guinea pigs, can’t make their own vitamin C.
+## Bamboo & Fruit Breakfast
+_For red panda._ Fills 58, cheers 24, health 4.
+**You need:** 2 × bamboo leaves, apple (seeds removed), blueberries.
+- 1. Offer generous fresh bamboo leaves and shoots.
+- 2. Add small slices of apple and a few blueberries.
+! Bamboo is 85–95% of a wild red panda’s diet.
+## Skunk Veggie Plate
+_For skunk._ Fills 52, cheers 24, health 4.
+**You need:** broccoli, sweet potato, eggs, chicken breast, calcium carbonate powder.
+- 1. Steam broccoli and sweet potato.
+- 2. Add chopped boiled egg and a little chicken.
+- 3. Dust with calcium.
+! Pet skunks do best on ~60% vegetables and are very prone to obesity.
+## Salmon & Quinoa Skin-Care Bowl
+_For dogs._ Fills 56, cheers 22, health 5.
+**You need:** salmon (boneless), quinoa, zucchini, fish oil.
+- 1. Bake boneless salmon until flaky.
+- 2. Rinse and cook quinoa.
+- 3. Grate zucchini and fold everything together.
+- 4. Add a little fish oil once cooled.
+! Omega-3 rich – great for dry, itchy coats. Remove every bone.
+## Frozen Pumpkin Pupsicles
+_For dogs._ Fills 25, cheers 30, health 2.
+**You need:** pumpkin purée (plain), plain unsweetened yogurt, banana.
+- 1. Blend plain pumpkin, plain unsweetened yogurt and banana.
+- 2. Pour into an ice-cube tray.
+- 3. Freeze for 4 hours and serve one cube on hot days.
+! Check the yogurt contains NO xylitol.
+## Turkey & Pumpkin Mousse
+_For cats._ Fills 55, cheers 22, health 4.
+**You need:** lean ground turkey, chicken hearts, pumpkin purée (plain), taurine supplement.
+- 1. Gently cook ground turkey and chopped hearts.
+- 2. Blend with a teaspoon of pumpkin and cooking water.
+- 3. Add taurine after cooling.
+! A soft texture for senior cats with dental issues.
+## Sprouted Seed Medley
+_For birds._ Fills 46, cheers 26, health 4.
+**You need:** quinoa, white millet, broccoli.
+- 1. Soak quinoa and millet 8 hours, rinse.
+- 2. Leave 1–2 days in a jar, rinsing twice daily until tails sprout.
+- 3. Mix with finely chopped broccoli. Discard anything that smells sour.
+! Sprouts are more nutritious than dry seed and great for fussy birds.
+## Rat Veggie Pasta Night
+_For rats._ Fills 48, cheers 26, health 3.
+**You need:** brown rice, peas, carrots, plain tofu.
+- 1. Cook brown rice soft.
+- 2. Add peas, grated carrot and cubes of plain tofu.
+- 3. Serve a spoonful per rat.
+! Tofu is a great low-fat protein for rats.
+## Hedgehog Turkey Crumble
+_For hedgehogs._ Fills 50, cheers 26, health 3.
+**You need:** lean ground turkey, peas, crickets.
+- 1. Cook lean ground turkey with no oil.
+- 2. Mix with mashed peas.
+- 3. Top with a few crickets.
+! Keep fat low – hedgehogs easily become obese.
+## Opossum Egg & Berry Scramble
+_For opossums and possums and skunk._ Fills 50, cheers 24, health 4.
+**You need:** eggs, blueberries, sweet potato, calcium carbonate powder.
+- 1. Scramble eggs with no butter.
+- 2. Mash in roasted sweet potato.
+- 3. Top with blueberries and a pinch of calcium.
+! Calcium is essential for marsupials and skunks alike.
+## Dragon Bug & Bloom Salad
+_For bearded dragon._ Fills 50, cheers 28, health 5.
+**You need:** dandelion greens, dried hibiscus flowers, butternut squash, crickets, calcium carbonate powder.
+- 1. Chop dandelion greens and hibiscus petals.
+- 2. Add grated squash.
+- 3. Scatter calcium-dusted crickets on top.
+! Flowers are a natural, colorful treat for beardies.
+## Chinchilla Hay & Herb Cubes
+_For chinchillas._ Fills 40, cheers 30, health 4.
+**You need:** Timothy hay, parsley, rose hips.
+- 1. Dry parsley thoroughly.
+- 2. Pack chopped hay, dried parsley and a crushed rose hip into a small paper cup.
+- 3. Let them dig it out.
+! Fresh, wet greens can cause bloat in chinchillas – dry herbs only.
+## Fennec Hunter’s Mix
+_For fennec fox, weasels and ferrets, foxes and exotic cats._ Fills 56, cheers 28, health 3.
+**You need:** chicken thigh (bone-in), mealworms, eggs, taurine supplement.
+- 1. Dice lightly cooked chicken thigh.
+- 2. Add chopped boiled egg and a few mealworms.
+- 3. Add taurine after cooling.
+! High protein, as wild fennecs eat rodents, birds and insects.
+## Primate Veg & Fruit Kabobs
+_For great apes and gibbons, monkeys and lemurs and prosimians._ Fills 48, cheers 30, health 4.
+**You need:** red bell pepper, sweet potato, kale, blueberries.
+- 1. Cube steamed sweet potato and raw pepper.
+- 2. Thread onto a wooden skewer with kale leaves.
+- 3. Add a few blueberries and hang it for foraging.
+! Zoos have cut fruit for primates: modern fruit is so sugary it causes dental disease and diabetes.
+## Ape Browse & Biscuit Scatter
+_For great apes and gibbons._ Fills 55, cheers 32, health 4.
+**You need:** 2 × willow and maple browse, romaine lettuce, eggs, sunflower seeds (unsalted).
+- 1. Hang leafy browse branches.
+- 2. Scatter chopped romaine, boiled egg pieces and a pinch of seeds in the bedding.
+- 3. Serve with primate biscuits.
+! Wild chimps spend up to 6 hours a day foraging, so scatter feeding keeps them busy.
+## Marmoset Gum & Bug Platter
+_For monkeys and lemurs and prosimians._ Fills 46, cheers 30, health 3.
+**You need:** mealworms, eggs, butternut squash, raw honey.
+- 1. Chop boiled egg and steamed squash finely.
+- 2. Add a few mealworms.
+- 3. Smear a tiny bit of honey on a branch as a “gum” treat.
+! Callitrichids need extra protein and vitamin D3.
+## Bunny Forage Salad
+_For rabbits and guinea pigs._ Fills 46, cheers 26, health 5.
+**You need:** 2 × Timothy hay, romaine lettuce, cilantro, dandelion greens.
+- 1. Lay down a big bed of fresh hay.
+- 2. Tear romaine, cilantro and dandelion leaves on top.
+- 3. Offer about a packed cup of greens per 2 kg of body weight.
+! No iceberg lettuce, and carrots only as rare treats (they are sugary).
+## Vitamin C Pepper Plate
+_For guinea pigs._ Fills 40, cheers 26, health 6.
+**You need:** red bell pepper, parsley, kale.
+- 1. Slice red bell pepper into strips.
+- 2. Add a sprig of parsley and some kale.
+- 3. Serve fresh daily.
+! Bell peppers are one of the richest vitamin C sources for cavies.
+## Otter Fish & Shrimp Ice Block
+_For otters._ Fills 52, cheers 38, health 3.
+**You need:** sardines in water, raw shrimp, frozen peas.
+- 1. Put fish and shrimp in a plastic tub of water.
+- 2. Freeze overnight.
+- 3. Float the ice block in the pool, so the otter has to work to free its food.
+! A classic zoo enrichment for hot days.
+## Crested Gecko Fruit Purée
+_For lizards._ Fills 40, cheers 26, health 3.
+**You need:** papaya, banana, calcium carbonate powder.
+- 1. Blend ripe papaya and banana.
+- 2. Mix in a pinch of calcium with D3.
+- 3. Offer a small dish overnight and remove leftovers.
+! Use a complete commercial diet most days; this is an occasional treat.
+## Tortoise Meadow Platter
+_For tortoises and turtles._ Fills 44, cheers 24, health 5.
+**You need:** dandelion greens, dried hibiscus flowers, collard greens, calcium carbonate powder.
+- 1. Pile up dandelion leaves and flowers.
+- 2. Add hibiscus petals and torn collards.
+- 3. Dust lightly with calcium.
+! Avoid fruit for grassland tortoises; red-footed tortoises can have some.
+## Degu Sugar-free Herb Hay
+_For degus._ Fills 40, cheers 28, health 4.
+**You need:** Timothy hay, parsley, rose hips.
+- 1. Fluff fresh hay.
+- 2. Crumble dried parsley over it.
+- 3. Hide a single rose hip inside.
+! Degus are prone to diabetes and cataracts, so no fruit, honey or sugary treats.
+## Wallaby Grazing Feast
+_For wallabies._ Fills 48, cheers 22, health 4.
+**You need:** 2 × Timothy hay, sweet potato, willow and maple browse.
+- 1. Spread grass hay in a large area.
+- 2. Add a few cubes of raw sweet potato.
+- 3. Hang browse at head height.
+! Avoid bread and processed foods: they cause lumpy jaw.
+# In the Shop
+Prices are the everyday ones. In the sandbox everything is free.
+## Food
+| Thing | Price | What it is |
+| Premium Dog Kibble | $18 | Complete & balanced adult dog food. |
+| Wet Cat Food (Taurine+) | $20 | High-protein complete cat food with taurine. |
+| Ferret Kibble | $22 | 35%+ animal protein, low fiber. |
+| Omnivore Diet Pellets | $18 | Zoo-formulated pellets for raccoons, opossums & skunks. |
+| Deer & Browser Pellets | $26 | Fibre-rich pellets for deer and other browsers. |
+| Fresh Browse Bundle | $14 | Willow, maple and hazel twigs and leaves. |
+| Timothy Hay | $12 | Unlimited hay keeps teeth & guts healthy. |
+| Chinchilla Pellets (plain) | $16 | Plain, no seeds, nuts or dried fruit. |
+| Rodent Lab Blocks | $12 | Nutritionally complete staple for rats, mice & squirrels. |
+| Hamster Seed & Pellet Mix | $10 | Hamsters love to forage and hoard it. |
+| Parrot Pellets | $22 | Avian-vet recommended base diet. |
+| Finch & Canary Seed Mix | $8 | Mixed millets and canary grass seed. |
+| Lorikeet & Glider Nectar Mix | $20 | Powdered nectar for nectarivores. |
+| Tropical Fish Flakes | $8 | Floating flakes for community fish. |
+| Sinking Fish Pellets | $10 | Great for goldfish, cichlids & axolotls. |
+| Frozen Bloodworms | $12 | A treat most fish and axolotls adore. |
+| Earthworms | $10 | The ideal axolotl staple. |
+| Live Crickets (gut-loaded) | $9 | Dust with calcium before feeding. |
+| Dubia Roaches | $14 | Meaty, easy-to-digest feeder insects. |
+| Mealworms | $7 | High fat – treats only. |
+| Frozen-Thawed Mouse | $6 | Thaw fully, warm to body temp, offer with tongs. |
+| Frozen-Thawed Rat | $10 | For large snakes and owls. |
+| Fresh Greens Mix | $6 | Collards, dandelion, mustard greens. |
+| Fresh Bamboo | $16 | Leaves and shoots. |
+| Leaf-eater Biscuits | $18 | Zoo biscuit supplement. |
+| Mixed Fruit Cup | $6 | Sugary – offer in moderation. |
+| Unsalted Mixed Nuts | $9 | High fat treat for squirrels & parrots. |
+| Insectivore Diet | $18 | High protein, low fat hedgehog kibble. |
+| Glider Complete Diet | $24 | Balanced nectar/protein base with calcium. |
+| Freeze-dried Chicken Treats | $10 | Single-ingredient training treats. |
+| Millet Spray | $4 | Budgie favorite – great for training. |
+| Dried Rose Hips | $6 | A safe, low-sugar chinchilla treat. |
+| Primate Biscuits | $24 | Zoo-formulated, vitamin D3 & C fortified. |
+| Timothy Rabbit Pellets | $14 | Plain, high-fiber – a small daily portion. |
+| Guinea Pig Pellets (+Vit C) | $14 | Stabilised vitamin C for cavies. |
+| Tortoise Weed & Flower Mix | $16 | Dandelion, plantain, clover & hibiscus. |
+| Whole Smelt & Capelin | $20 | Whole fish for otters (add thiamine). |
+| Crested Gecko Fruit Diet | $16 | Complete powdered fruit diet – mix with water. |
+| Macropod Pellets | $18 | For wallabies & kangaroos. |
+| Gum Arabic Treat | $12 | Marmosets and bushbabies naturally eat tree gum. |
+## Snacks
+| Thing | Price | What it is |
+| Chocolate Bar | $3 | Theobromine is toxic to dogs, cats, parrots and most animals. |
+| Grapes | $3 | Can cause kidney failure in dogs. |
+| Avocado Slice | $3 | Persin is toxic to birds, rodents and many herbivores. |
+| Onion Rings | $4 | Onion & garlic damage red blood cells. |
+| Salted Potato Chips | $2 | Salt is dangerous for birds and bad for everyone. |
+| White Bread | $2 | Junk food – causes “angel wing” in ducks and bloats fish. |
+## For the habitat
+| Thing | Price | What it is |
+| Heater / Heat Mat | $35 | Allows thermostat settings above 75 °F (24 °C). |
+| Cooling Fan / Chiller | $60 | Allows thermostat settings below 64 °F (18 °C) (axolotls, chinchillas, red pandas). |
+| Canister Filter | $55 | Water quality decays 50% slower. |
+| UVB Tube Lamp | $40 | Essential for bearded dragons – prevents metabolic bone disease. |
+| Humidifier / Fogger | $38 | Keeps humidity high for tropical snakes. |
+| Chinchilla Dust Bath House | $20 | Required for dust baths. Includes volcanic dust. |
+| Deluxe Hide House | $16 | Lowers stress for shy pets. |
+| Enclosure Upgrade | $120 | More space: slower boredom & better health. |
+| Live Plants Pack | $18 | Absorb nitrates; slower water-quality decay. |
+| Automatic Feeder | $70 | Refills the bowl when it runs empty (uses your food stock). |
+## Health
+| Thing | Price | What it is |
+| First Aid Kit | $20 | +20 health. Not a cure for illness. |
+| Probiotics | $12 | Supports gut flora. |
+| Calcium + D3 Powder | $10 | Dust insects; prevents metabolic bone disease. |
+| Broad Dewormer | $18 | Species-appropriate dose from your vet. |
+| Flea & Mite Treatment | $22 | Selamectin-based spot-on (never use dog products on cats!). |
+| Multivitamin Drops | $10 | General supplement. |
+| Aquarium Medication | $16 | Treats common bacterial & parasitic fish disease. |
+## Extras
+| Thing | Price | What it is |
+| Red Collar | $10 | Classic. |
+| Blue Collar | $10 | Cool & calm. |
+| Green Collar | $10 | Forest vibes. |
+| Pink Collar | $10 | Pretty in pink. |
+| Gold Collar | $40 | Very fancy. |
+| Black Leather Collar | $15 | Tough. |
+| Purple Collar | $10 | Royal. |
+| Orange Collar | $10 | High-vis. |
+| Teal Collar | $10 | Ocean. |
+| Silver Collar | $30 | Shiny chrome finish. |
+## For the clinic
+| Thing | Price | What it is |
+| Digital X-ray Suite | $400 | X-rays take 8 min instead of 20. |
+| In-house Lab | $350 | Blood panels and fecal tests run twice as fast. |
+| Ultrasound Machine | $500 | Unlocks the ultrasound exam. |
+| Hire a Vet Nurse | $600 | Every exam is 20% faster. |
+# Toys, Beds and Clothes
+fig @d-beds
+There are more than five hundred toys, five hundred beds and five hundred things to wear. Nobody has counted them twice.
+- Search by name, or by color.
+- Press the heart to keep the ones you like.
+- Toys cheer up whoever they suit. A cat toy is wasted on a tortoise.
+- Clothes make no difference to anything. That is what is nice about them.
+fig @d-wardrobe
+= part Odds and Ends @sp-lemur
+Personalities, prizes, settings and places to write.
+# Twenty Sides to a Personality
+fig @d-attributes
+No two are alike, even of the same breed. These are the things that make one different from another.
+| Side | What it changes |
+| Boldness | Approaches strangers and new toys quickly. Bold pets pounce sooner and recover from scares. |
+| Curiosity | Investigates new toys and objects. Curious pets lose fun more slowly when given variety. |
+| Playfulness | Gains more fun from play, but gets bored faster without it. |
+| Affection | Bonds faster when you pet and handle them. |
+| Independence | Copes with being alone: social need drops more slowly. |
+| Intelligence | Learns tricks quickly: training gives more bond and fun. |
+| Energy | Burns energy faster but plays harder and moves faster. |
+| Appetite | Gets hungry faster. |
+| Patience | Tolerates laser and teaser games before getting frustrated. |
+| Sociability | Needs company: social need drops faster, with a bigger reward from attention. |
+| Stubbornness | Sometimes ignores training and refuses unwanted treatment. |
+| Noise sensitivity | Gets stressed in storms and loud moments, losing fun and mood. |
+| Loyalty | Bond decays more slowly when you are away. |
+| Mischief | Sometimes knocks over the water bowl or makes a mess. |
+| Agility | Moves faster and pounces more accurately. |
+| Calmness | All needs drop a little more slowly, and stress is lower. |
+| Vocalness | Calls out often: tells you when it needs something. |
+| Tidiness | Stays cleaner: hygiene drops more slowly. |
+| Resilience | Loses less health when conditions are poor and rarely falls ill. |
+| Jealousy | Gets lonely faster when you have other pets and feels left out. |
+# Growing Up
+fig @d-stats
+An animal goes from baby to juvenile to adult to senior while you look after it. You go up as well.
+| Level | Your title |
+| 1 | Newbie Keeper |
+| 2 | Pet Sitter |
+| 3 | Animal Carer |
+| 4 | Junior Keeper |
+| 5 | Keeper |
+| 6 | Senior Keeper |
+| 7 | Head Keeper |
+| 8 | Animal Whisperer |
+| 9 | Wildlife Expert |
+| 10 | Legendary Zookeeper |
+- Everything that you do for somebody counts toward the next one.
+# Things to Win
+fig @d-achievements
+There are 20. Tick them off as they come.
+~ **New Family:** Adopt your first animal.
+~ **Head Chef:** Feed your animals 50 times.
+~ **Home Cook:** Cook 5 home-made recipes.
+~ **Master Chef:** Cook 20 home-made recipes.
+~ **Soulmates:** Reach bond 85 with any animal.
+~ **Full House:** Own 5 animals at once.
+~ **Mini Zoo:** Own 8 different species at once.
+~ **Junior Vet:** Treat 10 patients in Vet Mode.
+~ **Dr. Perfect:** Five perfect cases in a row.
+~ **Storyteller:** Finish a story.
+~ **Saga Master:** Finish five different stories.
+~ **Shopaholic:** Buy 30 things at the store.
+~ **Trick Master:** Teach 5 tricks in total.
+~ **Seasoned Keeper:** Reach day 10.
+~ **Healer:** Cure an illness.
+~ **Lesson Learned:** Feed something toxic (and survive!).
+~ **Night Owl:** Play with a nocturnal animal at night.
+~ **Aquarist:** Do 10 water changes.
+~ **Photographer:** Save a screenshot.
+~ **Explorer:** Look at 50 different breeds in the picker.
+# Settings
+fig @d-settings
+- **Graphics** goes from Potato to Super Computer. Auto finds one that suits you.
+- **Reduced motion** stops the confetti and calms the camera.
+- **Units** changes the thermometer between Celsius and Fahrenheit.
+- **Skip hands-on care** turns every job into one press.
+- You can save everything to a file, and put it back on another machine.
+# Questions
+## Will they miss me when I am away?
+A little. While the game is shut, time passes at half speed, for no more than eight of their hours. Nobody falls ill while you are out.
+## Can it stop trusting me?
+A little. Being lonely does it, and so does being woken up. Company puts it right.
+## What if somebody collapses?
+An emergency vet comes by itself and puts them right. Outside the sandbox it costs 200 coins.
+## How many can I have?
+As many as you like. You look after one at a time, and {Tab} takes you to the next.
+## Why will it not eat?
+It is the wrong food, or it is asleep, or it is ill. Look for the tick in the food list first.
+## Can I stop the bars going down?
+In the sandbox, yes. There is a switch for that, and one for illness.
+## Which story should I do first?
+Any with one or two stars. The hamster and the fish are both good teachers.
+# If Something Is Wrong
+| Trouble | Try this |
+| It is slow | Settings, Graphics, Low or Potato |
+| I cannot find my animal | Press R, or double-click |
+| The bars go down too fast | Pick somebody with fewer stars, or use the sandbox |
+| The buttons have gone | Press H. You have hidden them |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Bond | How much it trusts you, out of a hundred |
+| Enrichment | Something for a clever animal to do |
+| Habitat | Its home: the heat, the damp and the water |
+| Nocturnal | Awake at night |
+| Omnivore | Eats a bit of everything |
+| Palpation | Finding out by feeling |
+| Stars | How hard somebody is to look after |
+| Status | How the wild ones are getting on |
+# My Animals
+Write down who came to stay, and what they were like.
+| Name | Kind | Came on day | What they like |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+# My Patients
+| Patient | What was wrong | What I did | Well again? |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

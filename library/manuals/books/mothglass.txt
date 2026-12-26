@@ -1,0 +1,952 @@
+logo MOTHGLASS
+code moth
+band #e0b45a
+frame #4a4377
+deep #2a2450
+icon moth
+save The game saves itself at every place and every rest.
+warn This game has flashing light. Flashes and camera shake can be turned down in Settings, under Help.
+pic m-goals.webp The Great Window
+pic m-help.webp How to play, inside the game
+pic m-scores.webp High scores
+pic m-settings.webp Settings
+pic m-slots.webp Save slots
+pic m-watch.webp Choosing a mode, how hard, and what to bring
+pic title.webp The title screen
+pic z0.webp Frozen Quay
+pic z0w0.webp Wave 1, Frozen Quay
+pic z0w1.webp Wave 2, Frozen Quay
+pic z0w2.webp Wave 3, Frozen Quay
+pic z0w3.webp Wave 4, Frozen Quay
+pic z0w4.webp Wave 5, Frozen Quay
+pic z0w5.webp Wave 6, Frozen Quay
+pic z0w6.webp Wave 7, Frozen Quay
+pic z0w7.webp Wave 8, Frozen Quay
+pic z0w8.webp The Foreman
+pic z0w9.webp Saltwing
+pic z1.webp Chapel Ruin
+pic z1w0.webp Wave 1, Chapel Ruin
+pic z1w1.webp Wave 2, Chapel Ruin
+pic z1w2.webp Wave 3, Chapel Ruin
+pic z1w3.webp Wave 4, Chapel Ruin
+pic z1w4.webp Wave 5, Chapel Ruin
+pic z1w5.webp Wave 6, Chapel Ruin
+pic z1w6.webp Wave 7, Chapel Ruin
+pic z1w7.webp Wave 8, Chapel Ruin
+pic z1w8.webp Vesper Hale
+pic z1w9.webp The Choir
+pic z2.webp Ice Arch
+pic z2w0.webp Wave 1, Ice Arch
+pic z2w1.webp Wave 2, Ice Arch
+pic z2w2.webp Wave 3, Ice Arch
+pic z2w3.webp Wave 4, Ice Arch
+pic z2w4.webp Wave 5, Ice Arch
+pic z2w5.webp Wave 6, Ice Arch
+pic z2w6.webp Wave 7, Ice Arch
+pic z2w7.webp Wave 8, Ice Arch
+pic z2w8.webp Old Rime
+pic z2w9.webp The Long Larva
+pic z3.webp Black Sea
+pic z3w0.webp Wave 1, Black Sea
+pic z3w1.webp Wave 2, Black Sea
+pic z3w2.webp Wave 3, Black Sea
+pic z3w3.webp Wave 4, Black Sea
+pic z3w4.webp Wave 5, Black Sea
+pic z3w5.webp Wave 6, Black Sea
+pic z3w6.webp Wave 7, Black Sea
+pic z3w7.webp Wave 8, Black Sea
+pic z3w8.webp Vesper Hale
+pic z3w9.webp Drowned Emperor
+pic z4.webp Lantern Room
+pic z4w0.webp Wave 1, Lantern Room
+pic z4w1.webp Wave 2, Lantern Room
+pic z4w2.webp Wave 3, Lantern Room
+pic z4w3.webp Wave 4, Lantern Room
+pic z4w4.webp Wave 5, Lantern Room
+pic z4w5.webp Wave 6, Lantern Room
+pic z4w6.webp Wave 7, Lantern Room
+pic z4w7.webp Wave 8, Lantern Room
+pic z4w8.webp Four Sisters
+pic z4w9.webp Rosace
+= story The Night the Window Flew Away
+The great lighthouse had a window of colored glass, and last night it burst. It did not fall. It flew off, every pane of it, on wings.
+The boats are on their way home and there is no light to bring them in.
+Ines Roe is a fox and the keeper. She has a lamp on a cart, a rail that runs round the whole coast, and Tam on the other end of the speaking tube, ringing the bell.
+She does not want to break the moths. She wants them to come home. But first they will need to stop throwing glass about.
+-- Who is who
+@ lantern Ines Roe: Keeper of the light. The light on before the boats get home.
+@ bell Tam: Bell-ringer on the speaking tube. Every boat back safe.
+@ gem Vesper Hale: Glass collector. The finest glass there is.
+= quest Bring the Window Home
+fig @z0w1 right
+Roll along the rail and shine your lamp up at the moths. Each one you free is a piece of the window back.
+Most of them **split in two** when you hit them. Both halves go wild, and if you leave them alone they find each other and join up again.
+$ Your aim: follow the moths through five places, win back the panes, and light the lamp before the boats are in.
+~ Frozen Quay
+~ Chapel Ruin
+~ Ice Arch
+~ Black Sea
+~ Lantern Room
+~ Light's on
+= part Learning the Ropes @z0w3
+The controls, the screen, and your first few minutes.
+# Starting the Game
+Open Mothglass from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type {MOTH} and press {Enter}. There is nothing to install.
+screen @title The title screen.
+1 12,7 Begin: The story, from the start. Later it says Carry on.
+2 12,21 New watch: Pick a mode, how hard, a lens and something for the hook.
+3 12,34 The great window: Your 40 goals. Each one lights a pane.
+4 12,60 High scores, settings, saves: And how to play, further down.
+5 72,45 The lighthouse: Lit, for the moment.
+# In a Hurry?
+fig @z0w0
+- {Left} and {Right} roll the cart. {Space} fires. {Shift} is for fine aim.
+- Hit a moth and it splits. Hit both halves quickly.
+- Leave the halves too long and they knit back together.
+- Everything happens on the beat of the music. Listen for it.
+- Only the small light in the middle of the cart can be hit.
+- The same color of lens twice makes it stronger.
+$ Choose Easy for a first go. You have 6 panes instead of 5, and every warning lasts a third longer.
+# Controls
+| Do this | Keys | Mouse | Controller | Touch |
+| Roll | {Left} {Right} | Slide | Stick | Drag |
+| Fire | {Space} | Hold left | [A] | By itself |
+| Slow aim | {Shift} | | | |
+| Pause | {Esc} | | Menu | |
+That is all there is. The rail goes left and right, so you do as well.
+## Slow aim
+Half speed, near enough. For lining up on a half that will not keep still.
+! Every key and button can be changed under Settings, Controls.
+# On a Phone or Tablet
+fig @z0w2
+Drag along the bottom of the picture. The cart follows your finger and fires by itself, so one thumb is enough.
+- Touch speed is under Settings, Controls.
+- With **Always firing** switched on you can play with one hand on anything.
+- The size of the letters follows the screen. Hold it sideways for the widest view.
+- If it runs slowly, choose Laptop under Settings, Picture. It plays exactly the same.
+# Two on One Screen
+fig @m-watch
+Choose two players before you start. You share one score and the same panes.
+Player one uses the letter keys and player two the arrow keys, or take a controller each.
+- Bosses are about a third tougher when there are two of you.
+- Take a side each and keep to it. Most trouble comes from both going for the same thing.
+- There is a goal for beating a boss together.
+# What Is on the Screen
+screen @z0w9 Against a boss. In a wave it is the same, without the bar.
+1 50,7 Score: Already multiplied by your chain. The multiplier is just below it.
+2 55,30 A great moth: The middle is the target.
+3 95,42 The bar: How much is left of the boss.
+4 46,88 Your cart: The light in the middle is the only part that can be hit.
+5 50,96 Panes: The lit ones under the rail are your lives.
+Tam speaks to you from the top left corner. From Black Sea on, the line under the score shows how close the big beam is.
+# Splitting
+fig @z0w0
+This is a shooting game with a difference: hitting something makes two of it.
+- The two halves have one wing each. They fly badly, off the beat, and in different directions.
+- After 14 beats they find each other and knit back into a whole moth.
+- Break **both halves within a beat and a half** of each other and it is a **clean cut**. More points, and Tam is pleased.
+## How to do it
+- Fire up between them, not at one of them.
+- Do not split five moths at once. You will have ten halves and no idea which is whose.
+- One moth, both halves, next moth. That is the rhythm.
+! Some do not split at all. The table in the next part says which.
+# Keeping the Beat
+fig @z0w4
+The moths flap, dive and fire on the music. Once you hear it, you know what they are going to do.
+- A moth that is going to dive leaves its place **on** a beat.
+- Shots come on the beat too. So move on the off beat.
+- When the tune changes, so does the wave.
+$ If the sound is off you are playing half the game. If you cannot have it on, watch the wings. They keep time.
+# Chains
+Every 6 hits raise the number beside your score, up to eight.
+| It lasts | 2 seconds after the last hit |
+| The most | x8 |
+- Halves count. So a split is not a nuisance, it is two more hits.
+- A cracked pane ends the chain.
+- The Little bell adds a second to it.
+# Lenses
+fig @z0w5
+Now and then a lens comes down on a thread. Roll under it.
+| Color | Lens | Good for |
+| Yellow | Clear | Everything |
+| Blue | Wide | Halves |
+| Orange | Strong | Shutters and bosses |
+| Green | Seeker | People who are busy dodging |
+- The same color again makes yours stronger.
+- A different color swaps it, back at the beginning.
+! You do not have to take it. If you like what you have, roll the other way.
+# The Big Beam
+fig @z3w0
+From Black Sea on, Tam can turn the lighthouse beam for you. Every hit charges it a little, and it takes 22.
+When it is ready a big lens appears on the rail. Roll over it and the beam sweeps the sky for three seconds.
+- It goes through everything, whole or half, shut or open.
+- It stops shots as well.
+- Wait for a moment when the sky is full. Three seconds is not long.
+- The Storm match charges it faster.
+# Your First Flight, Step by Step
+fig @z0
+- Choose Begin. The window bursts. Ines sees it. Tam rings the bell.
+- **Wave 1.** Five Panes drift down from the top.
+- Roll under the nearest and fire. It comes apart.
+- Do not go to the next one. Get both halves of this one.
+fig @z0w0
+- Hear the music? After nine beats one of them will dive. It pulls back first.
+- **Wave 2.** Seven in a wheel. They stay in place, so wait for one to come round to the bottom.
+fig @z0w1
+- **Wave 3.** Lancets, in a row like a comb. These do not split. Two hits and they are gone.
+fig @z0w2
+- A lens comes down with this wave. Catch it.
+$ A cracked pane gives you two seconds when nothing can touch you.
+# Getting Ready: the New Watch Page
+fig @m-watch
+This page lets you set everything up yourself instead of carrying on with the story.
++ cards Mode: Story, endless, boss rush, score attack or practice.
++ gauge How hard: Easy, Normal, Hard and Brutal.
++ bolt What you fire: Clear lens, Wide lens, Strong lens and Seeker lens. More of them open as you clear places.
++ star A charm: One small advantage. There are 5, and goals open them.
++ people Players: One, or two on the same screen.
+- It remembers what you chose last time.
+- Practice is the place to try a new difficulty. Nothing you do there counts, good or bad.
+# Saving and Scores
+fig @m-slots
+There are three save slots, so three people can share one computer.
+- Each slot has its own story and its own goals.
+- To start again from nothing, clear the slot on this page.
+- When the first screen says **Carry on**, there is a story in progress.
+fig @m-scores
+The high scores are kept on this device, with a page for each mode. When you make the list you sign it with three letters.
+# How to Fight a Boss
+fig @z0w9
+There are ten, two in each place. The bar with the name shows how much is left.
+- **Look first.** Spend ten seconds only dodging. Every one of them repeats itself.
+- **Learn the warning.** Anything heavy is shown before it comes: a line, a glow or a cry.
+- **Find the soft part.** If your shots only ring, you are hitting armor.
+- **Stay a little longer each time.** Most hits come from one shot too many.
+- **Things change** as it gets weaker. When they do, go back to only dodging for a moment.
+$ A boss keeps your chain alive while you are hitting it. Arrive with a long one.
+# A Plan for the First Week
+fig @z2w3
+You do not have to do it this way. But if you like a list:
+| Day | Try |
+| 1 | Frozen Quay, on Easy, as far as The Foreman |
+| 2 | The whole of Frozen Quay, and Saltwing |
+| 3 | Chapel Ruin. Take a charm with you |
+| 4 | Score attack, three times. See how the number moves |
+| 5 | Ice Arch, and look for what is hidden there |
+| 6 | Black Sea. It is a big step up. Practice it first |
+| 7 | Lantern Room, and home |
+Then begin again on Normal. It is a different game when you know what is coming.
+= part What You Will Meet @z1w5
+Eleven kinds of glass. Which split, which do not, and which to leave until later.
+# The Moths
+Points are before your chain is counted.
+| Name | Points | Takes | First seen |
+| Pane | 100 | 1 hit | Frozen Quay |
+| Lancet | 150 | 2 hits | Frozen Quay |
+| Shutter | 220 | 3 hits | Chapel Ruin |
+| Censer | 240 | 3 hits | Chapel Ruin |
+| Diptych | 180 | 2 hits | Black Sea |
+| Rime Moth | 260 | 4 hits | Ice Arch |
+| Prism | 260 | 2 hits | Ice Arch |
+| Gleaner | 500 | 5 hits | Chapel Ruin |
+| Mirror | 300 | 3 hits | Lantern Room |
+| Cinder | 200 | 2 hits | Frozen Quay |
+| Mote | 90 | 1 hit | Later |
+On Easy they take a quarter less. On Hard and Brutal they take a little more.
+# Who Turns Up Where
+How many of each there are in the eight waves of each place, on Normal.
+| | Quay | Ruin | Arch | Sea | Room |
+| Pane | 52 | 14 | 8 | 5 | 11 |
+| Lancet | 16 | 13 | 10 | – | 5 |
+| Shutter | – | 21 | – | 3 | 8 |
+| Censer | – | 18 | – | 13 | 4 |
+| Diptych | – | – | – | 24 | 12 |
+| Rime Moth | – | – | 20 | 7 | 3 |
+| Prism | – | – | 20 | 4 | 12 |
+| Gleaner | – | 1 | 1 | 2 | 2 |
+| Mirror | – | – | – | – | 16 |
+| Cinder | 4 | – | 9 | 21 | 9 |
+| Mote | – | – | – | – | – |
+- A dash means it does not come here by itself.
+- With two players, and on later rounds, there are more.
+# One by One
+## Pane
+fig @z0w0 right
+The plain sort. Splits cleanly down the middle.
+- **Worth** 100 points, 1 hit
+- **First seen** in wave 1 of Frozen Quay
+- **What to do:** Both halves, then the next.
+## Lancet
+fig @z0w2 right
+Thin and red, and all in one piece. It would rather dive than shoot.
+- **Worth** 150 points, 2 hits
+- **First seen** in wave 3 of Frozen Quay
+- **What to do:** Two hits. Watch it when it leaves the row.
+## Shutter
+fig @z1w0 right
+Closes its wings, and nothing gets in. Opens them again to fire.
+- **Worth** 220 points, 3 hits
+- **First seen** in wave 1 of Chapel Ruin
+- **What to do:** Hit it when it opens.
+## Censer
+fig @z1w2 right
+Swings to and fro and drops smoke and sparks.
+- **Worth** 240 points, 3 hits
+- **First seen** in wave 3 of Chapel Ruin
+- **What to do:** Stand to one side of the swing.
+## Diptych
+fig @z3w0 right
+Comes in pairs with a thread of light between them.
+- **Worth** 180 points, 2 hits
+- **First seen** in wave 1 of Black Sea
+- **What to do:** Never sit under the thread. Break either one and it goes out.
+## Rime Moth
+fig @z2w0 right
+Covered in frost, slow, and takes four hits. It does not split.
+- **Worth** 260 points, 4 hits
+- **First seen** in wave 1 of Ice Arch
+- **What to do:** The Strong lens was made for it.
+## Prism
+fig @z2w1 right
+Breaks into three, not two.
+- **Worth** 260 points, 2 hits
+- **First seen** in wave 2 of Ice Arch
+- **What to do:** Wait until it is low, so the bits have nowhere to go.
+## Gleaner
+fig @z1w5 right
+A thief. It wanders about collecting your glass, and it works for somebody.
+- **Worth** 500 points, 5 hits
+- **First seen** in wave 6 of Chapel Ruin
+- **What to do:** Five hits. Always worth stopping for.
+## Mirror
+fig @z4w0 right
+Throws your light straight back down at you.
+- **Worth** 300 points, 3 hits
+- **First seen** in wave 1 of Lantern Room
+- **What to do:** Fire, then move. Or wait until it turns.
+## Cinder
+fig @z0w6 right
+Burning, and in a hurry.
+- **Worth** 200 points, 2 hits
+- **First seen** in wave 7 of Frozen Quay
+- **What to do:** Shoot it before it falls. It does not come round twice.
+## Mote
+fig @z4w4 right
+The small bit left over from a Prism.
+- **Worth** 90 points, 1 hit
+- **What to do:** One hit.
+= part The Five Places @z3w9
+Every wave and every boss, in order.
+# How a Place Is Laid Out
+fig @z2
+| Step | What happens |
+| Waves 1 to 5 | Five waves |
+| Rest | A quiet moment and something to catch |
+| First boss | A smaller one |
+| Waves 6 to 8 | Three harder waves |
+| Second boss | The big one |
+The music and the game keep the same time. When the music gets busy, so will you.
+! A wave does not wait for ever. If anything is left after a while it comes to find you.
+# Frozen Quay
+fig @z0
+**Low sun, blue snow.** The harbor, with the evening light still on the water.
+- **Tam:** Your lamp cart's on the rail. Moths over the quay.
+- **Ines:** They beat in time. Listen.
+## Use the place
+- Plenty of room. Learn to finish one moth before you begin another.
++ chest Hidden here: An old lamp, in the third wave. It still works.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 5 | Pane | 500 |
+| 2 | 7 | Pane | 700 |
+| 3 | 8 | Pane and Lancet | 1,000 |
+| 4 | 9 | Pane and Lancet | 1,050 |
+| 5 | 9 | Pane | 900 |
+| 6 | 11 | Lancet and Pane | 1,400 |
+| 7 | 10 | Cinder and Pane | 1,400 |
+| 8 | 13 | Pane and Lancet | 1,450 |
+Points are before your chain is counted.
+## Wave 1
+fig @z0w0
+_Cut one in two and both halves go wild._
+Five Panes. One at a time, both halves each.
+- **5 Panes** from above, drifting down
+- They dive one at a time, about every 9 beats
+## Wave 2
+fig @z0w1 right
+_Don't leave halves. They knit back together._
+A wheel. Let them come round to you.
+- **7 Panes** from the left, turning in a wheel
+- They dive one at a time, about every 7 beats
+## Wave 3
+fig @z0w2 right
+Lancets do not split. They make a nice rest from things that do.
+- **4 Panes** from above, drifting down
+- **4 Lancets** from the right, in a row like the teeth of a comb, 3 beats in
+- A lens comes down
+- They dive one at a time, about every 6 beats
+## Wave 4
+fig @z0w3
+Figures of eight cross in the middle. So wait in the middle.
+- **6 Panes** from both sides, in a figure of eight
+- **3 Lancets** from above, in a row like the teeth of a comb, 5 beats in
+- They dive one at a time, about every 6 beats
+## Wave 5
+fig @z0w4 right
+Nine in a stream. Some leave nothing behind but the shots they hung in the air.
+- **9 Panes** from the left, streaming past in a line
+- They dive two at a time, about every 5 beats
+### First boss: The Foreman
+fig @z0w8
+" Tam: That big one's giving the orders.
+- The biggest Pane you have ever seen, and it splits like one. Into two, and those two into four.
+- Do not cut it in half and stop. Take one half all the way down before you start on the other.
+- The small ones are quick. Your chain will be long by then, so use it.
+## Wave 6
+fig @z0w5 right
+Lancets from both sides. Pick a side and clear it.
+- **6 Lancets** from both sides, crossing over
+- **5 Panes** from above, drifting down, 4 beats in
+- A lens comes down
+- They dive one at a time, about every 5 beats
+## Wave 7
+fig @z0w6
+Cinders fall fast. Take them first, every time.
+- **4 Cinders** from above, swinging
+- **6 Panes** from the right, turning in a wheel, 2 beats in
+- They dive one at a time, about every 5 beats
+## Wave 8
+fig @z0w7 right
+Ten Panes winding together. This is a good place for a Wide lens.
+- **10 Panes** from both sides, winding round each other
+- **3 Lancets** from above, in a row like the teeth of a comb, 8 beats in
+- They dive two at a time, about every 4 beats
+### Boss: Saltwing
+fig @z0w9
+" Tam: Saltwing! It's got the crane!
+- It has made itself a body out of a harbor crane. The wheel in the middle is the real target. The wings take only a third of the harm.
+- When it has lost a third of its strength it breaks something, and there is less left to hide behind.
+- Get under the middle, fire, and get out before it comes down.
+# Chapel Ruin
+fig @z1
+**Sunbeams and dust.** A ruined chapel with the sun coming in through what is left of its roof.
+- **Ines:** The sun's still coming through.
+- **Tam:** Stand in it. Your light doubles.
+## Use the place
+- There are shafts of sunlight on the rail. Stand in one and your light is twice as strong.
+- They move, slowly. So should you.
++ chest Hidden here: Another old lamp, in the third wave.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 7 | Shutter and Pane | 1,060 |
+| 2 | 8 | Shutter and Lancet | 1,410 |
+| 3 | 8 | Censer and Pane | 1,220 |
+| 4 | 7 | Shutter and Censer | 1,600 |
+| 5 | 9 | Censer and Lancet | 1,710 |
+| 6 | 10 | Gleaner, Shutter and Pane | 1,880 |
+| 7 | 7 | Censer and Shutter | 1,640 |
+| 8 | 11 | Shutter, Censer and Lancet | 2,270 |
+Points are before your chain is counted.
+## Wave 1
+fig @z1w0
+_Shut tight. Hit it when it opens._
+Shutters. Count: shut, shut, open. Fire on open.
+- **3 Shutters** from above, opening and closing
+- **4 Panes** from the left, drifting down, 3 beats in
+- They dive one at a time, about every 6 beats
+## Wave 2
+fig @z1w1 right
+The Shutters stand in front of the Lancets. Fire past them at an angle.
+- **3 Shutters** from above, standing in front of the others
+- **5 Lancets** from above, in a row like the teeth of a comb, 2 beats in
+- They dive one at a time, about every 5 beats
+## Wave 3
+fig @z1w2 right
+Censers swing. Stand where they are not going.
+- **3 Censers** from both sides, swinging
+- **5 Panes** from above, turning in a wheel, 4 beats in
+- A lens comes down
+- They dive one at a time, about every 6 beats
+## Wave 4
+fig @z1w3
+Shutters in front, Censers behind. Stand in the sun.
+- **4 Shutters** from both sides, standing in front of the others
+- **3 Censers** from above, swinging, 4 beats in
+- They dive one at a time, about every 6 beats
+## Wave 5
+fig @z1w4 right
+Censers in a figure of eight. Watch out for what they drop.
+- **4 Censers** from the left, in a figure of eight
+- **5 Lancets** from both sides, crossing over, 4 beats in
+- They dive one at a time, about every 4 beats
+### First boss: Vesper Hale
+fig @z1w8
+" Vesper: Lovely glass. I'll take all of it.
+" Ines: That window belongs to everyone, Vesper.
+- Not a moth at all. She collects glass, and she thinks this is hers.
+- She glides over, firing in twos, and then she swoops. The long tail is her weak place. It takes more than half as much again.
+- At half strength she gets quicker.
+## Wave 6
+fig @z1w5 right
+_That one's a thief. Get it back!_
+A Gleaner turns up. Forget the others until you have it.
+- **1 Gleaner** from the right, wandering, 6 beats in
+- **4 Shutters** from above, opening and closing
+- **5 Panes** from the left, streaming past in a line, 3 beats in
+- A lens comes down
+- They dive one at a time, about every 5 beats
+## Wave 7
+fig @z1w6
+Five Censers in a spiral. Work from the outside in.
+- **5 Censers** from above, in a spiral
+- **2 Shutters** from both sides, standing in front of the others, 4 beats in
+- They dive one at a time, about every 4 beats
+## Wave 8
+fig @z1w7 right
+The big one. The sun makes all the difference.
+- **5 Shutters** from both sides, winding round each other
+- **3 Censers** from above, swinging, 3 beats in
+- **3 Lancets** from above, in a row like the teeth of a comb, 8 beats in
+- They dive two at a time, about every 4 beats
+### Boss: The Choir
+fig @z1w9
+" Tam: It's the Choir. Break their song.
+- Three of them, small, middle and large, singing in turn.
+- Hit the one that is singing. The others have their mouths shut.
+- When the tune changes, stop. See who starts.
+# Ice Arch
+fig @z2
+**White sky, moving walls.** Ice on both sides, and the walls creep in and out.
+- **Ines:** Tam, the walls are moving.
+- **Tam:** Ice always is. Mind your ears.
+## Use the place
+- When the walls are close you have less rail. Be in the middle before they move.
++ chest Hidden here: Another lamp, in the third wave.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 8 | Rime Moth and Pane | 1,440 |
+| 2 | 4 | Prism | 1,040 |
+| 3 | 9 | Rime Moth and Lancet | 1,790 |
+| 4 | 7 | Prism and Rime Moth | 1,820 |
+| 5 | 9 | Cinder and Prism | 1,980 |
+| 6 | 10 | Gleaner, Rime Moth and Pane | 2,200 |
+| 7 | 10 | Prism and Lancet | 2,050 |
+| 8 | 11 | Rime Moth, Prism and Cinder | 2,680 |
+Points are before your chain is counted.
+## Wave 1
+fig @z2w0
+Four Rime Moths. Take your time, they do.
+- **4 Rime Moths** from above, swinging
+- **4 Panes** from above, drifting down, 4 beats in
+- They dive one at a time, about every 6 beats
+## Wave 2
+fig @z2w1 right
+Prisms break in three. One at a time, please.
+- **4 Prisms** from above, turning in a wheel
+- They dive one at a time, about every 6 beats
+## Wave 3
+fig @z2w2 right
+Rime from both sides and Lancets down the middle.
+- **4 Rime Moths** from both sides, opening and closing
+- **5 Lancets** from above, in a row like the teeth of a comb, 3 beats in
+- A lens comes down
+- They dive one at a time, about every 5 beats
+## Wave 4
+fig @z2w3
+Prisms again, going round in an eight. Hit them low.
+- **5 Prisms** from the left, in a figure of eight
+- **2 Rime Moths** from above, swinging, 5 beats in
+- They dive one at a time, about every 5 beats
+## Wave 5
+fig @z2w4 right
+Cinders in a stream. A big chain if you are quick.
+- **6 Cinders** from the right, streaming past in a line
+- **3 Prisms** from above, drifting down, 4 beats in
+- They dive one at a time, about every 3 beats
+### First boss: Old Rime
+fig @z2w8
+" Tam: Old Rime. Older than the light itself.
+- Older than the light, says Tam. It has six spikes of ice round it.
+- The spikes break, and grow back after seven seconds. So break one or two and go straight for the middle through the hole.
+- Icicles fall in a fan. Stand between two of them.
+## Wave 6
+fig @z2w5 right
+A thief among the frost. Get it on the way past.
+- **1 Gleaner** from the left, wandering, 5 beats in
+- **5 Rime Moths** from above, in a spiral
+- **4 Panes** from above, turning in a wheel, 3 beats in
+- A lens comes down
+- They dive one at a time, about every 5 beats
+## Wave 7
+fig @z2w6
+Five Prisms open like a flower. Fire into the center.
+- **5 Prisms** from above, opening like a flower
+- **5 Lancets** from both sides, crossing over, 5 beats in
+- They dive one at a time, about every 4 beats
+## Wave 8
+fig @z2w7 right
+Three kinds. Cinders, then Prisms, then Rime.
+- **5 Rime Moths** from both sides, winding round each other
+- **3 Prisms** from above, turning in a wheel, 3 beats in
+- **3 Cinders** from above, swinging, 8 beats in
+- They dive two at a time, about every 4 beats
+### Boss: The Long Larva
+fig @z2w9
+" Tam: The Long Larva! Every cut makes another!
+- Twelve segments long, and every cut makes another larva.
+- Shoot the end, not the middle. One long one is easier than three short ones.
+- The Strong lens goes through several at once.
+# Black Sea
+fig @z3
+**White glare, black water.** Open water at night, and the lighthouse beam a long way behind you.
+- **Tam:** I can aim the big beam from here.
+- **Tam:** Roll over the lens when you want it.
+## Use the place
+- Charge the beam with every hit. Roll over the big lens when the sky is full.
++ chest Hidden here: Another lamp, in the third wave.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 6 | Diptych | 1,080 |
+| 2 | 9 | Censer and Cinder | 2,000 |
+| 3 | 9 | Diptych and Rime Moth | 1,860 |
+| 4 | 10 | Cinder and Shutter | 2,060 |
+| 5 | 8 | Prism and Diptych | 1,760 |
+| 6 | 12 | Gleaner, Censer and Pane | 2,700 |
+| 7 | 12 | Diptych and Cinder | 2,240 |
+| 8 | 13 | Rime Moth, Cinder and Censer | 2,960 |
+Points are before your chain is counted.
+## Wave 1
+fig @z3w0
+_Beam's ready. Roll over it._
+Pairs, with a wire between. Never under it.
+- **6 Diptyches** from both sides, in pairs
+- They dive two at a time, about every 6 beats
+## Wave 2
+fig @z3w1 right
+Censers stream past while Cinders swing. Keep left, then keep right.
+- **5 Censers** from the left, streaming past in a line
+- **4 Cinders** from above, swinging, 3 beats in
+- They dive one at a time, about every 4 beats
+## Wave 3
+fig @z3w2 right
+The pairs cross. Break the near one of each.
+- **6 Diptyches** from both sides, crossing over
+- **3 Rime Moths** from above, drifting down, 4 beats in
+- A lens comes down
+- They dive two at a time, about every 5 beats
+## Wave 4
+fig @z3w3
+Cinders pour down. Keep moving one way.
+- **7 Cinders** from above, pouring down
+- **3 Shutters** from above, standing in front of the others, 4 beats in
+- They dive one at a time, about every 3 beats
+## Wave 5
+fig @z3w4 right
+Flowers of Prisms, with wires on each side. Beam.
+- **4 Prisms** from above, opening like a flower
+- **4 Diptyches** from both sides, in pairs, 4 beats in
+- They dive two at a time, about every 4 beats
+### First boss: Vesper Hale
+fig @z3w8
+" Vesper: Last chance, fox. That glass is mine.
+- Vesper again. Three needles at a time now instead of two.
+- Everything you learned the first time still works. Tail first.
+- If the beam is ready, let her glide into it.
+## Wave 6
+fig @z3w5 right
+Two thieves at once. Take the one that has something.
+- **2 Gleaners** from both sides, wandering, 5 beats in
+- **5 Censers** from above, in a figure of eight
+- **5 Panes** from the right, streaming past in a line, 3 beats in
+- A lens comes down
+- They dive one at a time, about every 4 beats
+## Wave 7
+fig @z3w6
+Eight Diptychs. That is four wires. Break the ends first.
+- **8 Diptyches** from both sides, winding round each other
+- **4 Cinders** from above, swinging, 4 beats in
+- They dive two at a time, about every 4 beats
+## Wave 8
+fig @z3w7 right
+Everything heavy. If you have the beam, this is what it is for.
+- **4 Rime Moths** from above, opening and closing
+- **6 Cinders** from above, pouring down, 3 beats in
+- **3 Censers** from both sides, in a spiral, 6 beats in
+- They dive two at a time, about every 3 beats
+### Boss: Drowned Emperor
+fig @z3w9
+" Tam: Something out there is wearing a ship!
+- Something is out there wearing a ship.
+- Listen to Tam. He tells you when to use the beam, and this is the fight he has been saving it for.
+- Hits on it charge the beam as well, so do not stop firing.
+# Lantern Room
+fig @z4
+**Warm lamps, broken window.** Home. The great lens is turning at the top of the tower.
+- **Ines:** Home. Every moth came with us.
+- **Tam:** The great lens is turning. Shoot through it.
+## Use the place
+- Shoot through the lens as it comes past and one beam becomes several.
++ chest Hidden here: The last lamp, in the third wave.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 9 | Mirror and Pane | 1,700 |
+| 2 | 7 | Mirror and Prism | 1,940 |
+| 3 | 9 | Diptych and Shutter | 1,740 |
+| 4 | 9 | Cinder and Mirror | 2,200 |
+| 5 | 12 | Censer, Rime Moth and Lancet | 2,490 |
+| 6 | 10 | Gleaner, Prism and Shutter | 2,960 |
+| 7 | 11 | Mirror and Diptych | 2,580 |
+| 8 | 15 | Pane, Prism, Cinder and Shutter | 2,620 |
+Points are before your chain is counted.
+## Wave 1
+fig @z4w0
+_It throws your light back. Wait._
+Mirrors. Fire and step aside.
+- **4 Mirrors** from above, turning in a wheel
+- **5 Panes** from above, drifting down, 4 beats in
+- They dive one at a time, about every 5 beats
+## Wave 2
+fig @z4w1 right
+Mirrors stand guard over Prisms. Use the big lens.
+- **3 Mirrors** from above, standing in front of the others
+- **4 Prisms** from above, opening like a flower, 3 beats in
+- They dive one at a time, about every 5 beats
+## Wave 3
+fig @z4w2 right
+Pairs and Shutters. The Shutters give you time to deal with the pairs.
+- **6 Diptyches** from both sides, in pairs
+- **3 Shutters** from above, opening and closing, 3 beats in
+- A lens comes down
+- They dive two at a time, about every 4 beats
+## Wave 4
+fig @z4w3
+Cinders falling past Mirrors. Look up and keep rolling.
+- **5 Cinders** from above, pouring down
+- **4 Mirrors** from both sides, in a figure of eight, 3 beats in
+- They dive one at a time, about every 3 beats
+## Wave 5
+fig @z4w4 right
+Three kinds, one after the other. Finish each as it comes.
+- **4 Censers** from above, in a spiral
+- **3 Rime Moths** from above, swinging, 3 beats in
+- **5 Lancets** from both sides, crossing over, 7 beats in
+- They dive one at a time, about every 4 beats
+### First boss: Four Sisters
+fig @z4w8
+" Tam: Four Sisters. Wait for the flash.
+- Four Mirrors, one for each corner. They throw your light back.
+- One of them leads, and the lead passes from one to the next. She flashes. That is when she is open.
+- With each one gone, the rest go round faster.
+## Wave 6
+fig @z4w5 right
+Two thieves, some Prisms and a wall of Shutters.
+- **2 Gleaners** from both sides, wandering, 4 beats in
+- **5 Prisms** from the left, streaming past in a line
+- **3 Shutters** from above, standing in front of the others, 4 beats in
+- A lens comes down
+- They dive one at a time, about every 4 beats
+## Wave 7
+fig @z4w6
+Mirrors winding round, with wires. Patience.
+- **5 Mirrors** from both sides, winding round each other
+- **6 Diptyches** from above, in pairs, 4 beats in
+- They dive two at a time, about every 4 beats
+## Wave 8
+fig @z4w7 right
+The last whole wave. Panes, like the first one. Then not at all like the first one.
+- **6 Panes** from above, opening like a flower
+- **3 Prisms** from above, turning in a wheel, 3 beats in
+- **4 Cinders** from above, pouring down, 6 beats in
+- **2 Shutters** from both sides, standing in front of the others, 9 beats in
+- They dive two at a time, about every 3 beats
+### Boss: Rosace
+fig @z4w9
+" Ines: Rosace. You're the heart of it.
+- The round window from the middle of the great lens, and the heart of all of them.
+- You are not here to break it. You are here to bring it home.
+- Keep your panes for the end. There is a part after the part that looks like the end.
+= part More Ways to Play @z4w9
+Modes, extras, goals and settings.
+# Modes
+fig @m-watch
++ book Story: Five places, ten bosses and an ending. You can begin at any place you have reached.
++ sun Endless: Waves from everywhere, one after another, for as long as you last.
++ skull Boss rush: All ten bosses against the clock.
++ hourglass Score attack: Three minutes. Make them count.
++ compass Practice: Any place, over and over. Nothing you do here is scored.
+## After the ending
+The story goes round again by night, and after that in a storm. Things get quicker each time, and a few of them learn new habits.
+# How Hard?
+| | Easy | Normal | Hard | Brutal |
+| Panes | 6 | 5 | 4 | 3 |
+| Speed of shots | 72% | 100% | 114% | 120% |
+| How often they fire | 55% | 100% | 135% | 155% |
+| How tough they are | 75% | 100% | 112% | 112% |
+| Warning time | 135% | 100% | 90% | 80% |
+| Points | 60% | 100% | 150% | 220% |
+- **Easy.** More panes, slower shots.
+- **Normal.** The watch as it was meant.
+- **Hard.** They aim ahead of you.
+- **Brutal.** New habits: they dive in pairs, fuse fast and shed glass.
+! There is no shame in Easy. You see every place and the whole story.
+You have three continues in the story and in boss rush. A continue keeps you where you are, and your score starts over.
+# Choosing a Lens
+You begin each watch with one of these.
++ bolt Clear lens: One straight, honest beam. Yours from the start.
++ fan Wide lens: Fans out. Good for halves. Yours to start with once you have cleared Frozen Quay.
++ hammer Strong lens: Slow, heavy, goes through. Yours to start with once you have cleared Chapel Ruin.
++ target Seeker lens: Curls toward the nearest moth. Yours to start with once you have cleared Ice Arch.
+$ Use Wide while you are learning to catch both halves. Change to Strong for bosses.
+# Something on the Hook
+You can carry one on each flight. Meeting goals opens more of them.
+* spare Empty hook: Nothing. Just nerve. Yours from the start.
+* brush Glazier putty: Start with one more pane. Opens at 2 goals.
+* bell Little bell: Chains last a second longer. Opens at 5 goals.
+* horse Horseshoe: Lenses drift toward you. Opens at 9 goals.
+* note Tuning fork: Halves take longer to fuse. Opens at 14 goals.
+* fire Storm match: The big beam charges faster. Opens at 20 goals.
+! No charm is best. Take the one that covers what you are worst at.
+# Points
+fig @z4w6
+| For this | You get |
+| A moth, or half of one | Its points, times your chain |
+| Both halves quickly | A clean cut, worth more |
+| A thief | 500, and your glass back |
+| A shot that nearly hits you | A little |
+Easy pays three fifths, Hard half as much again, Brutal more than double.
+## Where the big scores come from
+- Splitting. Two halves are two hits for the chain.
+- Never letting the two seconds run out between waves.
+- The beam, with a full chain and a full sky.
+# The Great Window
+fig @m-goals
+There are 40. Tick them off here as the game does.
+## The first evening
+~ **First light**: Break ten moths
+~ **Clean cut**: Break both halves at once
+~ **Good rhythm**: Reach a x4 chain
+~ **New glass**: Catch a lens
+~ **The quay is lit**: Free Saltwing
+~ **The chapel is lit**: Free the Choir
+~ **The arch is lit**: Free the Long Larva
+~ **The sea is lit**: Free the Drowned Emperor
+~ **Light's on**: Make the great window whole
+~ **Dock bell**: Find the lamp on the quay
+~ **Saint's lamp**: Find the lamp in the chapel
+~ **Ice lamp**: Find the lamp in the arch
+~ **Ship's lamp**: Find the lamp on the sea
+~ **Keeper's lamp**: Find the lamp in the tower
+## Getting good
+~ **Glazier**: Make 250 clean cuts
+~ **Night shift**: Break 1,500 moths
+~ **In time**: Reach the top chain
+~ **Not a scratch**: Clear a place without losing a pane
+~ **Glass paws**: Clear ten places without a loss
+~ **Wide open**: Bring the wide lens to full
+~ **Heavy light**: Bring the strong lens to full
+~ **Good nose**: Bring the seeker lens to full
+~ **Big beam**: Call the lighthouse beam
+~ **Old friend**: Call the beam 50 times
+~ **Give it back**: Catch 15 thieves
+~ **No loose ends**: Clear a place with no fusing
+~ **Look out below**: Drop ice on 40 moths
+~ **Sunbather**: Break 200 moths from a sunbeam
+## For the wall
+~ **Full spectrum**: Break 200 moths through the great lens
+~ **One candle**: Finish the story with no continue
+~ **Hard watch**: Finish the story on hard
+~ **Longest night**: Finish the story on brutal
+~ **Two at the rail**: Free a boss with a friend
+~ **Boss rush**: Finish the boss rush
+~ **Quick paws**: Boss rush in under nine minutes
+~ **Three minutes**: Score 400,000 in score attack
+~ **Night watch**: Reach the night loop
+~ **Storm watch**: Reach the storm loop
+~ **Five million lights**: Score 5,000,000 in one run
+~ **Every last one**: Break 15,000 moths
+# Settings
+fig @m-settings
+Four pages. You can open them from the title or while the game is paused.
+## Picture
+| Picture | Automatic, or Laptop up to 4K |
+| Full screen | On or off |
+| Brightness | Ten steps |
+| Darken scenery behind heavy fire | Makes shots easier to see |
+| Show frame rate | For the curious |
+## Sound
+Music, effects, voices and menus each have their own level.
+## Help
++ hand One hand: Always firing. All you do is move.
++ clock Game speed: Down to half. Goals still count.
++ eye Shot colors: High contrast, for busy screens. Each kind has its own shape as well.
++ target Show my hit area: A dot on the only part of you that can be hit.
++ speech Hints and subtitles: On or off, in three sizes.
++ umbrella Shake and flashes: Turn either right down to nothing.
+# If You Are Stuck
+fig @m-help
+- **There are halves everywhere.** You are splitting too many. One moth, both halves, next.
+- **They keep joining up.** Fourteen beats is long enough if you stop chasing.
+- **You get hit by dives.** A moth pulls back before it goes. Look for that, not for the dive.
+- **You keep hitting shut Shutters.** Wait for the third beat.
+- **It is all too quick.** Settings, Help, Game speed.
+| Trouble | Try this |
+| It is slow | Settings, Picture, Laptop |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# What They Say
+A few words from along the way. The ending is left out.
+## Frozen Quay
+- **Ines:** Is that a bell?
+- **Tam:** The old dock bell. Give it a knock.
+- **Ines:** It left a red pane behind.
+- **Tam:** Keep it safe. We need them all.
+## Chapel Ruin
+- **Tam:** Careful. My bell hangs behind that wall.
+- **Vesper:** Fine! Keep your crumbs, little fox.
+- **Tam:** My bell. Forty years I rang that.
+- **Ines:** I'm sorry, Tam. We'll hang it again.
+## Ice Arch
+- **Ines:** They aren't hunting me. They're following the lamp.
+- **Tam:** Following it where?
+- **Ines:** Home. Tam, they are the window.
+- **Ines:** Every piece I free joins the trail.
+## Black Sea
+- **Tam:** Ines, the lamp is failing.
+- **Ines:** And the boats?
+- **Tam:** Close. And they can't see a thing.
+- **Vesper:** It cuts my paws. Every single piece.
+- **Ines:** Then help me put it back.
+- **Vesper:** I have nine panes. Take them.
+## Lantern Room
+- **Vesper:** There's one as big as the wall.
+# Words to Know
+| Word | Meaning |
+| Beam | The lighthouse, when Tam turns it for you |
+| Beat | One tick of the music |
+| Chain | Hits without a two second pause |
+| Clean cut | Both halves, quickly |
+| Dive | A moth leaving its place to come at you |
+| Half | What is left after a split |
+| Knit | Two halves joining up again |
+| Pane | One life. Also the plainest moth |
+| Rail | What the cart runs on |
+| Watch | One game |
+# My Best Scores
+The game keeps its own. This page is for the ones you want to remember.
+| Date | Mode | Place | Score |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

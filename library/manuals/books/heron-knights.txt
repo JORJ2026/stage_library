@@ -1,0 +1,1036 @@
+logo HERON / KNIGHTS
+code hk
+band #d9a35c
+frame #7a4b3a
+deep #5a2a1a
+icon bird
+save The game saves by itself at the start of every wave. There are three save slots.
+warn Lava, thunder and flashing light. Flashes and camera shake can be switched off in Settings.
+pic m-goals.webp Goals
+pic m-loadout.webp Choose a heron and a lance
+pic m-modes.webp Four other ways to fly
+pic m-places.webp Places you have reached
+pic m-scores.webp High scores
+pic m-settings.webp Settings
+pic s-fed.webp Nearly home
+pic s-open.webp Sir Corin, Nib and Fennel set off
+pic title.webp The title screen
+pic z0.webp Basalt Perch
+pic z0w0.webp First Wingbeat, Basalt Perch
+pic z0w1.webp Higher Wins, Basalt Perch
+pic z0w10.webp Old Ironbeak
+pic z0w2.webp The Skim, Basalt Perch
+pic z0w3.webp Stone Stairs, Basalt Perch
+pic z0w4.webp Skim and Drift, Basalt Perch
+pic z0w6.webp Sergeant Nettle
+pic z0w7.webp Gull Road, Basalt Perch
+pic z0w8.webp Two Storeys, Basalt Perch
+pic z0w9.webp Full Morning, Basalt Perch
+pic z1.webp Steam Vents
+pic z1w0.webp Kettle Song, Steam Vents
+pic z1w1.webp Ride the Steam, Steam Vents
+pic z1w10.webp The Kettle Twins
+pic z1w2.webp The Slinger, Steam Vents
+pic z1w3.webp Shield Over Sling, Steam Vents
+pic z1w4.webp Two Pairs, Steam Vents
+pic z1w6.webp Dame Maud Larke
+pic z1w7.webp All Vents Open, Steam Vents
+pic z1w8.webp Plunge and Guard, Steam Vents
+pic z1w9.webp Boiling Point, Steam Vents
+pic z2.webp Broken Arch
+pic z2w0.webp Under the Arch, Broken Arch
+pic z2w1.webp Swinging Stones, Broken Arch
+pic z2w10.webp Scissorwing
+pic z2w2.webp Hunter Above, Broken Arch
+pic z2w3.webp Bellows, Broken Arch
+pic z2w4.webp Needle and Thread, Broken Arch
+pic z2w6.webp The Gatekeeper
+pic z2w7.webp The Arch Gives Way, Broken Arch
+pic z2w8.webp Moth Lantern, Broken Arch
+pic z2w9.webp Last Stones, Broken Arch
+pic z3.webp Lava Sea
+pic z3w0.webp Rafts, Lava Sea
+pic z3w1.webp High Tide, Lava Sea
+pic z3w10.webp The Gale Barge
+pic z3w2.webp Broadside, Lava Sea
+pic z3w3.webp Sound the Horn, Lava Sea
+pic z3w4.webp Crossfire, Lava Sea
+pic z3w6.webp The Drake Rises
+pic z3w7.webp Tide Surge, Lava Sea
+pic z3w8.webp Thief Weather, Lava Sea
+pic z3w9.webp Hundred Darts, Lava Sea
+pic z4.webp Crown Rock
+pic z4w0.webp The Long Climb, Crown Rock
+pic z4w1.webp Lightning Rods, Crown Rock
+pic z4w10.webp Marshal Hail
+pic z4w2.webp Stormlancers, Crown Rock
+pic z4w3.webp Old Friends, Crown Rock
+pic z4w4.webp Crown Guard, Crown Rock
+pic z4w5.webp The Four Lances
+pic z4w6.webp The Four Lances
+pic z4w7.webp Moon Goes Out, Crown Rock
+pic z4w8.webp Storm of Wings, Crown Rock
+pic z4w9.webp Last Rung, Crown Rock
+= story Home for Supper
+Sir Corin Ashe is a red squirrel, a knight, and late. He promised his sister Pippa he would be home for supper, and he has the pie.
+The storm riders have shut the sky roads. Marshal Hail wants one bird from every flyer who passes, and nobody has yet told him no.
+So Sir Corin saddles Fennel, who is a heron and larger than a horse, and Nib climbs up behind with the pie.
+Below them is a sea of lava. In the lava there is a drake, and it has not been fed for some time.
+-- Who is who
+@ s@s-open:62,40,26 Sir Corin Ashe: Knight, squirrel, brother. He would rather not fight, and he is very good at it.
+@ s@s-open:55,33,14 Nib: Squire. Rides behind, watches the sky, and tells you what is coming. Nib is usually right.
+@ bird Dame Maud Larke: A rival on a night heron. Fast, proud, and good company in the end.
+@ helmet The storm riders: Stoats, ferrets, weasels, a badger or two. Everyone here is stuffed. Nobody is hurt. They float down and walk home.
+= quest Fly Higher Than the Other Fellow
+fig @z0 right
+Cross five places, each one a ring of rock over the lava. In each there are eight waves of riders, a rest, and two bosses.
+You win a duel by meeting a rider with your lance **higher** than his. That is the whole of it. Everything in this book is about getting higher.
+$ Your aim: clear Crown Rock, open the sky roads, and get home with something left of the pie.
+~ Basalt Perch
+~ Steam Vents
+~ Broken Arch
+~ Lava Sea
+~ Crown Rock
+~ Home for supper
+= part Learning to Fly @s-open
+From the title screen to your first won duel.
+# Starting the Game
+Open Heron Knights from the arcade, from its banner or from its box on the shelf. In the DOS prompt, type its name and press {Enter}. There is nothing to install.
+The first load takes a little while, because the whole cast comes with it. After that the title screen appears, with a robot knight flying behind it to show you how it is done.
+screen @title The title screen.
+1 60,30 The sky: While you wait here the game plays itself. It is worth a look.
+2 6,86 Fly: Starts the quest at Basalt Perch.
+3 45,86 The other buttons: Places, Modes, Loadout, High scores, Goals, Settings and Credits.
+4 25,96 The small print: Your difficulty, your best score, and which save slot is in use.
+! Continue appears here as well once you have a flight in progress.
+# In a Hurry?
+fig @z0w2
+Everything you need for a first go, on one page.
+- {Space} flaps. {A} and {D} steer. {S} folds the wings and drops you.
+- Flap about three times a second. Faster is weaker.
+- Be higher than a rider when you touch him, and you win.
+- Catch him on the way down.
+- Keep off the lava, and do not fly low over it either.
+- An arrow pointing down over a rider means go. An arrow pointing up means not yet.
+$ Fly, five minutes, Easy. Then come back and read the rest.
+# What the Buttons Do
+fig @m-places
++ flag Fly: A new quest from the beginning, with the opening scene.
++ clock Continue: Picks up at the last wave you reached, with your equipment, score and mounts.
++ map Places: Start at any place you have already reached. Your medal for each is shown.
++ cards Modes: Endless, Boss Rush, Score Attack and two players.
++ shield Loadout: Choose your heron and your lance.
++ trophy High scores: The best five for each mode.
++ medal Goals: 40 things to aim for. They also open new coats.
++ gears Settings: Difficulty, sound, picture, help and keys.
+# Controls
+Three controls do everything: move, flap and duck.
+| Do this | Keys | Controller | Touch |
+| Move | {A} {D} or arrows | Stick or D-pad | Left thumb |
+| Flap | {Space} | [A] | Big button |
+| Duck, or fold and dive | {S} | Down | Small button |
+| Pause | {Esc} | Menu | |
+| Next line of a scene | {Space} | [A] | Tap |
+| Skip a scene | {Esc} | [B] | |
+## On the ground
+- Left and right walk. The heron stops almost at once.
+- Flap takes off. The first jump from rock is stronger than a flap in the air.
+- Duck makes you shorter. Darts at head height go over.
+## In the air
+- Left and right steer. You keep some of your speed, so turn early.
+- Each flap lifts you once. Holding the button does nothing.
+- Hold down to fold the wings and drop like a stone.
+! You can change all four keys at the bottom of Settings. Choose one, then press the new key.
+# On a Phone or Tablet
+fig @z1
+Hold it sideways. The buttons appear by themselves when you touch the picture.
++ hand Left thumb: Slide left and right to steer. You need not lift it.
++ bird Big button: Flap. Tap it. Holding does nothing.
++ boot Small button: Duck on the ground, fold and dive in the air.
+- The game buzzes when you lose a mount, on phones that can.
+- If it stutters, choose Low under Picture in Settings. The game plays the same.
+! Two players need a keyboard or two controllers.
+# For Two Players
+fig @m-modes
+Choose Two players under Modes, or join at any moment: press {2}, or [A] on a second controller.
+- Player two flies as Dame Maud, on Inkwell the night heron.
+- Player two uses the arrow keys, with {Up} to flap and {Down} to dive.
+- One extra Drifter joins every wave, and two from Broken Arch on.
+- You cannot beat each other, but you can bump. Give your partner room.
+- If one of you runs out of mounts, that player returns with one mount at the next place.
+# The Beat
+This is the part most people miss, and it is the part that wins.
+A heron has heavy wings. If you hammer the button each flap is weak, because the wings are not back up yet. Wait, and the next flap is full strength.
+$ The beat is about three flaps a second. Say "heron, heron, heron" and flap on each one.
+| Time since the last flap | What you get |
+| Less than 0.29 seconds | A weak flap, weaker the sooner it comes |
+| 0.29 to 0.47 seconds | On the beat: a sixth stronger, and it climbs faster |
+| Longer than that | An ordinary full flap |
+## Practice
+- Stand on the first shelf in Basalt Perch and climb straight up to the top one, counting.
+- Then do it again, hammering the button. You will see the difference.
+- If you fold first and then flap, that flap is stronger too.
+# Winning a Duel
+fig @z0w1
+When you touch a rider the game compares the tips of the two lances.
+| Your lance is | What happens |
+| Clearly higher | You win. The rider comes off and floats down |
+| About level | Clang. Both of you bounce apart and nobody is hurt |
+| Clearly lower | You lose a mount |
+"About level" is a band. It is widest on Easy and narrowest on Brutal.
+! Height signs show over the riders. Down means you would beat this one. Up means it would beat you.
+## Diving
+Fold your wings above a rider and fall on him. A diving win is called a stoop. It pays half as much again.
+# Catching Riders
+A beaten rider hangs from a dandelion seed and drifts down. Go and get him.
++ hand In the air: 250 points, and one more link in your chain.
++ boot On a ledge: 150 points, and still a link.
++ clock Too late: After about five seconds on a ledge he whistles, and a fresh bird comes for him. He is faster and angry now, but he is worth half as much again.
++ fire In the lava: He bounces off home with a hot seat. Nothing for you.
+$ Win a duel, catch the rider, then look for the next duel. That order keeps the chain going and the sky empty.
+# Quills
+Each flap looses two quills in the direction you face. They do not beat a rider. They knock him **lower**, and lower is what you want.
+| Against | Quills do this |
+| Most riders | Push them down. Stronger quills push twice as far |
+| Bulwark | Nothing at first. Nine quills break the shield |
+| Cinder Moth | One quill beats it |
+| Magpie | Three quills beat it |
+| Darts and hail | Strong and Seeking quills pop them |
+- They reach about fifty feet. Night herons reach further.
+- Each hit is worth 10 points and keeps your chain from running out.
+# The Drake
+fig @z0w8
+Something large lives under the lava. It hunts whoever is flying low, and it does not care whose side they are on.
+- It follows you when you fly within about twelve feet of the surface.
+- The lava bubbles before it leaps. You have most of a second.
+- Above that height, or standing on rock, you are safe.
+- It eats storm riders too. Lead them low and let it.
+- If a wave takes too long it gets hungrier, swims faster and jumps higher.
++ fire Fire peppers: From Broken Arch on, a pepper may float in. Carry one and let the drake bite you. It eats the pepper, leaves you alone for half a minute, and you get 1,500 points.
+# What Is on the Screen
+screen @z1w4 In the middle of a wave.
+1 6,95 Feathers: Your spare mounts, one feather each. A gold feather is a guard plume.
+2 50,95 Score: An extra mount at 25,000, and another every 50,000 after that.
+3 95,95 Chain: The number your points are multiplied by, up to eight.
+4 50,16 Name of the wave: It shows as each one begins. Nib's advice appears just above it. You can switch the talk off.
+During a boss the bar at the bottom shows how much is left of it. In Score Attack there is a clock beside the score.
+# Your First Flight, Step by Step
+fig @z0w0
+- Choose Fly. Read the three lines, or press {Esc} to skip them.
+- You start on the nest. Tap flap once and hold right. You are flying.
+- Flap about three times a second and climb to the third shelf.
+- One Drifter comes from the right. Stay level until he is close, then give two flaps and meet him from above.
+- He comes off. Steer under his seed and catch him.
+- A second Drifter comes from the left. Same again.
+- That is First Wingbeat. If nobody knocked you off you get a bonus for a clean wave, and another for a quick one.
+$ If you are hit, you come back in a second on the safest ledge, and nothing can touch you for a moment. Use it to climb.
+fig @z0w1
+Higher Wins is next. Two come out of the distance together. They cannot be hit until they arrive, so use the time to get above where they are heading.
+fig @z0w2
+The Skim teaches you patience. Skimmers do not come to you. Climb over the height they are flying at, and wait.
+fig @z0w3
+Stone Stairs drops something useful near you after a second. Take it first. Then use the ledges to stay high without tiring your thumb.
+= part The Storm Riders @z1w10
+Ten kinds, what each one wants, and how to be above it.
+# Reading a Rider
+Every storm rider says what it is about to do. There is a cry, a glint, a puff or an open beak. Once you know the sign, the rest is footwork.
+| Rider | Clashes | Points | Speed |
+| Drifter | 1 | 300 | Slow |
+| Skimmer | 1 | 400 | Very quick |
+| Plunger | 1 | 500 | Quick |
+| Slinger | 1 | 500 | Steady |
+| Bulwark | 2 | 700 | Steady |
+| Hunter | 1 | 700 | Quick |
+| Bellows | 1 | 600 | Slow |
+| Magpie | 1 | 350 | Very quick |
+| Cinder Moth | 1 | 100 | Slow |
+| Stormlancer | 2 | 1,000 | Quick |
+Points are before your chain is counted. A stoop, or an angry rider, pays half as much again.
+# The Ten Riders
+## Drifter
+fig @z0w0 right
+Wanders at about your height and often comes looking for you.
+- **Rides:** a stoat on a petrel
+- **First met:** First Wingbeat, Basalt Perch
+- **Worth:** 300 points, 1 clash
+- **Beat it:** Get a wing above him and let him come.
+## Skimmer
+fig @z0w2 right
+Flies fast along one height and turns round when he has passed you.
+- **Rides:** a ferret on a tern
+- **First met:** The Skim, Basalt Perch
+- **Worth:** 400 points, 1 clash
+- **Beat it:** Climb over his line.
+## Plunger
+fig @z0w9 right
+Climbs seven yards over you, cries out, then drops like a stone.
+- **Rides:** a polecat on a gannet
+- **First met:** Full Morning, Basalt Perch
+- **Worth:** 500 points, 1 clash
+- **Beat it:** Step aside on the cry. Hit him while he is low.
+## Slinger
+fig @z1w2 right
+Keeps his distance, takes aim for half a second, then throws darts.
+- **Rides:** a marten on a cormorant
+- **First met:** The Slinger, Steam Vents
+- **Worth:** 500 points, 1 clash
+- **Beat it:** Quills knock him down to your height. Get in close.
+## Bulwark
+fig @z1w3 right
+Hovers over a Slinger with a shield. The first clash only knocks the shield off.
+- **Rides:** a badger on a skua
+- **First met:** Shield Over Sling, Steam Vents
+- **Worth:** 700 points, 2 clashes
+- **Beat it:** From above, twice.
+## Hunter
+fig @z2w2 right
+Climbs over you every time. After about four seconds he tires and sinks.
+- **Rides:** a weasel on a shrike
+- **First met:** Hunter Above, Broken Arch
+- **Worth:** 700 points, 1 clash
+- **Beat it:** Keep away, count, then strike.
+## Bellows
+fig @z2w3 right
+Puffs up, then blows you back and down.
+- **Rides:** a mole on a puffin
+- **First met:** Bellows, Broken Arch
+- **Worth:** 600 points, 1 clash
+- **Beat it:** Flank him. The wind goes one way.
+## Magpie
+fig @z3w8 right
+Steals the rider you have just beaten, or your equipment, and makes for the top.
+- **Rides:** nobody. It is only a magpie
+- **First met:** Thief Weather, Lava Sea
+- **Worth:** 350 points, 1 clash
+- **Beat it:** Any touch beats it. So do three quills.
+## Cinder Moth
+fig @z2w8 right
+Slow, in crowds, and drawn to you.
+- **Rides:** nobody
+- **First met:** Moth Lantern, Broken Arch
+- **Worth:** 100 points, 1 clash
+- **Beat it:** Quills. One hit scares the rest.
+## Stormlancer
+fig @z4w2 right
+Stops, glints, and charges flat out in a straight line. Takes two clashes.
+- **Rides:** a wolverine on a albatross
+- **First met:** Stormlancers, Crown Rock
+- **Worth:** 1,000 points, 2 clashes
+- **Beat it:** Hop over the charge.
+= part The Five Places @z4w1
+Every wave, who comes, and from where.
+# How a Place Works
+fig @z4
+Each place is a ring. Fly far enough one way and you come back round from the other.
+| Part | What it is |
+| Waves 1 to 5 | New ideas, one at a time |
+| The rest | Seven quiet seconds, with two things to pick up |
+| First boss | Usually one rider, better than the others |
+| Three more waves | The first of them is always a surprise |
+| Second boss | Something very large |
+## Medals
+| Medal | Mounts lost in that place |
+| Gold | None |
+| Silver | One or two |
+| Bronze | Three or more |
+! A wave does not wait for ever. If you hide, the last riders come and find you.
++ clock Quick: Beat a wave in three quarters of its time and you get 500 points more. The times are in this book.
+# Basalt Perch
+fig @z0
+**The drake hunts whoever flies low.** The first place, and the kindest. Broad shelves, one above another, like a staircase.
+| About this place | |
+| Once around | 367 feet |
+| Height of the sky | 69 feet |
+| Ledges and rocks | 10 |
+| Waves and bosses | 8 and 2 |
++ mushroom Soup ingredient: The salt crystal. Under the high shelf, close to the lava. It is worth 2,000 points, and you only find it once.
+## Wave 1: First Wingbeat
+fig @z0w0 right
+_Flap on the beat. Slow and heavy._
+Do nothing clever. Get the rhythm of the wings first, then climb a little above the Drifter and let him fly into you.
+- **1 Drifter** from the right
+- **1 Drifter** from the left, at 4 seconds
+- Quick bonus: under 14 seconds
+## Wave 2: Higher Wins
+fig @z0w1 right
+_Meet them from above. Higher lance wins._
+Two at once. Pick the lower one. The other cannot hurt you from below.
+- **2 Drifters** out of the distance
+- **1 Drifter** from the right, at 5 seconds
+- Quick bonus: under 15 seconds
+## Wave 3: The Skim
+fig @z0w2 right
+_Skimmers hold one height. Climb over._
+A Skimmer holds one height all the way round, so climb over his line and wait for him to come back.
+- **2 Skimmers** from the left
+- **1 Skimmer** from the right, at 5 seconds
+- Quick bonus: under 15 seconds
+## Wave 4: Stone Stairs
+fig @z0w3 right
+_Catch the riders before they land!_
+Use the ledges as stairs. A short hop from a ledge is worth three flaps in the air. Take what floats in before you fight.
+- **3 Drifters** in a spiral
+- **1 Drifter** from above, at 6 seconds
+- A piece of equipment floats in near you
+- Quick bonus: under 18 seconds
+## Wave 5: Skim and Drift
+fig @z0w4 right
+Deal with the Skimmers from above, then come down on the Drifters.
+- **2 Drifters** out of the distance
+- **2 Skimmers** from the right, at 2 seconds
+- **1 Skimmer** from the left, at 7 seconds
+- Quick bonus: under 20 seconds
+## The Nest
+A rest. Land on the nest and take both things beside it: a piece of equipment on the left, and a guard plume on the right. If you have had a hard time of it, the one on the right is a new mount instead.
+### Boss: Sergeant Nettle
+fig @z0w6 Sergeant Nettle
+" A sergeant. He learns as he falls.
+- He flies like a Drifter who has read a book. Four clashes finish him.
+- Each hit knocks him down a little and gives him a second to think. Climb in that second.
+- Do not chase him along the lava. The drake is watching the low road.
+## Wave 6: Gull Road
+fig @z0w7 right
+_Gulls! Ride their wind up._
+Fly into the gulls on purpose. They carry you higher than any flap.
+- **2 Drifters** from the left, at 1 seconds
+- **2 Skimmers** from the right, at 3 seconds
+- A flock of gulls crosses and its wind lifts everyone, more than once
+- Quick bonus: under 18 seconds
+## Wave 7: Two Storeys
+fig @z0w8 right
+Three run low, three drop from above. Clear the top storey first or they will sit on your head.
+- **3 Skimmers** from the left
+- **3 Drifters** from above, at 2 seconds
+- Quick bonus: under 21 seconds
+## Wave 8: Full Morning
+fig @z0w9 right
+_Plunger above. Move when it folds._
+When a Plunger hangs over you, step aside. He needs a moment to get up again, and that is your turn.
+- **1 Plunger** from above
+- **2 Drifters** out of the distance, at 4 seconds
+- **2 Skimmers** from the right, at 6 seconds
+- **1 Plunger** from above, at 9 seconds
+- Quick bonus: under 24 seconds
+### Boss: Old Ironbeak
+fig @z0w10 Old Ironbeak
+" Hit the captain, not the pelican.
+- A pelican as big as a boat. The captain in the basket on its back is the one to hit. It takes six.
+- First it drops sandbags from its belly, so stay above it.
+- After two hits it stops, opens its beak and sucks you in. Fly away from the mouth.
+- After four it backs off a step and dashes, breaking ledges. When it is puffed out it flies low and slow. That is the best moment in the fight.
+# Steam Vents
+fig @z1
+**Ride the steam to win the height.** Kettles under the rock. A vent hisses for a second, then blows for two and a half.
+| About this place | |
+| Once around | 407 feet |
+| Height of the sky | 82 feet |
+| Ledges and rocks | 12 |
+| Steam vents | 6 |
+| Waves and bosses | 8 and 2 |
++ mushroom Soup ingredient: The smoked onion. Above the highest shelf, on the steam. It is worth 2,000 points, and you only find it once.
+## Wave 1: Kettle Song
+fig @z1w0 right
+_Steam lifts you. Stand in it._
+Stand in the steam and let it lift you. You arrive above all three.
+- **3 Drifters** out of the distance
+- **1 Skimmer** from the right, at 5 seconds
+- Quick bonus: under 18 seconds
+## Wave 2: Ride the Steam
+fig @z1w1 right
+They start above you. Take a vent, do not try to out-flap them.
+- **3 Skimmers** from above
+- **1 Drifter** from the left, at 5 seconds
+- Quick bonus: under 18 seconds
+## Wave 3: The Slinger
+fig @z1w2 right
+_It shoots! Quills knock it lower._
+He keeps his distance and throws darts. Your quills knock him lower, so shoot as you climb.
+- **1 Slinger** from the right
+- **1 Slinger** from the left, at 4 seconds
+- **1 Drifter** out of the distance, at 5 seconds
+- Quick bonus: under 18 seconds
+## Wave 4: Shield Over Sling
+fig @z1w3 right
+_Break the shield, then the slinger._
+The Bulwark hovers over the Slinger. Knock off his shield from above, then hit him again.
+- **1 Slinger** out of the distance
+- **1 Bulwark** out of the distance
+- A piece of equipment floats in near you
+- Quick bonus: under 18 seconds
+## Wave 5: Two Pairs
+fig @z1w4 right
+The same pair, twice. Break one pair before the second arrives at three seconds.
+- **1 Slinger** from the left
+- **1 Bulwark** from the left
+- **1 Slinger** from the right, at 3 seconds
+- **1 Bulwark** from the right, at 3.2 seconds
+- Quick bonus: under 24 seconds
+## Warm Pools
+A rest. Land on the nest and take both things beside it: a piece of equipment on the left, and a guard plume on the right. If you have had a hard time of it, the one on the right is a new mount instead.
+### Boss: Dame Maud Larke
+fig @z1w6 Dame Maud Larke
+" Up here, Ashe. Try to keep up.
+- She is the quickest rider in the sky and she knows about the beat. Five clashes.
+- Use the vents. She will try to stay just above you, and steam goes up faster than she does.
+- She is a rival, not an enemy. You will see her again.
+## Wave 6: All Vents Open
+fig @z1w7 right
+_Every vent at once!_
+The whole valley lifts together, foes included. Be the first one up.
+- **3 Drifters** in a spiral, at 1 seconds
+- **1 Plunger** from above, at 4 seconds
+- **2 Skimmers** from the left, at 6 seconds
+- Every vent blows at once, more than once
+- Quick bonus: under 21 seconds
+## Wave 7: Plunge and Guard
+fig @z1w8 right
+Look up for the Plungers. Fight the guarded Slinger from the side the Plungers are not on.
+- **2 Plungers** from above
+- **1 Slinger** out of the distance, at 2 seconds
+- **1 Bulwark** out of the distance, at 2.2 seconds
+- Quick bonus: under 24 seconds
+## Wave 8: Boiling Point
+fig @z1w9 right
+Hiss first, then steam. When you hear every vent hiss, get over one.
+- **2 Slingers** out of the distance
+- **1 Bulwark** out of the distance, at 1 seconds
+- **2 Skimmers** from the right, at 4 seconds
+- **1 Plunger** from above, at 7 seconds
+- Every vent blows at once
+- Quick bonus: under 27 seconds
+### Boss: The Kettle Twins
+fig @z1w10 The Kettle Twins
+" Hit whichever twin you can top.
+- Two puffins, one boiling kettle, three hits each.
+- While they go round together you can only hit the one on top. The lower one is covered.
+- When the kettle whistles, get clear. A ring of hot drops flies out in every direction.
+- After the first twin falls, the other carries the kettle alone and climbs and sinks by turns. Strike when it sinks.
+# Broken Arch
+fig @z2
+**Low ceilings and swinging stones.** Rock over your head for once. Heavy stones swing under it, and the way through is lower than you would like.
+| About this place | |
+| Once around | 387 feet |
+| Height of the sky | 62 feet |
+| Ledges and rocks | 13 |
+| Swinging stones | 4 |
+| Waves and bosses | 8 and 2 |
++ mushroom Soup ingredient: The old thyme. Tucked behind the hanging tooth of the arch. It is worth 2,000 points, and you only find it once.
+## Wave 1: Under the Arch
+fig @z2w0 right
+_Low roof. Mind your helmet._
+There is a roof, so the highest place is just under it. Get there first.
+- **3 Drifters** out of the distance
+- **1 Skimmer** from the left, at 4 seconds
+- Quick bonus: under 18 seconds
+## Wave 2: Swinging Stones
+fig @z2w1 right
+The stones swing on a steady count. Watch one go by, then follow it through.
+- **2 Skimmers** from the right
+- **2 Drifters** out of the distance, at 4 seconds
+- **1 Slinger** from the left, at 6 seconds
+- Quick bonus: under 21 seconds
+## Wave 3: Hunter Above
+fig @z2w2 right
+_It climbs over you. Wait till it tires._
+He always climbs over you. Keep out of reach for about four seconds. When he tires he sinks, and that is when you hit him.
+- **1 Hunter** from above
+- **1 Hunter** from above, at 6 seconds
+- A piece of equipment floats in near you
+- Quick bonus: under 20 seconds
+## Wave 4: Bellows
+fig @z2w3 right
+_That one blows you down. Flank it._
+He puffs out his chest before he blows. Get above him or round behind him.
+- **1 Bellows** from the right
+- **2 Drifters** out of the distance, at 3 seconds
+- **1 Bellows** from the left, at 6 seconds
+- Quick bonus: under 21 seconds
+## Wave 5: Needle and Thread
+fig @z2w4 right
+Gusts push you into the stones. Fight in the open part and let them come out to you.
+- **1 Bellows** out of the distance
+- **1 Hunter** from above, at 1 seconds
+- **2 Skimmers** from the right, at 4 seconds
+- **1 Hunter** from above, at 7 seconds
+- Quick bonus: under 24 seconds
+## The Keystone
+A rest. Land on the nest and take both things beside it: a piece of equipment on the left, and a guard plume on the right. If you have had a hard time of it, the one on the right is a new mount instead.
+### Boss: The Gatekeeper
+fig @z2w6 The Gatekeeper
+" Shield up, wait. Shield down, strike.
+- A badger on a pelican behind a very large shield. Three hits, but only when the shield is down.
+- Shield up: wait. Shield down: strike.
+- The roof is low here, so the best place is just under it. Be there before he is.
+## Wave 6: The Arch Gives Way
+fig @z2w7 right
+_The roof! Move, sir!_
+Get out from under the arch as soon as the cry goes up.
+- **2 Drifters** out of the distance, at 2.5 seconds
+- **2 Hunters** from above, at 4 seconds
+- **1 Skimmer** from the left, at 7 seconds
+- The roof of the arch comes down in blocks
+- Quick bonus: under 23 seconds
+## Wave 7: Moth Lantern
+fig @z2w8 right
+_Moths. Quills will scatter them._
+Quills scatter moths. Beat one and the rest take fright for a moment.
+- **7 Cinder Moths** in a spiral
+- **1 Bellows** from the right, at 5 seconds
+- **5 Cinder Moths** out of the distance, at 7 seconds
+- Quick bonus: under 21 seconds
+## Wave 8: Last Stones
+fig @z2w9 right
+Clear the moths last. They are slow, and they keep your chain alive while you reach the others.
+- **1 Bellows** from the left
+- **1 Slinger** from the right, at 1 seconds
+- **1 Bulwark** from the right, at 1.2 seconds
+- **2 Hunters** from above, at 5 seconds
+- **4 Cinder Moths** out of the distance, at 8 seconds
+- Quick bonus: under 29 seconds
+### Boss: Scissorwing
+fig @z2w10 Scissorwing
+" Leave the red line!
+- A frigatebird with shears for a tail. Six hits.
+- A red line shows where it will cut across. Leave the line at once.
+- While it hovers you can come at it from above. It throws two or more blades in a fan after the second hit.
+- At four and at two hits left it cuts the arch down around you, so be out in the open.
+- Near the end it flies loops around you. Stay in the middle and watch which side the blades come from.
+# Lava Sea
+fig @z3
+**The tide rises and the rafts sink.** Hardly any rock at all. There are rafts, and they sink under a heron.
+| About this place | |
+| Once around | 426 feet |
+| Height of the sky | 72 feet |
+| Ledges and rocks | 7 |
+| Rafts | 7 |
+| Waves and bosses | 8 and 2 |
++ mushroom Soup ingredient: The fire pepper. On the lone spire, when the tide is high. It is worth 2,000 points, and you only find it once.
+## Wave 1: Rafts
+fig @z3w0 right
+_The rafts sink. Keep moving._
+A raft sinks while you stand on it and rises again when you leave. Touch, hop, touch.
+- **2 Drifters** out of the distance
+- **1 Slinger** from the right, at 2 seconds
+- **2 Skimmers** from the left, at 5 seconds
+- Quick bonus: under 21 seconds
+## Wave 2: High Tide
+fig @z3w1 right
+_Tide is coming up!_
+The lava comes up and the low rafts go with it. Be on the center rock or in the air.
+- **2 Skimmers** from the right, at 1 seconds
+- **2 Plungers** from above, at 3 seconds
+- **2 Drifters** from the left, at 7 seconds
+- The lava rises for a while
+- Quick bonus: under 23 seconds
+## Wave 3: Broadside
+fig @z3w2 right
+Five Slingers in two groups. Get in close: they hate it.
+- **3 Slingers** from the right
+- **2 Slingers** from the left, at 6 seconds
+- Quick bonus: under 24 seconds
+## Wave 4: Sound the Horn
+fig @z3w3 right
+_Grab the horn. It clears the sky._
+Leave the horn until the Skimmers arrive at six seconds, then take everything at once.
+- **2 Slingers** from the left
+- **1 Bulwark** from the left
+- **5 Cinder Moths** out of the distance, at 2 seconds
+- **1 Hunter** from above, at 5 seconds
+- **2 Skimmers** from the right, at 6 seconds
+- A horn floats in. Blow it to clear the sky
+- Quick bonus: under 26 seconds
+## Wave 5: Crossfire
+fig @z3w4 right
+Darts from both sides. Stay on one side of the field so they all come from one direction.
+- **2 Slingers** from the left
+- **2 Slingers** from the right
+- **2 Plungers** from above, at 5 seconds
+- A piece of equipment floats in near you
+- A horn floats in. Blow it to clear the sky
+- Quick bonus: under 27 seconds
+## The Quiet Spire
+A rest. Land on the nest and take both things beside it: a piece of equipment on the left, and a guard plume on the right. If you have had a hard time of it, the one on the right is a new mount instead.
+### Boss: The Drake Rises
+fig @z3w6 The Drake Rises
+" Let it bite, then bop its head.
+- The drake that has been snapping at you all day comes up in earnest. Three bops on the head.
+- The lava bubbles where it will come up. Move, let it lunge, then hit the head while it rests above the surface.
+- If you are carrying a fire pepper, let it bite you. It eats the pepper instead, and that counts as a hit.
+## Wave 6: Tide Surge
+fig @z3w7 right
+_It took the rafts!_
+No rafts at all until the surge goes down. Fly from rock to rock.
+- **2 Hunters** from above, at 1 seconds
+- **3 Skimmers** from the left, at 3 seconds
+- **1 Bellows** from the right, at 7 seconds
+- The lava rises and takes the rafts away
+- Quick bonus: under 26 seconds
+## Wave 7: Thief Weather
+fig @z3w8 right
+_Magpies steal your catch!_
+Beat the Magpies when they have nothing. Three quills will do it as well.
+- **4 Drifters** out of the distance
+- **2 Magpies** from above, at 1 seconds
+- **1 Magpie** from the right, at 7 seconds
+- Quick bonus: under 24 seconds
+## Wave 8: Hundred Darts
+fig @z3w9 right
+Start with the Bulwark, keep moving, and save the horn for the second volley.
+- **3 Slingers** out of the distance
+- **1 Bulwark** out of the distance
+- **5 Cinder Moths** in a spiral, at 4 seconds
+- **2 Slingers** from the right, at 6 seconds
+- **1 Hunter** from above, at 8 seconds
+- A horn floats in. Blow it to clear the sky
+- Quick bonus: under 32 seconds
+### Boss: The Gale Barge
+fig @z3w10 The Gale Barge
+" Take the gulls. The barge will drop.
+- A war barge hung from six gulls. Take the gulls from above, one at a time, and it sinks lower with each.
+- The guns are loaded before they fire. When you see the crew busy on one side, be on the other.
+- There is a gap in the wall of darts. Find it rather than flying over.
+- With the last gull gone the barge goes into the lava and the admiral flies up on his own. Three more hits.
+# Crown Rock
+fig @z4
+**A tall tower in a thunderstorm.** The top of the sky road, in a thunderstorm. Everything here goes up.
+| About this place | |
+| Once around | 341 feet |
+| Height of the sky | 121 feet |
+| Ledges and rocks | 17 |
+| Lightning columns | 4 |
+| Waves and bosses | 8 and 2 |
++ mushroom Soup ingredient: The crown mushroom. On the very top of the crown. It is worth 2,000 points, and you only find it once.
+## Wave 1: The Long Climb
+fig @z4w0 right
+The tower is tall and the top is safest. Climb the middle ledges, not the outside.
+- **2 Drifters** from above
+- **1 Hunter** from above, at 2 seconds
+- **2 Skimmers** from the right, at 5 seconds
+- Quick bonus: under 24 seconds
+## Wave 2: Lightning Rods
+fig @z4w1 right
+_Leave the lit columns, sir._
+Lit columns are where the lightning will land. Stay off them, and let foes blunder in.
+- **2 Slingers** out of the distance
+- **2 Plungers** from above, at 3 seconds
+- Lightning strikes the lit columns, more than once
+- Quick bonus: under 24 seconds
+## Wave 3: Stormlancers
+fig @z4w2 right
+_They charge straight. Hop over._
+He stops, his lance glints, and he charges in a straight line. Hop over and hit him as he slows down.
+- **1 Stormlancer** from the left
+- **1 Stormlancer** from the right, at 6 seconds
+- A piece of equipment floats in near you
+- Quick bonus: under 26 seconds
+## Wave 4: Old Friends
+fig @z4w3 right
+One of everyone. Take the Slinger first, then the Hunter while he is tired.
+- **1 Drifter** from the left
+- **1 Skimmer** from the right
+- **1 Plunger** from above, at 1 seconds
+- **1 Slinger** out of the distance, at 3 seconds
+- **1 Bulwark** out of the distance, at 3.2 seconds
+- **1 Hunter** from above, at 6 seconds
+- **1 Bellows** from the left, at 7 seconds
+- **1 Magpie** from the right, at 8 seconds
+- Quick bonus: under 33 seconds
+## Wave 5: Crown Guard
+fig @z4w4 right
+Two Stormlancers with cover. Fight them one at a time by keeping the tower between you.
+- **1 Stormlancer** from the right
+- **2 Slingers** from the left
+- **1 Bulwark** from the left
+- **1 Stormlancer** from the left, at 6 seconds
+- Lightning strikes the lit columns
+- A horn floats in. Blow it to clear the sky
+- Quick bonus: under 32 seconds
+## The High Nest
+A rest. Land on the nest and take both things beside it: a piece of equipment on the left, and a guard plume on the right. If you have had a hard time of it, the one on the right is a new mount instead.
+### Boss: The Four Lances
+fig @z4w5 The Four Lances
+" One leaves the ring. Take that one.
+- Four riders in a ring around you. Each falls to one clash.
+- They leave the ring one at a time. Take the one that leaves, and get back to the middle.
+- The ring turns faster as it gets smaller.
+## Wave 6: Moon Goes Out
+fig @z4w7 right
+_I cannot see. Watch the signs._
+You can hardly see. The height signs still work, so read the arrows.
+- **6 Cinder Moths** in a spiral, at 1 seconds
+- **2 Hunters** from above, at 3 seconds
+- **3 Skimmers** from the left, at 6 seconds
+- The moon goes out
+- Quick bonus: under 26 seconds
+## Wave 7: Storm of Wings
+fig @z4w8 right
+The most crowded sky in the game. The horn comes at eight seconds. Live until then.
+- **3 Drifters** in a spiral
+- **3 Skimmers** from the right, at 1 seconds
+- **2 Plungers** from above, at 4 seconds
+- **2 Slingers** from the left, at 6 seconds
+- **1 Magpie** from above, at 9 seconds
+- Lightning strikes the lit columns, more than once
+- A horn floats in. Blow it to clear the sky
+- Quick bonus: under 35 seconds
+## Wave 8: Last Rung
+fig @z4w9 right
+Take your equipment into this one whole. What you still have now is what you have against the Marshal.
+- **1 Stormlancer** from the left
+- **1 Hunter** from above, at 1 seconds
+- **2 Slingers** out of the distance, at 3 seconds
+- **1 Bulwark** out of the distance, at 3.2 seconds
+- **1 Stormlancer** from the right, at 7 seconds
+- **4 Cinder Moths** in a spiral, at 8 seconds
+- Lightning strikes the lit columns
+- A horn floats in. Blow it to clear the sky
+- Quick bonus: under 36 seconds
+### Boss: Marshal Hail
+fig @z4w10 Marshal Hail
+" No bird flies free. Not one.
+- Marshal Hail wants one bird from every flyer. He takes eleven hits, in three parts.
+- First he duels: a glint, then a long charge. Every third time he stops and throws two rings of hail instead.
+- After four hits he lets the drake off its chain. It breaks the ledges as it comes up. Hit it on the head when it rests.
+- For the last part you may be holding a pie. That is all we will say, except that there are two endings.
+= part Everything Else @z3w6
+Equipment, herons, lances, points, modes and settings.
+# Things That Float In
+Something drifts in after the first sixteen seconds of fighting, then every 38 to 60 seconds, depending on the difficulty. It waits fifteen seconds.
++ bird Ember quills: Four steps. Quills, wide quills that fly three at a time, strong quills that hit twice as hard and pop darts, and seeking quills that turn to follow.
++ wind Wing oil: Two steps. Each one makes every flap a little stronger.
++ sword Long lance: Two steps. Each one raises the point of your lance, so you win from slightly lower down.
++ shield Guard plume: Takes one hit for you, even lava. You can carry one.
++ leaf Feather: One more mount.
++ horn Horn: Clears every shot from the sky and stuns the riders near you.
++ fire Fire pepper: Supper for the drake. From Broken Arch on.
+$ When you lose a mount you lose one step of your best equipment. The rest stays.
+# Your Herons
+fig @m-loadout
++ bird Fennel: Gray heron. Steady and kind. Yours from the start.
++ bird Wisp: White egret. Quick, but light. Clear Steam Vents to ride.
++ bird Boulder: Great blue. Heavy, falls like a stone. Clear Broken Arch to ride.
++ bird Saffron: Purple heron. Climbs best on the beat. Clear Lava Sea to ride.
++ bird Inkwell: Night heron. Quills fly further. Finish the quest to ride.
+| Heron | Running | Flying | Flap | Dive |
+| Fennel | 100% | 100% | 100% | 100% |
+| Wisp | 105% | 112% | 97% | 85% |
+| Boulder | 92% | 92% | 106% | 130% |
+| Saffron | 100% | 102% | 100% | 100% |
+| Inkwell | 100% | 105% | 100% | 110% |
+Saffron climbs a further tenth on the beat. Inkwell's quills fly two fifths further.
+# Your Lances
+* sword Ash lance: Starts with quills. Yours from the start.
+* sword Fan lance: Starts with wide quills. Reach a chain of 12 first.
+* sword Bare lance: No quills. Every duel pays half again. Clear Basalt Perch first.
+* sword Heron spear: Longer reach, no quills at first. Clear Crown Rock first.
+! The Bare lance is for people who know the beat. No quills at all, and every point you win is worth half as much again.
+## Coats
+Meeting goals opens new colors for Sir Corin.
+| Coat | How to earn it |
+| Ember | Yours from the start |
+| Pine | Meet 5 goals |
+| Sea | Meet 10 goals |
+| Plum | Meet 16 goals |
+| Gold | Meet 24 goals |
+| Bone | Finish from the start with no continues |
+# Points and Chains
+Every win and every catch is one link. Every two links raise the number your points are multiplied by, up to eight.
+| Links | Points times |
+| 0 or 1 | 1 |
+| 2 or 3 | 2 |
+| 4 or 5 | 3 |
+| 6 or 7 | 4 |
+| 8 or 9 | 5 |
+| 10 or 11 | 6 |
+| 12 or 13 | 7 |
+| 14 or more | 8 |
+The chain runs down if nothing happens for two to three seconds. Then it loses two links at a time, so it is never all gone at once.
+## What keeps it going
+- A clash, even a level one
+- A quill that hits something
+- A dart that just misses you. This is called a graze, and pays 20 points
+| For this | Points |
+| Catch in the air | 250 |
+| Catch on a ledge | 150 |
+| Knock off a shield | 150 |
+| Pick something up | 200 |
+| Finish a wave | 500 |
+| No mount lost in it | 500 more |
+| Quick work | 500 more |
+| Feed the drake | 1,500 |
+| Soup ingredient | 2,000 |
+# Other Ways to Play
+fig @m-modes
++ sun Endless: Waves from every place, mixed up, with a new place every five. It gets faster each time round.
++ skull Boss Rush: All ten bosses, with the rests in between. Opens when you clear Basalt Perch.
++ hourglass Score Attack: Three minutes at the furthest place you have reached. No continues.
++ people Two players: The quest, together.
+## After the ending
+You can fly on. The second lap is by night, the third in a storm, and the fourth is both. Riders are a tenth faster on each lap, and there are more of them.
+# How Hard Should It Be?
+| | Easy | Normal | Hard | Brutal |
+| Mounts | 6 | 5 | 3 | 3 |
+| Continues | 9 | 5 | 3 | 1 |
+| Riders' speed | 85% | 100% | 110% | 115% |
+| Warning time | 135% | 100% | 90% | 85% |
+| Seconds between items | 38 | 45 | 52 | 60 |
+| Chain lasts, seconds | 3.0 | 2.4 | 2.0 | 2.0 |
+- On Hard, slingers aim where you are going, not where you are.
+- On Brutal, riders think faster and beaten ones find a new bird sooner.
+- A continue starts the same wave again with fresh mounts. Your score starts over.
+! A change of difficulty counts from the next flight, not this one.
+# Settings
+fig @m-settings
+| Setting | What it does |
+| Difficulty | Easy, Normal, Hard or Brutal |
+| Music, Sounds | Off to full, a fifth at a time |
+| Picture | Low, Medium or High. Try Low first if the game stutters |
+| Sharpness | 1080p, 1440p or 4K |
+| Brightness | 80% to 130% |
+| Lens blur | Softens the far distance |
+| Shake, Flashes | Turn these down if they bother you |
+| Talk | The lines people say during a wave |
+| Save slot | Three separate games |
+## Help settings
+Nobody is marked down for using these.
++ eye Height signs: The arrows over riders. On to begin with.
++ target Hit area: Draws exactly where you can be hit.
++ shield Cannot be hurt: Riders and shots do nothing to you.
++ fire Lava safety: You are held up when you get too close to the lava.
+# Three Ways to Get Higher
+fig @z1w1
+Most duels are decided before the two of you meet. These are the ways up, best first.
++ wind Lifts: Steam and gulls carry you up faster than wings can. A vent hisses for a second before it blows, so you have time to reach it.
++ ladder Ledges: Jumping off rock gives you half as much again as a flap in the air. Go up the shelves like stairs.
++ clock The beat: Out in the open there is nothing else. About three flaps a second, and no more.
+## And three ways to bring them down
+- **Quills.** Two hits are usually enough to put a rider below you.
+- **Rock.** Riders steer round ledges. Stand on one and they must come up or go under.
+- **Time.** Hunters tire, Plungers land, Stormlancers slow down. Wait for it.
+$ When you are level with somebody and not sure, do not go in. Flap twice and then decide.
+# Taking Care of a Chain
+fig @z3w8
+A long chain is worth more than anything else in the game. Fourteen links and everything pays eight times.
+- Look for the next rider while you are catching the last one.
+- If nobody is near, put a quill into somebody far away. That holds the chain.
+- Moths are slow and easy. Leave two or three for when the sky is empty.
+- A boss counts as two links, and every hit on one counts as well.
+- Between waves the chain does not run down. Use the pause to climb.
+| A Drifter is worth | |
+| With no chain | 300 |
+| At 6 links | 1,200 |
+| At 14 links | 2,400 |
+| At 14 links, from a dive | 3,600 |
+! Losing a mount ends the chain at once. A guard plume saves it.
+# Goals
+fig @m-goals
+There are 40. Most count across all your flights together, so they come by themselves. Tick them off here.
+## From the first day
+~ **First duel**: Win a clash
+~ **Fifty duels**: Win 50 clashes
+~ **Lance captain**: Win 300 clashes
+~ **Sky marshal**: Win 1,000 clashes
+~ **Soft hands**: Catch 25 riders
+~ **Safe landing**: Catch 250 riders
+~ **Everybody home**: Catch 800 riders
+~ **On the beat**: Land 200 beat flaps
+~ **Heavy wings**: Land 2,000 beat flaps
+~ **Metronome**: Land 10,000 beat flaps
+~ **Linked**: Chain of 6
+~ **Unbroken**: Chain of 12
+~ **Long thread**: Chain of 25
+~ **Never put down**: Chain of 40
+~ **Stoop**: Win 10 diving clashes
+~ **Falling star**: Win 100 diving clashes
+~ **Close shave**: Graze 50 shots
+~ **Threadbare**: Graze 500 shots
+~ **Here, drake**: Feed the drake a pepper
+~ **Good drake**: Feed it 10 times
+## Place by place
+~ **Basalt Perch**: Clear Basalt Perch
+~ **Basalt Perch in gold**: Clear it without losing a mount
+~ **Steam Vents**: Clear Steam Vents
+~ **Steam Vents in gold**: Clear it without losing a mount
+~ **Broken Arch**: Clear Broken Arch
+~ **Broken Arch in gold**: Clear it without losing a mount
+~ **Lava Sea**: Clear Lava Sea
+~ **Lava Sea in gold**: Clear it without losing a mount
+~ **Crown Rock**: Clear Crown Rock
+~ **Crown Rock in gold**: Clear it without losing a mount
+## For the long run
+~ **The soup**: Find all five ingredients
+~ **Home for supper**: Finish the quest
+~ **One credit**: Finish from the start with no continues
+~ **Hundred thousand**: Score 100,000 in one run
+~ **Half a million**: Score 500,000 in one run
+~ **Million**: Score 1,000,000 in one run
+~ **Night flight**: Reach the night lap
+~ **Storm flight**: Reach the storm lap
+~ **Hard feathers**: Clear a place on Hard
+~ **Brutal feathers**: Clear a place on Brutal
+# If You Are Stuck
+- **You keep losing level fights.** You are flapping too fast. Slow down and climb first, then go in.
+- **You fall in the lava.** You are diving too late. Stop folding at the height of the lowest ledge.
+- **They come back angry.** You are winning duels and not catching. One duel, one catch.
+- **A boss is too much.** Go in with a guard plume. Wait at the rest until you have picked up both things.
+- **You run out of mounts.** Aim for 25,000 points. It is one good chain, and it pays you a mount.
+- **It is just too quick.** Try Easy. It gives you six mounts and a third more warning.
+## If something goes wrong
+| Trouble | Try this |
+| It is slow | Settings, Picture, Low. Then Sharpness, 1080p |
+| No sound | Click the picture once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. Browsers only notice it then |
+| My game is gone | Look at the other two save slots, and use the same browser |
+# What They Say
+fig @s-open
+The scenes between places are short. Here is how the road goes, without the ending.
+## Setting out
+- **Corin:** I promised Pippa. Home for supper.
+- **Nib:** The storm riders shut the sky road, sir.
+- **Corin:** Then we open it. Hold the pie, Nib.
+## After Basalt Perch
+- **Nib:** Marshal Hail wants one bird from every flyer.
+- **Corin:** He can want.
+- **Nib:** Steam ahead. Smells like eggs.
+## After Steam Vents
+- **Nib:** I singed my wing on that kettle.
+- **Corin:** Then ride by my ear. I need you there.
+- **Maud:** You fly like a teacup, Ashe. See you above.
+## After Broken Arch
+- **Captured stoat:** The drake never shut the road. We did.
+- **Captured stoat:** We took its peppers. It eats what it can.
+- **Corin:** So it is only hungry.
+## After the Lava Sea
+- **Nib:** The barge sank. All the peppers with it.
+- **Corin:** And I am late for supper.
+- **Maud:** You still have a pie. I will fly with you.
+# Words to Know
+| Word | Meaning |
+| Beat | The right moment for the next flap |
+| Chain | Wins and catches in a row |
+| Clang | A level clash. Nobody wins |
+| Fold | Shut the wings and drop |
+| Graze | A shot that nearly hit you |
+| Lap | Once through all five places |
+| Mount | A heron, and one more try |
+| Nest | The ledge where you start and rest |
+| Quill | A feather, thrown |
+| Stoop | A win from a dive |
+| Vent | A hole that blows steam |
+# My Best Flights
+Write them down. The game keeps five for each mode, but it does not know how you felt about them.
+| Date | Mode | Place reached | Score |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

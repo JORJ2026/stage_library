@@ -1,0 +1,1564 @@
+logo HOLLOW / PAWS
+code hpaw
+band #7f88a8
+frame #4c5270
+deep #2a2c50
+icon moon
+warn A spooky game with ghosts, graveyards and animals that are not quite right.
+save Your animals, chapters and nights are kept in this browser.
+pic d-adopt.webp Choosing something, in the dark
+pic d-help.webp How to play, inside the game
+pic d-info.webp What is known about this one
+pic d-kitchen.webp The Witch's Kitchen
+pic d-sandbox.webp The sandbox tools
+pic d-settings.webp Settings
+pic d-store.webp Grimwood's Pet Emporium
+pic d-story.webp Choose your tale
+pic do-feed.webp Supper for a wolf
+pic do-play.webp What to play
+pic do-water.webp Filling the water bowl
+pic sp-ape.webp Ape
+pic sp-bat.webp Bat
+pic sp-bear.webp Bear
+pic sp-bird.webp Bird
+pic sp-cat.webp Cat
+pic sp-chimp.webp Chimpanzee
+pic sp-chinchilla.webp Chinchilla
+pic sp-deer.webp Deer
+pic sp-dog.webp Dog
+pic sp-fish.webp Fish
+pic sp-fox.webp Fox
+pic sp-hamster.webp Hamster
+pic sp-hedgehog.webp Hedgehog
+pic sp-hyena.webp Hyena
+pic sp-lemur.webp Lemur
+pic sp-monkey.webp Monkey
+pic sp-mouse.webp Mouse
+pic sp-owl.webp Owl
+pic sp-possum.webp Possum
+pic sp-raccoon.webp Raccoon
+pic sp-rat.webp Rat
+pic sp-scorpion.webp Scorpion
+pic sp-skunk.webp Skunk
+pic sp-snake.webp Snake
+pic sp-sqmonkey.webp Squirrel Monkey
+pic sp-squirrel.webp Squirrel
+pic sp-tarantula.webp Tarantula
+pic sp-weasel.webp Weasel
+pic sp-wolf.webp Wolf
+pic title.webp The title screen
+pic v-2.webp Something has come to the clinic
+= story You Have Inherited a Hound
+Every heir of Hollow Manor inherits the hound. It has guarded the gate for two hundred years. It still wags its tail.
+You were not expecting a house. You were certainly not expecting this one, which leans, or the churchyard, which is closer to the kitchen than anybody would like.
+Things come out of it. They are ordinary animals, mostly. Something has been robbing graves, but it only takes the snacks that people leave for the dead. You have caught it red-handed. It is very small, and very cute.
+You had better put a bowl out.
+= quest Mostly Ordinary
+fig 0 right
+Adopt the strange, look after the hollow-eyed, and be home by midnight, because that is when the clinic opens.
+There are 443 animals. Each kind has a tale in five chapters, all under the same moon.
+$ They need what any animal needs. Food, water, sleep and company. It is only that some of them glow.
+= part The Inheritance @sp-raccoon
+The house, the yard, and what comes out of it.
+# Viewing the Screen
+screen 0
+1 28,4 Night: Which night it is, and the hour. Count them.
+2 17,4 Purse: The dead do not carry change.
+3 8,30 Your animals: Press one to go to it.
+4 10,67 Map: The house, the yard and the churchyard.
+5 20,69 Who this is: Name, kind, and how strange. The skulls are how hard.
+6 40,79 Needs: Hunger, thirst, happiness, energy, hygiene and health.
+7 73,79 Bond: Earn it. Some of them have been let down before, for centuries.
+8 50,87 Care: Everything you can do.
+# Using the Controller
+controls
+& Look over the whole yard: A good habit, before bed.
+# What Kind of Strange
+| Kind | What to expect |
+| Hollow-Eyed | It is looking at you. Probably |
+| Gravebound | Do not let it dig near the wall |
+| Nightshade | Sleeps in. Beautiful |
+| Ashen | Leaves gray marks on the sofa |
+| Hexed | Somebody was very cross, once |
+| Wraith | Feed it all the same |
+# The Blood Moon
+It comes every **seventh** night, and the moon turns red.
+- Keep every need above 60, and the curse breaks. Let them drop, and it settles in for good.
+- Keep Calming Herbs handy. Buy them on the sixth night, not the seventh.
+- In the sandbox, you can call one up whenever you like. Nobody can think why.
+# The Midnight Clinic
+At midnight somebody knocks. Open the door. Examine whatever it is, find out what is wrong, and treat it.
++ candle Look: By candlelight, if it is shy.
++ thermo Test: Some of them have no temperature. That may be normal.
++ potion Treat: Then keep it warm, if it likes warm.
+## Hints from the previous heir
+- Every animal has a secret favorite food. Reach a bond of 40, and it is written in the Info book.
+- There is a bestiary. Read it before you go out, not after.
+- If something in the belfry spreads its wings, wave.
+# Ways to Play
+fig @title
++ book Story: Five chapters for every kind of creature, all under the same moon.
++ hand Sandbox: Adopt anything. Set the weather. Call up a Blood Moon if you must.
++ candle Midnight clinic: Whatever comes to the door, examine it.
+- Each one keeps its own yard.
+# Hands-On Care, Step by Step
+fig @do-water
+- **Feed:** each has a diet. The wrong food makes it miserable, or ill.
+- **Water:** pour until the bowl is full. Fish do not need a bowl. They are in it.
+- **Pet:** all of them, even the ones with no edges.
+- **Play:** more toys, and a red eye on the end of a pointer.
+- **Groom:** brush, or clean, whichever it would rather.
+- **Sleep:** tuck it in. It gets its strength back.
+- **Trick:** four to learn, when it trusts you.
+- **Walk:** at night. It may come back with something.
+fig @do-play
+$ Everybody has one secret favorite food, and one that it cannot bear. Reach a bond of 40, and the favorite is written under **Info**.
+# When Health Runs Out
+fig @sp-dog
+Nobody dies here, exactly. If its health reaches nothing, your creature becomes a **ghost**.
+- It stays in the yard. It looks at you.
+- An **Ectoplasm Tonic**, from the store, brings it back. The price is $120.
+- Then put right whatever went wrong the first time.
+- Cheap tonics cure small things. For anything worse, use **Vet**.
+# Your First Night
+fig @d-adopt
+- Choose **Sandbox**, and have a look at the yard from above. Press O.
+- Adopt somebody with one skull.
+- Fill the food and the water. Read its **Info**.
+- Play with it once, and brush it once.
+- Do the daily quests in the corner. They change every night.
+- Put it to bed. Listen to the house.
+# A Plan for the First Week
+fig @d-story
+| Night | Try |
+| 1 | One creature, one skull |
+| 2 | The first chapter of its tale |
+| 3 | A meal from the Witch's Kitchen |
+| 4 | A night walk |
+| 5 | The clinic |
+| 6 | Buy Calming Herbs. You will see why |
+| 7 | The Blood Moon |
+# Every Key
+fig @d-help
+| Key | What it does |
+| {F} | Feed |
+| {W} | Water |
+| {E} | Pet |
+| {G} | Groom or clean |
+| {Z} | Sleep, or wake |
+| {T} | Tricks |
+| {C} | Call it over |
+| {K} | Kitchen |
+| {B} | Store |
+| {A} | Adopt |
+| {Tab} | Next creature |
+| {O} | See the whole yard |
+| {P} | Photo mode |
+| {M} | Sound off |
+| {Space} | Pause |
+| {1} {2} {3} | Normal, double and four times the speed |
+| {H} | Help |
+| {Esc} | Close |
+# Who to Start With
+fig @d-adopt
+The game marks every creature with one to five skulls. More skulls mean that the bars fall faster, it is ill more often, and it bites. It also goes up in level faster, if you can keep hold of it.
+| How hard | Who |
+| 1 | Hamster |
+| 2 | Mouse, Rat, Fish, Hedgehog |
+| 3 | Possum, Snake, Chinchilla, Tarantula, Scorpion, Fox, Skunk |
+| 4 | Raccoon, Weasel, Bird, Squirrel, Bat, Monkey, Squirrel Monkey, Lemur, Owl |
+| 5 | Deer, Wolf, Hyena, Chimpanzee, Ape, Bear |
+- Cats and dogs are not in this list, because it depends on the breed. Look at the skulls on the card.
+= part The Bestiary @sp-owl
+Twenty-nine kinds, none of them quite right.
+# How to Read These Pages
+There is a chapter for each of the 29 kinds of animal, in the order that the game has them.
+- **The table** is the short answer to most questions.
+- **The advice** is what the game's own encyclopedia says about keeping it.
+- **The story** lists every chapter and what you have to do in it. The endings are left for you.
+! The facts are the ones in the game. If you have one of these at home, ask your own vet and not a booklet.
+## Awake at night
+These sleep in the day, and do not like to be woken: raccoons, possums, mice, hamsters, bats, scorpions and hedgehogs.
+# Cat
+fig @sp-cat
+Clean freak; needs grooming and quiet.
+| About this one | |
+| Comes from | Domestic worldwide; descended from the African wildcat. |
+| Life span | 12–18 years (indoor) |
+| Eats | Obligate carnivore: needs meat-based protein and taurine. |
+| Habits | Crepuscular hunter; communicates with scent, body language and purrs. |
+| How hard | It depends on the breed |
+- **For real:** Fresh water, scratching posts, litter box, yearly vet checks, spay/neuter, indoor enrichment.
+! Did you know? A cat’s whiskers sense air movement and help it judge gaps in the dark.
+## Story: The Ninth Life
+A coffin-shaped box sits on your porch. Inside: a cat with burning eyes, and a note – “It has used eight.”
+| Chapter | What to do |
+| 1. The Eighth Funeral | The cat will not eat from the hand of a stranger. Earn its trust the old way: fill its bowl. Twice. **To finish:** feed it twice. |
+| 2. Kitchen Witchcraft | Store food tastes of dust to a creature that has died eight times. Cook it something real. **To finish:** serve a home-made meal. |
+| 3. Purring in the Dark | At midnight it curls on your chest and its purr sounds like a distant choir. Pet it until it chooses you. **To finish:** reach a bond of 35. |
+| 4. The Ninth Sickness | Its breath rattles. If the ninth life ends, nothing comes back. Take it to the clinic. **To finish:** get it well again. |
+| 5. Under the Blood Moon | The moon turns red. Keep every need above 60 and the curse breaks – or settles in for good. **To finish:** get every bar to 60. |
+# Dog
+fig @sp-dog
+Needs play, walks and lots of attention.
+| About this one | |
+| Comes from | Domestic worldwide; descended from ancient wolves over 15,000+ years. |
+| Life span | 10–15 years (smaller breeds live longer) |
+| Eats | Omnivore leaning carnivore; complete commercial or vet-guided diets. |
+| Habits | Pack-minded and social; needs exercise, training and company. |
+| How hard | It depends on the breed |
+- **For real:** Daily walks, vaccinations, parasite control, dental care, positive-reward training.
+! Did you know? Dogs have roughly 300 million scent receptors versus about 6 million in people.
+## Story: The Hound of Hollow Manor
+Every heir of Hollow Manor inherits the hound. It has guarded the gate for two hundred years. It still wags its tail.
+| Chapter | What to do |
+| 1. The New Master | The hound sniffs you, unconvinced. Feed it and show it you belong here. **To finish:** feed it twice. |
+| 2. Fetch from the Grave | Old hounds need play. Throw something – it will bring back whatever it finds. **To finish:** play with it 3 times. |
+| 3. Recipe from the Cellar | A yellowed recipe card in the cellar is titled “For the Hound.” Cook it. **To finish:** serve a home-made meal. |
+| 4. Rot at the Gate | The hound limps back from the graveyard with something wrong. Get it treated. **To finish:** get it well again. |
+| 5. The Long Watch | The dead walk on the Blood Moon. Keep your hound strong – all needs above 60. **To finish:** get every bar to 60. |
+# Raccoon
+fig @sp-raccoon
+Clever escape artist; destroys boredom (and furniture).
+| About this one | |
+| Comes from | North America; adaptable in forests, wetlands and cities. |
+| Life span | 2–3 years wild, up to 15+ in captivity |
+| Eats | Omnivore: fruit, insects, eggs, crayfish, small animals, scraps. |
+| Habits | Nocturnal and extremely dexterous; “washes” food by feeling it underwater. |
+| How hard | 4 skulls out of 5 |
+- **For real:** Wild animals: legal restrictions are common, they destructively explore and can carry roundworm and rabies. Best enjoyed from a distance or via licensed rehabbers.
+! Did you know? Their front paws hold more touch receptors than most mammals’ hands.
+## Story: Bandit of the Bone Yard
+Something has been robbing graves – but only taking the snacks people leave for the dead. You catch it red-handed. It is very small, and very cute, and very creepy.
+| Chapter | What to do |
+| 1. Caught in the Act | It dunks a stolen bone in a puddle and stares at you. Offer it a real meal instead. **To finish:** feed it twice. |
+| 2. A Proper Feast | Bandits deserve platters. Cook a home-made meal. **To finish:** cook a meal. |
+| 3. Busy Paws | Idle paws open coffins. Keep it entertained. **To finish:** play with it 3 times. |
+| 4. Grave Fever | One of the graves bit back. Get your bandit cured. **To finish:** get it well again. |
+| 5. Honest Thief | Earn its loyalty – bond 70 – and it will steal only for you. **To finish:** reach a bond of 70. |
+### 7 kinds
+Common Raccoon, Pale Bandit (Albino), Midnight Bandit (Melanistic), Cinnamon Raccoon, Crab-eating Raccoon, Cozumel Pygmy Raccoon, Blonde Raccoon.
+# Weasel
+fig @sp-weasel
+Hyperactive hunter; needs huge enrichment.
+| About this one | |
+| Comes from | Northern hemisphere woodlands, fields and rock piles (ferrets are domesticated polecats). |
+| Life span | 1–10 years depending on species |
+| Eats | Strict carnivore: rodents, birds, eggs. |
+| Habits | Fast, curious and fearless; hunts in burrows; some species turn white in winter. |
+| How hard | 4 skulls out of 5 |
+- **For real:** Wild weasels are not pets. Domestic ferrets need high-protein diets, tall cages, play time and vaccination.
+! Did you know? A stoat can take prey several times its own size.
+## Story: The Stoat in the Walls
+Scratching in the walls for weeks. You finally open the plaster and a pair of glowing eyes looks out.
+| Chapter | What to do |
+| 1. Out of the Plaster | It is starving and furious. Feed it. **To finish:** feed it twice. |
+| 2. The War Dance | Weasels dance to confuse their prey. Play with it until it dances for joy instead. **To finish:** play with it 3 times. |
+| 3. Tiny Portions | Fast metabolism, endless hunger. Cook it a proper meal. **To finish:** serve a home-made meal. |
+| 4. Something in the Wall Bit Back | It came out of the walls sick. Treat it. **To finish:** get it well again. |
+| 5. Master of the Manor | Keep its happiness above 85. Then the scratching in the walls finally stops. **To finish:** get its happiness to 85. |
+### 10 kinds
+Least Weasel, Stoat, Ermine (Winter Stoat), Long-tailed Weasel, Domestic Ferret, Albino Ferret, European Polecat, American Mink, Black-footed Ferret, Zorilla.
+# Possum
+fig @sp-possum
+Plays dead when scared. Needs calcium.
+| About this one | |
+| Comes from | Virginia opossum: North America; marsupials with pouches. |
+| Life span | 1–2 years wild (short!), 3–4 captive |
+| Eats | Omnivore: insects, carrion, snails, fruit; eats many ticks. |
+| Habits | Nocturnal; “plays dead” (an involuntary stress response) when threatened. |
+| How hard | 3 skulls out of 5 |
+- **For real:** Needs expert rehabilitation if injured. Not a suitable pet; very short lived.
+! Did you know? Opossums are marsupials and have 50 teeth, more than any other North American land mammal.
+## Story: Playing Dead
+You found it lying in the road, stiff and cold. You buried it. The next morning it was on your porch.
+| Chapter | What to do |
+| 1. Back from the Grave | It is very much alive (probably). Feed it. **To finish:** feed it twice. |
+| 2. Calcium for the Bones | Its bones creak. Cook something with calcium. **To finish:** serve a home-made meal. |
+| 3. Hold Still | It freezes whenever you approach. Pet it gently until it stops pretending. **To finish:** pet it 4 times. |
+| 4. Actually Dying This Time | This time it is not an act. Get it to the vet. **To finish:** get it well again. |
+| 5. Truly Alive | Keep all needs over 60 to prove it is truly alive – whatever it was before. **To finish:** get every bar to 60. |
+### 7 kinds
+Virginia Opossum, Albino Opossum, Black Opossum, Common Brushtail Possum, Golden Brushtail Possum, Common Ringtail Possum, Water Opossum (Yapok).
+# Deer
+fig @sp-deer
+Skittish giant; needs space and browse.
+| About this one | |
+| Comes from | Forests and grasslands on nearly every continent. |
+| Life span | 6–14 years |
+| Eats | Herbivore browser: leaves, buds, grasses, acorns; ruminant digestion. |
+| Habits | Herd animals; bucks regrow antlers every year; fawns are scentless and hidden. |
+| How hard | 5 skulls out of 5 |
+- **For real:** Wild animals. A “lost” fawn is usually not abandoned – leave it and call a wildlife rehabber.
+! Did you know? Deer antlers can grow up to an inch a day, the fastest-growing tissue of any mammal.
+## Story: The Pale Stag
+A deer with fangs walks out of the fog and lies down by your gate. Hunters whisper it cannot be killed.
+| Chapter | What to do |
+| 1. The Fanged Visitor | It will not leave. Bring it browse and grain. **To finish:** feed it twice. |
+| 2. Forager’s Bundle | Wild things need wild food. Cook a home-made meal. **To finish:** serve a home-made meal. |
+| 3. Calm the Wild | Deer startle at everything. Build a bond of 40. **To finish:** reach a bond of 40. |
+| 4. The Hunter’s Arrow | An arrow was not meant for it. It is hurt. Get it treated. **To finish:** get it well again. |
+| 5. King of the Fog | Keep its health above 85 under the Blood Moon and the hunters never return. **To finish:** get its health to 85. |
+### 10 kinds
+White-tailed Deer, Mule Deer, Red Deer Stag, Black Fallow Deer, Piebald Deer, Reeves’s Muntjac, Chinese Water Deer, Tufted Deer, Reindeer, Sika Deer.
+# Bird
+fig @sp-bird
+Brilliant and loud; needs puzzles and flight time.
+| About this one | |
+| Comes from | Birds live on every continent; crows and ravens are among the smartest. |
+| Life span | 5–70 years depending on species |
+| Eats | Seed, insects, fruit or carrion depending on species. |
+| Habits | Social, vocal and very intelligent; many mimic sounds and use tools. |
+| How hard | 4 skulls out of 5 |
+- **For real:** Large cages, daily out-of-cage time, varied diets, avian vet; parrots can live for decades.
+! Did you know? Crows can recognize individual human faces and hold grudges for years.
+## Story: Nevermore
+A bird lands on your windowsill and says one word. It will not stop saying it.
+| Chapter | What to do |
+| 1. The Talking Bird | Feed it and maybe it learns a second word. **To finish:** feed it twice. |
+| 2. Gifts from the Dark | Corvids repay kindness with gifts. Cook a home-made meal. **To finish:** serve a home-made meal. |
+| 3. A Clever Mind | Bored birds pluck their own feathers. Play with it. **To finish:** play with it 3 times. |
+| 4. Feathers Falling | It is losing feathers fast. Take it to the clinic. **To finish:** get it well again. |
+| 5. A New Word | Reach bond 75. On the last night it says your name. **To finish:** reach a bond of 75. |
+### 11 kinds
+Common Raven, Carrion Crow, Eurasian Magpie, White Raven, Turkey Vulture, Shoebill, Barn Owl, Great Horned Owl, Palm Cockatoo, Kea, Common Nightjar.
+# Squirrel
+fig @sp-squirrel
+Hoarder; needs climbing and constant chewing.
+| About this one | |
+| Comes from | Trees and grounds of most continents except Australia. |
+| Life span | 5–10 years wild |
+| Eats | Nuts, seeds, fungi, buds, occasionally eggs. |
+| Habits | Scatter-hoards food; forgotten caches plant new trees. |
+| How hard | 4 skulls out of 5 |
+- **For real:** Wild animals; orphans need licensed rehabilitators. Never feed bread or sweets.
+! Did you know? Squirrels fake burying nuts when they know they’re being watched.
+## Story: The Hoarder Beneath the Oak
+Under the hanging oak, something has buried thousands of acorns – and a few things that are not acorns.
+| Chapter | What to do |
+| 1. Acorn Debt | The hoarder demands tribute. Feed it. **To finish:** feed it twice. |
+| 2. The Great Hoard | Buy something new for the hoard. **To finish:** buy something. |
+| 3. Nutcracker | Cook a hoard-worthy meal. **To finish:** serve a home-made meal. |
+| 4. Bad Acorn | It ate something it dug up. Bad idea. Treat it. **To finish:** get it well again. |
+| 5. Keeper of the Oak | Keep food above 80 so it never digs up the dead again. **To finish:** get its food to 80. |
+### 9 kinds
+Eastern Gray Squirrel, Red Squirrel, Black Squirrel, Fox Squirrel, Abert’s Squirrel, Indian Giant Squirrel, Albino Squirrel, Southern Flying Squirrel, Thirteen-lined Ground Squirrel.
+# Mouse
+fig @sp-mouse
+Tiny and fragile; needs warmth and company.
+| About this one | |
+| Comes from | Worldwide; house mice follow human settlement. |
+| Life span | 1.5–3 years |
+| Eats | Omnivore: grains, seeds, fruit, occasional insects. |
+| Habits | Social, nocturnal, sings ultrasonic “songs”, builds nests. |
+| How hard | 2 skulls out of 5 |
+- **For real:** Deep bedding to burrow, wheel with a solid surface, same-sex groups, ventilated enclosure.
+! Did you know? Mouse teeth never stop growing, so they must gnaw.
+## Story: The Howling Mouse
+At midnight a tiny howl rises from the pantry. A mouse stands on its hind legs, howling at the moon.
+| Chapter | What to do |
+| 1. Pantry Predator | It is a hunter. Feed it before it hunts something bigger. **To finish:** feed it twice. |
+| 2. Tiny Kitchen | Cook it a tiny feast. **To finish:** cook a meal. |
+| 3. Small Comforts | Pet it gently. Very gently. **To finish:** pet it 4 times. |
+| 4. Silence at Midnight | The howling stopped. That is worse. Get it to the vet. **To finish:** get it well again. |
+| 5. Moon Singer | Keep all needs above 60 under the Blood Moon and it howls again – for you. **To finish:** get every bar to 60. |
+### 8 kinds
+House Mouse, Deer Mouse, Grasshopper Mouse, Spiny Mouse, Hairless Mouse, Fancy Black Mouse, Fancy Satin Mouse, Harvest Mouse.
+# Rat
+fig @sp-rat
+Smart and social; loves puzzle food.
+| About this one | |
+| Comes from | Worldwide; brown and black rats live near people. |
+| Life span | 2–3 years |
+| Eats | Omnivore: lab blocks, vegetables, grains, bits of protein. |
+| Habits | Intelligent and social; can learn tricks, laugh when tickled (ultrasonic chirps). |
+| How hard | 2 skulls out of 5 |
+- **For real:** Keep in pairs or groups, large multi-level cage, daily interaction, watch for respiratory illness.
+! Did you know? Rats show empathy: they will free a trapped cage-mate even when offered chocolate.
+## Story: King of the Catacombs
+The catacombs below the manor have a king. He has decided to move upstairs.
+| Chapter | What to do |
+| 1. Royal Appetite | Feed the king. **To finish:** feed it twice. |
+| 2. The Royal Kitchen | Kings deserve home cooking. **To finish:** serve a home-made meal. |
+| 3. Royal Court | Entertain His Majesty. **To finish:** play with it 3 times. |
+| 4. Plague Rumours | The king is ill. The kingdom panics. Treat him. **To finish:** get it well again. |
+| 5. Long Live the King | Reach bond 70 to be named Royal Keeper. **To finish:** reach a bond of 70. |
+### 9 kinds
+Brown Rat, Black Rat, Hairless Rat, Dumbo Rat, Hooded Rat, Rex Rat, Siamese Rat, Gambian Pouched Rat, Blue Rat.
+# Fish
+fig @sp-fish
+Lives in the cursed aquarium; water must stay clean.
+| About this one | |
+| Comes from | Freshwater and marine habitats worldwide; piranhas live in South American rivers. |
+| Life span | 2–25+ years depending on species |
+| Eats | Pellets, flakes, live or frozen foods; piranhas are omnivorous opportunists. |
+| Habits | Shoaling, territorial or solitary depending on species. |
+| How hard | 2 skulls out of 5 |
+- **For real:** Cycle the tank before adding fish (nitrogen cycle), test water, filter, heater, no overstocking.
+! Did you know? Many fish have a lateral line to sense water vibrations.
+## Story: Something in the Tank
+You bought an empty aquarium at an estate sale. The next morning, it was not empty.
+| Chapter | What to do |
+| 1. It Wasn’t There Yesterday | It watches you through the glass. Feed it. **To finish:** feed it twice. |
+| 2. Black Water | The water is murky. Clean the tank. **To finish:** brush it twice. |
+| 3. Frenzy | Make something it can tear apart. **To finish:** serve a home-made meal. |
+| 4. Floating Wrong | It floats sideways. Get it treated. **To finish:** get it well again. |
+| 5. The Deep Calls | Keep the tank (hygiene) above 80 and it stops tapping on the glass at night. **To finish:** get its hygiene to 80. |
+### 10 kinds
+Red-bellied Piranha, Black Piranha, Deep-sea Anglerfish, Pacific Viperfish, Red Lionfish, Fangtooth, Payara (Vampire Fish), Giant Snakehead, Reef Stonefish, Goliath Tigerfish.
+# Hamster
+fig @sp-hamster
+Nocturnal hoarder. Very forgiving.
+| About this one | |
+| Comes from | Syrian hamsters: arid Syria and Turkey; solitary burrowers. |
+| Life span | 2–3 years |
+| Eats | Seed mix, pellets, small veg, protein treats. |
+| Habits | Nocturnal, hoards in cheek pouches, runs miles on a wheel. |
+| How hard | 1 skulls out of 5 |
+- **For real:** Syrians live alone; bin cage with deep bedding, 8-inch+ wheel, sand baths, gentle handling.
+! Did you know? Hamster cheek pouches can stretch to carry nearly half their body weight in food.
+## Story: The Wheel That Never Stops
+The previous owner left behind a hamster and a wheel. It runs all night. The wheel is not attached to anything, yet the lights flicker when it stops.
+| Chapter | What to do |
+| 1. Fuel the Wheel | Feed it. **To finish:** feed it twice. |
+| 2. Keep It Running | Play with it. **To finish:** play with it 3 times. |
+| 3. Cheek Pouch Feast | Cook it a hoard of a meal. **To finish:** serve a home-made meal. |
+| 4. The Wheel Stops | The lights go out. It is sick. Get it treated. **To finish:** get it well again. |
+| 5. Power Restored | Keep energy above 70 so the wheel never stops again. **To finish:** get its energy to 70. |
+### 9 kinds
+Syrian Golden, Black Bear Syrian, Teddy Bear Hamster, Roborovski Dwarf, Winter White Dwarf, Campbell’s Dwarf, Chinese Hamster, Panda Hamster, Albino Syrian.
+# Snake
+fig @sp-snake
+Eats rarely; habitat heat and humidity matter.
+| About this one | |
+| Comes from | Every continent but Antarctica; both venomous and constricting species. |
+| Life span | 10–30 years in captivity |
+| Eats | Carnivore: rodents, birds, fish or eggs; swallows prey whole. |
+| Habits | Senses with a forked tongue; sheds skin; most are shy and avoid people. |
+| How hard | 3 skulls out of 5 |
+- **For real:** Escape-proof enclosure, temperature gradient, UVB where needed, hide spots, frozen-thawed prey. Venomous species are for experts only.
+! Did you know? Snakes “smell” with their tongue, delivering scent particles to the Jacobson’s organ.
+## Story: The Coil in the Cellar
+The cellar door was bricked shut for a reason. You opened it anyway. Something long uncoils in the dark.
+| Chapter | What to do |
+| 1. Cold Blood | It has not eaten in a long time. Feed it. **To finish:** feed it once. |
+| 2. Proper Prey | Prepare its meal properly – thawed, warmed, offered with tongs. **To finish:** serve a home-made meal. |
+| 3. The Right Heat | Habitat matters. Buy something for its comfort. **To finish:** buy something. |
+| 4. The Shed Goes Wrong | Its old skin clings to it like a shroud. Get it to the vet. **To finish:** get it well again. |
+| 5. Guardian of the Cellar | Reach bond 60. It will guard the cellar for you – from whatever else is down there. **To finish:** reach a bond of 60. |
+### 12 kinds
+Black Mamba, King Cobra, Gaboon Viper, Eyelash Viper, Western Diamondback, Burmese Python, Green Tree Python, Ball Python, Albino Burmese Python, Texas Coral Snake, Black Rat Snake, Inland Taipan.
+# Chinchilla
+fig @sp-chinchilla
+Needs dust baths, cool air and hay.
+| About this one | |
+| Comes from | Chile’s high Andes; hunted for fur until nearly extinct. |
+| Life span | 10–20 years |
+| Eats | Herbivore: unlimited hay, limited pellets. |
+| Habits | Crepuscular, jumpy, takes dust baths instead of water baths. |
+| How hard | 3 skulls out of 5 |
+- **For real:** Cool temps (below ~75°F/24°C), tall cage, dust baths, chew toys, long commitment.
+! Did you know? They have up to 80 hairs per follicle, so dense that fleas can’t live in it.
+## Story: Dust Bath of the Dead
+A chinchilla arrived in a box of grave dust addressed to someone who died in 1891.
+| Chapter | What to do |
+| 1. Return to Sender | Nobody to return it to. Feed it. **To finish:** feed it twice. |
+| 2. Grave Dust | It needs a dust bath. Groom it. **To finish:** brush it twice. |
+| 3. Velvet Supper | Cook it a gentle home-made meal. **To finish:** serve a home-made meal. |
+| 4. Teeth Too Long | It cannot eat. Get it treated. **To finish:** get it well again. |
+| 5. Softest Ghost | Keep its happiness above 80 and it stops vanishing at dawn. **To finish:** get its happiness to 80. |
+### 9 kinds
+Standard Gray, Black Velvet, Ebony, Beige, Violet, White Wilson, Sapphire, Mosaic, Brown Velvet.
+# Bat
+fig @sp-bat
+Night flyer; hangs upside-down to sleep.
+| About this one | |
+| Comes from | Worldwide except polar regions; over 1,400 species. |
+| Life span | 5–30+ years |
+| Eats | Mostly insects or fruit; only three species feed on blood. |
+| Habits | Nocturnal, echolocate, roost colonially, the only mammals capable of true flight. |
+| How hard | 4 skulls out of 5 |
+- **For real:** Wild animals: never handle (rabies risk). Call a licensed rehabber if you find one grounded.
+! Did you know? A single little brown bat can eat hundreds of mosquito-sized insects in an hour.
+## Story: Sanguine Nights
+A bat hangs upside-down in your bedroom. It refuses to leave until you sign the contract.
+| Chapter | What to do |
+| 1. The Contract | Feed it what it needs (check its diet carefully). **To finish:** feed it twice. |
+| 2. Night Flight | Bats must fly. Play with it. **To finish:** play with it 3 times. |
+| 3. A Dark Recipe | Prepare its special meal at home. **To finish:** serve a home-made meal. |
+| 4. Wing Rot | Its wing membrane is tearing. Get it treated. **To finish:** get it well again. |
+| 5. Eternal Contract | Reach bond 70 and the contract becomes eternal. **To finish:** reach a bond of 70. |
+### 7 kinds
+Common Vampire Bat, Large Flying Fox, Ghost Bat, Hammer-headed Bat, Spectral Bat, Mexican Free-tailed Bat, Egyptian Fruit Bat.
+# Tarantula
+fig @sp-tarantula
+Low effort but fragile; humidity is everything.
+| About this one | |
+| Comes from | Warm regions of the Americas, Africa, Asia and Australia. |
+| Life span | Males 5–10 yrs; females 15–30 yrs |
+| Eats | Insects (crickets, roaches), occasionally small vertebrates. |
+| Habits | Mostly docile; some flick irritating urticating hairs; molts to grow. |
+| How hard | 3 skulls out of 5 |
+- **For real:** Humidity and substrate depth by species, hide, no handling during molts, secure lid.
+! Did you know? Tarantulas molt their entire exoskeleton, including the stomach lining.
+## Story: Eight Eyes in the Attic
+The attic has been quiet for years. Now there are webs. Big ones.
+| Chapter | What to do |
+| 1. Something Hairy | Feed the attic’s new tenant. **To finish:** feed it twice. |
+| 2. Humidity Ritual | Mist the enclosure. **To finish:** brush it twice. |
+| 3. Gut-Loaded | Prepare a gut-loaded cricket platter. **To finish:** serve a home-made meal. |
+| 4. A Bad Molt | It is stuck on its back, mid-molt. Get help. **To finish:** get it well again. |
+| 5. Queen of the Attic | Keep health above 85. The webs will keep everything else out. **To finish:** get its health to 85. |
+### 8 kinds
+Goliath Birdeater, Mexican Red-knee, Cobalt Blue, Chilean Rose, Greenbottle Blue, Brazilian Black, Pinktoe, Orange Baboon.
+# Scorpion
+fig @sp-scorpion
+Glows under blacklight. Handle with tongs.
+| About this one | |
+| Comes from | Deserts, forests and caves on most continents. |
+| Life span | 3–8+ years |
+| Eats | Insects and other arthropods. |
+| Habits | Nocturnal; glows blue-green under UV light; mothers carry babies on their backs. |
+| How hard | 3 skulls out of 5 |
+- **For real:** Escape-proof tank, humidity and temperature by species. Choose mild species; some are medically significant.
+! Did you know? Scorpions have survived for roughly 430 million years.
+## Story: The Glow Under Blacklight
+Your blacklight flickers on and the floor is covered in glowing shapes. One of them walks toward you.
+| Chapter | What to do |
+| 1. The Glowing One | Feed it – with tongs. **To finish:** feed it twice. |
+| 2. Hide and Seek | Buy it a place to hide. **To finish:** buy something. |
+| 3. Hunter’s Platter | Cook a gut-loaded platter. **To finish:** serve a home-made meal. |
+| 4. Dim Glow | It glows less every night. Treat it. **To finish:** get it well again. |
+| 5. Radiant | Keep all needs above 60 under the Blood Moon. It will glow brighter than ever. **To finish:** get every bar to 60. |
+### 6 kinds
+Emperor Scorpion, Deathstalker, Arizona Bark Scorpion, Asian Forest Scorpion, Fat-tailed Scorpion, Desert Hairy Scorpion.
+# Wolf
+fig @sp-wolf
+A pack animal. Needs a lot of meat and respect.
+| About this one | |
+| Comes from | Forests, tundra and plains of the northern hemisphere. |
+| Life span | 6–8 years wild |
+| Eats | Carnivore: elk, deer, smaller mammals. |
+| Habits | Lives in family packs led by a breeding pair; howls to coordinate. |
+| How hard | 5 skulls out of 5 |
+- **For real:** Wild animals; not appropriate as pets and often illegal. Support conservation instead.
+! Did you know? Reintroducing wolves to Yellowstone changed river courses by shifting elk grazing.
+## Story: The Lone Howl
+The last wolf of the Hollow Woods walks into your yard alone. Its pack is buried under the old oak.
+| Chapter | What to do |
+| 1. A Wary Truce | Feed it. Do not make sudden moves. **To finish:** feed it twice. |
+| 2. Hunter’s Feast | Cook it a meal worthy of a pack leader. **To finish:** serve a home-made meal. |
+| 3. Run with It | It needs to run. Play with it. **To finish:** play with it 3 times. |
+| 4. Silver Wound | A silver trap caught its leg. Get it treated. **To finish:** get it well again. |
+| 5. A New Pack | Reach bond 80. On the Blood Moon, it howls – and you are its pack. **To finish:** reach a bond of 80. |
+### 7 kinds
+Gray Wolf, Arctic Wolf, Black Wolf, Red Wolf, Ethiopian Wolf, Timber Wolf, Dire Wolf (Revenant).
+# Hyena
+fig @sp-hyena
+Bone-crushing jaws. Laughs at 3 AM.
+| About this one | |
+| Comes from | Sub-Saharan Africa savannas; spotted hyenas live in matriarchal clans. |
+| Life span | 10–12 years wild |
+| Eats | Active hunters and scavengers; bone-crushing jaws. |
+| Habits | Female-led, complex social ranks; “laughing” calls signal excitement or submission. |
+| How hard | 5 skulls out of 5 |
+- **For real:** Wild animals; never kept as pets.
+! Did you know? Spotted hyena clans are led by females, who are larger than males.
+## Story: The Laughing Dark
+Every night at 3 AM, laughter from the graveyard. Tonight it is in the yard.
+| Chapter | What to do |
+| 1. Bone Crusher | It crunches bones like candy. Feed it. **To finish:** feed it twice. |
+| 2. Cackle Kitchen | Cook it something hearty. **To finish:** serve a home-made meal. |
+| 3. Don’t Laugh Back | Pet it. Carefully. **To finish:** pet it 4 times. |
+| 4. No More Laughing | It has gone silent and sick. Treat it. **To finish:** get it well again. |
+| 5. The Last Laugh | Keep happiness above 85. It laughs with you – not at you. **To finish:** get its happiness to 85. |
+### 4 kinds
+Spotted Hyena, Striped Hyena, Brown Hyena, Aardwolf.
+# Chimpanzee
+fig @sp-chimp
+Stronger than ten men, smarter than most. Needs puzzles, company and constant supervision.
+| About this one | |
+| Comes from | Equatorial African forests; our closest living relatives (about 98–99% shared DNA). |
+| Life span | 33 years wild, 50+ captive |
+| Eats | Mostly fruit plus leaves, insects and occasionally meat. |
+| Habits | Use tools, cooperate, mourn and make alliances. |
+| How hard | 5 skulls out of 5 |
+- **Quirk:** Crafty and bored easily: mood falls 25% faster, but bonds 30% faster.
+- **For real:** Wild animals: extremely strong, unpredictable adults. Keeping them as pets is illegal or dangerous and harms the animal.
+! Did you know? Chimps use sticks to “fish” for termites and sharpen spears for hunting.
+## Story: The Laughing Boy of Ward Nine
+The asylum closed in 1923. Its last patient climbs out of the laundry chute holding a key – and he is smiling.
+| Chapter | What to do |
+| 1. Keys and Bananas | He learned to pick locks. Feed him before he picks yours. **To finish:** feed it twice. |
+| 2. Tea Party | He insists on being served. Cook him something with a fork. **To finish:** serve a home-made meal. |
+| 3. Hand in Hand | He signs words to you. Pet him and answer. **To finish:** pet it 4 times. |
+| 4. The Fever Ward | He has caught what the old ward kept. Cure him. **To finish:** get it well again. |
+| 5. The Door Is Open | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 8 kinds
+Common Chimpanzee, Western Chimpanzee, Eastern Chimpanzee, Central Chimpanzee, Nigeria-Cameroon Chimpanzee, Bonobo, Albino Chimpanzee (Snowflake), Bald Chimpanzee.
+# Ape
+fig @sp-ape
+Enormous, gentle and terrifying. Gorillas eat greens; gibbons sing at dawn.
+| About this one | |
+| Comes from | Gorillas and orangutans in African and Southeast Asian forests; gibbons in Asia. |
+| Life span | 35–50+ years |
+| Eats | Mostly plants, fruit and leaves; some insects. |
+| Habits | Intelligent, mostly gentle; gorillas live in family troops; orangutans are largely solitary. |
+| How hard | 5 skulls out of 5 |
+- **Quirk:** Huge appetite: food falls 40% faster, but it is rarely ill.
+- **For real:** Critically endangered; wild only. Support conservation groups.
+! Did you know? Orangutans build a fresh sleeping nest each night in the treetops.
+## Story: The Silverback of Hollow Woods
+A circus wagon rusted in the swamp. Inside: an ape three times your weight, and chains that were never locked.
+| Chapter | What to do |
+| 1. Greens for the Giant | Silverbacks eat a mountain of leaves. Feed him. **To finish:** feed it twice. |
+| 2. Chest Drum | Play with him. Gently. Very gently. **To finish:** play with it 3 times. |
+| 3. A Gentle Giant | Groom him until he trusts you. **To finish:** brush it twice. |
+| 4. Wounds Under the Fur | Old scars have opened. Get him treated. **To finish:** get it well again. |
+| 5. King of the Mist | Keep health above 85. The ending is up to you. **To finish:** get its health to 85. |
+### 14 kinds
+Western Lowland Gorilla, Eastern Lowland Gorilla, Mountain Gorilla, Cross River Gorilla, Silverback Gorilla, Bornean Orangutan, Sumatran Orangutan, Tapanuli Orangutan, White-handed Gibbon, Siamang, Agile Gibbon, Black Crested Gibbon, Hoolock Gibbon, Northern White-cheeked Gibbon.
+# Monkey
+fig @sp-monkey
+Quick, curious thieves with grasping hands. Cage-proof everything.
+| About this one | |
+| Comes from | Old World monkeys in Africa and Asia, New World monkeys in Central and South America. |
+| Life span | 15–40 years |
+| Eats | Fruit, leaves, insects, small animals. |
+| Habits | Troop-based; use facial expressions, grooming and calls to bond. |
+| How hard | 4 skulls out of 5 |
+- **Quirk:** Quick and messy: gets dirty 30% faster, plays 20% harder.
+- **For real:** Complex social needs; primates are not suitable pets and carry zoonotic disease risks.
+! Did you know? New World monkeys often have prehensile tails; Old World monkeys do not.
+## Story: The Organ Grinder’s Monkey
+The organ grinder died. The organ keeps playing. The monkey in the red vest keeps collecting coins.
+| Chapter | What to do |
+| 1. Tin Cup | It begs for scraps. Feed it. **To finish:** feed it twice. |
+| 2. Pocket Thief | It stole something. Buy it a toy so it stops. **To finish:** buy something. |
+| 3. Dance Little Monkey | Play with it. **To finish:** play with it 3 times. |
+| 4. Cymbal Sickness | The cymbals are cracked and so is it. Treat it. **To finish:** get it well again. |
+| 5. The Last Tune | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 20 kinds
+Common Marmoset, Pygmy Marmoset, Cotton-top Tamarin, Golden Lion Tamarin, Emperor Tamarin, Tufted Capuchin, White-faced Capuchin, Rhesus Macaque, Japanese Macaque (Snow Monkey), Barbary Macaque, Vervet Monkey, Diana Monkey, De Brazza’s Monkey, Mandrill, Hamadryas Baboon, Olive Baboon, Proboscis Monkey, Black Howler Monkey, Black Spider Monkey, Black-and-white Colobus.
+# Squirrel Monkey
+fig @sp-sqmonkey
+Tiny troop-lovers that eat bugs and fruit and never sit still.
+| About this one | |
+| Comes from | Central and South American rainforest canopies. |
+| Life span | 15–20+ years |
+| Eats | Insects, fruit, small vertebrates. |
+| Habits | Troops of up to 500 in some species; very agile, small and loud. |
+| How hard | 4 skulls out of 5 |
+- **Quirk:** Restless troop animals: burn energy 25% faster, sulk less.
+- **For real:** Not suitable as pets: complex social and dietary needs and legal limits.
+! Did you know? Squirrel monkeys have the largest brain-to-body ratio of any primate.
+## Story: The Troop in the Attic
+A whole troop of tiny monkeys has moved into the attic. Their eyes are far too big and there are far too many of them.
+| Chapter | What to do |
+| 1. Beetles and Berries | Feed the troop’s chosen one. **To finish:** feed it twice. |
+| 2. Chitter Chatter | Pet it. The others are watching. **To finish:** pet it 4 times. |
+| 3. Bug Banquet | Cook something with insects. **To finish:** serve a home-made meal. |
+| 4. Pale Fur | It has gone gray with fright. Cure it. **To finish:** get it well again. |
+| 5. The Troop Leader | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 8 kinds
+Common Squirrel Monkey, Bolivian Squirrel Monkey, Central American Squirrel Monkey, Guianan Squirrel Monkey, Black Squirrel Monkey, Humboldt’s Squirrel Monkey, Ashen Squirrel Monkey, Gothic Squirrel Monkey.
+# Lemur
+fig @sp-lemur
+Moon-eyed primates. Many are nocturnal and bite when startled.
+| About this one | |
+| Comes from | Madagascar only; most species are endangered. |
+| Life span | 15–30 years |
+| Eats | Fruit, leaves, flowers, some insects. |
+| Habits | Ring-tailed lemurs stink-fight with scent glands and sunbathe in a “yoga pose”. |
+| How hard | 4 skulls out of 5 |
+- **Quirk:** Moon-lovers: far happier between 8 PM and 5 AM.
+- **For real:** Wild; protected and endangered. Support Madagascar conservation instead.
+! Did you know? Lemurs evolved in isolation on Madagascar for ~60 million years.
+## Story: Moonlight on the Ring-Tail
+It sits on the roof at midnight, arms spread to the moon, and every candle in the manor leans toward it.
+| Chapter | What to do |
+| 1. Fruit of the Baobab | Feed it. **To finish:** feed it twice. |
+| 2. Sun-Worship | Groom it as it faces the moon. **To finish:** brush it twice. |
+| 3. The Stink Fight | Play with it before it scent-marks the curtains. **To finish:** play with it 3 times. |
+| 4. Eclipse Fever | It has fallen ill. Treat it. **To finish:** get it well again. |
+| 5. Child of the Moon | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 14 kinds
+Ring-tailed Lemur, Black-and-white Ruffed Lemur, Red Ruffed Lemur, Verreaux’s Sifaka, Indri, Aye-aye, Gray Mouse Lemur, Fat-tailed Dwarf Lemur, Common Brown Lemur, Slow Loris, Pygmy Slow Loris, Greater Galago (Bushbaby), Philippine Tarsier, Potto.
+# Fox
+fig @sp-fox
+Cunning screamers that dig out of anything.
+| About this one | |
+| Comes from | Northern hemisphere woodlands, deserts, tundra and cities. |
+| Life span | 3–5 years wild, up to 14 captive |
+| Eats | Omnivore: rodents, fruit, insects. |
+| Habits | Solitary hunters; “mouse-pounce” dive guided by Earth’s magnetic field. |
+| How hard | 3 skulls out of 5 |
+- **Quirk:** Cunning: finds extra buried treasure.
+- **For real:** Wild; strong musky scent and digging. Not a good pet.
+! Did you know? Red foxes use a magnetic-field sense to aim their pounces.
+## Story: The Nine-Tailed Thief
+A red fox is stealing from the crypt. Every night it takes one more thing – and leaves one more tail behind.
+| Chapter | What to do |
+| 1. Hen House Debt | Feed it. It is owed a chicken or two. **To finish:** feed it twice. |
+| 2. Fox Feast | Cook a home-made meal. **To finish:** serve a home-made meal. |
+| 3. Scream at Midnight | Pet it as it screams. **To finish:** pet it 4 times. |
+| 4. Mange of Ghosts | Its coat is falling out. Cure it. **To finish:** get it well again. |
+| 5. The Tenth Tail | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 10 kinds
+Red Fox, Arctic Fox, Fennec Fox, Gray Fox, Bat-eared Fox, Corsac Fox, Swift Fox, Silver Fox (Melanistic), Crab-eating Fox, Tibetan Sand Fox.
+# Skunk
+fig @sp-skunk
+Stinks when frightened. Handle with calm and tomato juice.
+| About this one | |
+| Comes from | Americas; striped skunks live in woods, farmland and suburbs. |
+| Life span | 2–3 years wild, up to 10 captive |
+| Eats | Omnivore: insects, grubs, small rodents, fruit. |
+| Habits | Warns with stamping and tail-raising before spraying. |
+| How hard | 3 skulls out of 5 |
+- **Quirk:** Calm unless frightened: bites are rare, but a scare means spray.
+- **For real:** Laws vary; wild skunks carry rabies. Leave them be and call a rehabber if hurt.
+! Did you know? Skunks can spray accurately up to about 10 feet.
+## Story: The Smell That Walks
+Something follows you home every evening, trailing a smell like old graves. It is polite, and very white-striped.
+| Chapter | What to do |
+| 1. A Polite Visitor | Feed it, and keep the door open. **To finish:** feed it twice. |
+| 2. Tomato Juice | Buy supplies for the inevitable. **To finish:** buy something. |
+| 3. Do Not Startle | Pet it very slowly. **To finish:** pet it 4 times. |
+| 4. Foul Fever | It is sick. Even the ghosts avoid it. Treat it. **To finish:** get it well again. |
+| 5. Odour of Sanctity | Keep health above 85. The ending is up to you. **To finish:** get its health to 85. |
+### 6 kinds
+Striped Skunk, Hooded Skunk, Hog-nosed Skunk, Eastern Spotted Skunk, Western Spotted Skunk, Pygmy Spotted Skunk.
+# Hedgehog
+fig @sp-hedgehog
+Spiny insect-eaters. Curl up when frightened.
+| About this one | |
+| Comes from | Europe, Africa and Asia; the pet African pygmy is a hybrid of wild species. |
+| Life span | 4–6 years |
+| Eats | Insectivore: mealworms, crickets, quality cat/hedgehog food. |
+| Habits | Nocturnal; rolls into a ball; “self-anoints” with frothy saliva on new scents. |
+| How hard | 2 skulls out of 5 |
+- **Quirk:** Spiny and low-maintenance: gets thirsty 20% slower.
+- **For real:** Warm room (~75°F/24°C), solid-floor wheel, hiding box, quiet daytime.
+! Did you know? A hedgehog has about 5,000–7,000 spines, each a modified hair.
+## Story: The Thornback
+Under the compost heap, something curled into a ball – and every time you touch it, it hums a church hymn.
+| Chapter | What to do |
+| 1. Beetle Supper | Feed it. **To finish:** feed it twice. |
+| 2. Rolled Up Tight | Groom it with a soft brush. **To finish:** brush it twice. |
+| 3. Hymn in the Quills | Play with it. **To finish:** play with it 3 times. |
+| 4. Mites Among the Spines | It is itchy and sick. Cure it. **To finish:** get it well again. |
+| 5. Unrolled | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 6 kinds
+European Hedgehog, Long-eared Hedgehog, African Pygmy Hedgehog, Indian Long-eared Hedgehog, Desert Hedgehog, Moonrat.
+# Bear
+fig @sp-bear
+Colossal and hungry. Needs a mountain of food and a bigger fence.
+| About this one | |
+| Comes from | Forests and mountains of North America, Europe and Asia; polar bears live on sea ice. |
+| Life span | 20–30 years |
+| Eats | Omnivore: berries, roots, fish, insects, carrion. |
+| Habits | Mostly solitary; hibernate (or den) through winter; extremely strong with a superb nose. |
+| How hard | 5 skulls out of 5 |
+- **Quirk:** Hungry giant: food falls 60% faster, but it is hardy.
+- **For real:** Wild and dangerous. Keep your distance, store food in bear canisters.
+! Did you know? A bear’s sense of smell is about seven times stronger than a bloodhound’s.
+## Story: The Hibernating Thing
+The cave in the mountain has been quiet for a century. This winter, it woke up.
+| Chapter | What to do |
+| 1. Honey and Meat | Feed the starving giant. **To finish:** feed it twice. |
+| 2. The Great Pot | Cook an enormous home-made meal. **To finish:** serve a home-made meal. |
+| 3. Careful Scratches | Groom it. Do not get close to the mouth. **To finish:** brush it twice. |
+| 4. A Thorn in the Paw | It has a hunter’s trap in its leg. Treat it. **To finish:** get it well again. |
+| 5. Spring Comes | Keep health above 85. The ending is up to you. **To finish:** get its health to 85. |
+### 7 kinds
+Sun Bear, Sloth Bear, American Black Bear, Brown Bear, Spectacled Bear, Polar Bear, Spirit Bear (Kermode).
+# Owl
+fig @sp-owl
+Silent hunters; need dim rooms and live prey.
+| About this one | |
+| Comes from | Every continent except Antarctica; mostly nocturnal raptors. |
+| Life span | 10–25 years |
+| Eats | Carnivore: rodents, insects, small birds; swallows prey and coughs up pellets. |
+| Habits | Silent flight, asymmetrical ears, rotate heads up to ~270°. |
+| How hard | 4 skulls out of 5 |
+- **Quirk:** Nocturnal hunter: brings gifts at night; bonds slowly.
+- **For real:** Wild raptors need rehabilitation experts and special permits.
+! Did you know? Owl feathers have a soft fringe that muffles wingbeats, allowing silent attacks.
+## Story: The Watcher in the Belfry
+It has been in the belfry since the last priest died. Every night it turns its head a little further – until it faces you.
+| Chapter | What to do |
+| 1. Mouse for the Watcher | Feed it. **To finish:** feed it twice. |
+| 2. Silent Wings | Play with it, silently. **To finish:** play with it 3 times. |
+| 3. Pellets and Bones | Cook it something carnivorous. **To finish:** serve a home-made meal. |
+| 4. Clouded Eyes | It cannot see. Treat it. **To finish:** get it well again. |
+| 5. Who | Keep happiness above 85. The ending is up to you. **To finish:** get its happiness to 85. |
+### 7 kinds
+Snowy Owl, Barred Owl, Eurasian Eagle-Owl, Burrowing Owl, Elf Owl, Spectacled Owl, Great Gray Owl.
+= part The Midnight Clinic @sp-bat
+Tests, treatments, and one or two exorcisms.
+# How a Case Goes
+fig @v-2
+- Somebody knocks. The owner tells you what they think it is.
+- Each test costs money and time, and the owner's patience with it.
+- Start with the physical exam. It is free. So is the stethoscope.
+- A result that says something is wrong is a clue. Two clues make a case.
+- Choose the treatment, and press **Treat**.
++ question Hint: It costs three points of reputation. Now and then it is worth it.
+- **Send away** is for when you truly do not know.
+- **Conditions**, at the top, is the whole list, to look things up in.
+$ Get the illness and the treatment right, and you are paid in full.
+# Making the Clinic Better
+| Upgrade | Price | What it does |
+| Digital X-Ray | $300 | X-rays cost half. |
+| Comfy Waiting Room | $250 | Owner patience drains 40% slower. |
+| Spirit Lantern | $200 | EMF Spirit Scans are free. |
+| Lab Assistant Igor | $350 | Bloodwork and fecal tests take half the time. |
+## What they call you
+| Reputation | Title |
+| 0 | Back-Alley Quack |
+| 25 | Night Nurse |
+| 45 | Crypt Vet |
+| 65 | Master of the Morgue |
+| 85 | Legendary Necro-Vet |
+# The Tests
+| Test | Cost | Takes |
+| Physical Exam | Free | 6 seconds |
+| Thermometer | $5 | 4 seconds |
+| Stethoscope | Free | 5 seconds |
+| Bloodwork | $30 | 12 seconds |
+| X-Ray | $45 | 10 seconds |
+| Skin Scrape | $15 | 8 seconds |
+| Otoscope | $5 | 4 seconds |
+| Oral Exam | $5 | 5 seconds |
+| Fecal Float | $12 | 8 seconds |
+| EMF Spirit Scan | $20 | 6 seconds |
+| Ultrasound | $40 | 9 seconds |
+- The **EMF Spirit Scan** finds the sort of thing that the other ten do not.
+# Every Illness in the Book
+There are 28. Each one says who can have it, what you will hear at the door, what the tests show, and what puts it right.
+$ If you would rather work it out yourself, stop here. This part has all the answers in it.
+## Grave Mites
+_Anything with fur_
+Scratching constantly and losing fur in patches.
+- **Physical Exam:** Crusty, flaking skin. Tiny specks crawl in the fur.
+- **Skin Scrape:** POSITIVE: mites seen under the microscope.
++ potion Treatment: Antiparasitic.
+## Moonrot Fever
+_Mammals, birds, reptiles and fish_
+Lethargic and burning hot. Won’t eat.
+- **Physical Exam:** Dull eyes – the glow is faint. Lymph nodes swollen.
+- **Thermometer:** HIGH fever.
+- **Bloodwork:** White cells very high: bacterial infection.
++ potion Treatment: Antibiotics.
+## Shadow Colic
+_Mammals and birds_
+Bloated belly. Hasn’t pooped in two days.
+- **Physical Exam:** Painful, swollen abdomen.
+- **X-Ray:** Gas-filled intestines; no foreign object.
+- **Stethoscope:** Gut sounds very quiet.
+- **Ultrasound:** Gas-distended loops of bowel.
++ potion Treatment: IV Fluids.
+## Bone Splinter
+_Mammals and birds_
+Limping and yelping. Fell off the crypt roof.
+- **Physical Exam:** Pain on handling one limb.
+- **X-Ray:** FRACTURE visible in a leg bone.
++ potion Treatment: Splint & Cage Rest.
+## Hollow Tooth
+_Cats, dogs, wolves, hyenas, raccoons, weasels, possums and bats_
+Drooling, pawing at the face, smells like a tomb.
+- **Oral Exam:** Abscessed fang with pus around the root.
+- **Physical Exam:** Swelling under one eye.
++ potion Treatment: Dental Extraction.
+## Veil Thirst
+_Everybody_
+Weak. Sunken eyes. Barely drinking.
+- **Physical Exam:** Skin tent stays up; gums tacky and dry.
+- **Bloodwork:** Blood concentrated: dehydration.
++ potion Treatment: IV Fluids.
+## Hex Gash
+_Mammals, birds and reptiles_
+Came home bleeding after a fight with something.
+- **Physical Exam:** Deep wound with jagged edges.
++ potion Treatment: Clean & Suture.
+## Wraith Lung
+_Mammals, birds and reptiles_
+Sneezing, wheezing, and breathing with its mouth open.
+- **Stethoscope:** CRACKLES and wheezes in the lungs.
+- **Thermometer:** Mildly raised.
+- **X-Ray:** Hazy lung fields.
++ potion Treatment: Nebulizer Therapy.
+## Whispering Ear
+_Cats, dogs, wolves, hyenas, raccoons, rats, mice, chinchillas and deer_
+Shaking its head and tilting it as if listening to voices.
+- **Otoscope:** Red, inflamed canal full of dark debris.
++ potion Treatment: Medicated Ear Drops.
+## Scale Rot
+_Fish and reptiles_
+Scales look discolored and soft.
+- **Physical Exam:** Red-brown lesions under the scales.
+- **Skin Scrape:** Bacteria and fungus present.
++ potion Treatment: Antiseptic Soak.
+## Sinking Curse
+_Fish_
+Swims upside-down and keeps sinking.
+- **Physical Exam:** Bloated, cannot hold buoyancy.
+- **X-Ray:** Swim bladder compressed by a full gut.
++ potion Treatment: Fast + Pea Diet.
+## Clinging Skin
+_Reptiles and tarantulas and scorpions_
+Old skin stuck to its body like a shroud.
+- **Physical Exam:** Retained shed / exoskeleton around limbs and eyes.
++ potion Treatment: Humidity Soak.
+## Bumblefoot
+_Birds, rats, mice, hamsters and chinchillas_
+Swollen feet, won’t perch or climb.
+- **Physical Exam:** Red, swollen pads on the feet.
++ potion Treatment: Foot Soak & Bandage.
+## Overgrown Fangs
+_Rodents_
+Drooling and dropping food.
+- **Oral Exam:** Incisors overgrown and curling into the gums.
+- **X-Ray:** Tooth roots elongated.
++ potion Treatment: Tooth Trim.
+## Possession
+_Everybody_
+Eyes brighter than usual. Speaks backwards at night.
+- **EMF Spirit Scan:** OFF THE CHARTS. Something else is in there.
+- **Physical Exam:** Physically perfect. Unsettlingly perfect.
+- **Thermometer:** Ice cold.
++ potion Treatment: Salt Circle Exorcism.
+## Nightshade Poisoning
+_Mammals and birds_
+Vomiting and trembling after eating something in the garden.
+- **Physical Exam:** Dilated pupils, trembling.
+- **Bloodwork:** Liver enzymes elevated: toxin exposure.
+- **Ultrasound:** Irritated stomach lining.
++ potion Treatment: Activated Charcoal.
+## Crypt Worms
+_Mammals, birds, reptiles and fish_
+Eating plenty but getting thinner.
+- **Fecal Float:** POSITIVE: worm eggs present.
+- **Physical Exam:** Ribs showing. Coat dull.
+- **Ultrasound:** Writhing shapes in the gut.
++ potion Treatment: Dewormer.
+## Membrane Tear
+_Bats_
+Can’t fly. Holds one wing strangely.
+- **Physical Exam:** Torn wing membrane.
+- **X-Ray:** Wing bones intact.
++ potion Treatment: Clean & Suture.
+## Bad Molt
+_Tarantulas and scorpions_
+On its back for days, struggling.
+- **Physical Exam:** Stuck mid-molt; new exoskeleton drying out.
++ potion Treatment: Humidity Soak.
+## Human Cold Spillover
+_Primates_
+Sneezing, runny nose, and mimicking your cough.
+- **Physical Exam:** Congested and feverish.
+- **Stethoscope:** Wet rattle in the chest.
+- **Thermometer:** Mild fever.
+- **Ultrasound:** Swollen lymph nodes in the throat.
++ potion Treatment: Antibiotics.
+## Mirror Madness
+_Primates_
+Staring at its reflection and shrieking at it all night.
+- **EMF Spirit Scan:** Something stands behind the reflection.
+- **Physical Exam:** Perfectly healthy. The mirror, however, is not.
++ potion Treatment: Salt Circle Exorcism.
+## Grooming-Pact Lice
+_Primates_
+Picks at itself and everyone nearby, constantly.
+- **Physical Exam:** Nits clustered behind the ears.
+- **Skin Scrape:** POSITIVE: lice.
++ potion Treatment: Antiparasitic.
+## Venom Gland Abscess
+_Lemurs and night primates_
+Swollen elbow glands and a very bad temper.
+- **Physical Exam:** Abscess on the inner elbow.
+- **X-Ray:** Soft-tissue swelling only.
+- **Ultrasound:** Fluid-filled pocket in the elbow gland.
++ potion Treatment: Clean & Suture.
+## Quill Mites
+_Hedgehogs_
+Quills dropping out; shaking its whole body.
+- **Skin Scrape:** POSITIVE: mites among quill bases.
+- **Physical Exam:** Bald patches between the spines.
+- **Ultrasound:** Normal organs.
++ potion Treatment: Antiparasitic.
+## Wobbly Quill Syndrome
+_Hedgehogs_
+Staggers and falls over when it walks.
+- **Physical Exam:** Weak hind legs, poor balance.
+- **Bloodwork:** Inflammatory markers raised.
+- **Ultrasound:** Slight fluid around the spine.
++ potion Treatment: IV Fluids.
+## Stuck Pellet
+_Owls_
+Keeps gagging and cannot cough up its pellet.
+- **X-Ray:** Compacted mass of fur and bone in the crop.
+- **Physical Exam:** Fluffed up, miserable and hunched.
+- **Ultrasound:** A dense knot lodged in the crop.
++ potion Treatment: IV Fluids.
+## Sarcoptic Mange
+_Foxes, bears and skunks_
+Crusted, hairless skin and constant scratching.
+- **Skin Scrape:** POSITIVE: Sarcoptes mites.
+- **Physical Exam:** Thick crusts on the ears and legs.
++ potion Treatment: Antiparasitic.
+## Trap Wound
+_Bears_
+Dragging a swollen, bleeding paw.
+- **X-Ray:** Cracked toe bones.
+- **Physical Exam:** Rusted wire embedded in the paw.
+- **Ultrasound:** Soft-tissue damage around the toes.
++ potion Treatment: Splint & Cage Rest.
+= part The Witch's Kitchen and the Emporium @sp-wolf
+What to cook, what to buy, and what it costs.
+# Who Eats What
+- **Carnivore – meat and animal protein only.:** 
+- **Omnivore – a mix of plants and animal foods.:** 
+- **Herbivore – plants, hay, leaves and vegetables.:** 
+- **Granivore – seeds and grains.:** 
+- **Insectivore – insects and other arthropods.:** 
+- **Piscivore – fish and aquatic prey.:** 
+- **Whole prey – rodents, birds or other small animals.:** 
+- **Sanguivore – blood (a rare strategy; only three bat species).:** 
+- **Frugivore – fruit, nectar and some leaves.:** 
+! If it says Sanguivore, please buy it from the store.
+# How to Cook
+- Buy the ingredients in the store, under Ingredients.
+- Open the kitchen. What you can cook now is at the top.
+- Cook, and then feed it to somebody who can eat it.
+- A home-made meal does far more than a bag from the shelf.
+# Every Recipe
+fig @d-kitchen
+There are 40. All of them are plain, because plain is what they need.
+! Never put in onion, garlic, chocolate, grapes, raisins, salt or anything with xylitol. A meal like these is a treat, not a diet. Ask a vet before you cook for a real animal.
+## Graveyard Stew
+_For dogs, wolves, raccoons._ 
+**You need:** ground turkey, brown rice, carrots, green beans, fish oil.
+- 1. Brown the ground turkey in a dry pan – no oil, onion or garlic.
+- 2. Simmer brown rice until very soft.
+- 3. Steam diced carrots and green beans until tender.
+- 4. Mix everything, cool to room temperature, drizzle fish oil.
+## Pumpkin Patch Mash
+_For dogs, possums, rats._ 
+**You need:** chicken thigh, pumpkin purée, rolled oats, peas.
+- 1. Poach chicken thigh, remove all bones and skin, shred.
+- 2. Cook oats in water.
+- 3. Stir in plain pumpkin purée (not pie filling) and peas.
+- 4. Fold in chicken; serve lukewarm.
+## Midnight Beef Bowl
+_For dogs, wolves, hyenas._ 
+**You need:** beef heart, sweet potato, blueberries, eggs.
+- 1. Cube and gently cook the beef heart.
+- 2. Bake sweet potato until soft; mash.
+- 3. Scramble egg with no butter or salt.
+- 4. Combine and scatter blueberries on top.
+## Witch’s Bone Broth Brew
+_For any sick or picky mammal._ 
+**You need:** bone broth (no onion), chicken thigh, brown rice.
+- 1. Warm onion-free bone broth.
+- 2. Add shredded poached chicken and well-cooked rice.
+- 3. Cool before serving – great for upset tummies.
+## Crypt Chicken Pâté
+_For cats, ferrets, weasels._ 
+**You need:** chicken thigh, chicken liver, eggs, taurine supplement, calcium powder, fish oil.
+- 1. Gently cook chicken thigh and a small amount of liver.
+- 2. Hard-cook the egg.
+- 3. Blend with a splash of water until smooth.
+- 4. Stir in taurine, calcium and fish oil exactly as the supplement directs.
+## Sardine Séance
+_For cats, otters-at-heart._ 
+**You need:** sardines (in water), eggs, pumpkin purée, taurine supplement.
+- 1. Drain sardines packed in water (never brine or oil).
+- 2. Mash with cooked egg and a spoon of pumpkin.
+- 3. Add taurine; serve immediately.
+## Hollow Heart Feast
+_For wolves, hyenas, cats, owls._ 
+**You need:** beef heart, chicken liver, chicken thigh, calcium powder.
+- 1. Cook beef heart and chicken through.
+- 2. Add a small portion of liver (organ meat is rich).
+- 3. Chop to bite size; dust with calcium.
+## Weasel’s Wraith Mince
+_For ferrets, stoats, minks._ 
+**You need:** chicken thigh, chicken liver, eggs.
+- 1. Mince cooked chicken finely.
+- 2. Mix in a little cooked liver and egg.
+- 3. Serve in tiny portions – weasels eat many small meals.
+## Rodent Ritual Bake
+_For rats, mice, hamsters._ 
+**You need:** rolled oats, eggs, kale, blueberries, mealworms.
+- 1. Mix oats with a beaten egg.
+- 2. Fold in chopped kale and blueberries.
+- 3. Bake into tiny biscuits until firm.
+- 4. Top each with a mealworm.
+## Hamster Hex Mix
+_For hamsters, mice._ 
+**You need:** millet spray, rolled oats, carrots, mealworms.
+- 1. Crumble millet spray over oats.
+- 2. Add finely grated carrot.
+- 3. Sprinkle a few mealworms for protein. Hamsters will hoard it.
+## Trash Bandit Platter
+_For raccoons, possums._ 
+**You need:** sardines (in water), eggs, blueberries, sweet potato, apple (cored, no seeds).
+- 1. Hide sardine chunks inside baked sweet-potato pieces.
+- 2. Add a boiled egg in its shell for them to crack.
+- 3. Scatter blueberries and cored apple slices.
+- 4. Serve in a shallow water dish – raccoons love to dunk.
+## Possum Pantry Plate
+_For opossums._ 
+**You need:** chicken thigh, green beans, banana, calcium powder.
+- 1. Chop cooked chicken.
+- 2. Add steamed green beans and banana slices.
+- 3. Dust generously with calcium – opossums need lots of it.
+## Antler Forage Bundle
+_For deer._ 
+**You need:** fresh clover, apple (cored, no seeds), rolled oats, acorns.
+- 1. Tie fresh clover into a bundle.
+- 2. Hang cored apple pieces from it.
+- 3. Scatter a handful of oats and acorns underneath.
+## Velvet Hay Nest
+_For chinchillas._ 
+**You need:** Timothy hay, dried rose hips, dried dandelion greens.
+- 1. Fluff timothy hay into a nest.
+- 2. Tuck in a few dried dandelion greens.
+- 3. Add ONE rose hip as a treat – chinchilla tummies are delicate.
+## Nutcracker Hoard
+_For squirrels, cockatoos._ 
+**You need:** walnuts (in shell), acorns, sweet potato, kale.
+- 1. Pile in-shell walnuts and acorns.
+- 2. Add roasted sweet-potato cubes.
+- 3. Tuck kale leaves around. Watch them bury it all.
+## Raven’s Offering
+_For ravens, crows, magpies, kea._ 
+**You need:** eggs, mealworms, blueberries, peas.
+- 1. Hard-boil an egg; chop with shell for calcium.
+- 2. Mix with mealworms, blueberries and peas.
+- 3. Hide pieces around the yard – corvids love to forage.
+## Carrion Cutlets
+_For owls, vultures, ghost bats._ 
+**You need:** chicken thigh, chicken liver, calcium powder.
+- 1. Cut raw chicken into strips (raptor-safe, fresh).
+- 2. Add a little liver.
+- 3. Dust with calcium.
+## Cockatoo Curse Chop
+_For cockatoos, parrots._ 
+**You need:** sweet potato, kale, peas, millet spray, apple (cored, no seeds).
+- 1. Finely chop cooked sweet potato, kale and apple.
+- 2. Mix with peas and cooked millet.
+- 3. Serve fresh; remove leftovers after a few hours.
+## Piranha Frenzy Cubes
+_For piranhas, payara, tigerfish._ 
+**You need:** salmon fillet, sardines (in water), unflavoured gelatin.
+- 1. Blend raw salmon and sardines.
+- 2. Bind with dissolved unflavoured gelatin.
+- 3. Set in an ice-cube tray; feed one cube at a time.
+## Abyssal Green Gel
+_For anglerfish, snakeheads, any fish._ 
+**You need:** salmon fillet, peas, spinach, unflavoured gelatin.
+- 1. Blend salmon with shelled peas and spinach.
+- 2. Bind with gelatin and chill until set.
+- 3. Cut into tiny cubes; the peas help digestion.
+## Serpent’s Supper
+_For snakes._ 
+**You need:** frozen feeder rodent.
+- 1. Thaw the frozen rodent overnight in the fridge.
+- 2. Warm it in a sealed bag in warm (not boiling) water.
+- 3. Offer with long tongs – never by hand.
+## Sanguine Saucer
+_For vampire bats._ 
+**You need:** cattle blood (vet supply).
+- 1. Warm the veterinary blood supply to body temperature.
+- 2. Pour into a shallow saucer.
+- 3. Leave in a dark corner. Do not watch. They don’t like being watched.
+## Moonlit Fruit Salad
+_For fruit bats, flying foxes._ 
+**You need:** banana, mango, apple (cored, no seeds), blueberries.
+- 1. Cut mango, cored apple and banana into chunks.
+- 2. Toss with blueberries.
+- 3. Hang pieces on skewers so bats can feed upside-down.
+## Gut-Loaded Cricket Platter
+_For tarantulas, scorpions, insect bats, aardwolves._ 
+**You need:** feeder crickets, carrots, calcium powder.
+- 1. Feed crickets grated carrot for 24 hours (gut-loading).
+- 2. Dust crickets lightly with calcium.
+- 3. Release 2–3 near your pet; remove any uneaten after a day.
+## Wolfsbane-Free Wolf Stew
+_For wolves, hyenas, dogs._ 
+**You need:** beef heart, chicken thigh, bone broth (no onion), pumpkin purée.
+- 1. Simmer beef heart and chicken in onion-free broth.
+- 2. Stir in pumpkin purée for fiber.
+- 3. Absolutely no wolfsbane. Cool and serve.
+## Spider-Silk Soufflé
+_For tarantulas, scorpions._ 
+**You need:** feeder crickets, mealworms, calcium powder.
+- 1. Gut-load crickets with greens.
+- 2. Offer mealworms alongside (head crushed for safety).
+- 3. Dust lightly with calcium.
+## Midnight Moth Medley
+_For insect bats, nightjars, grasshopper mice._ 
+**You need:** feeder moths, mealworms, feeder crickets.
+- 1. Chill moths and crickets so they are easy to catch.
+- 2. Mix with mealworms in a shallow dish.
+- 3. Serve at dusk when the hunt instinct peaks.
+## Ghoul’s Goulash
+_For raccoons, dogs, rats, possums._ 
+**You need:** ground turkey, sweet potato, peas, eggs.
+- 1. Brown turkey with no seasoning.
+- 2. Add diced sweet potato and peas; simmer soft.
+- 3. Stir in a cooked egg. Serve warm, never hot.
+## Crypt Persimmon Pudding
+_For possums, fruit bats, deer._ 
+**You need:** persimmon, pumpkin purée, banana.
+- 1. Peel and seed the persimmon.
+- 2. Mash with pumpkin purée and banana.
+- 3. Chill until set; opossums go wild for it.
+## Seed Séance Bars
+_For squirrels, cockatoos, hamsters._ 
+**You need:** sunflower seeds, millet spray, rolled oats, apple (cored, no seeds).
+- 1. Grate apple into oats.
+- 2. Fold in sunflower seeds and millet.
+- 3. Press into bars and bake low until firm.
+## Monkey Business Mash
+_For monkeys, lemurs, squirrel monkeys._ 
+**You need:** banana, apple (cored, no seeds), sweet potato, kale.
+- 1. Mash banana with cooked sweet potato.
+- 2. Dice apple finely; remove all seeds.
+- 3. Fold in chopped kale. Serve in a puzzle feeder.
+## Chimp Tea Party Platter
+_For chimpanzees, bonobos, orangutans._ 
+**You need:** chicken thigh, eggs, mango, rolled oats.
+- 1. Poach chicken and an egg.
+- 2. Slice mango into little sandwiches.
+- 3. Serve with oat cakes. They will pour imaginary tea.
+## Forest Fruit Salad
+_For primates, fruit bats, possums._ 
+**You need:** mango, blueberries, banana, persimmon.
+- 1. Peel and cube mango and persimmon.
+- 2. Add banana and blueberries.
+- 3. Chill and serve in a hollow log.
+## Termite Crumble
+_For aye-ayes, tarsiers, hedgehogs._ 
+**You need:** mealworms, feeder crickets, eggs, calcium powder.
+- 1. Crush mealworms with cooked egg.
+- 2. Press onto a bark strip like a termite mound.
+- 3. Dust with calcium and serve at dusk.
+## Gorilla Greens Bowl
+_For gorillas, sifakas, deer._ 
+**You need:** kale, spinach, dried dandelion greens, carrots.
+- 1. Wash a very large mound of greens.
+- 2. Add dandelion and grated carrot.
+- 3. A silverback needs about 18 kg a day, so serve generously.
+## Baobab Moon Bowl
+_For lemurs, sifakas._ 
+**You need:** mango, pumpkin purée, rolled oats.
+- 1. Cook pumpkin until very soft.
+- 2. Stir through mango chunks and oats.
+- 3. Sprinkle with a pinch of moon dust (cinnamon-free).
+## Fox Berry Pie
+_For foxes, skunks, dogs._ 
+**You need:** chicken thigh, blueberries, eggs, brown rice.
+- 1. Cook chicken and rice.
+- 2. Bind with a beaten egg and bake.
+- 3. Top with a few blueberries.
+## Honey Salmon Bear Plate
+_For bears._ 
+**You need:** salmon fillet, sweet potato, blueberries, rolled oats.
+- 1. Bake salmon fully; remove every bone.
+- 2. Add roasted sweet potato and oat porridge.
+- 3. Top with blueberries. Bears need lots of food; make a big plate.
+## Hedgehog Mealworm Muesli
+_For hedgehogs, moonrats, skunks._ 
+**You need:** mealworms, feeder crickets, eggs, rolled oats.
+- 1. Scramble egg plain.
+- 2. Mix with cooked oats and insects.
+- 3. Serve in a shallow dish at dusk.
+## Owl Pellet Pâté
+_For owls, nightjars, hawks._ 
+**You need:** frozen feeder rodent, chicken thigh, calcium powder.
+- 1. Thaw prey mouse fully.
+- 2. Blend with cooked chicken for moisture.
+- 3. Add calcium; serve whole-ish for natural feeding.
+# In the Shop
+fig @d-store
+Prices are the everyday ones. In the sandbox everything is free.
+## Food
+| Thing | Price | What it is |
+| Graveyard Kibble | $6 | Bone-shaped kibble. Complete diet for dogs, wolves and omnivores. |
+| Midnight Feline Pâté | $7 | Wet food with taurine. Cats, ferrets, wolves. |
+| Raw Meat Strips | $9 | Dripping and fresh. Carnivores love it. |
+| Frozen Mice (thaw first) | $8 | Whole prey for snakes, owls and vultures. |
+| Live Crickets | $4 | Chirping meal for spiders, scorpions, bats and rodents. |
+| Witch-Seed Mix | $4 | Sunflower, millet and pumpkin seeds. |
+| Gravedigger Nut Medley | $5 | In-shell walnuts and acorns for chewing. |
+| Timothy Hay Bale | $4 | Essential fiber for chinchillas and deer. |
+| Herbivore Pellets | $5 | Balanced pellets for herbivores and rodents. |
+| Rotting-Orchard Fruit Cup | $5 | Sweet and slightly over-ripe. Fruit bats adore it. |
+| Abyssal Fish Flakes | $3 | Sinks slowly into the murk. |
+| Frozen Bloodworms | $5 | Red, wriggly, irresistible to predators. |
+| Feeder Minnows | $7 | For fish with too many teeth. |
+| Hamster Hex Muesli | $4 | Grains, seeds and dried veg for small rodents. |
+| Blood Meal Packet | $10 | Veterinary-grade cattle blood. Vampire bats only. |
+| Crunchy Skull Treats | $6 | Training treats. Small but beloved. |
+| Grave Grubs | $4 | Fat white larvae dug fresh from the cemetery. |
+| Smoked Eel Strips | $8 | Unsalted, smoked over grave-moss. |
+| Mandrake Root Mash | $5 | It screamed once. Then it was mash. |
+| Moonberry Jam | $6 | Sticky, sweet and faintly glowing. |
+| Bone Marrow Broth | $7 | Hydrating and rich. |
+| Doom Banana Bunch | $7 | Black-spotted and irresistible to primates. |
+| Termite Mound Crunch | $6 | Fish them out with a stick. Chimps adore it. |
+| Dripping Honeycomb | $9 | Bears, raccoons and primates will fight over it. |
+| Salted Fish Barrel | $10 | A whole barrel of unsalted-in-spirit fish. Bears love it. |
+| Plucked Mouse Platter | $9 | Fine dining for owls and foxes. |
+| Wild Leaf Bundle | $5 | Fresh browse for gorillas and sifakas. |
+## Care
+| Thing | Price | What it is |
+| Bone-handled Brush | $12 | Reusable. Better grooming results. |
+| Graveyard Moss Shampoo | $8 | Deep clean. Most animals hate it. |
+| Habitat & Tank Cleaner | $7 | Cleans cages, terrariums and aquariums. |
+| Black Water Conditioner | $6 | Fish only. Removes chlorine and curses. |
+| Grave Dust Bath | $7 | Chinchillas clean themselves in it. |
+| Fog Mister | $9 | Reusable. Keeps humidity up for reptiles and arachnids. |
+| Ghost-Hair Grooming Glove | $16 | Reusable. Primates adore being groomed with it. |
+## For their homes
+| Thing | Price | What it is |
+| Infernal Heat Lamp | $30 | Reptiles and arachnids lose health slower. |
+| Velvet Coffin Bed | $40 | Sleep restores energy 30% faster. |
+| Fog Machine | $35 | Pets are happier in the murk (+mood decay protection). |
+| Clockwork Auto-Feeder | $120 | Feeds any pet below 30 hunger from your food stock (suitable food only). |
+| Gargoyle Fountain | $80 | Keeps every pet’s thirst topped up automatically. |
+| Heated Moon Rock | $45 | Reptiles, arachnids, lemurs and squirrel monkeys fall ill 30% less often. |
+| Funeral Sun Lamp | $60 | Lemurs and monkeys sunbathe all night: +3 mood every hour for primates. |
+| Hibernation Den | $70 | Bears, hedgehogs and skunks tire 20% slower. |
+| Troop Totem | $90 | Doubles the troop bonus for primates living together. |
+| Silent Belfry Bell | $75 | Owls bring more gifts at night. |
+## Medicine
+| Thing | Price | What it is |
+| Bandages | $6 | For bites (theirs or yours). |
+| Basic Tonic | $15 | Cures mild illnesses (severity 1). |
+| Bone Marrow Vitamins | $10 | Boosts health. Lowers illness risk for a day. |
+| Ectoplasm Tonic | $120 | Returns a pet from the Veil. Use on a ghost. |
+| Calming Herbs | $14 | Lavender & valerian. Far fewer bites for one night. |
+| Antivenom Vial | $40 | Keep one handy: venomous bites cost nothing while you own it (single use). |
+| Sleep Draught | $9 | Puts your pet straight to sleep (+20 energy). |
+# Toys, Beds and Costumes
+- About five hundred of each, and a chart of how rare they are.
+- Toys come in sorts: things to chase, things to chew, things that make a noise.
+- Costumes make no difference to its health. They make a great deal of difference to yours.
+= part Odds and Ends @sp-cat
+Nights, strains, quirks, prizes and a place to write.
+# Temperament
+Every one comes with a nature of its own, and it changes how fast the bars go down.
+- **Glutton:** Gets hungry 30% faster.
+- **Lazy:** Tires 30% slower but enjoys play less.
+- **Restless:** Burns energy 30% faster, sulks less.
+- **Clingy:** Bonds 40% faster but gets lonely quickly.
+- **Aloof:** Bonds slowly, rarely sulks.
+- **Clean Freak:** Stays clean 40% longer.
+- **Messy:** Gets dirty 40% faster.
+- **Hardy:** Half as likely to fall ill.
+- **Sickly:** Falls ill 80% more often.
+- **Grumpy:** Bites more often.
+- **Sweet:** Rarely bites.
+- **Picky:** Loves its favorite twice as much; hates wrong food twice as much.
+- **Lucky:** Finds more buried treasure and gifts.
+- **Night Owl:** Most lively between midnight and 4 AM.
+# Twenty Sides to a Personality
+No two are alike, even of the same breed. These are the things that make one different from another.
+| Side | What it changes |
+| Curiosity | From incurious to inquisitive. Wanders farther, digs up coins, notices new toys sooner. |
+| Boldness | From timid to bold. Shrugs off scares and vet visits; less illness stress. |
+| Affection | From aloof to cuddly. Gains bond faster and trots over to you when idle. |
+| Playfulness | From serious to playful. Bigger mood gain from play and faster chasing. |
+| Laziness | From driven to lazy. Loses energy slower, but idles and naps more. |
+| Appetite | From dainty to ravenous. Gets hungry faster; large meals are more satisfying. |
+| Cleanliness | From messy to fastidious. Stays clean longer; messy pets need more grooming. |
+| Intelligence | From simple to brilliant. Learns tricks quickly and earns extra quest rewards. |
+| Loyalty | From fickle to devoted. Bond decays slower and it sticks close on walks. |
+| Sociability | From loner to social. Happier with company; sulks when it is the only pet. |
+| Vocal | From silent to chatty. Calls out more often. Loud pets alert you to trouble. |
+| Fearfulness | From unflappable to skittish. Scares and storms hit its mood harder. |
+| Aggression | From gentle to vicious. More likely to growl and bite when handled. |
+| Patience | From restless to patient. Tolerates grooming and petting longer before snapping. |
+| Energy | From sluggish to hyper. Moves faster and recovers faster, but burns stamina. |
+| Mischief | From well-behaved to troublemaker. May swipe snacks, shred things, or leave you surprise gifts. |
+| Jealousy | From secure to jealous. Sulks when you fuss over other pets. |
+| Stubbornness | From agreeable to headstrong. Fussier eater and slower to obey. |
+| Nocturnal | From day-lover to night-owl. Happier and livelier at night, grumpy by day. |
+| Greed | From generous to greedy. Treats are extra delightful; it hoards and begs. |
+# Ten Strains
+What makes them strange. Every one of them belongs to a strain, and you can see it in the eyes.
+- **Hollow-Eyed:** Its eyes are pits of ember. It never blinks.
+- **Gravebound:** Smells faintly of turned earth.
+- **Nightshade:** Spines rise along its back when displeased.
+- **Bloodmoon:** Restless whenever the moon turns red.
+- **Ashen:** Pale as cinders and cold to the touch.
+- **Wraith:** Its edges blur when you are not looking.
+- **Abyssal:** It has more eyes than it should.
+- **Feral:** Something wild never left it.
+- **Hexed:** Glowing sigils crawl beneath its skin.
+- **Ghoul:** Gaunt, hungry, and always watching the pantry.
+# What Sort of Night
+Every night is one of these.
++ star An ordinary night: Nothing unusual. Probably.
++ coin Witching Market: All store prices 25% off tonight.
++ potion Plague Fog: Illness is twice as likely tonight.
++ moon Harvest Moon: Bond grows 50% faster tonight.
++ candle Restless Spirits: More scares – each one pays $15 hazard money.
++ bed Calm Night: Moods fall 40% slower tonight.
+## And every seventh
+The Blood Moon. They are restless, their eyes blaze, and they fall ill more easily. Fill every bar before dark.
+# Creatures With a Quirk
+- **Chimpanzees:** Crafty and bored easily: mood falls 25% faster, but bonds 30% faster.
+- **Great Apes & Gibbons:** Huge appetite: food falls 40% faster, but it is rarely ill.
+- **Little Monkeys:** Quick and messy: gets dirty 30% faster, plays 20% harder.
+- **Squirrel Monkeys:** Restless troop animals: burn energy 25% faster, sulk less.
+- **Lemurs & Night Primates:** Moon-lovers: far happier between 8 PM and 5 AM.
+- **Foxes:** Cunning: finds extra buried treasure.
+- **Skunks:** Calm unless frightened: bites are rare, but a scare means spray.
+- **Hedgehogs:** Spiny and low-maintenance: gets thirsty 20% slower.
+- **Bears:** Hungry giant: food falls 60% faster, but it is hardy.
+- **Owls:** Nocturnal hunter: brings gifts at night; bonds slowly.
+# Advice From the Previous Heir
+- Every pet has a secret favorite food – reach bond 40 to see it in Info.
+- Home-made meals give far bigger boosts than store food.
+- Blood Moons arrive every 7th night. Keep Calming Herbs handy.
+- High-skull creatures need more care but level up faster.
+- Press H in-game for keyboard shortcuts.
+- Fish only need food and a clean tank – no water bowl.
+- Ghost pets can be revived with Ectoplasm Tonic.
+- In Vet Mode, cheap tests first: the Physical Exam is free.
+- The Midnight Pet Show pays best for high-level, well-bonded pets.
+- Try Potato graphics on older phones.
+- Primates in a troop (2+ of the same species) stay happier. A Troop Totem doubles it.
+- Daily quests refresh every night. Finish all three for a bonus.
+- Press Space to pause, and 1, 2 or 3 for normal, double and quadruple speed.
+- Owls and gibbons bring gifts at night and at dawn.
+- Skunks spray when frightened, so keep them calm.
+- Use to favorite pets: they sort first in your list.
+# Things to Win
+There are 45. Tick them off as they come.
+~ **First Familiar:** Adopt your first creature.
+~ **Menagerie:** Own 5 pets at once.
+~ **Manor Full of Eyes:** Own 10 pets at once.
+~ **Curious Collector:** Own pets of 5 different species at once.
+~ **Mad Naturalist:** Own pets of 10 different species at once.
+~ **Feeding Frenzy:** Feed pets 50 times.
+~ **Kitchen Witch:** Cook your first home-made meal.
+~ **Cauldron Master:** Cook 25 meals.
+~ **Gentle Hands:** Pet creatures 100 times.
+~ **House Call:** Cure a pet at the vet.
+~ **Back From the Veil:** Revive a ghost.
+~ **Survived the Red Night:** See a Blood Moon through to dawn.
+~ **Bound for Eternity:** Reach 100 bond with a pet.
+~ **Seasoned Keeper:** Raise a pet to level 10.
+~ **Legendary Beast:** Raise a pet to level 20.
+~ **Once Upon a Night:** Complete a story.
+~ **Teller of Tales:** Complete 5 different stories.
+~ **Night-Shift Vet:** Treat 10 patients in Vet Mode.
+~ **Doctor of the Damned:** Treat 50 patients in Vet Mode.
+~ **Legendary Clinic:** Reach 90 reputation.
+~ **Grave Robber Riches:** Earn $5,000 in total.
+~ **Chew Toy:** Get bitten 10 times.
+~ **Living Dangerously:** Own a venomous creature.
+~ **Five-Skull Keeper:** Adopt a 5-skull creature.
+~ **Best in Show:** Win the Midnight Pet Show.
+~ **Treasure Hunter:** Find 10 buried treasures.
+~ **Circus of the Night:** Teach a pet all four tricks.
+~ **Week of Devotion:** Keep a 7-night healthy streak.
+~ **Bestiary Scholar:** Discover 100 bestiary entries.
+~ **Midnight Strolls:** Take 10 night walks.
+~ **Troop Leader:** Own 3 primates at once.
+~ **Monkey Business:** Own 5 primates at once.
+~ **Tea Party:** Own a chimpanzee or bonobo.
+~ **Gentle Giant:** Own a gorilla.
+~ **Dawn Chorus:** Hear a gibbon sing at dawn.
+~ **Who Goes There?:** Receive a gift from an owl.
+~ **Eau de Crypt:** Get sprayed by a skunk.
+~ **Cryptozoologist:** Own pets of 15 different species at once.
+~ **Frontier Keeper:** Discover one creature from each of the 10 new species.
+~ **Odd Jobs:** Complete 10 daily quests.
+~ **Contract Killer:** Complete 50 daily quests.
+~ **Manor Master:** Reach Manor level 5.
+~ **Grand Bestiary:** Discover 200 creatures.
+~ **Monkey See, Monkey Do:** Have a primate copy you.
+~ **Hardcore:** Survive 7 nights on Hardcore rules.
+# Settings
+fig @d-settings
+- Six levels of picture, and a slider for nearly everything else.
+- **Scares** can be turned down.
+- The color of the windows and buttons can be crimson, violet, emerald, amber or ice.
+fig @d-sandbox
+- In the sandbox: unlimited money, frozen needs, any weather, and a button for the moon.
+# Questions
+## Is it frightening?
+A little. There is fog, and there are eyes. Nobody gets hurt, and the scares can be turned down.
+## Mine has turned into a ghost.
+Ectoplasm Tonic. $120. Say you are sorry.
+## What is the red moon?
+It comes every seventh night. See the chapter on it.
+## How many can I keep?
+About ten in the yard at once. The better your picture setting, the more there is room for.
+## Why does the wolf not like his supper?
+He may have had one that he hates. Try another.
+## What happens while I am away?
+A few hours go by, and no more than eight. They will want feeding.
+# If Something Is Wrong
+| Trouble | Try this |
+| It is slow | Settings, Potato or Low |
+| It is too dark | Settings, and turn up the brightness |
+| Somebody is always ill | Keep it clean and happy. Dirty and miserable ones catch more |
+| I cannot find anybody | Press O, and look from above |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Bestiary | A book of creatures |
+| Blood Moon | Every seventh night |
+| Bond | How much it trusts you, out of a hundred |
+| Ectoplasm | What ghosts are made of. Comes in bottles |
+| Familiar | A witch's pet, or yours |
+| Skulls | How hard it is to look after |
+| Strain | What kind of strange it is |
+| Veil | Where they go when their health runs out |
+# My Animals
+Write down who came to stay, and what they were like.
+| Name | Kind | Came on day | What they like |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+# My Patients
+| Patient | What was wrong | What I did | Well again? |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

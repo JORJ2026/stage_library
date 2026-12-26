@@ -1,0 +1,1728 @@
+logo DOING / TIME
+code doin
+band #d18a3e
+frame #8a7a5c
+deep #7a3408
+icon soap
+warn Comic violence, escapes and prison food.
+save The game saves every morning, in this browser.
+pic big-armoury.webp The Old Armoury
+pic big-county.webp County, Pod C
+pic big-harbour.webp Harbour Holding
+pic big-northgate.webp Northgate Correctional
+pic big-riverside.webp Riverside Gaol
+pic big2-armoury.webp The Old Armoury
+pic big2-county.webp County, Pod C
+pic big2-harbour.webp Harbour Holding
+pic big2-northgate.webp Northgate Correctional
+pic big2-riverside.webp Riverside Gaol
+pic k-b.webp At the cell door
+pic k-i.webp Pockets and people
+pic k-tab.webp Pockets and people
+pic m-big.webp Choosing a jail to leave
+pic m-feats.webp Feats and renown
+pic m-help.webp How it works, inside the game
+pic m-remap.webp Changing the keys
+pic m-settings.webp Settings
+pic m-who.webp Who is going in?
+pic title.webp The title screen
+pic u-cookMenu.webp Cooking in the cell
+pic u-crewMenu.webp The roadside crew
+pic u-doTimeMenu.webp Letting the days go by
+pic u-jobMenu.webp The job board
+pic u-lawHandbook.webp The inmate handbook
+pic u-lawLibrary.webp The law library
+pic u-pauseMenu.webp The menu
+pic u-phone.webp The phone
+pic u-pockets.webp Your pockets
+pic u-progMenu.webp Classes
+pic u-routineMenu.webp A routine
+pic u-shop.webp The commissary
+pic u-trusteeMenu.webp What a trustee may do
+pic u-vent.webp The Breakout, under way
+pic u-workbench.webp The workbench
+pic u-yearBook.webp The year so far
+pic who-0.webp Big Roscoe
+pic who-1.webp Ledger
+pic who-10.webp Ghost
+pic who-11.webp Sparky
+pic who-12.webp Bishop
+pic who-13.webp Rooster
+pic who-14.webp Tank
+pic who-15.webp Pockets
+pic who-16.webp Doc
+pic who-17.webp Diesel
+pic who-18.webp Noodles
+pic who-19.webp Hollywood
+pic who-2.webp Brick
+pic who-20.webp Crank
+pic who-21.webp Smiley
+pic who-22.webp Razor
+pic who-23.webp Peanut
+pic who-24.webp Hawk
+pic who-25.webp Tiny
+pic who-26.webp Flash
+pic who-27.webp Gravy
+pic who-28.webp Static
+pic who-29.webp Wrench
+pic who-3.webp Preacher
+pic who-30.webp Cricket
+pic who-31.webp Bulldog
+pic who-32.webp Shakes
+pic who-33.webp Cobra
+pic who-34.webp Buttons
+pic who-35.webp Mack
+pic who-36.webp Jukebox
+pic who-37.webp Lucky
+pic who-38.webp Switch
+pic who-39.webp Hammer
+pic who-4.webp Old Sully
+pic who-40.webp Beans
+pic who-41.webp Saint
+pic who-42.webp Yardbird
+pic who-43.webp Frosty
+pic who-44.webp Gator
+pic who-45.webp Domino
+pic who-46.webp Grumps
+pic who-47.webp Kicks
+pic who-48.webp Anvil
+pic who-49.webp Maps
+pic who-5.webp Moose
+pic who-50.webp Socks
+pic who-51.webp Torch
+pic who-52.webp Biscuit
+pic who-53.webp Viper
+pic who-54.webp Pops
+pic who-55.webp Jinx
+pic who-56.webp Rhino
+pic who-57.webp Whisper
+pic who-58.webp Cash
+pic who-59.webp Pickles
+pic who-6.webp Twitch
+pic who-60.webp Zip
+pic who-61.webp Boomer
+pic who-62.webp Cashew
+pic who-63.webp Link
+pic who-64.webp Bruiser
+pic who-65.webp Sleepy
+pic who-66.webp Ace
+pic who-67.webp Taco
+pic who-68.webp Splinter
+pic who-69.webp Bolt
+pic who-7.webp Professor
+pic who-70.webp Magpie
+pic who-71.webp Coach
+pic who-72.webp Rusty
+pic who-73.webp Echo
+pic who-74.webp Stretch
+pic who-75.webp Mumbles
+pic who-76.webp Fuse
+pic who-77.webp Chips
+pic who-78.webp Muddy
+pic who-79.webp Scooter
+pic who-8.webp Dice
+pic who-80.webp Granite
+pic who-81.webp Duke
+pic who-82.webp Ziggy
+pic who-83.webp Parsley
+pic who-84.webp Knuckles
+pic who-85.webp Tick
+pic who-86.webp Bananas
+pic who-87.webp Judge
+pic who-88.webp Slim
+pic who-89.webp Puddles
+pic who-9.webp Cornbread
+pic who-90.webp Wolf
+pic who-91.webp Nickels
+pic who-92.webp Trigger
+pic who-93.webp Sugar
+pic who-94.webp Compass
+pic who-95.webp Fidget
+pic who-96.webp Meatball
+pic who-97.webp Rocket
+pic who-98.webp Marbles
+pic who-99.webp Iron Mike
+pic x-breakout.webp The Breakout
+pic x-hole.webp Segregation
+pic x-pod.webp Northgate, at dinner
+pic x2-breakout.webp The Breakout
+pic x2-hole.webp What there is to do in the hole
+pic x2-pod.webp Your own cell
+pic year-1.webp Arraignment: the State against you
+= story A Year Is Only Fifty-Two Soups
+The judge looks at you, looks at the paper, and gives you a year.
+You will serve it in five jails with ninety-nine other people. All of them have names, tempers and firm opinions about soup. One of them will be your cellmate. One will be your enemy. With bad luck it is the same one.
+The water tower outside the yard says GREYWATER. It has said it all year. You come to respect the commitment.
+Or do not wait. Big Roscoe says that there are bolt cutters under the weights in the gym. He wants one honey bun for telling you. For life.
+= quest Out the Front, or Over the Back
+fig 1 right
+**Serve the year.** Work a job, take classes, trade ramen, play War, write home, go before the parole board, and be in your cell when the doors roll.
+**The Big Night.** Break out in person, one jail at a time. There are five, and each is harder than the last.
+$ Respect is worth more than ramen. Ramen is easier to carry.
+= part Learning the Ropes @x-pod
+What to press, where to stand, and who to say hello to first.
+# Life on the Inside
++ clock The Schedule: Doors open, doors close. Be on the right side when they do. The officers keep score.
++ bread Commissary: Soup, coffee and honey buns. Also the local currency.
++ cards War: The card game. Win a soup, win a little respect.
++ ball The Yard: Laps, hoops, pull-ups and actual sky. It is reached through the gym, at rec time.
++ letter Mail and Visits: Write home. People write back.
++ book Classes: The parole board likes a certificate. So might you.
+## Manners
+Mind your space. Walk into people and they take it personally. Run into them and they take it worse.
+# Viewing the Screen
+screen 0 This is The Big Night.
+1 11,6 Where you are: And under it, what to do next.
+2 50,7 The eye: How visible you are. Half shut is good.
+3 91,6 Dawn: When it comes, the night is over.
+4 91,10 Tries and soap: You have some of each. Not many.
+5 31,38 The way: An arrow over the thing you want.
+6 55,34 Officer: A question mark means he has heard something.
+7 89,89 Map: Dots are people. Cones are torches.
+# Using the Controller
+controls
+& Heavy punch, throw soap: In a fight it is a punch. On The Big Night it is soap.
+& Run: The floor squeaks if you run.
+# Settling a Disagreement
+screen 1 Fights are up close, and officers are already on the way.
+1 13,8 You: When it is gone, you are lying down.
+2 87,8 Them: The same, the other way about.
+3 50,7 Officers: Seconds until they arrive. Be finished, or be innocent.
+4 11,20 Hits: How many in a row.
+| Move | When |
+| Jab | Often. It is quick and it sets up everything else |
+| Heavy punch | When they have just missed |
+| Block | When their shoulder moves |
+| Dodge | When blocking will not be enough |
+# Every Key
+fig @m-remap
+| Do this | Keys |
+| Left | {Left} {A} |
+| Right | {Right} {D} |
+| Forward | {Up} {W} |
+| Back | {Down} {S} |
+| Talk, use, open | {E} {Enter} |
+| Use, or throw | {F} {X} |
+| Crouch | {C} {Ctrl} |
+| Run | {Shift} |
+| Pockets and people | {Tab} |
+| Pockets and people | {I} {J} |
+| Pause | {Escape} {P} |
+| Speed the clock up | {T} |
+- All of them can be changed under Settings.
+# Your First Day
+fig @year-1
+- The judge reads the charge. You say how you plead. **Guilty, but with feelings** is an answer.
+- They bag your belt, your shoelaces and your dignity.
+- You are in County. Say hello to your cellmate before you do anything else. You sleep six feet apart.
+- There is a list of first jobs in the corner of the screen. Do them. They are how you learn where things are.
+- Find the desk on tier one. The job board is on it, and so are the classes.
+- Be in your cell for count. It is at 11:00, and again at 16:00.
+fig @k-tab
+- In the evening, eat something, wash, and go to bed. That is one.
+$ Do not borrow from Brick.
+# The Day, Hour by Hour
+| When | What |
+| 06:30 | Doors open, and breakfast |
+| 11:00 | **Count.** In your cell, by the door |
+| Midday | Lunch, then work or class |
+| 13:00 | Rec, out in the yard |
+| 16:00 | **Count**, again |
+| 18:00 | Dinner |
+| 18:30 | Rec again |
+| Evening | The dayroom, the phone, the cards |
+| 22:00 | Lockdown |
+- If you are not in your cell at count, or at lockdown, it is a ticket.
+- Tier one is the dayroom. It has the commissary, the phone, hot water, chow, the War tables, the officers' desk, the gym and the visiting door.
+- The yard is through the gym, by the green door on the right. There are pull-up bars, laps against the clock, hoops, and actual sky.
+## On the tray
+- **Breakfast:** Oatmeal-adjacent paste, one boiled egg, a carton of milk with feelings.
+- **Breakfast:** A pancake the shape of Ohio, and juice. Mostly juice.
+- **Lunch:** Bologna sandwich, an apple, and a cookie that has seen things.
+- **Lunch:** Sack lunch: sandwich, chips, apple. The apple is the star.
+- **Dinner:** Beans, cornbread, something brown. The brown is the surprise.
+- **Dinner:** Chicken-style patty on a bun. The style is doing a lot of work.
+# Doing Time From Your Bunk
+fig @u-doTimeMenu
+A year is a long time to live one hour at a time. Lie down on your bunk, and you can let it go by.
+- A day.
+- A week.
+- Until something happens.
+Set yourself a routine first, and you will go to work and to class while the days pass.
+fig @u-routineMenu
+! Come back to it on Sundays. People outside forget you slowly, and a telephone call helps.
+# Mood, Respect and Heat
+| | Goes up when | Goes down when |
+| **Mood** | You eat, wash, talk, win at cards | You are cold, dirty, hungry or alone |
+| **Respect** | You keep your word, pay up, and stand your ground | You owe, bump, borrow or beg |
+| **Heat** | An officer sees you do something | You let him forget it |
+- Let the heat cool before you try anything.
+- A bump is an accident. A second bump, on the same man, is a conversation.
+# A Plan for the First Week
+| Day | Try |
+| 1 | **Forty-Eight Hours**, to learn the place |
+| 2 | The first jail of the Big Night |
+| 3 | One Year Inside. Get as far as your first job |
+| 4 | A class, and a letter home |
+| 5 | The Breakout |
+| 6 | The second jail |
+| 7 | Midsummer, if you can get to it |
+= part Every Way In @big-northgate
+Seven sentences, five jails, and the way out of each.
+# Seven Sentences
+## One Year Inside
+fig @year-1 right
+Intake, classification, transfers between five jails, work, classes, visits, the parole board, and the day they let you go.
+## The Big Night
+fig @m-big right
+Break out in person. Torches, tables, towers and a bar of soap. Five jails, each one harder.
+## Forty-Eight Hours
+fig @x2-pod right
+Two days, start to finish. The quickest way to learn the place.
+## One Week
+fig @k-b right
+Seven days. Long enough to owe somebody.
+## Two Weeks
+fig @big2-county right
+Fourteen days. Long enough for the crews to learn your name.
+## Straight to the Hole
+fig @x-hole right
+Three days, and the first one is in segregation. No commissary, no phone, one hour in the cage.
+## The Breakout
+fig @x-breakout right
+Side-on and in the dark: out of the cell, your things from the evidence locker, and the yard door before dawn.
+# The Five Jails
+## County, Pod C
+fig @big-county
+Concrete, orange, and a clock that is always slow.
+$ For the Big Night: Two officers on the tiers, and not much for them to trip over.
+## Riverside Gaol
+fig @big-riverside
+Victorian brick by the river. Gaslight, creaking boards, and more searches than anywhere.
+$ For the Big Night: Old wood. The boards creak, so walk, and then stand still.
+## Northgate Correctional
+fig @big-northgate
+Bright, clean and watched. Cameras on every corner: officers notice more.
+$ For the Big Night: Cameras. They do not blink. Learn which way each one is looking.
+## The Old Armoury
+fig @big-armoury
+A stone armory the state uses for holding. Cold, dark, lantern-lit. Fewer guards.
+$ For the Big Night: Dark and cold, and fewer guards than anywhere. You can hear one coming.
+## Harbour Holding
+fig @big-harbour
+A dockside warehouse turned holding unit. Crates, chain-link, sodium light. Trades are cheap and contraband is everywhere.
+$ For the Big Night: Crates to hide behind, and a floor that rattles.
+# The Big Night, Step by Step
+fig @big2-county
+Out through the tier, the dayroom, the gym and the yard. You have until dawn, a few tries, and some soap.
+- **The tier.** Your door is open. The spoon did that. Go to the stairs at the end, and stay out of the light.
+- **The dayroom.** The gym keys are on the officers' desk. Go round by the tables. You can get under one.
+- **The gym.** The bolt cutters are under the weights, on the left.
+- **The yard.** Two searchlights. They take turns. Cross when they have both just gone by.
+- **The fence.** Cut it where the wire is thin. It takes a while, and it is not a quiet job.
+## When somebody hears you
+- A question mark over his head means he has heard something. Stand still.
+- Throw a bar of soap. He goes to where it landed.
+- In a laundry cart, nobody looks, unless he watched you climb in.
+- If he has seen you, run round a corner and then stop running.
+$ Slow is quick. You have ten minutes until dawn, and that is longer than it feels.
+# The Breakout
+fig @x2-breakout
+The other way out, seen from the side, in the dark. Down the vent, into the office block, to the evidence locker for your own things, and out of the yard door.
+## Stage 1
+Out of the cell. The door “forgets” to lock. Your cellie coughs a signal. It is the cough of a man who has never been to a play.
+- Sneak out low and slow.
+- Trust the “distraction” in the next cell.
+## Stage 2
+The hard part. It is time to do it. The plan says one thing. Your heart says a rhyming thing.
+- Follow the plan exactly.
+- Improvise. Confidently.
+## Stage 3
+Outside! There is grass, and a dog, and a surprising amount of sky. Somewhere, a siren is warming up.
+- Run toward the lights.
+- Hide in the bushes until morning.
+! In the full year, somebody will come to you about a plan, about four months in. Getting ready buys you soap and second chances. If you are caught, it is 45 more days.
+# The Hole
+fig @x2-hole
+Administrative segregation. A cell of your own, all day. Meals come through the slot.
+- No commissary, no phone, one hour in the cage.
+- Do push-ups. Talk through the vent. Bang on the door, if it helps. It does not help.
+- It ends. Keep your temper, and it ends sooner.
+= part Serving the Year
+Custody, work, classes, visits, and the board.
+# How Much They Trust You
+fig @u-yearBook
+They look at your record every thirty days, and move you up or down.
+| Custody | What it means |
+| Intake | County, while they work out what to do with you. |
+| Close custody | Northgate: cameras, four officers, and very little you are allowed to do. |
+| Medium custody | Riverside or Harbour: jobs, classes, glass visits. |
+| Minimum custody | The Old Armoury: two officers, cold stone, contact visits, the good jobs. |
+| Trustee | Trusted. Extra pay, extra good time, the runner job, contact visits. |
+- Thirty clean days take four days off your year.
+- One ticket can cost more than a month of good behavior.
+# Jobs
+fig @u-jobMenu
+It goes on your books, in dollars. Do a job well and you go up a grade, twice.
+| Job | Dollars a shift | From | |
+| Tier orderly | 0.5, 0.75, 1 | Close | Mop, sweep, hand out tissue. Nobody wants it, everybody needs it. |
+| Kitchen | 1, 1.5, 2 | Medium | Four a.m. starts. You eat better than anyone. |
+| Laundry | 0.75, 1.25, 1.5 | Medium | Hot, loud, and you hear everything. |
+| Library clerk | 0.75, 1, 1.5 | Medium | Quiet. Classes go faster when you work among books. |
+| Maintenance crew | 1.25, 2, 2.75 | Minimum | Pipes, wiring and keys you are not allowed to keep. |
+| Barbershop | 1, 1.5, 2 | Minimum | Everybody comes to you eventually. Tips in soups. |
+| Trustee runner | 2, 3, 4 | Trustee | Messages, carts and errands all over the jail. The best job there is. |
+# Trustee
+fig @u-trusteeMenu
+An inmate the staff trusts to carry the keys to nothing important. It is an honor. They have a certificate and a binder.
+- **It takes** 45 days without a ticket, and 15 shifts at a job.
+- **You get** two dollars a day on your books, and one more day of good time every eight days.
+- **You lose it** for any fight at all.
+## The roadside crew
+fig @u-crewMenu
+Two mornings a week, in an orange vest, with a stick that has a claw on it. A dollar a shift and a bag lunch. Ten shifts earn you a badge.
+# Classes
+fig @u-progMenu
+Each one takes days off, and the parole board likes the certificates.
+| Class | Sessions | Days off | |
+| GED class | 24 | 20 | Reading, writing, maths. A diploma at the end. |
+| Anger management | 12 | 7 | Twelve sessions in a circle of plastic chairs. |
+| Recovery group | 16 | 10 | Coffee, stories and one day at a time. |
+| Culinary arts | 20 | 10 | Knife skills with plastic knives. A food handler card at the end. |
+| Carpentry shop | 20 | 10 | Real tools, counted twice a day. |
+| Chapel study | 10 | 5 | Sunday mornings with Preacher and a borrowed book. |
+| Re-entry class | 8 | 5 | Housing, work, how to fill in a form. For the last months. Only after day 240. |
+- All of them together take 67 days off a year.
+# Letters, Phones and Visits
+- Write. It costs a stamp and a sheet of paper.
+- The phone is in the dayroom. There is a line, and it has opinions.
+- Visits come with glass at first. When you are trusted, you get a table.
+- They will tell you the news from home. Some of it is about the roof.
+fig @u-phone
+## News from home
+- The roof held through the storm. Mostly.
+- Gas is cheaper this month. Nobody knows why.
+- The bakery on Mill Street opened again. Two loaves a family.
+- There was a wedding on our street. Everyone brought one thing.
+- They closed the bridge again. Everyone is late for everything.
+- The kids planted beans in the yard. Three came up.
+- The radio says the talks are going well. The radio always says that.
+- We traded the old bike for a sack of potatoes. Good potatoes.
+- The neighbor’s dog had puppies. Eight of them. We are keeping none. Probably.
+- The power came on for two hours on Sunday. Everyone ran a bath.
+- Somebody painted your name on the wall by the school. Nice letters.
+- The water is clean again. They say.
+# The Parole Board
+It sits on day 183, halfway through the year.
+- Bring certificates.
+- Bring a clean month. Two is better.
+- Bring somebody who will be there when you get out.
+- Have a job. It does not matter which.
+- When they ask if you are sorry, they are listening to how quickly you say it.
+$ If they say no, you still go home at the end. Everybody does.
+# Special Days
+| Day | What happens |
+| January 1. **New Year’s Day** | A paper hat on every tray. Someone counts down at noon, just to have done it. |
+| February 14. **Valentine’s Day** | Cards drawn on the backs of commissary forms go out with the mail. |
+| June 21. **Midsummer** | The longest day. The light through the high windows lasts until lockdown. |
+| October 31. **Halloween** | Somebody made a mask out of a paper plate. The officers pretend not to see. |
+| November 26. **Harvest Supper** | Turkey loaf, real gravy and a slice of pie. The whole jail goes quiet to eat. |
+| December 25. **Midwinter** | A tree made of green trays on the dayroom wall. Carols on tier 3. |
+| December 31. **New Year’s Eve** | At midnight the whole jail bangs on the bars. Nobody gets written up. |
+= part The Economy @u-shop
+Soup, and what it buys.
+# The Commissary
+fig @u-shop
+Prices are in dollars, off your books. Between yourselves, soups are money. Money is not money.
+- **Noodle aisle:** Fifty flavours. Every one of them is a soup.
+- **Meat, fish and staples:** Protein and the things that hold a meal together.
+- **Chips and snacks:** Crunch, salt and heat.
+- **Sweets:** Morale, in a wrapper.
+- **Drinks and sauces:** Coffee, creamer, drink mix and every sauce on the list.
+- **Paper and hygiene:** Stamps, paper and soap.
+| Thing | Dollars |
+| Chips | 2 |
+| Summer sausage | 4 |
+| Cheese squeeze | 3 |
+| Tortillas | 3 |
+| Honey bun | 2 |
+| Peanut butter | 3 |
+| Candy bar | 1 |
+| Instant coffee | 4 |
+| Hot sauce | 2 |
+| Stamps | 1 |
+| Soap | 1 |
+| Writing paper | 1 |
+| Tuna pouch | 3 |
+| Mackerel pouch | 3 |
+| Refried beans | 2 |
+| Instant rice | 2 |
+| Crackers | 1 |
+| Dill pickle | 1 |
+| Hot fries | 2 |
+| Pork rinds | 2 |
+| Beef jerky | 3 |
+| Oatmeal packet | 1 |
+| Coffee creamer | 1 |
+| Drink mix | 1 |
+| Hard candy | 1 |
+| Cookies | 2 |
+| Nacho chips | 2 |
+| Salsa | 2 |
+| Mayo packets | 1 |
+| Mustard packets | 1 |
+| Vienna sausages | 2 |
+| Peanuts | 1 |
+| Cereal | 2 |
+| Chocolate bar | 2 |
+| Tea bags | 1 |
+# Fifty Flavors
+Every one of them is a soup. Tick them as you eat them.
+~ Chicken
+~ Beef
+~ Shrimp
+~ Pork
+~ Chili (hot)
+~ Oriental
+~ Picante Chicken (hot)
+~ Picante Beef (hot)
+~ Lime Shrimp
+~ Hot & Spicy Chicken (hot)
+~ Hot & Spicy Beef (hot)
+~ Creamy Chicken
+~ Mushroom
+~ Vegetable
+~ Soy Sauce
+~ Roast Chicken
+~ Roast Beef
+~ Cajun Shrimp (hot)
+~ Spicy Chili Lime (hot)
+~ Habanero Lime (hot)
+~ Jalapeno Cheddar (hot)
+~ Cheddar Cheese
+~ Butter & Herb
+~ Garlic Butter
+~ Teriyaki
+~ Sesame
+~ Kimchi (hot)
+~ Miso
+~ Curry (hot)
+~ Tom Yum (hot)
+~ Lemongrass Chicken
+~ Black Pepper Beef
+~ Smoky BBQ
+~ Honey BBQ
+~ Buffalo (hot)
+~ Ranch
+~ Chili Cheese (hot)
+~ Tomato
+~ Sweet & Sour
+~ Ginger Scallion
+~ Five Spice
+~ Seafood
+~ Crab
+~ Clam Chowder
+~ Fire Dragon (hot)
+~ Ghost Pepper (hot)
+~ Bacon
+~ Sausage Gravy
+~ Turkey & Stuffing
+~ Pizza
+! Salty, in a good way. That is what they all say.
+# Cooking in the Cell
+fig @u-cookMenu
+There are 104 recipes in the cookbook. Hot water comes from the tap in the dayroom. The rest is patience.
++ bowl Spread: Crush two soups and the chips in the bag, cut the sausage in, add hot water, wrap it in a towel and wait. You need 2 ramen soup (plain), 1 chips, 1 summer sausage.
++ bowl Jail burrito: Soften the noodles, roll them up with cheese in a tortilla, press it under a book. You need 1 tortillas, 1 ramen soup (plain), 1 cheese squeeze.
++ bowl Honey bun cake: Press the buns flat in a bowl, ice them with peanut butter and the melted candy bar. You need 2 honey bun, 1 peanut butter, 1 candy bar.
++ bowl Hot coffee: Strong enough to stand a spoon in. Mind the spoon. You need 1 instant coffee.
+$ Cook for two. It is the quickest way to make a friend in here.
+# The Cookbook
+Everything else, in chapters. Tick them as you make them.
+## Spreads
+~ **Fire Spread:** 2 hot soup, hot fries, summer sausage
+~ **Seafood Spread:** 2 seafood soup, tuna pouch, crackers
+~ **Cheesy Spread:** 2 cheesy soup, cheese squeeze, nacho chips
+~ **Meat Lover’s Spread:** 2 meaty soup, summer sausage, beef jerky, vienna sausages
+~ **Garden Spread:** 2 soup, any flavor, dill pickle, salsa
+~ **Holiday Spread:** turkey & Stuffing ramen, soup, any flavor, summer sausage, chips
+~ **Chili Spread:** 2 chili ramen, refried beans, cheese squeeze
+~ **Breakfast Spread:** soup, any flavor, summer sausage, bread (from chow), butter pat (from chow)
+~ **Tuna Melt Spread:** 2 soup, any flavor, tuna pouch, cheese squeeze
+~ **Mackerel Rice Spread:** instant rice, mackerel pouch, hot soup
+~ **Kimchi Bowl Spread:** kimchi ramen, instant rice, tuna pouch
+~ **Big Table Spread:** 4 soup, any flavor, 2 chips, summer sausage, cheese squeeze, refried beans
+## Burritos and wraps
+~ **Tuna Burrito:** tortillas, tuna pouch, mayo packets, dill pickle
+~ **Bean and Cheese Burrito:** tortillas, refried beans, cheese squeeze
+~ **Chili Cheese Burrito:** tortillas, chili ramen, cheese squeeze
+~ **Mackerel Wrap:** tortillas, mackerel pouch, instant rice, hot soup
+~ **Sausage Breakfast Wrap:** tortillas, summer sausage, cheese squeeze
+~ **Pizza Burrito:** tortillas, pizza ramen, summer sausage, cheese squeeze
+~ **Crunch Wrap:** tortillas, nacho chips, refried beans, salsa
+~ **Pork Rind Taco:** tortillas, pork rinds, salsa, cheese squeeze
+~ **Vienna Roll-up:** tortillas, vienna sausages, mustard packets
+~ **Jerky Wrap:** tortillas, beef jerky, cheese squeeze, hot sauce
+~ **Rice Burrito:** tortillas, instant rice, refried beans, hot sauce
+~ **Seafood Burrito:** tortillas, seafood soup, tuna pouch
+## Bowls
+~ **Hot Pot:** 2 hot soup, vienna sausages, instant rice
+~ **Miso Tuna Bowl:** miso ramen, tuna pouch
+~ **Curry Rice:** curry ramen, instant rice
+~ **Tom Yum Shrimp:** tom Yum ramen, seafood soup
+~ **Chicken and Rice:** chicken ramen, instant rice
+~ **Pod Pho:** beef ramen, dill pickle, hot sauce
+~ **Chowder Bowl:** clam Chowder ramen, crackers
+~ **Cheesy Noodles:** soup, any flavor, cheese squeeze
+~ **Garlic Butter Noodles:** garlic Butter ramen, butter pat (from chow)
+~ **Bacon Mac:** bacon ramen, cheese squeeze
+~ **Ramen Carbonara:** soup, any flavor, summer sausage, cheese squeeze, milk carton (from chow)
+~ **Fire Dragon Challenge:** fire Dragon ramen, ghost Pepper ramen, hot sauce
+~ **Teriyaki Rice Bowl:** teriyaki ramen, instant rice, vienna sausages
+~ **Crab Rangoon Bowl:** crab ramen, cheese squeeze, crackers
+~ **Sweet and Sour Pork:** sweet & Sour ramen, pork ramen
+~ **Buffalo Ranch Noodles:** buffalo ramen, ranch ramen
+## Chips and snacks
+~ **Chili Cheese Nachos:** nacho chips, cheese squeeze, refried beans
+~ **Hot Fry Pickle:** dill pickle, hot fries
+~ **Pickle Pop:** dill pickle, drink mix
+~ **Tuna Crackers:** tuna pouch, crackers, mayo packets
+~ **Nacho Supreme:** nacho chips, tuna pouch, salsa, cheese squeeze
+~ **Pork Rind Nachos:** pork rinds, cheese squeeze, salsa
+~ **Trail Mix:** peanuts, candy bar, cereal
+~ **Ramen Crunch:** soup, any flavor, hot sauce
+~ **Jerky and Cheese:** beef jerky, cheese squeeze, crackers
+~ **Vienna Bites:** vienna sausages, mustard packets, crackers
+~ **Mustard Pickle Chips:** chips, mustard packets, dill pickle
+~ **Salsa Rice:** instant rice, salsa
+## Cakes and sweets
+~ **Cookie Cake:** 2 cookies, peanut butter
+~ **Cereal Bars:** cereal, peanut butter, sugar packets (from chow)
+~ **Peanut Butter Cups:** peanut butter, 2 candy bar
+~ **Pod Cheesecake:** cookies, coffee creamer, drink mix
+~ **Candy Pudding:** 2 hard candy, coffee creamer
+~ **Oatmeal Cookies:** oatmeal packet, peanut butter, sugar packets (from chow)
+~ **Honey Bun Sandwich:** honey bun, peanut butter, jelly packet (from chow)
+~ **Birthday Cake:** 2 honey bun, cookies, candy bar, coffee creamer
+~ **Chocolate Pie:** cookies, chocolate bar, coffee creamer
+~ **Apple Crumble:** apple (from chow), oatmeal packet, sugar packets (from chow)
+~ **Jelly Roll:** bread (from chow), jelly packet (from chow), sugar packets (from chow)
+~ **Sweet Rice:** instant rice, sugar packets (from chow), milk carton (from chow)
+~ **Crispy Squares:** cereal, 2 hard candy
+~ **Cinnamon Toast:** bread (from chow), butter pat (from chow), sugar packets (from chow)
+~ **Peanut Brittle:** peanuts, 2 hard candy
+~ **Chocolate Peanut Clusters:** chocolate bar, peanuts
+## Drinks
+~ **Mocha:** instant coffee, chocolate bar, coffee creamer
+~ **Hot Chocolate:** chocolate bar, coffee creamer
+~ **Iced Coffee:** instant coffee, coffee creamer, sugar packets (from chow)
+~ **Jailhouse Latte:** instant coffee, milk carton (from chow), sugar packets (from chow)
+~ **Fruit Punch:** drink mix, sugar packets (from chow)
+~ **Spicy Broth:** hot soup, hot sauce
+~ **Peanut Butter Shake:** peanut butter, milk carton (from chow), sugar packets (from chow)
+~ **Candy Tea:** 2 hard candy, tea bags
+~ **Breakfast Shake:** oatmeal packet, milk carton (from chow), sugar packets (from chow)
+~ **Lemon Drop:** hard candy, drink mix
+## Breakfast
+~ **Peanut Butter Oatmeal:** oatmeal packet, peanut butter
+~ **Sweet Oatmeal:** oatmeal packet, sugar packets (from chow), milk carton (from chow)
+~ **Biscuits and Gravy:** sausage Gravy ramen, bread (from chow)
+~ **Toast and Jelly:** bread (from chow), jelly packet (from chow), butter pat (from chow)
+~ **Morning Bowl:** instant rice, summer sausage, cheese squeeze
+~ **Cereal and Milk:** cereal, milk carton (from chow)
+~ **Honey Bun French Toast:** honey bun, milk carton (from chow), butter pat (from chow)
+~ **Apple Oats:** oatmeal packet, apple (from chow)
+## Sauces and sides
+~ **Hot Sauce Mayo:** hot sauce, mayo packets
+~ **Nacho Cheese Sauce:** cheese squeeze, coffee creamer
+~ **Pickle Salsa:** dill pickle, salsa
+~ **Garlic Butter:** butter pat (from chow), garlic Butter ramen
+~ **Pickle Relish:** dill pickle, mustard packets
+~ **Chili Paste:** chili ramen, hot sauce
+~ **Peanut Sauce:** peanut butter, hot sauce, sugar packets (from chow)
+~ **BBQ Sauce:** smoky BBQ ramen, hot sauce, sugar packets (from chow)
+## Feasts
+~ **Pod Pizza:** tortillas, pizza ramen, cheese squeeze, summer sausage, salsa
+~ **Chow Mein:** soy Sauce ramen, vienna sausages, dill pickle
+~ **Ramen Burger:** 2 soup, any flavor, beef jerky, cheese squeeze, bread (from chow)
+~ **Fried Rice:** instant rice, soy Sauce ramen, summer sausage
+~ **Ramen Lasagna:** 3 soup, any flavor, 2 cheese squeeze, summer sausage, salsa
+~ **Release Day Feast:** 3 soup, any flavor, summer sausage, tuna pouch, cheese squeeze, chips, cookies
+# Contraband
+fig @u-workbench
+Things that you are not supposed to have. There are a thousand of them, and nobody has them all.
+- **Parts** come first. Scrounge at the workbench by your bunk, twice a day, or trade for them. Everybody carries something different each day.
+- Some things take days to finish. They go on by themselves in your locker, even while you skip time.
+- It is safer in your locker than in your pocket. A hiding hole halves what a search will find.
+- A book under **Records** counts everything that you have ever had.
+- Officers search. Riverside searches most.
+- A clean pass brings the heat down.
+| Sort | Worth about | |
+| Smokes | 4 | Rolled on a Bible-thin page, sold by the stick. |
+| Hooch | 6 | Goes into the locker as a bag of nothing. The longer you leave it, the better it gets, and the more it smells. |
+| Wake-ups | 3 | For people who would rather not be asleep for this. |
+| Card decks | 5 | Fifty-two reasons to be in debt. |
+| Dice | 3 | Rattle them in a cup with a sock in it. |
+| Betting slips | 3 | Somebody on tier two is running a book. Pays, or does not, when you cash it. |
+| Ink | 4 | A thimble of color. Skin work needs one. |
+| Tattoo flash | 5 | A drawing to wear. Use it with a cap of ink. |
+| Gadgets | 9 | Anything with a battery in it is against the rules. |
+| Magazines | 4 | Handed cell to cell until the staples give out. |
+| Threads | 5 | State issue, improved. |
+| Cologne and grooming | 3 | Smelling like somewhere else is worth a lot in here. |
+| Carvings | 4 | Hours and hours, and then a thing that was not there before. |
+| Kitchen contraband | 4 | Left the kitchen in somebody’s sock. |
+| Bootleg candy | 2 | Boiled down, colored and cut with a library card. |
+| Passes and favors | 6 | A piece of paper that makes an officer look at something else. |
+| Lucky charms | 4 | They do not work. Everyone has one. |
+| Parts | 1 | What everything else is made out of. |
+# War
+The card game. Ask anybody at the tables.
+- You each turn over a card. The high one wins.
+- If they are the same, it is war. More cards, and more soup.
+- There is no skill in it at all. That is why the arguments last so long.
+- Bet one soup until you know somebody.
+# Fights
+They start with a bump. Short tempers may swing the first time. Anybody will, if you keep on doing it. A few hours put it right.
+| Key | What it does |
+| {E}, or click | Jab |
+| {F} | Heavy punch |
+| Hold {C} | Block |
+| {Space} | Dodge |
+- A red ring means that he is winding up. Block it, or dodge it and hit back.
+- Officers are always on their way. Be finished before they arrive, or it is a ticket, and perhaps the Hole.
+- You can turn fights down, or off, in Settings.
+# The Four Crews
+## Table One
+Big Roscoe’s card table: the money on the pod.
+- **To get in:** Win a game of War at the tables.
+- **What you get:** Win a soup extra at War, and Roscoe plays you sooner.
+## The Store
+Ledger’s traders. If it exists, they can get it.
+- **To get in:** Bring Ledger two instant coffees.
+- **What you get:** Better prices on every trade.
+## The Collectors
+Brick and his muscle. Rent, debts, respect.
+- **To get in:** Collect a soup from someone who owes Brick.
+- **What you get:** No rent, and people think twice before a scuffle with you.
+## The Chapel
+Preacher’s people. Work, peace, and stamps.
+- **To get in:** Calm someone angry, or finish the mop job.
+- **What you get:** Officer heat cools twice as fast, and anger with you cools faster.
+! You do not have to join anybody. Some people do the whole year on their own two feet.
+= part Everybody Inside @m-who
+A hundred people, what they are in for, and how to talk to them.
+# Who Is Going In?
+fig @m-who
+You can be any one of the hundred. The other ninety-nine will be there when you arrive.
+- **Easy-going** people let the first bump go. **Touchy** ones do not.
+- **Quick** gets you out of a corner. **Strong** gets you out of a corner the other way.
+- **Quiet** is for the Big Night.
+# The Hundred
+## Big Roscoe
+fig @who-0 right
+**Roscoe Tibbs**, 49, card-room owner.
+In for peeling off a canceled stamp and using it again. “Cards do not care who your lawyer is.”
+- Easy-going. Quick: low. Strong: good. Quiet: fair.
+## Ledger
+fig @who-1 right
+**Simon Ledgerwood**, 44, bookkeeper.
+In for mailing someone a beer. “Everything has a price. I just write it down.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Brick
+fig @who-2 right
+**Bernard “Brick” Kowalczyk**, 38, demolition man.
+In for mailing restricted lockpicking tools. “Rent is due.”
+- Short fuse. Quick: low. Strong: very good. Quiet: fair.
+## Preacher
+fig @who-3 right
+**Isaiah Monroe**, 61, street preacher.
+In for starting your own letter-delivery service. “Every door in here opens one day. Both ways.”
+- Calm. Quick: low. Strong: low. Quiet: fair.
+## Old Sully
+fig @who-4 right
+**Patrick Sullivan**, 72, retired safecracker.
+In for quitting your mail route midway. “I have done more time than that clock.”
+- Calm. Quick: very low. Strong: very low. Quiet: fair.
+## Moose
+fig @who-5 right
+**Maurice Lafleur**, 33, lumberjack.
+In for bringing letters aboard a mail ship outside the mail. “I do not fit the bunk. The bunk knows it.”
+- Easy-going. Quick: very low. Strong: very good. Quiet: fair.
+## Twitch
+fig @who-6 right
+**Tyler Dunn**, 24, drag racer.
+In for delivering letters on the side as a mail carrier. “Can you hear that? That buzzing? It is the lights. It is always the lights.”
+- Short fuse. Quick: very good. Strong: low. Quiet: good.
+## Professor
+fig @who-7 right
+**Alan Whitcombe**, 57, chemistry teacher.
+In for swiping a customer’s newspaper as a postal worker. “Technically, it was a distillation exercise.”
+- Calm. Quick: low. Strong: very low. Quiet: fair.
+## Dice
+fig @who-8 right
+**Dante Rivers**, 29, street hustler.
+In for mailing banned animals or plant pests. “Call it in the air.”
+- Easy-going. Quick: good. Strong: fair. Quiet: good.
+## Cornbread
+fig @who-9 right
+**Calvin Beecher**, 41, pitmaster.
+In for pawning stamps as a postal worker. “They call this beans. My grandmother would sue.”
+- Easy-going. Quick: low. Strong: good. Quiet: fair.
+## Ghost
+fig @who-10 right
+**Gavin Holt**, 27, burglar.
+In for mailing writings that advocate treason. “You did not see me.”
+- Calm. Quick: very good. Strong: low. Quiet: good.
+## Sparky
+fig @who-11 right
+**Luis Ortega**, 35, electrician.
+In for wearing a mail carrier uniform without authority. “I can fix that. I can also make it worse.”
+- Easy-going. Quick: fair. Strong: fair. Quiet: fair.
+## Bishop
+fig @who-12 right
+**Nathan Bishop**, 46, chess hustler.
+In for falsely labeling your vehicle as a mail carrier. “You moved too fast. People do.”
+- Easy-going. Quick: low. Strong: fair. Quiet: fair.
+## Rooster
+fig @who-13 right
+**Earl Haskins**, 53, farmer.
+In for serving on a privateer against a friendly nation. “I get up at four. So does everybody near me.”
+- Short fuse. Quick: fair. Strong: fair. Quiet: fair.
+## Tank
+fig @who-14 right
+**Terrell Boone**, 31, linebacker.
+In for a U.S. citizen committing piracy under a foreign commission. “The machine started it.”
+- Touchy. Quick: fair. Strong: very good. Quiet: fair.
+## Pockets
+fig @who-15 right
+**Finn Gallagher**, 22, pickpocket.
+In for a sailor attacking his commander to stop him defending the ship. “Check your pockets. Kidding. Check them though.”
+- Calm. Quick: very good. Strong: very low. Quiet: good.
+## Doc
+fig @who-16 right
+**Howard Pruitt**, 63, veterinarian.
+In for knowingly corresponding with pirates. “I am good with bites.”
+- Calm. Quick: very low. Strong: low. Quiet: fair.
+## Diesel
+fig @who-17 right
+**Dmitri Volkov**, 40, trucker.
+In for showing a false light to wreck a ship. “Eighteen wheels. Now I walk in a circle.”
+- Touchy. Quick: low. Strong: very good. Quiet: fair.
+## Noodles
+fig @who-18 right
+**Kenji Mori**, 30, ramen cook.
+In for receiving pirate loot. “Two packs, half the powder, one egg. Trust me.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Hollywood
+fig @who-19 right
+**Brent Castellane**, 36, stuntman.
+In for coming ashore from a pirate ship to commit robbery. “Do you want the story or the director’s cut?”
+- Easy-going. Quick: good. Strong: fair. Quiet: good.
+## Crank
+fig @who-20 right
+**Walter Crandall**, 58, mechanic.
+In for shanghaiing a sailor. “Do not touch my stool.”
+- Short fuse. Quick: low. Strong: fair. Quiet: fair.
+## Smiley
+fig @who-21 right
+**Samuel Oduya**, 34, street musician.
+In for a captain abandoning a sailor in a foreign port. “They can lock up the guitar. They cannot lock up the tune.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Razor
+fig @who-22 right
+**Ray Zimmerman**, 45, barber.
+In for a sailor endangering the ship through drunkenness. “Sit still. That is all I ask of anyone.”
+- Touchy. Quick: good. Strong: low. Quiet: good.
+## Peanut
+fig @who-23 right
+**Percy Nutt**, 26, ballpark vendor.
+In for inciting a mutiny. “He was out. Everyone saw he was out.”
+- Easy-going. Quick: good. Strong: low. Quiet: good.
+## Hawk
+fig @who-24 right
+**Henry Blackwood**, 50, game warden.
+In for boarding an arriving ship before it’s moored. “I can see the car park from tier five. I counted the cars.”
+- Easy-going. Quick: fair. Strong: fair. Quiet: fair.
+## Tiny
+fig @who-25 right
+**Tobias Grunwald**, 37, piano mover.
+In for carrying explosives on a ship with steerage passengers. “Sorry. Was that your foot?”
+- Calm. Quick: very low. Strong: very good. Quiet: fair.
+## Flash
+fig @who-26 right
+**Marcus Bell**, 23, sprinter.
+In for running an offshore gambling ship. “They only caught me because I stopped for a sandwich.”
+- Touchy. Quick: very good. Strong: low. Quiet: good.
+## Gravy
+fig @who-27 right
+**Gordon Avery**, 47, diner cook.
+In for cutting public trees for turpentine. “Everything is better with gravy. Even court.”
+- Easy-going. Quick: very low. Strong: good. Quiet: fair.
+## Static
+fig @who-28 right
+**Leon Marsh**, 39, radio pirate.
+In for removing a government survey marker. “This is Static, live from tier whatever.”
+- Easy-going. Quick: fair. Strong: low. Quiet: fair.
+## Wrench
+fig @who-29 right
+**Oscar Delgado**, 42, plumber.
+In for interfering with a federal surveyor. “That tap has dripped for nine days. I count it.”
+- Touchy. Quick: low. Strong: good. Quiet: fair.
+## Cricket
+fig @who-30 right
+**Elliot Vane**, 20, skateboarder.
+In for rigging a public land auction. “I landed it. Nobody ever asks if I landed it.”
+- Easy-going. Quick: very good. Strong: very low. Quiet: good.
+## Bulldog
+fig @who-31 right
+**Bruno Marchetti**, 48, bouncer.
+In for breaking a public-land fence to let cattle in. “You are on the list. The other list.”
+- Short fuse. Quick: low. Strong: very good. Quiet: fair.
+## Shakes
+fig @who-32 right
+**Wendell Price**, 55, bartender.
+In for leaving a campfire unattended on federal land. “Nerves. Always had them. Spill a little, pour a little.”
+- Easy-going. Quick: low. Strong: low. Quiet: fair.
+## Cobra
+fig @who-33 right
+**Corey Braddock**, 32, snake handler.
+In for hunting wild horses by aircraft. “She was asleep. The bus panicked, not her.”
+- Touchy. Quick: good. Strong: fair. Quiet: good.
+## Buttons
+fig @who-34 right
+**Benjamin Ashe**, 67, tailor.
+In for issuing a counterfeit government weather forecast. “That hem is a crime. I would know.”
+- Calm. Quick: very low. Strong: very low. Quiet: fair.
+## Mack
+fig @who-35 right
+**Mackenzie Stroud**, 44, dock foreman.
+In for a federal employee faking crop reports. “Nobody lost it. It was resting.”
+- Touchy. Quick: low. Strong: good. Quiet: fair.
+## Jukebox
+fig @who-36 right
+**Jerome Tate**, 51, jingle writer.
+In for fencing off public land as your own. “I have a song for that. I have a song for all of it.”
+- Calm. Quick: low. Strong: low. Quiet: fair.
+## Lucky
+fig @who-37 right
+**Lucas Byrne**, 28, gambler.
+In for keeping a migratory bird’s feather. “Tomorrow. Tomorrow is my day.”
+- Easy-going. Quick: fair. Strong: low. Quiet: fair.
+## Switch
+fig @who-38 right
+**Simon Wick**, 25, con artist.
+In for rolling rocks down a national park hillside. “Lovely boat. Had one just like it.”
+- Easy-going. Quick: good. Strong: low. Quiet: good.
+## Hammer
+fig @who-39 right
+**Hamish McRae**, 43, blacksmith.
+In for letting your pet be unreasonably noisy in a national park. “It was a warning horseshoe.”
+- Short fuse. Quick: low. Strong: very good. Quiet: fair.
+## Beans
+fig @who-40 right
+**Bartholomew Finch**, 30, coffee roaster.
+In for scattering ashes in a national park without permission. “Day twelve without real coffee. I can hear colors.”
+- Touchy. Quick: good. Strong: low. Quiet: good.
+## Saint
+fig @who-41 right
+**Santiago Cruz**, 36, roofer.
+In for defacing a banknote so it can’t be reissued. “My boy turns six in March. I will be there in March.”
+- Calm. Quick: fair. Strong: fair. Quiet: fair.
+## Yardbird
+fig @who-42 right
+**Franklin Yardley**, 59, saxophone player.
+In for melting pennies or nickels for the metal. “Three in the morning is when the note is right.”
+- Easy-going. Quick: very low. Strong: low. Quiet: fair.
+## Frosty
+fig @who-43 right
+**Fabian Frost**, 33, ice cream man.
+In for issuing homemade tokens as money. “He had the chimes on MY street.”
+- Touchy. Quick: fair. Strong: fair. Quiet: fair.
+## Gator
+fig @who-44 right
+**Gabriel Thibodeaux**, 40, swamp guide.
+In for circulating a defunct corporation’s notes. “It was a nice pool. He liked it.”
+- Easy-going. Quick: fair. Strong: good. Quiet: fair.
+## Domino
+fig @who-45 right
+**Darnell Minor**, 27, pizza courier.
+In for burning a U.S. flag. “One. I bumped ONE.”
+- Easy-going. Quick: very good. Strong: low. Quiet: good.
+## Grumps
+fig @who-46 right
+**Gerald Umpleby**, 70, postmaster.
+In for putting an ad on a flag in Washington, D.C.. “No.”
+- Short fuse. Quick: very low. Strong: very low. Quiet: fair.
+## Kicks
+fig @who-47 right
+**Kiran Desai**, 24, sneaker reseller.
+In for using the Great Seal to imply government approval. “Those slides are a size too big. I can help with that.”
+- Easy-going. Quick: good. Strong: low. Quiet: good.
+## Anvil
+fig @who-48 right
+**Anders Lindgren**, 39, ironworker.
+In for using the Red Cross emblem without permission. “View was good. Worth it.”
+- Touchy. Quick: low. Strong: very good. Quiet: fair.
+## Maps
+fig @who-49 right
+**Martin Aldous Peake**, 54, surveyor.
+In for wearing a friendly nation’s military uniform to deceive. “Forty-one steps to the phones. Thirty-nine if you cut the corner.”
+- Calm. Quick: low. Strong: low. Quiet: fair.
+## Socks
+fig @who-50 right
+**Sean O’Keefe**, 29, laundromat owner.
+In for making or reselling veterans' group badges without permission. “Where do they go? I know where they go.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Torch
+fig @who-51 right
+**Theo Archer**, 31, fire juggler.
+In for using the FBI’s name to imply its endorsement. “In hindsight, the location.”
+- Touchy. Quick: good. Strong: fair. Quiet: good.
+## Biscuit
+fig @who-52 right
+**Barnaby Crisp**, 45, baker.
+In for removing a country-of-origin mark to hide it. “A dozen is thirteen. I learned that late.”
+- Calm. Quick: very low. Strong: fair. Quiet: fair.
+## Viper
+fig @who-53 right
+**Victor Pereira**, 34, motorcycle racer.
+In for willfully mislabeling fabric. “Ask me about the bike. Do not ask me about the corner.”
+- Touchy. Quick: very good. Strong: fair. Quiet: good.
+## Pops
+fig @who-54 right
+**Otis Freeman**, 68, boxing trainer.
+In for willfully mislabeling fur. “Hands up, chin down. Best advice there is, in or out.”
+- Easy-going. Quick: low. Strong: fair. Quiet: fair.
+## Jinx
+fig @who-55 right
+**Jasper Inkley**, 22, apprentice magician.
+In for selling pet turtles with shells under 4 inches. “The trick is I cannot tell you where it is. Really. I cannot.”
+- Easy-going. Quick: good. Strong: very low. Quiet: good.
+## Rhino
+fig @who-56 right
+**Ronan Hines**, 35, rugby prop.
+In for selling “peanut butter” that’s under 90% peanuts. “I go forward. It is the only gear.”
+- Short fuse. Quick: low. Strong: very good. Quiet: fair.
+## Whisper
+fig @who-57 right
+**Wesley Purdue**, 41, librarian.
+In for private diplomacy with a foreign government (Logan Act). “Shh.”
+- Calm. Quick: low. Strong: very low. Quiet: fair.
+## Cash
+fig @who-58 right
+**Cassius Hale**, 38, pawnbroker.
+In for using the Army as police (Posse Comitatus Act). “I can give you two soups. Two and a half if you stop talking.”
+- Easy-going. Quick: fair. Strong: fair. Quiet: fair.
+## Pickles
+fig @who-59 right
+**Pascal Lemaire**, 49, deli owner.
+In for polling troops about how they’ll vote. “They were mostly pickles.”
+- Easy-going. Quick: low. Strong: fair. Quiet: fair.
+## Zip
+fig @who-60 right
+**Zachary Pryor**, 21, bike messenger.
+In for a candidate promising jobs for support. “I was late. The parade was slow.”
+- Touchy. Quick: very good. Strong: very low. Quiet: good.
+## Boomer
+fig @who-61 right
+**Boris Meredith**, 46, fireworks seller.
+In for giving a candidate a list of people on relief for political use. “WHAT? Speak up. Fireworks.”
+- Touchy. Quick: low. Strong: good. Quiet: fair.
+## Cashew
+fig @who-62 right
+**Casimir Nowak**, 33, squirrel rehabilitator.
+In for accepting a commission to fight a friendly nation. “Somebody is feeding them. I hope somebody is feeding them.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Link
+fig @who-63 right
+**Lincoln Achebe**, 37, locksmith.
+In for arming a ship against a friendly nation. “That lock? Four seconds. I am only saying.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Bruiser
+fig @who-64 right
+**Bradley Usher**, 30, amateur wrestler.
+In for violating a safe-conduct pass. “From the top rope! What top rope? Any top rope.”
+- Short fuse. Quick: fair. Strong: very good. Quiet: fair.
+## Sleepy
+fig @who-65 right
+**Stanley Pell**, 52, night watchman.
+In for failing to register certain subversive organizations. “Hm? Is it count?”
+- Calm. Quick: very low. Strong: fair. Quiet: fair.
+## Ace
+fig @who-66 right
+**Asa Calloway**, 43, card dealer.
+In for advocating the government’s overthrow (Smith Act). “Nobody has ever proved which sleeve.”
+- Easy-going. Quick: good. Strong: low. Quiet: good.
+## Taco
+fig @who-67 right
+**Tomas Quintero**, 28, food truck cook.
+In for knowing about treason and not reporting it. “Best corner in the city. Worth every ticket.”
+- Calm. Quick: fair. Strong: fair. Quiet: fair.
+## Splinter
+fig @who-68 right
+**Spencer Lind**, 50, carpenter.
+In for striking as a federal employee. “Nobody was hurt. The cake was hurt.”
+- Easy-going. Quick: low. Strong: fair. Quiet: fair.
+## Bolt
+fig @who-69 right
+**Blake Olten**, 26, electrics thief.
+In for broadcasting profanity over the radio. “Do you know what is in that wall? I know what is in that wall.”
+- Touchy. Quick: very good. Strong: low. Quiet: good.
+## Magpie
+fig @who-70 right
+**Mateo Pires**, 32, antiques dealer.
+In for destroying a draft card. “Ooh. Where did you get that?”
+- Calm. Quick: good. Strong: very low. Quiet: good.
+## Coach
+fig @who-71 right
+**Curtis Oakley**, 56, basketball coach.
+In for spooking pigeons. “Box out! You have to box OUT!”
+- Touchy. Quick: low. Strong: fair. Quiet: fair.
+## Rusty
+fig @who-72 right
+**Russell Tyne**, 48, scrap dealer.
+In for swapping colored margarine for butter at a restaurant when the diner didn’t order it. “It was only a small statue.”
+- Touchy. Quick: low. Strong: good. Quiet: fair.
+## Echo
+fig @who-73 right
+**Ezekiel Cole**, 24, beatboxer.
+In for giving state inmates, patients or students margarine in place of butter. “Boots, cats. Boots, cats. Sorry. Habit.”
+- Calm. Quick: good. Strong: very low. Quiet: good.
+## Stretch
+fig @who-74 right
+**Solomon Reach**, 29, basketball player.
+In for working the national anthem into a medley in public. “The ceiling in here is low. I have checked.”
+- Calm. Quick: good. Strong: fair. Quiet: good.
+## Mumbles
+fig @who-75 right
+**Murray Bledsoe**, 60, auctioneer.
+In for insulting the state flag. “Mm hm mm hm two soups do I hear three.”
+- Easy-going. Quick: very low. Strong: low. Quiet: fair.
+## Fuse
+fig @who-76 right
+**Felix Huseby**, 34, demolition engineer.
+In for dueling. “Right street. Right number. Wrong city.”
+- Short fuse. Quick: fair. Strong: fair. Quiet: fair.
+## Chips
+fig @who-77 right
+**Charles Ippolito**, 41, casino host.
+In for racing your horse on a public road. “House always wins. I was not the house.”
+- Easy-going. Quick: low. Strong: fair. Quiet: fair.
+## Muddy
+fig @who-78 right
+**Marvin Waters**, 57, harmonica player.
+In for dueling. “Low and slow. That is how you do a year.”
+- Calm. Quick: low. Strong: low. Quiet: fair.
+## Scooter
+fig @who-79 right
+**Scott Eversole**, 23, delivery rider.
+In for eating a frog that died in a jumping contest. “It had indicators. I used them.”
+- Easy-going. Quick: very good. Strong: low. Quiet: good.
+## Granite
+fig @who-80 right
+**Graham Knight**, 45, quarryman.
+In for flying a red flag as a sign of disloyalty. “Mm.”
+- Touchy. Quick: very low. Strong: very good. Quiet: fair.
+## Duke
+fig @who-81 right
+**Dukagjin Berisha**, 39, boxing promoter.
+In for unmarried couples living together. “Picture it. You and him. Saturday. Twenty soups a seat.”
+- Touchy. Quick: low. Strong: good. Quiet: fair.
+## Ziggy
+fig @who-82 right
+**Zbigniew Wrona**, 36, accordion player.
+In for teaching polygamy. “It still played. Mostly.”
+- Calm. Quick: fair. Strong: low. Quiet: fair.
+## Parsley
+fig @who-83 right
+**Peter Arsley**, 47, market gardener.
+In for cussing in public near at least two people. “The yard gets six hours of sun. Such a waste.”
+- Calm. Quick: low. Strong: low. Quiet: fair.
+## Knuckles
+fig @who-84 right
+**Nicholas Ulm**, 33, bare-knuckle fighter.
+In for milking somebody else’s cow. “I do not start. Ask anyone I finished.”
+- Short fuse. Quick: good. Strong: very good. Quiet: good.
+## Tick
+fig @who-85 right
+**Tariq Sabry**, 42, watchmaker.
+In for having a second child out of wedlock. “That clock is four minutes slow. Four minutes, every day.”
+- Calm. Quick: low. Strong: very low. Quiet: fair.
+## Bananas
+fig @who-86 right
+**Barrett Ansell**, 27, zoo keeper.
+In for cheating on your spouse. “They voted to leave. I respected it.”
+- Easy-going. Quick: good. Strong: low. Quiet: good.
+## Judge
+fig @who-87 right
+**Julius Whitaker**, 64, paralegal.
+In for cursing God. “Objection. No? Nobody? Fine.”
+- Easy-going. Quick: very low. Strong: low. Quiet: fair.
+## Slim
+fig @who-88 right
+**Silas Limbaugh**, 35, rodeo rider.
+In for playing the national anthem as dance music. “Eight seconds. I can do anything for eight seconds.”
+- Touchy. Quick: good. Strong: fair. Quiet: good.
+## Puddles
+fig @who-89 right
+**Paul Uddin**, 31, swimming instructor.
+In for cannibalism. “It was thirty-six degrees. Look me in the eye.”
+- Calm. Quick: fair. Strong: fair. Quiet: fair.
+## Wolf
+fig @who-90 right
+**Wolfgang Reuter**, 52, long-haul sailor.
+In for falsely calling a woman unchaste. “The sea does not have a count.”
+- Touchy. Quick: low. Strong: good. Quiet: fair.
+## Nickels
+fig @who-91 right
+**Nikolai Petrov**, 48, arcade owner.
+In for printing gossip about someone’s immorality without naming them. “One in forty. That is generous for a claw.”
+- Easy-going. Quick: low. Strong: fair. Quiet: fair.
+## Trigger
+fig @who-92 right
+**Trevor Eggers**, 25, paintball champion.
+In for making derogatory statements about a bank. “Washable. It was WASHABLE.”
+- Short fuse. Quick: very good. Strong: low. Quiet: good.
+## Sugar
+fig @who-93 right
+**Sullivan Garr**, 44, candy maker.
+In for putting a hypnotized person on display. “Sweet dreams, tier. Somebody has to say it.”
+- Calm. Quick: very low. Strong: fair. Quiet: fair.
+## Compass
+fig @who-94 right
+**Conrad Passmore**, 66, tour guide.
+In for x-raying feet to fit shoes. “If you look to your left, you will see a wall.”
+- Calm. Quick: low. Strong: very low. Quiet: fair.
+## Fidget
+fig @who-95 right
+**Francis Idget**, 21, locksmith’s apprentice.
+In for letting out a public building that breaks the outward-opening door rule. “What does this do? What does this one do?”
+- Touchy. Quick: very good. Strong: very low. Quiet: good.
+## Meatball
+fig @who-96 right
+**Marco Balestra**, 37, wedding singer.
+In for sending unwanted pizzas to harass someone. “I loved them all. The law does not count that.”
+- Easy-going. Quick: low. Strong: good. Quiet: fair.
+## Rocket
+fig @who-97 right
+**Rohan Keane**, 26, parkour runner.
+In for bear wrestling. “I could get up there. To the rail. I will not. I could.”
+- Easy-going. Quick: very good. Strong: fair. Quiet: good.
+## Marbles
+fig @who-98 right
+**Magnus Arble**, 62, toy maker.
+In for putting up a billboard. “Every one of them rolled the right way.”
+- Calm. Quick: very low. Strong: low. Quiet: fair.
+## Iron Mike
+fig @who-99 right
+**Michael Ferro**, 50, powerlifter.
+In for holding a greased-pig contest. “Spot me. No, really, stand there, it helps.”
+- Touchy. Quick: very low. Strong: very good. Quiet: fair.
+= part The Law Library @u-lawLibrary
+Your rights, your lawyer, and a hundred things that it is illegal to do.
+# Going to Court
+fig @u-lawLibrary
+- Read in the library, and you may find something. File it.
+- Your lawyer takes it to a hearing. Some lawyers are better than others.
+- If it works, days come off. If it does not, you have learned some Latin.
+## Who they may give you
+- **Dale Pruitt, public defender.** Dale has 212 other clients, and one of them is also named Dale. He is fairly sure you are not him.
+- **Priya Venkataraman, public defender.** Priya arrives with a coffee, a banana and a folder labelled “YOU”. She is awake. This is a good start.
+- **Morty Glass, public defender.** Morty wears a tie with a sandwich on it. He says it is “just a regular tie”.
+- **Odessa Quinn, public defender.** Odessa reads the whole file in front of you. She says “huh” four times, which she says is a legal strategy.
+- **Ferris Plunkett, public defender.** Ferris is mostly sure about the law. He is mostly sure about a lot of things.
+- **Gloria Banerjee, public defender.** Gloria has never lost a case about stamps. She says it quietly, like a prayer.
+- **Dexter Hollis-Smythe, Esq. (private).** Dexter has a pen that costs more than your bail. He clicks it. The click is billable.
+## Who may be on the bench
+- Judge Beatrice Holloway-Pym.
+- Judge Rufus T. Calloway.
+- Judge Maxine Obuya-Bell.
+- Judge Walter “Gavel” Pruitt.
+- Judge Dolores Finch.
+- Judge Harold Bumble, who has “seen it all, twice”
+- Judge Tamsin Okoro, who is also on the phone.
+- Judge Gus Mendelbaum, here until his lunch.
+# A Hundred Charges
+Every one of these is, or was, a real law. It is what you and the other ninety-nine are in for.
+! This is a game and not legal advice. Some of them have been struck off since.
+| Where | What | The most you can get |
+| Federal | Peeling off a canceled stamp and using it again | 1 year |
+| Federal | Mailing someone a beer | 1 year |
+| Federal | Mailing restricted lockpicking tools | 1 year |
+| Federal | Starting your own letter-delivery service | 6 months |
+| Federal | Quitting your mail route midway | 1 year |
+| Federal | Bringing letters aboard a mail ship outside the mail | 30 days |
+| Federal | Delivering letters on the side as a mail carrier | 30 days |
+| Federal | Swiping a customer’s newspaper as a postal worker | 1 year |
+| Federal | Mailing banned animals or plant pests | 1 year |
+| Federal | Pawning stamps as a postal worker | 1 year |
+| Federal | Mailing writings that advocate treason | 10 years |
+| Federal | Wearing a mail carrier uniform without authority | 6 months |
+| Federal | Falsely labeling your vehicle as a mail carrier | 6 months |
+| Federal | Serving on a privateer against a friendly nation | 10 years |
+| Federal | A U.S. citizen committing piracy under a foreign commission | life |
+| Federal | A sailor attacking his commander to stop him defending the ship | life |
+| Federal | Knowingly corresponding with pirates | 3 years |
+| Federal | Showing a false light to wreck a ship | 10 years to life |
+| Federal | Receiving pirate loot | 10 years |
+| Federal | Coming ashore from a pirate ship to commit robbery | life |
+| Federal | Shanghaiing a sailor | 1 year |
+| Federal | A captain abandoning a sailor in a foreign port | 6 months |
+| Federal | A sailor endangering the ship through drunkenness | 1 year |
+| Federal | Inciting a mutiny | 5 years |
+| Federal | Boarding an arriving ship before it’s moored | 6 months |
+| Federal | Carrying explosives on a ship with steerage passengers | 1 year |
+| Federal | Running an offshore gambling ship | 2 years |
+| Federal | Cutting public trees for turpentine | 1 year |
+| Federal | Removing a government survey marker | 6 months |
+| Federal | Interfering with a federal surveyor | 3 years |
+| Federal | Rigging a public land auction | 1 year |
+| Federal | Breaking a public-land fence to let cattle in | 1 year |
+| Federal | Leaving a campfire unattended on federal land | 6 months |
+| Federal | Hunting wild horses by aircraft | 6 months |
+| Federal | Issuing a counterfeit government weather forecast | 90 days |
+| Federal | A federal employee faking crop reports | 5 years |
+| Federal | Fencing off public land as your own | 1 year |
+| Federal | Keeping a migratory bird’s feather | 6 months |
+| Federal | Rolling rocks down a national park hillside | 6 months |
+| Federal | Letting your pet be unreasonably noisy in a national park | 6 months |
+| Federal | Scattering ashes in a national park without permission | 6 months |
+| Federal | Defacing a banknote so it can’t be reissued | 6 months |
+| Federal | Melting pennies or nickels for the metal | 5 years |
+| Federal | Issuing homemade tokens as money | 1 year |
+| Federal | Circulating a defunct corporation’s notes | 5 years |
+| Federal | Burning a U.S. flag | 1 year on paper, but the law is unconstitutional |
+| Federal | Putting an ad on a flag in Washington, D.C. | 30 days |
+| Federal | Using the Great Seal to imply government approval | 6 months |
+| Federal | Using the Red Cross emblem without permission | 6 months |
+| Federal | Wearing a friendly nation’s military uniform to deceive | 6 months |
+| Federal | Making or reselling veterans' group badges without permission | 6 months |
+| Federal | Using the FBI’s name to imply its endorsement | 1 year |
+| Federal | Removing a country-of-origin mark to hide it | 1 year |
+| Federal | Willfully mislabeling fabric | 1 year |
+| Federal | Willfully mislabeling fur | 1 year |
+| Federal | Selling pet turtles with shells under 4 inches | 1 year |
+| Federal | Selling “peanut butter” that’s under 90% peanuts | 1 year |
+| Federal | Private diplomacy with a foreign government (Logan Act) | 3 years. It has produced two indictments and no convictions |
+| Federal | Using the Army as police (Posse Comitatus Act) | 2 years |
+| Federal | Polling troops about how they’ll vote | 1 year |
+| Federal | A candidate promising jobs for support | 1 year, or 2 if willful |
+| Federal | Giving a candidate a list of people on relief for political use | 1 year |
+| Federal | Accepting a commission to fight a friendly nation | 3 years |
+| Federal | Arming a ship against a friendly nation | 3 years |
+| Federal | Violating a safe-conduct pass | 10 years |
+| Federal | Failing to register certain subversive organizations | 5 years |
+| Federal | Advocating the government’s overthrow (Smith Act) | 20 years. It was used in the 1940s and '50s, then gutted by the courts |
+| Federal | Knowing about treason and not reporting it | 7 years |
+| Federal | Striking as a federal employee | 1 year and a day |
+| Federal | Broadcasting profanity over the radio | 2 years |
+| Federal | Destroying a draft card | 5 years |
+| Massachusetts | Spooking pigeons | 1 month. It only covers pigeon-netting sites. |
+| Wisconsin | Swapping colored margarine for butter at a restaurant when the diner didn’t order it | 3 months |
+| Wisconsin | Giving state inmates, patients or students margarine in place of butter | 3 months, with some exceptions |
+| New Mexico | Working the national anthem into a medley in public | petty misdemeanor, 6 months |
+| New Mexico | Insulting the state flag | petty misdemeanor, 6 months and likely unconstitutional |
+| New Mexico | Dueling | fourth-degree felony, 18 months |
+| Rhode Island | Racing your horse on a public road | 10 days |
+| Rhode Island | Dueling | 7 years |
+| California | Eating a frog that died in a jumping contest | misdemeanor, 6 months |
+| Oklahoma | Flying a red flag as a sign of disloyalty | felony, almost certainly unconstitutional |
+| Mississippi | Unmarried couples living together | 6 months |
+| Mississippi | Teaching polygamy | 6 months |
+| Mississippi | Cussing in public near at least two people | 30 days |
+| Mississippi | Milking somebody else’s cow | 3 months |
+| Mississippi | Having a second child out of wedlock | 90 days |
+| Michigan | Cheating on your spouse | felony, 4 years |
+| Michigan | Cursing God | misdemeanor, 90 days |
+| Michigan | Playing the national anthem as dance music | 90 days |
+| Idaho | Cannibalism | 14 years |
+| Florida | Falsely calling a woman unchaste | first-degree misdemeanor, 1 year |
+| Florida | Printing gossip about someone’s immorality without naming them | first-degree misdemeanor, 1 year |
+| Florida | Making derogatory statements about a bank | 1 year, if false and malicious |
+| Everett, WA | Putting a hypnotized person on display | 6 months |
+| Washington | X-raying feet to fit shoes | gross misdemeanor, 364 days |
+| Washington | Letting out a public building that breaks the outward-opening door rule | misdemeanor, 90 days |
+| Louisiana | Sending unwanted pizzas to harass someone | 6 months |
+| Louisiana | Bear wrestling | 6 months |
+| Hawaii | Putting up a billboard | 1 month |
+| Minnesota | Holding a greased-pig contest | 90 days |
+# The Inmate Handbook
+fig @u-lawHandbook
+One hundred things that happen in here, in ten chapters.
+## Intake
+- **Property bag:** They bag your belt, shoelaces and dignity. You get a receipt for two of the three.
+- **The mugshot:** You were told to smile. You did. It is now the worst photo of you ever taken.
+- **Fingerprints:** Ten fingers inked and scanned. Your thumb is apparently “not cooperating”.
+- **The strip search, with commentary:** Nobody wants to be here. The officer’s sigh says it for both of you.
+- **The orange jumpsuit:** One size. Fits nobody. Somehow it fits everybody worse than you.
+- **Medical screening:** A nurse asks 40 questions in four minutes and writes “OK” on all of them.
+- **The booking fee:** They charge you a fee for being arrested. You were not consulted.
+- **The starter kit:** One toothbrush with half a handle, one soap, one blanket with opinions.
+- **Your number:** You are now a number. Yours is easy to remember, which is more than they will do for your name.
+- **The phone book rule:** You may call three numbers. Mom’s, your own, and “that guy”. One of them is disconnected.
+## Counts and schedule
+- **Standing count:** Count is off by one. Everyone stands very still while a man re-counts to ten.
+- **Count, again:** They counted you twice and got two different answers. You are asked to pick one.
+- **Lights out, lights on:** The lights go out at 10. A guy two bunks over keeps narrating his day anyway.
+- **Wake-up call:** The wake-up announcement is a man yelling “BREAKFAST” in a voice that suggests it is not.
+- **Count time cat:** A cat wanders through count. Nobody knows whose it is. Everybody is counted.
+- **Lockdown for a lost spoon:** The whole block is locked down until a spoon turns up. It turns up in an officer’s pocket.
+- **Roll call rhythm:** Everything happens on a bell. Your stomach has started to answer the bell.
+- **The clock on the wall:** It is always wrong by eleven minutes. Everyone is wrong with it, together.
+- **Headcount choir:** Sixty men saying “here” in sixty different tones. It is almost music.
+- **Fire drill:** A fire drill at 3 a.m. You learn the exit and what 60 men look like in a towel.
+## Money and the commissary
+- **Commissary markup:** Soup costs 40 cents more than last week. Economists call it “inflation”. The guard calls it “Tuesday”.
+- **Phone minutes tax:** A call costs more per minute than the person you are calling is worth. They are worth it.
+- **Sick call co-pay:** You pay five bucks to be told to drink water.
+- **A deposit from home:** Somebody put money on your books with a note: “DON’T SPEND IT ALL ON CHIPS”.
+- **Haircut price:** A haircut costs two soups and your faith in barbers.
+- **The mystery fee:** A line on your account reads “ADMIN”. Nobody knows what it administers.
+- **Found a stamp:** A stamp. An actual stamp. In a library book. You are now a rich man.
+- **The raffle:** The chaplain raffles a brand-new pair of socks. You win. They are not new.
+- **The inmate economy:** Soup is currency, stamps are gold and a good pen is a luxury yacht.
+- **Overdrawn:** Your balance is minus one dollar. You are in debt to the state of ONE dollar.
+## Mail and phones
+- **A letter from home:** A letter. Seven pages. Page four is only a drawing of the dog. Perfect.
+- **Mail call mix-up:** You got a stranger’s letter. It is a love letter. You feel like a spy.
+- **Postcards only:** New rule: only postcards. The mail is now 80 percent “wish you were here”.
+- **The censored letter:** Half your letter is blacked out. It was the half about the weather.
+- **Wrong number:** A wrong-number call from a stranger turns into 20 minutes of gossip. Best call of the month.
+- **Phone line:** A line of 14 for one phone, and the man on it is explaining his entire marriage.
+- **Everything is monitored:** “THIS CALL MAY BE RECORDED.” The recording is of you saying “yeah” 30 times.
+- **Care package ban:** The state would like you to know that you may not receive cookies. Cookies are dangerous.
+- **Newspaper days late:** Your newspaper is nine days old. Everything in it has already happened. Twice.
+- **Photo day:** A photo from home. They look good. You say so out loud. A guy says “aww”. Nobody speaks of it.
+## Legal stuff
+- **Library closed:** The law library is closed for “inventory”. The inventory is one copy of a book.
+- **Lawyer’s voicemail:** Your lawyer’s voicemail is full. His voicemail is also his hobby.
+- **Court date moved:** Your hearing was moved. “Due to scheduling.” Nobody is scheduled.
+- **Paperwork cheer:** You filed the right form on the first try. The clerk takes a photo for the wall.
+- **Jailhouse lawyer:** A guy gives you legal advice. He is wrong, confident and now your friend.
+- **Typewriter shortage:** The typewriter is shared by 80 men. Its E is gone. Your motion has no Es.
+- **Judge sneezes:** The judge sneezed on your file. Technically it is still a valid file.
+- **Everything needs a form:** There is a form to request a form. There is a form for the form request form.
+- **Bar exam guy:** A man who failed the bar four times explains “reasonable doubt” to you. It almost helps.
+- **Courtesy copy:** The clerk made you a free copy. It is of the wrong case. It is a great story though.
+## Health
+- **Sick call line:** You wait 90 minutes to be told it is a “wait and see”. You waited. You saw.
+- **The dentist visits:** The dentist comes by. He does three teeth in an hour and a half and some opinions.
+- **Flu going round:** The whole tier sneezes in turn like a wave at a stadium.
+- **Mystery pill:** A pill in a little cup. “What is it?” “A pill.” “For what?” “Take it.”
+- **Bunk back:** The bunk is a board with a rumour of a mattress. Your back files a complaint.
+- **Sunburn in the yard:** You got a sunburn in 20 minutes of yard time. In a rectangle.
+- **Good night’s sleep:** You slept 7 hours straight. Nobody screamed. You call it “a spa”.
+- **Exercise craze:** Push-up contest on the tier. You do eleven and call it “strategic stopping”.
+- **Hiccups:** Hiccups for six hours. The whole tier offers cures. All involve terrifying you.
+- **Recycled air:** The air has been breathed by everyone. Twice. Your sinuses have opinions.
+## Food
+- **Mystery meat Monday:** It is Monday. The meat is a mystery. The mystery is not a good one.
+- **Pancake day:** Pancakes! Flat, gray and warm. A man cries and says it is the syrup.
+- **Cold tray:** Your tray is cold. It was cold when it left the kitchen. It was cold in the kitchen.
+- **The sandwich:** You got a sandwich. Both slices of bread are the same slice.
+- **Ramen economy:** Ramen soup is the only thing that is worth anything. Your noodle portfolio is up.
+- **Birthday cake:** A tiny cake in a cup for a guy’s birthday. Everyone sings badly and means it.
+- **Hot sauce rumours:** Someone has hot sauce. Everyone has become friends with him.
+- **Short of trays:** There are 60 men and 58 trays. The two last men eat out of the lid of a bin. Not you. Not today.
+- **Vegetable day:** A vegetable appears on your tray. It is unrecognizable and green and everyone applauds.
+- **Coffee:** The coffee has the color of coffee and the courage of water.
+## Discipline and searches
+- **Cell search:** Officers toss your cell. They find nothing, then leave it looking like a magician’s closet.
+- **Write-up for nothing:** You get a write-up for “attitude”. You have been smiling.
+- **Shakedown snack:** An officer confiscates your emergency snack and eats it in front of you. Not allowed. Allowed for him.
+- **Gold star:** An officer gives you a gold star for neatly made bed. It means nothing. You keep it forever.
+- **Bunk inspection:** The officer runs a white glove over the bed. The glove comes away white. He is furious.
+- **Silent hour:** “Silent hour” is declared. 60 men whisper. It is the loudest hour of the day.
+- **The loud neighbor:** The guy next door sings opera at midnight. He is... frankly... good.
+- **Clean record bonus:** You keep your hands clean and your tray clean. The officer almost nods.
+- **Wrong cell:** You walk into the wrong cell. Two guys look at you. You say “sorry, wrong planet” and leave.
+- **Rules of the tier:** The rules are posted on the wall. Everyone follows the unwritten ones instead.
+## The building
+- **The leaky pipe:** A pipe drips on your bunk. Drip. Drip. By week three it is a pet named Gerald.
+- **Hot water day:** There is hot water for 90 seconds. You use all of them and write a poem.
+- **No hot water:** No hot water again. The shower is a polar expedition.
+- **The broken toilet:** The toilet has been broken for three days. The sign says “Out of order”. The toilet agrees.
+- **TV fight:** The TV channel is a battle. The guy with the remote is a king. Today it is the weather.
+- **Yard time:** Yard time: 40 minutes of sky, a basketball with no air and a bird who judges you.
+- **Heater on:** The heater comes on. It is July. Nobody asks. It goes off in December.
+- **Library cart:** The book cart comes by. You get a cookbook and a western. The western is also a cookbook.
+- **Power flicker:** The power flickers. Sixty men all say “ooooh” in perfect harmony.
+- **The echo:** Everything echoes. Whispers echo. Your thoughts echo. Even the echo echoes.
+## People
+- **A new cellie story:** Your cellie tells you the story of his life. It is 40 minutes and has a plot twist.
+- **The snorer:** The guy under you snores like a tractor with a grudge. You time it. It is jazz.
+- **Chess game:** You play chess against the tier champion. He is awful. He gets away with everything.
+- **The new fish:** A new guy arrives crying. The tier gives him a soup and a lecture. He is fine by dinner.
+- **Prison nickname:** You are given a nickname by the tier. It is not flattering. It will follow you home.
+- **Bible study:** Bible study, but it turns into a trivia night. The chaplain is the host. Nobody wins.
+- **Tier talent show:** A guy juggles three oranges. A second guy eats one. The crowd goes wild.
+- **Someone leaves:** A man gets released. He gives you his lucky towel. It is not lucky. You keep it.
+- **Argument over nothing:** Two men argue about whether a hot dog is a sandwich for 90 minutes. No winner. Both lose a tooth of patience.
+- **Prison pen pal:** You get a pen pal from a school class. They ask if there is a pool. There is a puddle.
+# People Who Got Out
+81 of them, from the shelf by the window. Most were back within the week.
+- **Ranulf Flambard, Tower of London, 1101.** The bishop got his guards drunk and climbed down a rope smuggled in with the wine.
+- **Mary, Queen of Scots, Lochleven Castle, 1568.** She left in disguise by boat after a young ally stole the castle keys.
+- **Kinmont Willie Armstrong, Carlisle Castle, 1596.** Scottish raiders broke the border outlaw out at night.
+- **John Gerard, Tower of London, 1597.** The tortured Jesuit priest slid down a rope over the moat, having planned it in invisible-ink letters.
+- **Hugo Grotius, Loevestein Castle, 1621.** The Dutch legal scholar was carried out in a book chest.
+- **Duke of Beaufort, Vincennes, 1648.** He overpowered his guard and went down a rope. Dumas put the escape in Twenty Years After.
+- **Earl of Nithsdale, Tower of London, 1716.** His wife got him out in women’s clothes the night before his execution.
+- **Jack Sheppard, Newgate, 1724.** The London thief escaped custody four times in one year, then was hanged.
+- **Giacomo Casanova, Venice, 1756.** He broke out through the roof of the Doge’s Palace prison with a priest.
+- **Jean Henri Latude, the Bastille, 1756.** He made a rope ladder from shirts and firewood, but was later recaptured.
+- **Mary Bryant, Sydney, 1791.** She and other convicts sailed an open boat more than 3,000 miles to Timor.
+- **Louis-Napoleon, Ham, 1846.** The future Napoleon III walked out dressed as a workman with a plank on his shoulder.
+- **John Hunt Morgan, Ohio Penitentiary, 1863.** The Confederate general and six officers tunneled out of a cell and roped over the wall.
+- **Libby Prison, Richmond, 1864.** A total of 109 Union officers tunneled out, and 59 reached Union lines.
+- **Moondyne Joe, Fremantle, 1867.** Set to breaking rocks in the yard, he hid behind the rubble and broke through the wall.
+- **Henri Rochefort, New Caledonia, 1874.** The French journalist escaped the penal colony by sea, and Manet painted the scene.
+- **The Catalpa rescue, Fremantle, 1876.** An American whaling ship picked up six Irish Fenian prisoners.
+- **Peter Kropotkin, St. Petersburg, 1876.** The anarchist prince ran from a prison hospital yard to a waiting carriage, with a violin as the signal.
+- **Billy the Kid, Lincoln County, 1881.** He killed two deputies and rode out of town.
+- **Winston Churchill, Pretoria, 1899.** He climbed the fence of a Boer prison camp, hid in a mine and became famous.
+- **Gunther Plüschow, England, 1915.** He was the only German POW of WWI to escape from Britain and make it home.
+- **Holzminden, Germany, 1918.** Twenty-nine British officers tunneled out, and ten got home.
+- **Éamon de Valera, Lincoln Prison, 1919.** The Irish leader used a key copied from a candle-wax impression and smuggled in with a cake.
+- **Franz von Werra, Canada, 1941.** The German pilot jumped off a moving train in Ontario and got home through the neutral U.S.
+- **Airey Neave, Colditz, 1942.** He walked out in a fake German uniform, the first British officer to get home from the castle.
+- **André Devigny, Lyon, 1943.** The French Resistance fighter got out of Montluc with his cellmate. It inspired the film A Man Escaped.
+- **Benito Mussolini, Gran Sasso, 1943.** German glider troops took him from a mountaintop hotel.
+- **The Wooden Horse, Stalag Luft III, 1943.** Three POWs dug a tunnel hidden under a gymnastics vaulting horse, and all three got home.
+- **Latrun, Palestine, 1943.** Twenty members of the Lehi group got away from a British camp through a tunnel.
+- **Operation Jericho, Amiens, 1944.** RAF bombers breached the prison walls so French Resistance prisoners could flee.
+- **The Great Escape, Stalag Luft III, 1944.** Seventy-six Allied airmen tunneled out. Three got away, and 50 of the recaptured were executed.
+- **Papago Park, Arizona, 1944.** Twenty-five Germans tunneled out. Three brought a homemade boat for a river that turned out to be nearly dry.
+- **Acre Prison, 1947.** Irgun fighters blew a hole in a British fortress, freeing their own men and many other prisoners.
+- **Michigan City, Indiana, 1933.** Ten convicts got out with guns John Dillinger had arranged to smuggle in.
+- **John Dillinger, Crown Point, 1934.** He bluffed his way out, reportedly with a fake wooden gun, and left in the sheriff’s car.
+- **Eastham Prison Farm, Texas, 1934.** Bonnie and Clyde raided a work detail to free their associates.
+- **René Belbenoît, French Guiana, 1935.** He reached the U.S. and wrote Dry Guillotine, exposing the penal colony.
+- **Theodore Cole and Ralph Roe, Alcatraz, 1937.** They vanished into the fog and strong currents and were never found.
+- **Henri Charrière, French Guiana, 1941.** He told the story in Papillon, though much of it is disputed.
+- **Yoshie Shiratori, Japan, 1936–47.** He escaped four times, reportedly using miso soup to corrode his restraints.
+- **Roger Touhy, Illinois, 1942.** The Chicago bootlegger escaped Stateville with six others. His original conviction was later found to be a frame-up.
+- **Eastern State Penitentiary, 1945.** Twelve men, including Willie Sutton, used a long tunnel dug by inmate Clarence Klinedinst.
+- **Willie Sutton, Holmesburg, 1947.** The bank robber got over the wall with ladders while dressed as a guard.
+- **The Boyd Gang, Toronto, 1951 and 1952.** They got out with saw blades concealed in a member’s wooden foot, then broke out of the same jail again.
+- **Alfie Hinds, England, 1955–58.** He escaped three times, once by padlocking his guards in a courthouse toilet.
+- **Frank Morris and the Anglin brothers, Alcatraz, 1962.** They left dummy heads in bed and paddled off on a raincoat raft. Their fate is unknown.
+- **John Paul Scott, Alcatraz, 1962.** He proved the swim was possible, but was found exhausted on shore.
+- **Ronnie Biggs, Wandsworth, 1965.** Another Great Train Robber, he went over the wall and stayed free until 2001.
+- **Ronald Ryan and Peter Walker, Melbourne, 1965.** A guard was killed in the escape. Ryan became the last person hanged in Australia.
+- **George Blake, London, 1966.** The Soviet double agent used a ladder with knitting-needle rungs and reached Moscow.
+- **Dieter Dengler, Laos, 1966.** The U.S. Navy pilot survived 23 days in the jungle before being rescued.
+- **Timothy Leary, California, 1970.** The LSD advocate crossed a cable over the fence, and the Weather Underground smuggled him away.
+- **Joel Kaplan, Mexico City, 1971.** His was the first famous helicopter escape. It inspired the film Breakout.
+- **Punta Carretas, Uruguay, 1971.** A 45-meter tunnel freed 111 political prisoners, among them future president José Mujica.
+- **HMS Maidstone, Belfast, 1972.** Seven Irish republican detainees swam from a prison ship through icy water.
+- **Mountjoy, Dublin, 1973.** Three IRA men flew off in a hijacked helicopter that had set down in the yard.
+- **Portlaoise, Ireland, 1974.** Nineteen IRA prisoners blasted their way out with smuggled explosives.
+- **Billy Hayes, Turkey, 1975.** He left İmralı island in a rowboat. Midnight Express changed the story heavily.
+- **Segovia, Spain, 1976.** Twenty-nine inmates, mostly from the Basque group ETA, got out.
+- **Jacques Mesrine, Paris, 1978.** France’s “public enemy number one” escaped La Santé with guns and a grappling hook.
+- **EDS executives, Tehran, 1979.** Two of Ross Perot’s employees walked free when a revolutionary crowd stormed the prison.
+- **Assata Shakur, New Jersey, 1979.** Armed visitors freed her, and she lived in Cuba until her death in 2025.
+- **Tim Jenkin, Pretoria, 1979.** Three anti-apartheid prisoners opened door after door with handmade wooden keys.
+- **The Maze, Northern Ireland, 1983.** Thirty-eight IRA prisoners hijacked a food truck in the UK’s largest prison escape.
+- **Michel Vaujour, Paris, 1986.** His wife spent months training as a helicopter pilot, then lifted him off the prison roof.
+- **Samantha Lopez, California, 1986.** Ronald McIntosh, who had walked away from another prison, hijacked a helicopter to collect her.
+- **Canto Grande, Peru, 1990.** Forty-seven MRTA rebels left through a long tunnel dug from outside.
+- **Pablo Escobar, Colombia, 1992.** He walked away from La Catedral, the luxury prison he had built for himself.
+- **Steven Jay Russell, Texas, 1990s.** The con man escaped four times, once in dyed-green scrubs and once by faking AIDS.
+- **John Killick, Sydney, 1999.** His girlfriend hijacked a sightseeing helicopter and landed it in the prison yard.
+- **El Chapo, Puente Grande, 2001.** The cartel boss reportedly rode out in a laundry cart, though some say he bribed his way out.
+- **Pascal Payet, France, 2001–07.** This convicted murderer holds the record for helicopter breakouts.
+- **Richard Lee McNair, Louisiana, 2006.** He shipped himself out under a pile of mailbags, then talked his way past a police officer.
+- **Vassilis Paleokostas, Greece, 2006 and 2009.** He left the same Athens prison by helicopter twice. As far as I know, he’s still free.
+- **Choi Gap-bok, South Korea, 2012.** The yoga practitioner oiled his body and squeezed through a food slot.
+- **El Chapo, Altiplano, 2015.** He left through a shower-floor hole into a mile-long tunnel fitted with a motorcycle on rails.
+- **Richard Matt and David Sweat, New York, 2015.** They cut through steel walls and pipes with a prison worker’s help. Matt was killed, and Sweat was caught.
+- **Rédoine Faïd, France, 2018.** The notorious gangster left a prison near Paris by helicopter. He was caught three months later.
+- **Gilboa Prison, Israel, 2021.** Six Palestinian prisoners dug out through a bathroom floor, and all were recaptured within two weeks.
+- **Danilo Cavalcante, Pennsylvania, 2023.** He “crab-walked” up between two walls and set off a two-week manhunt.
+- **New Orleans, 2025.** Ten men crawled out through a hole behind a toilet, leaving the message “To Easy LoL.” It took five months to catch the last one.
+= part Odds and Ends @k-b
+Advice, prizes, jokes, and room to write.
+# Advice From People Who Know
+- Count is at 11:00 and 16:00. Be in your cell before the doors roll.
+- Soups are money. Money is not money.
+- Say hello to your cellie first. You sleep six feet apart.
+- The CO desk on tier 1 has the job board and the classes.
+- Thirty clean days take four days off a year.
+- One ticket can cost you more than a month of good behavior.
+- From your bunk you can do a day, a week, or wait until something happens.
+- People outside forget you slowly. A call on Sunday helps.
+- Officers remember. Let the heat cool before you try anything.
+- The parole board sits halfway through the year. Bring certificates.
+- Press T to speed the clock up.
+- Never borrow from Brick.
+- Count how many times you bump into the same man. He is counting.
+- Hold block when he winds up. Dodge and hit back for a counter.
+- Hooch is worth more every week you leave it alone.
+- Contraband in your locker is safer than contraband in your pocket.
+- A clean pass brings the heat down.
+- There are 1,000 pieces of contraband in here. Nobody has them all.
+# Feats
+fig @m-feats
+51 of them belong to the jail.
+~ **Not Today:** Break out of the county lockup.
+~ **They Know Your Face:** Break out of the lockup five times.
+~ **Time Served:** Walk out of County Pod C.
+~ **Spread Day:** Cook a spread in your cell.
+~ **War Hero:** Win three games of War in the pod.
+~ **Table One:** Beat Big Roscoe at War.
+~ **Everybody Knows You:** Meet twelve people in the pod.
+~ **Through the Ceiling:** Escape the pod through the tier 5 vent.
+~ **The Hole:** Spend time in solitary.
+~ **Stood My Ground:** Win a scuffle on the pod.
+~ **Air Mail:** Get a reply to a kite.
+~ **Peacemaker:** Calm three angry people in one stay.
+~ **The Whole Tier:** Get five cells banging with you.
+~ **Model Inmate:** Finish a stay with no heat and no write-ups.
+~ **Pick a Side:** Side with a crew on the pod.
+~ **Favour Owed:** Do a favour for a pod boss.
+~ **In the Thick of It:** Jump into a brawl for your side.
+~ **Everybody’s Friend:** Be friendly with all four crews at once.
+~ **Noodle Curious:** Taste ten flavours of ramen.
+~ **Noodle Scholar:** Taste twenty-five flavours of ramen.
+~ **All Fifty:** Taste every flavour of ramen.
+~ **Pod Cook:** Cook ten different recipes.
+~ **Pod Chef:** Cook thirty different recipes.
+~ **The Whole Cookbook:** Cook every recipe in the pod cookbook.
+~ **Fire Breather:** Eat the Fire Dragon Challenge.
+~ **Nothing but Net:** Make seven of ten shots in the gym.
+~ **Street Ball:** Win a one-on-one game in the gym.
+~ **Not Guilty:** Get a charge dismissed at a hearing.
+~ **Ad-Seg:** Be sent to administrative segregation.
+~ **Sick Call:** Visit the infirmary.
+~ **Wait Your Turn:** Take a tray without cutting the line five times.
+~ **In the Middle of It:** Take part in ten pod plots.
+~ **Everybody’s Business:** Take part in thirty pod plots.
+~ **Soap Opera:** See fifty different pod plots.
+~ **Under the Mattress:** Get your first piece of contraband.
+~ **Regulars:** Have ten visits.
+~ **Contact:** Have a contact visit.
+~ **Under the Table:** Get something through a contact visit and the strip search.
+~ **Hand on the Glass:** Put your hand on the glass five times.
+~ **Thirty Days:** Do thirty days in A Year Inside.
+~ **A Season Inside:** Do ninety days.
+~ **Halfway:** Reach the halfway mark of a year.
+~ **A Year Inside:** Walk out at the end of a one-year sentence.
+~ **Paroled:** Get parole from the board.
+~ **Diploma:** Finish the GED class.
+~ **Trustee:** Make trustee.
+~ **Lead Hand:** Make Lead at a job.
+~ **Clean Ninety:** Ninety days without a ticket.
+~ **Lifelong Learner:** Finish three programs in one sentence.
+~ **Somebody Waiting:** Walk out with three people still close to you.
+~ **Chain Bus:** Be transferred to another jail.
+# A Joke for Every Day of the Month
+There are three hundred and sixty-five in the game, one for each morning. Here is a month of them.
+- **1.** Prisoners love biology because it’s all about cells.
+- **2.** I’d visit the jail more, but I have cell-ective memory.
+- **3.** The inmate started a phone company. Great cell service.
+- **4.** Jail is the one place where nobody wants to raise the bar.
+- **5.** The prison gym is great: there are bars everywhere.
+- **6.** Two inmates fell in love. They were cell mates.
+- **7.** The prison realtor had one motto: “Location, location, in-cell-ation.”
+- **8.** He thought prison would be fun because he’d heard it had lots of bars.
+- **9.** The inmate sold his bunk. It was a cell-out.
+- **10.** The lonely prisoner threw himself a party. It was a real cell-ebration.
+- **11.** The prison battery never dies. It’s a dry cell.
+- **12.** My jail review: one star, barred from returning.
+- **13.** The prison chocolate shop only sells bars.
+- **14.** The lawyer and the inmate both had to pass the bar.
+- **15.** The prison music teacher knows every bar by heart.
+- **16.** Solitary is tough, but it does build cell-f reliance.
+- **17.** The inmate kept taking pictures of himself. They were cell-fies.
+- **18.** The prison spreadsheet is full of locked cells.
+- **19.** Prison grammar is simple: every sentence ends with a period of time.
+- **20.** The English teacher went to jail and got a long sentence.
+- **21.** The judge was a writer. He was known for his sentences.
+- **22.** The inmate hated commas because they made his sentence longer.
+- **23.** He asked for a short sentence. The judge said, “Go to jail.”
+- **24.** The run-on sentence got life.
+- **25.** The editor got out early by cutting his sentence.
+- **26.** The apostrophe was jailed for being too possessive.
+- **27.** The author went to prison and finally finished his sentence.
+- **28.** The grammar thief was caught mid-sentence.
+- **29.** Two commas were arrested. They’re awaiting a clause.
+- **30.** The proofreader appealed because his sentence had errors.
+- **31.** Prison has its pros, but mostly cons.
+# Settings
+fig @m-settings
+- **Which jail** for short sentences, and how hard the officers look.
+- **View:** over the shoulder, or through your own eyes.
+- **Inmates start fights:** often, sometimes or never.
+- **Picture:** automatic, or as sharp as your screen will go.
+- The first-day list and the small map can both be turned off.
+fig @m-help
+# Questions
+## Is it frightening?
+No. It is comic, with bumps and bruises. Nobody is hurt for good.
+## Can I leave without breaking out?
+Yes. Serve the year, and they open the gate.
+## Do I have to fight?
+No. Say sorry. There is a button for it, more or less. You can also turn off other people starting them.
+## Why is everyone cross with me?
+You have been bumping into them, or you missed count, or you owe Brick.
+## Where is Greywater?
+Look at the water tower. It is in another game as well, called LockDown.
+# If Something Is Wrong
+| Trouble | Try this |
+| It is slow | Settings, Graphics. Classic is the lightest |
+| The Big Night will not start | It needs the 3D graphics. Turn them on in Settings |
+| I cannot find my cell | It has your number on it, and there is a map in the corner |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Cellie | Who you share with |
+| Commissary | The shop |
+| Count | Everybody in their cell, twice a day |
+| Heat | How much the officers are thinking about you |
+| Kite | A note, sent by hand |
+| Pod | Your part of the jail |
+| Spread | Supper, made in a bag |
+| Ticket | A mark against you |
+| Tier | A row of cells |
+| Trustee | Somebody they trust with a key, almost |
+# My Sentences
+| Who I was | Jail | Days | How I left |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+# What I Owe, and to Whom
+| Who | How many soups | Since | Paid? |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

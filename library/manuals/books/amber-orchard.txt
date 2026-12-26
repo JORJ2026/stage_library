@@ -1,0 +1,898 @@
+logo AMBER / ORCHARD
+code amber
+band #e8a94a
+frame #7d5a2a
+deep #46300f
+icon moth
+save The game saves itself at every place and every rest.
+warn This game has flashing light and a shaking picture. Both can be turned down in Settings, under Help.
+pic m-goals.webp Bites
+pic m-help.webp How to play, inside the game
+pic m-scores.webp High scores
+pic m-settings.webp Settings
+pic m-slots.webp Save slots
+pic m-watch.webp Choosing a mode, how hard, and what to bring
+pic title.webp The title screen
+pic z0.webp Outer Grove
+pic z0w0.webp Wave 1, Outer Grove
+pic z0w1.webp Wave 2, Outer Grove
+pic z0w2.webp Wave 3, Outer Grove
+pic z0w3.webp Wave 4, Outer Grove
+pic z0w4.webp Wave 5, Outer Grove
+pic z0w5.webp Wave 6, Outer Grove
+pic z0w6.webp Wave 7, Outer Grove
+pic z0w7.webp Wave 8, Outer Grove
+pic z0w8.webp The Grader
+pic z0w9.webp Old Press
+pic z1.webp Resin Wall
+pic z1w0.webp Wave 1, Resin Wall
+pic z1w1.webp Wave 2, Resin Wall
+pic z1w2.webp Wave 3, Resin Wall
+pic z1w3.webp Wave 4, Resin Wall
+pic z1w4.webp Wave 5, Resin Wall
+pic z1w5.webp Wave 6, Resin Wall
+pic z1w6.webp Wave 7, Resin Wall
+pic z1w7.webp Wave 8, Resin Wall
+pic z1w8.webp Quill
+pic z1w9.webp The Dam Keeper
+pic z2.webp Hollow Tree
+pic z2w0.webp Wave 1, Hollow Tree
+pic z2w1.webp Wave 2, Hollow Tree
+pic z2w2.webp Wave 3, Hollow Tree
+pic z2w3.webp Wave 4, Hollow Tree
+pic z2w4.webp Wave 5, Hollow Tree
+pic z2w5.webp Wave 6, Hollow Tree
+pic z2w6.webp Wave 7, Hollow Tree
+pic z2w7.webp Wave 8, Hollow Tree
+pic z2w8.webp The Weevil
+pic z2w9.webp The Grandfather
+pic z3.webp Root Core
+pic z3w0.webp Wave 1, Root Core
+pic z3w1.webp Wave 2, Root Core
+pic z3w2.webp Wave 3, Root Core
+pic z3w3.webp Wave 4, Root Core
+pic z3w4.webp Wave 5, Root Core
+pic z3w5.webp Wave 6, Root Core
+pic z3w6.webp Wave 7, Root Core
+pic z3w7.webp Wave 8, Root Core
+pic z3w8.webp Quill, again
+pic z3w9.webp The Boilerman
+pic z4.webp Blossom Sky
+pic z4w0.webp Wave 1, Blossom Sky
+pic z4w1.webp Wave 2, Blossom Sky
+pic z4w2.webp Wave 3, Blossom Sky
+pic z4w3.webp Wave 4, Blossom Sky
+pic z4w4.webp Wave 5, Blossom Sky
+pic z4w5.webp Wave 6, Blossom Sky
+pic z4w6.webp Wave 7, Blossom Sky
+pic z4w7.webp Wave 8, Blossom Sky
+pic z4w8.webp The Frost Fan
+pic z4w9.webp The Great Heart
+= story Nine Hundred Miles for Breakfast
+Sable is a hawk moth, and she has flown nine hundred miles without stopping, because there is an orchard at the end of it and orchards have blossom.
+She arrives to find it closed. Every tree is stuck in amber. Hob, who keeps the place, has been woken early and is talking to her through a tin can on a string.
+Somebody built a machine to keep the frost off. It has a heart. It will not stop.
+Sable does not have a weapon. She has a mouth, an empty stomach, and excellent manners.
+-- Who is who
+@ moth Sable: Hawk moth. Breakfast.
+@ house Hob: Orchard keeper, on the tin-can telephone. To go back to sleep before spring.
+@ bat Quill: Fruit bat, courier. To be first in the queue.
+@ drill Foreman Mudge: Head of the heart crew. Somebody to find the off switch.
+@ star Bib: Sable's little brother. Whatever Sable is having.
+= quest Eat the Wall
+fig @z0w1 right
+In front of you is a wall of amber with a heart inside it. Your shots only scratch it. Only a **seed** can hurt a heart, and a seed grows from what you eat.
+So fly **into** the amber and chew. When you glow, back away down the tunnel you made, line up, and launch.
+$ Your aim: chew through five places, stop the machine, and find out who left it on.
+~ Outer Grove
+~ Resin Wall
+~ Hollow Tree
+~ Root Core
+~ Blossom Sky
+~ Breakfast
+= part Learning the Ropes @z0w3
+The controls, the screen, and your first few minutes.
+# Starting the Game
+Open Amber Orchard from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type {ORCHARD} and press {Enter}. There is nothing to install.
+screen @title The title screen.
+1 12,24 Begin: The story, from the start. Later it says Carry on.
+2 12,37 New flight: Pick a mode, a dust, a charm and a friend.
+3 12,49 Bites: Your 40 goals.
+4 12,62 High scores, settings, saves: And how to play, further down.
+5 53,45 Sable: You. She has seen breakfast.
+# In a Hurry?
+fig @z0w0
+- Fly with the arrow keys or {W} {A} {S} {D}. {Space} fires dust. {K} launches the seed.
+- Fly into the amber and eat until you glow.
+- Back out the way you came. The dotted line shows where the seed will go.
+- A ring at the end of the line means it will hit the heart. A cross means there is still amber in the way.
+- When the heart glows hot, get clear of the amber. It is about to beat.
+- Dust is for pests. It will never hurt a heart.
+$ Choose Easy for a first go. You have 7 blossoms instead of 5, and every warning lasts a third longer.
+# Controls
+| Do this | Keys | Mouse | Controller | Touch |
+| Fly | Arrows or {W} {A} {S} {D} | She follows it | Stick | Left thumb |
+| Fire dust | {Space} | Left button | [A] | First drop |
+| Launch the seed | {K} | Right button | [X] | Second drop |
+| Pause | {Esc} | | Menu | |
+## Facing
+Sable faces the way she flies. While you hold fire she keeps facing the same way, so you can back out of a tunnel and still be pointing at the wall. That is worth practicing.
+! Every key and button can be changed under Settings, Controls.
+# On a Phone or Tablet
+fig @z0w2
+Your left thumb flies. On the right are two drops, one to fire and one to launch.
+- Launch glows when the seed is ready.
+- Hold fire while you fly backward, and she keeps facing the wall.
+- The size of the letters follows the screen. Hold it sideways for the widest view.
+- If it runs slowly, choose Laptop under Settings, Picture. It plays exactly the same.
+# Two on One Screen
+fig @m-watch
+Choose two players before you start. You share one score and the same blossoms.
+Take a side of the wall each. Two tunnels are better than one, and the heart can only look one way. It cannot look at all, but you know what we mean.
+- Bosses are about a third tougher when there are two of you.
+- Take a side each and keep to it. Most trouble comes from both going for the same thing.
+- There is a goal for beating a boss together.
+# What Is on the Screen
+screen @z0w5 Halfway through a wall.
+1 14,5 Blossoms: Each one on the twig is a life.
+2 50,5 The slab: Something bites it away from the left as you get through the place. The small picture in the middle is the wall in front of you.
+3 48,55 The heart: What you came for.
+4 50,90 The seed: This drop fills as you eat. Bright means ready.
+5 80,60 The gap: Amber grows back from the edges, and this will close.
+Your score comes up in a big drop each time a wall breaks. Hob talks to you from the top left corner.
+# Eating
+fig @z0w0
+Fly into the amber and Sable eats it. There is no button. She was going to anyway.
+- You go much more slowly inside, so pick the way in first.
+- Eating fills the seed under her. When it is full she glows.
+- The amber **grows back** from its edges. A tunnel you leave alone will be gone in a while.
+- You do not need to clear the wall. You need one straight tunnel to the heart.
+$ Chew toward the heart, not across the wall. The hole you eat is the hole you shoot through.
+# Launching the Seed
+fig @z0w1
+Back away down your tunnel, facing the wall. A dotted line shows where the seed will go.
+| At the end of the line | It means |
+| A ring | It will hit the heart |
+| A cross | There is amber in the way |
+- A seed can drill a little way by itself, less than a yard.
+- It flies straight. If the wall is turning, wait for your tunnel to come round level.
+- From further off it is worth more. Eleven yards and the game calls it long.
+## Clean seeds
+A seed that touches no amber at all on the way in is a clean one. More points, and more of a chain.
+# The Heartbeat
+fig @z0w2
+The heart beats. Just before, it glows hot. Then a ring of heat runs out through the amber.
+- Anything **touching** amber when the ring passes gets burnt. That includes you, in the tunnel.
+- Out in the open air it does nothing to you.
+- Go in straight after a beat. That gives you the longest time.
+- The Little bell charm lets you hear it sooner.
+! Hungry people get burnt. Leave a bite early.
+# Shutters
+fig @z1w0
+From Resin Wall on, some hearts have a shutter. It opens and closes, regular as a clock.
+- A seed that hits a shut one bounces off.
+- **Catch it.** Fly into the seed as it comes back and you can use it again.
+- It takes the seed a moment to get there, so launch a little before the shutter opens.
+$ Count it: open, two, three, shut. Then you can stop looking at it.
+# Turning Walls
+fig @z2w0
+In Hollow Tree the amber turns, and your tunnel turns with it.
+- Eat on the side that is coming toward you.
+- Then go to where the tunnel **will** be level, and wait there.
+- Slow walls are easier than they look and fast ones are easier than slow ones, because you do not have to wait so long.
+# Shapes of Wall
+fig @z1w6
+You can tell a good deal about a wall before you take the first bite.
+| Shape | Where to go in |
+| Lump, bean | Anywhere. Take the thin side |
+| Tall block, icicle | Straight through the middle |
+| Arch, gate | From above or below, not from the side |
+| Cross, star | Along an arm, or between two points |
+| Ring | One gap is all you need. The middle is empty |
+| Ring in a ring | Two gaps, and wait for them to line up |
+| Honeycomb, comb | It has holes already. Use them |
+| Fork | From the open end |
+| Spiral | Follow it round, or cut straight across |
+| Eggs | One heart in each. Nearest first |
+- Dust knocks small chips out as you wait. It all helps.
+$ The shortest way in is not always the best. The best way in is the one you can back out of in a straight line.
+# Moonflowers
+fig @z3w2
+In Root Core and Blossom Sky a moonflower sometimes opens. Eat it. For 6 seconds Sable is something else.
+- The seed fills at once.
+- She eats twice as fast, in bigger bites.
+- Her seeds drill three times as deep, so they do not mind a bit of amber in the way.
+- Shots do not hurt her. She eats those as well.
+- With the Moonlight charm it lasts twice as long.
+! Know which way you are going before you eat it. Six seconds is one wall.
+# Your First Flight, Step by Step
+fig @z0
+- Choose Begin. Hob explains. Sable is not impressed.
+- **Wave 1.** One plain lump, one heart, nobody else about.
+- Fly straight at it and keep going. She chews. Head for the bright bit in the middle.
+- She glows. Stop, and hold fire so that she keeps facing the wall.
+- Back out along the tunnel. The dotted line ends in a ring. Press launch.
+fig @z0w0
+- **Wave 2.** A bean, and a few Snips. They are the first pests. Dust pops them in one.
+fig @z0w1
+- **Wave 3.** This heart beats. Watch it glow. Get out into the air before the ring reaches you, then go straight back in.
+fig @z0w2
+$ That is all there is to it: in, out, launch. Everything from here on is something getting in the way of that.
+# Getting Ready: the New Flight Page
+fig @m-watch
+This page lets you set everything up yourself instead of carrying on with the story.
++ cards Mode: Story, endless, boss rush, score attack or practice.
++ gauge How hard: Gentle, Fair, Hard and Brutal.
++ bolt What you fire: Dust, Fan, Needle and Burrs. More of them open as you clear places.
++ star A charm: One small advantage. There are 5, and goals open them.
++ people Players: One, or two on the same screen.
+- It remembers what you chose last time.
+- Practice is the place to try a new difficulty. Nothing you do there counts, good or bad.
+# Saving and Scores
+fig @m-slots
+There are three save slots, so three people can share one computer.
+- Each slot has its own story and its own goals.
+- To start again from nothing, clear the slot on this page.
+- When the first screen says **Carry on**, there is a story in progress.
+fig @m-scores
+The high scores are kept on this device, with a page for each mode. When you make the list you sign it with three letters.
+# How to Fight a Boss
+fig @z0w9
+There are ten, two in each place. The bar with the name shows how much is left.
+- **Look first.** Spend ten seconds only dodging. Every one of them repeats itself.
+- **Learn the warning.** Anything heavy is shown before it comes: a line, a glow or a cry.
+- **Find the soft part.** If your shots only ring, you are hitting armor.
+- **Stay a little longer each time.** Most hits come from one shot too many.
+- **Things change** as it gets weaker. When they do, go back to only dodging for a moment.
+$ A boss keeps your chain alive while you are hitting it. Arrive with a long one.
+# A Plan for the First Week
+fig @z2w3
+You do not have to do it this way. But if you like a list:
+| Day | Try |
+| 1 | Outer Grove, on Gentle, as far as The Grader |
+| 2 | The whole of Outer Grove, and Old Press |
+| 3 | Resin Wall. Take a charm with you |
+| 4 | Score attack, three times. See how the number moves |
+| 5 | Hollow Tree, and look for what is hidden there |
+| 6 | Root Core. It is a big step up. Practice it first |
+| 7 | Blossom Sky, and home |
+Then begin again on Fair. It is a different game when you know what is coming.
+= part What You Will Meet @z1w5
+Ten kinds, all of them on the payroll.
+# The Pests
+Points are before your chain is counted.
+| Name | Points | Takes | First seen |
+| Snip | 100 | 1 hit | Outer Grove |
+| Puffer | 250 | 4 hits | Outer Grove |
+| Patcher | 200 | 2 hits | Resin Wall |
+| Warden | 300 | 4 hits | Resin Wall |
+| Lobber | 250 | 4 hits | Outer Grove |
+| Borer | 400 | 5 hits | Hollow Tree |
+| Glim | 200 | 2 hits | Hollow Tree |
+| Spinner | 450 | 7 hits | Root Core |
+| Bobbin | 250 | 4 hits | Root Core |
+| Jar | 400 | 6 hits | Root Core |
+On Easy they take a quarter less. On Hard and Brutal they take a little more.
+# Who Turns Up Where
+How many of each there are in the eight waves of each place, on Fair.
+| | Grove | Wall | Tree | Core | Sky |
+| Snip | 18 | 6 | 4 | – | 10 |
+| Puffer | 4 | 2 | 1 | – | 1 |
+| Patcher | – | 7 | 3 | 2 | 3 |
+| Warden | – | 8 | 1 | 1 | 4 |
+| Lobber | 4 | 4 | – | – | 2 |
+| Borer | – | – | 6 | 2 | 2 |
+| Glim | – | – | 9 | 3 | 2 |
+| Spinner | – | – | – | 6 | 3 |
+| Bobbin | – | – | – | 3 | 2 |
+| Jar | – | – | – | 2 | 2 |
+- A dash means it does not come here by itself.
+- With two players, and on later rounds, there are more.
+# One by One
+## Snip
+fig @z0w1 right
+Scissors with wings. It flies across, stops, and comes at you once.
+- **Worth** 100 points, 1 hit
+- **First seen** in wave 2 of Outer Grove
+- **What to do:** One bit of dust. Do not chase it.
+## Puffer
+fig @z0w3 right
+Fills up slowly, then lets go a ring of eight shots.
+- **Worth** 250 points, 4 hits
+- **First seen** in wave 4 of Outer Grove
+- **What to do:** Pop it while it is small.
+## Patcher
+fig @z1w1 right
+Has a trowel and mends your tunnel behind you.
+- **Worth** 200 points, 2 hits
+- **First seen** in wave 2 of Resin Wall
+- **What to do:** Always first. You cannot eat faster than it can plaster.
+## Warden
+fig @z1w0 right
+Floats between you and the heart with a shield in front.
+- **Worth** 300 points, 4 hits
+- **First seen** in wave 1 of Resin Wall
+- **What to do:** Get behind it. It turns slowly.
+## Lobber
+fig @z0w4 right
+Sits still and throws things in a high curve.
+- **Worth** 250 points, 4 hits
+- **First seen** in wave 5 of Outer Grove
+- **What to do:** Stand close under it. They go over your head.
+## Borer
+fig @z2w2 right
+Hides in the amber, then comes drilling out at you.
+- **Worth** 400 points, 5 hits
+- **First seen** in wave 3 of Hollow Tree
+- **What to do:** Let it. Then use the tunnel it dug. There is a goal for that.
+## Glim
+fig @z2w0 right
+A small light that keeps about five yards away and shoots.
+- **Worth** 200 points, 2 hits
+- **First seen** in wave 1 of Hollow Tree
+- **What to do:** Go at it. It backs into things.
+## Spinner
+fig @z3w1 right
+Waits, then turns and pours out two streams of shots.
+- **Worth** 450 points, 7 hits
+- **First seen** in wave 2 of Root Core
+- **What to do:** Seven hits. Do it while it is winding up.
+## Bobbin
+fig @z3w0 right
+Two of them with a wire in between. The wire is on, then off.
+- **Worth** 250 points, 4 hits
+- **First seen** in wave 1 of Root Core
+- **What to do:** Hit the leader and there is no wire.
+## Jar
+fig @z3w4 right
+Breathes in for two seconds in every five. It pulls you, and your seeds.
+- **Worth** 400 points, 6 hits
+- **First seen** in wave 5 of Root Core
+- **What to do:** Do not be the jam. Fly away from it when the lid lifts.
+= part The Five Places @z3w9
+Every wave and every boss, in order.
+# How a Place Is Laid Out
+fig @z2
+| Step | What happens |
+| Waves 1 to 5 | Five walls |
+| Rest | A quiet moment |
+| First boss | A smaller one |
+| Waves 6 to 8 | Three harder walls |
+| Second boss | The big one |
+The music and the game keep the same time. When the music gets busy, so will you.
+! A wave does not wait for ever. If anything is left after a while it comes to find you.
+# Outer Grove
+fig @z0
+**Chew, charge, line it up.** The edge of the orchard. The walls stand still and most of them have one heart.
+- **Hob:** Chew the amber. It fills you up.
+- **Sable:** That is not breakfast. That is a starter.
+## Use the place
+- Apples fall now and then. They hurt, but they also knock holes in the amber.
+- Stand still under an apple tree at your own risk.
++ apple Hidden here: An apple, high up at the left-hand edge. It takes about a dozen shots of dust to knock it down.
+## Wave 1
+fig @z0w0
+_Fly into the amber and chew._
+One lump, one heart. Take all the time you like.
+- The wall is a plain lump
+## Wave 2
+fig @z0w1 right
+A bean. Go in at the thin side.
+- **Snips** after 3 seconds, up to 2 at a time. One more about every 3.2 until the wall breaks
+- The wall is a bean
+## Wave 3
+fig @z0w2 right
+_When it glows hot, get clear of the amber._
+A tall one, and it beats. Go in straight after the glow.
+- **Snips** after 2 seconds, up to 3 at a time. Another about every 3 until the wall breaks
+- The wall is a tall block
+## Wave 4
+fig @z0w3
+Two lumps, two hearts. Finish one before you start the other.
+- **Snips** after 3 seconds, up to 2 at a time. One more about every 3.4 until the wall breaks
+- **Puffer** after 5 seconds. A new one about every 7 until the wall breaks
+- The wall is two lumps side by side. It has 2 hearts
+## Wave 5
+fig @z0w4 right
+_Mind your head. Apples._
+The heart bobs up and down. Tunnel to the middle of its path and wait.
+- **Lobber** after 3 seconds. A new one about every 6 until the wall breaks
+- **Snips** after 4 seconds, up to 3 at a time. Another about every 3 until the wall breaks
+- The wall is a plain lump
+### First boss: The Grader
+fig @z0w8
+" Hob: That's the Grader. It sorts apples, loudly.
+- A sorting drum on rails. It rolls apples along the ground at you.
+- Stay off the ground. Eat in from above.
+## Wave 6
+fig @z0w5 right
+An arch. The heart is at the top.
+- **Puffers** after 2 seconds, up to 2 at a time. One more about every 6 until the wall breaks
+- **Snips** after 5 seconds, up to 2 at a time. One more about every 3 until the wall breaks
+- The wall is an arch
+## Wave 7
+fig @z0w6
+A cross. The middle is thick, so come in along an arm.
+- **Lobbers** after 2 seconds, up to 2 at a time. One more about every 5 until the wall breaks
+- **Snips** after 3 seconds, up to 3 at a time. Another about every 2.5 until the wall breaks
+- The wall is a cross
+## Wave 8
+fig @z0w7 right
+The heart slides from side to side. Let it come to your tunnel.
+- **Puffer** after 2 seconds. A new one about every 6 until the wall breaks
+- **Lobber** after 4 seconds. A new one about every 6 until the wall breaks
+- **Snips** after 1 second, up to 3 at a time. Another about every 3 until the wall breaks
+- The wall is a stack
+### Boss: Old Press
+fig @z0w9
+" Hob: Old Press. Watch the plate above you!
+- A cider press the size of a barn. There is a plate above you.
+- When it lifts, go in. When it stops, come out.
+- It is loud before it drops. That is your warning.
+# Resin Wall
+fig @z1
+**The heart has a shutter now.** A dam of old resin, dripping. The hearts have learned to shut the door.
+- **Hob:** That's the dam. Those hearts have shutters.
+- **Sable:** Then I'll knock when they're open.
+## Use the place
+- Drips fall and harden. If one lands in your tunnel, eat it again.
+- Count the shutter before you go in, not after.
++ apple Hidden here: An apple, high up at the right-hand edge.
+## Wave 1
+fig @z1w0
+_Wait for the shutter to open._
+Your first shutter. Launch just before it opens.
+- **Warden** after 3 seconds. A new one about every 5 until the wall breaks
+- The wall is a slab. The heart has a shutter
+## Wave 2
+fig @z1w1 right
+_That trowel mends your tunnel. Pop it._
+A Patcher. Pop it before you eat anything.
+- **Patcher** after 2 seconds. A new one about every 4 until the wall breaks
+- **Snips** after 4 seconds, up to 2 at a time. One more about every 3 until the wall breaks
+- The wall is steps. The heart has a shutter
+## Wave 3
+fig @z1w2 right
+Wardens float in front. Go round and in from the back.
+- **Wardens** after 2 seconds, up to 2 at a time. One more about every 5 until the wall breaks
+- **Lobber** after 4 seconds. A new one about every 5 until the wall breaks
+- The wall is a fork. The heart has a shutter
+## Wave 4
+fig @z1w3
+Two slabs, two hearts, two shutters. They are not in time with each other.
+- **Patchers** after 2 seconds, up to 2 at a time. One more about every 4 until the wall breaks
+- **Puffer** after 5 seconds. A new one about every 6 until the wall breaks
+- The wall is two slabs. The heart has a shutter. It has 2 hearts
+## Wave 5
+fig @z1w4 right
+A very wide dam, and the heart slides along it. Pick the middle.
+- **Wardens** after 2 seconds, up to 2 at a time. One more about every 5 until the wall breaks
+- **Patcher** after 4 seconds. A new one about every 5 until the wall breaks
+- **Snips** after 3 seconds, up to 2 at a time. One more about every 3 until the wall breaks
+- The wall is a wide dam. The heart has a shutter
+### First boss: Quill
+fig @z1w8
+" Quill: First to the heart gets first breakfast!
+" Sable: There's a queue, and I'm in it.
+- A bat in an amber coat. He never sits still.
+- He will not wait for a tunnel. Eat as he goes past, then launch from close by.
+- He is a courier. He is only in a hurry.
+## Wave 6
+fig @z1w5 right
+Tall and thin. Go straight through.
+- **Lobbers** after 2 seconds, up to 2 at a time. One more about every 5 until the wall breaks
+- **Warden** after 3 seconds. A new one about every 5 until the wall breaks
+- The wall is an icicle. The heart has a shutter
+## Wave 7
+fig @z1w6
+A honeycomb. The holes are already there. Use them.
+- **Patchers** after 1 second, up to 2 at a time. One more about every 3.5 until the wall breaks
+- **Puffer** after 3 seconds. A new one about every 5 until the wall breaks
+- **Snips** after 4 seconds, up to 2 at a time. One more about every 3 until the wall breaks
+- The wall is a honeycomb. The heart has a shutter
+## Wave 8
+fig @z1w7 right
+A gate. The heart goes up and down behind it and the shutter opens and shuts. Wait for both.
+- **Wardens** after 1 second, up to 2 at a time. One more about every 4 until the wall breaks
+- **Lobber** after 2 seconds. A new one about every 5 until the wall breaks
+- **Patcher** after 3 seconds. A new one about every 5 until the wall breaks
+- The wall is a gate. The heart has a shutter
+### Boss: The Dam Keeper
+fig @z1w9
+" Mudge: Open the gates! All of them!
+- Three gates, and hot resin that rises from below.
+- When it rises, go up and stay up. When it drops, you have time for one gate.
+# Hollow Tree
+fig @z2
+**The amber turns, and your tunnel turns with it.** Hob's house, more or less. It is a tree with the middle gone, and everything in it turns.
+- **Hob:** This is my house. Sorry about the buckets.
+- **Sable:** Your house is spinning, Hob.
+## Use the place
+- Buckets swing on ropes. They hurt you, and they eat amber too. Follow one in.
++ apple Hidden here: An apple, low down at the left-hand edge.
+## Wave 1
+fig @z2w0
+_It turns. Launch when the tunnel comes level._
+It turns slowly. Make a tunnel and wait for it to come round.
+- **Glims** after 3 seconds, up to 2 at a time. One more about every 4 until the wall breaks
+- The wall is a plain lump, and it turns
+## Wave 2
+fig @z2w1 right
+A bean turning the other way. Same thing.
+- **Glim** after 2 seconds. A new one about every 4 until the wall breaks
+- **Snips** after 3 seconds, up to 2 at a time. One more about every 3 until the wall breaks
+- The wall is a bean, and it turns
+## Wave 3
+fig @z2w2 right
+_Drills dig tunnels. Borrow one._
+A ring. The heart is in the open middle. All you need is one gap.
+- **Borer** after 3 seconds. A new one about every 6 until the wall breaks
+- The wall is a ring, and it turns
+## Wave 4
+fig @z2w3
+A star. Go in between two points, where it is thinnest.
+- **Borer** after 2 seconds. A new one about every 7 until the wall breaks
+- **Glims** after 4 seconds, up to 2 at a time. One more about every 4 until the wall breaks
+- The wall is a star, and it turns
+## Wave 5
+fig @z2w4 right
+A ring with a gap in it. The gap comes round. So does the shutter.
+- **Patchers** after 2 seconds, up to 2 at a time. One more about every 4 until the wall breaks
+- **Glim** after 3 seconds. A new one about every 4 until the wall breaks
+- **Snips** after 5 seconds, up to 2 at a time. One more about every 3 until the wall breaks
+- The wall is a ring with a gap in it, and it turns. The heart has a shutter
+### First boss: The Weevil
+fig @z2w8
+" Hob: The Weevil! That's what ate my stairs.
+- A drill on rails, pulling its heart behind it in a lump of amber.
+- Never in front. Come in from the back and eat your way forward.
+## Wave 6
+fig @z2w5 right
+Three hearts in three eggs. The middle one is the easiest.
+- **Borer** after 2 seconds. A new one about every 6 until the wall breaks
+- **Puffer** after 4 seconds. A new one about every 6 until the wall breaks
+- The wall is a row of eggs, and it turns. It has 3 hearts
+## Wave 7
+fig @z2w6
+A spiral. There is already a way in, if you can follow it.
+- **Glims** after 1 second, up to 2 at a time. One more about every 3.5 until the wall breaks
+- **Warden** after 3 seconds. A new one about every 5 until the wall breaks
+- **Borer** after 5 seconds. A new one about every 8 until the wall breaks
+- The wall is a spiral, and it turns
+## Wave 8
+fig @z2w7 right
+Two Borers. Let them do the digging.
+- **Borers** after 1 second, up to 2 at a time. One more about every 6 until the wall breaks
+- **Patcher** after 3 seconds. A new one about every 5 until the wall breaks
+- **Glim** after 2 seconds. A new one about every 4 until the wall breaks
+- The wall is a ring, and it turns. The heart has a shutter
+### Boss: The Grandfather
+fig @z2w9
+" Hob: Grandfather's stuck at midnight. Mind the hands.
+- A clock as tall as the tree. The hands are made of light.
+- They burn you, and they also cut the amber. Follow the slow one and use its cut.
+# Root Core
+fig @z3
+**Rings inside rings.** Under the orchard, where the pipes are. Warm, loud and staff only.
+- **Mudge:** Staff only down here, miss.
+- **Sable:** I'm the breakfast inspector.
+## Use the place
+- Steam comes up in a tall column. You see where a second before. Be somewhere else, and then use the slot it cuts in the amber.
+- Moonflowers grow here.
++ apple Hidden here: An apple, high up on the right. It is a long way from any tree.
+## Wave 1
+fig @z3w0
+_Two rings, two gaps. Take your time._
+A ring inside a ring. Make two gaps and wait for them to line up.
+- **Bobbin** after 3 seconds. A new one about every 7 until the wall breaks
+- The wall is a ring inside a ring, and it turns
+## Wave 2
+fig @z3w1 right
+A comb. It does not turn, but the heart slides behind the teeth.
+- **Spinner** after 2 seconds. A new one about every 7 until the wall breaks
+- **Patcher** after 4 seconds. A new one about every 5 until the wall breaks
+- The wall is a comb
+## Wave 3
+fig @z3w2 right
+_A moonflower! Eat that. Trust me._
+Five points and a Spinner. Eat the moonflower.
+- **Spinner** after 2 seconds. A new one about every 7 until the wall breaks
+- **Glims** after 3 seconds, up to 2 at a time. One more about every 4 until the wall breaks
+- The wall is a star, and it turns. A moonflower opens
+## Wave 4
+fig @z3w3
+Two eggs far apart, and one shutter. Finish the near one.
+- **Bobbin** after 2 seconds. A new one about every 7 until the wall breaks
+- **Borer** after 4 seconds. A new one about every 6 until the wall breaks
+- The wall is a row of eggs, and it turns. The heart has a shutter. It has 2 hearts. A moonflower opens
+## Wave 5
+fig @z3w4 right
+_That jar breathes in. Don't be the jam._
+A Jar. It breathes in while you are trying to back out.
+- **Jar** after 2 seconds. A new one about every 8 until the wall breaks
+- **Spinner** after 4 seconds. A new one about every 8 until the wall breaks
+- The wall is a ring with a gap in it, and it turns. A moonflower opens
+### First boss: Quill, again
+fig @z3w8
+" Quill: Two coats. Guess which one's got me in.
+- Quill again, in two coats. Only one has anybody in it.
+- The empty one does not turn to look at you.
+## Wave 6
+fig @z3w5 right
+Two rings and a shutter. This is what the moonflower is for.
+- **Spinners** after 1 second, up to 2 at a time. One more about every 6 until the wall breaks
+- **Patcher** after 3 seconds. A new one about every 4 until the wall breaks
+- The wall is a ring inside a ring, and it turns. The heart has a shutter. A moonflower opens
+## Wave 7
+fig @z3w6
+A heart that goes round inside a cross. Wait at the end of an arm.
+- **Jar** after 1 second. A new one about every 7 until the wall breaks
+- **Bobbin** after 3 seconds. A new one about every 7 until the wall breaks
+- **Glim** after 2 seconds. A new one about every 4 until the wall breaks
+- The wall is a cross, and it turns. A moonflower opens
+## Wave 8
+fig @z3w7 right
+A tight spiral. Straight through, by moonlight.
+- **Spinner** after 1 second. A new one about every 6 until the wall breaks
+- **Borer** after 2 seconds. A new one about every 6 until the wall breaks
+- **Warden** after 3 seconds. A new one about every 5 until the wall breaks
+- The wall is a spiral, and it turns. The heart has a shutter. A moonflower opens
+### Boss: The Boilerman
+fig @z3w9
+" Mudge: The Boilerman won't listen to me, either.
+- Three furnaces on one boiler.
+- They take turns. Go to the one that has just finished.
+# Blossom Sky
+fig @z4
+**All of it, at once.** Up in the blossom, with the frost coming. The walls drift on the wind.
+- **Hob:** Frost tonight. It's working harder than ever.
+- **Sable:** Then I'll be quick, and I'll be kind.
+## Use the place
+- Gusts push everything one way. You, the wall and the seed. So aim a little into the wind.
++ apple Hidden here: The last apple, right down at the bottom in the middle.
+## Wave 1
+fig @z4w0
+_It's drifting. Drift with it._
+It drifts. Drift with it.
+- **Snips** after 1 second, up to 4 at a time. A new one about every 2.4 until the wall breaks
+- **Glim** after 3 seconds. A new one about every 4 until the wall breaks
+- The wall is a plain lump, and it turns, and it drifts about
+## Wave 2
+fig @z4w1 right
+An arch with two Wardens. Come up from below.
+- **Wardens** after 2 seconds, up to 2 at a time. One more about every 5 until the wall breaks
+- **Puffer** after 3 seconds. A new one about every 6 until the wall breaks
+- The wall is an arch, and it turns, and it drifts about. The heart has a shutter
+## Wave 3
+fig @z4w2 right
+Three eggs, a long way apart.
+- **Bobbin** after 2 seconds. A new one about every 7 until the wall breaks
+- **Snips** after 3 seconds, up to 3 at a time. Another about every 3 until the wall breaks
+- The wall is a row of eggs, and it turns, and it drifts about. It has 3 hearts. A moonflower opens
+## Wave 4
+fig @z4w3
+A ring with a gap, turning fast.
+- **Spinner** after 2 seconds. A new one about every 7 until the wall breaks
+- **Patchers** after 1 second, up to 2 at a time. One more about every 4 until the wall breaks
+- The wall is a ring with a gap in it, and it turns, and it drifts about. A moonflower opens
+## Wave 5
+fig @z4w4 right
+A long icicle and a heart that bobs. Go in at the middle.
+- **Lobbers** after 1 second, up to 2 at a time. One more about every 4.5 until the wall breaks
+- **Borer** after 3 seconds. A new one about every 6 until the wall breaks
+- The wall is an icicle, and it turns, and it drifts about. The heart has a shutter. A moonflower opens
+### First boss: The Frost Fan
+fig @z4w8
+" Hob: The Frost Fan. The one thing it's scared of.
+- A fan as big as a barn door. The blades are its shutter.
+- They go round. Launch between two of them.
+## Wave 6
+fig @z4w5 right
+Two rings, a Jar and a Spinner. Pop the Spinner first.
+- **Jar** after 2 seconds. A new one about every 7 until the wall breaks
+- **Spinner** after 1 second. A new one about every 7 until the wall breaks
+- **Snips** after 2 seconds, up to 3 at a time. Another about every 3 until the wall breaks
+- The wall is a ring inside a ring, and it turns, and it drifts about. A moonflower opens
+## Wave 7
+fig @z4w6
+A star with a shutter. Count it, then forget it.
+- **Wardens** after 1 second, up to 2 at a time. One more about every 4 until the wall breaks
+- **Bobbin** after 2 seconds. A new one about every 7 until the wall breaks
+- **Glim** after 3 seconds. A new one about every 4 until the wall breaks
+- The wall is a star, and it turns, and it drifts about. The heart has a shutter. A moonflower opens
+## Wave 8
+fig @z4w7 right
+Four hits to finish this heart, and it goes round. Everybody is here. So are you.
+- **Spinner** after 1 second. A new one about every 6 until the wall breaks
+- **Borer** after 2 seconds. A new one about every 6 until the wall breaks
+- **Jar** after 4 seconds. A new one about every 8 until the wall breaks
+- **Patcher** after 3 seconds. A new one about every 5 until the wall breaks
+- The wall is a spiral, and it turns, and it drifts about. A moonflower opens
+### Boss: The Great Heart
+fig @z4w9
+" Sable: Hello, heart. You can stop now.
+- The machine itself, right in the middle of the orchard. It is not wicked. It is frightened of the frost.
+- It grows a new wall each time you break one. In the last part the amber closes in all round you.
+- Eat a room for yourself first. Then look for the heart.
+- What the last seed is for, you will find out.
+= part More Ways to Play @z4w9
+Modes, extras, goals and settings.
+# Modes
+fig @m-watch
++ book Story: Five places, ten bosses and an ending. You can begin at any place you have reached.
++ sun Endless: Waves from everywhere, one after another, for as long as you last.
++ skull Boss rush: All ten bosses against the clock.
++ hourglass Score attack: Three minutes. Make them count.
++ compass Practice: Any place, over and over. Nothing you do here is scored.
+## After the ending
+The story goes round again by night, and after that in a storm. Things get quicker each time, and a few of them learn new habits.
+# How Hard?
+| | Gentle | Fair | Hard | Brutal |
+| Blossoms | 7 | 5 | 4 | 3 |
+| Speed of shots | 72% | 100% | 115% | 128% |
+| Warning time | 130% | 100% | 90% | 85% |
+- **Gentle.** More lives, slower shots, sleepy amber
+- **Fair.** The way it was meant
+- **Hard.** They aim where you are going
+- **Brutal.** Pests shoot back as they pop, and the heart dodges
+! There is no shame in Easy. You see every place and the whole story.
+You have three continues in the story and in boss rush. A continue keeps you where you are, and your score starts over.
+# Kinds of Dust
+Dust is for pests. You choose one before you fly.
++ bolt Dust: Straight and quick. Yours from the start.
++ fan Fan: Three darts, short reach. Yours to start with once you have cleared Outer Grove.
++ hammer Needle: Slow, heavy, goes through. Yours to start with once you have cleared Resin Wall.
++ target Burrs: They find the pests for you. Yours to start with once you have cleared Hollow Tree.
+! None of them hurts a heart. If you hear a ping, that is what you are doing.
+# A Charm for the Journey
+You can carry one on each flight. Meeting goals opens more of them.
+* spare Nothing: Just wings. Yours from the start.
+* tooth Sweet tooth: A full seed takes a quarter less amber. Opens at 3 goals.
+* needle Thorn: Seeds drill twice as deep. Opens at 7 goals.
+* bell Little bell: You hear the heart beat sooner. Opens at 12 goals.
+* flower Patch: One free bump in every place. Opens at 18 goals.
+* moon Moonlight: Moonflowers last twice as long. Opens at 25 goals.
+! No charm is best. Take the one that covers what you are worst at.
+# Points
+fig @z4w3
+| For this | You get |
+| Breaking a wall | The most of anything |
+| A clean seed | More |
+| A long seed | More again |
+| Seeds one after another with no miss | A little more each time |
+| Pests | 100 to 450, times your chain |
+| Several pests on one seed | A shish kebab. There is a goal |
+Gentle pays three fifths, Hard half as much again, Brutal more than double.
+- Take your time over the seed. A miss costs more than ten seconds.
+- Pop pests while you wait for a tunnel to come round.
+# Bites
+fig @m-goals
+There are 40. Tick them off here as the game does.
+## The first evening
+~ **First bite**: Break your first wall
+~ **Healthy appetite**: Break 25 walls
+~ **Second breakfast**: Break 100 walls
+~ **Third breakfast**: Break 400 walls
+~ **Pest control**: Pop 100 pests
+~ **Pest manager**: Pop 1,000 pests
+~ **Pest department**: Pop 5,000 pests
+~ **Tidy**: Land 10 clean seeds
+~ **Very tidy**: Land 100 clean seeds
+~ **From over there**: Land 10 seeds from 11 metres or more
+~ **From way over there**: Land 75 long seeds
+~ **In a row**: Land 5 seeds running without a miss
+~ **In a long row**: Land 15 seeds running
+~ **Never wastes a seed**: Land 40 seeds running
+## Getting good
+~ **Humming**: Reach a times 4 chain
+~ **Whole choir**: Reach a times 8 chain
+~ **Shish kebab**: One seed through 3 pests
+~ **Bottomless**: Eat 100 square metres of amber
+~ **Still hungry**: Eat 2,000 square metres of amber
+~ **Close shave**: Brush past 200 shots
+~ **Boomerang**: Catch a seed that bounced off a shutter
+~ **Borrowed tunnel**: Win through a tunnel something else dug
+~ **Lunch by moonlight**: Break 10 walls in moon form
+~ **Pressed on**: Beat Old Press
+~ **Dam good**: Beat The Dam Keeper
+~ **About time**: Beat The Grandfather
+~ **Let off steam**: Beat The Boilerman
+~ **Breakfast**: Beat The Great Heart
+## For the wall
+~ **After you**: Beat Quill both times
+~ **Nosy**: Find the hidden apple in all five places
+~ **Hard shell**: Finish on Hard
+~ **Unreasonable**: Finish on Brutal
+~ **One sitting**: Finish with one credit
+~ **Not a scratch**: Clear a whole place without being hit
+~ **Untouchable**: Clear five places without being hit
+~ **In a rush**: Finish the boss rush
+~ **In a real rush**: Finish the boss rush under 9 minutes
+~ **Three busy minutes**: Score 150,000 in Score attack
+~ **Round again**: Reach the second lap of Endless
+~ **Family outing**: Beat a boss with two players
+# Settings
+fig @m-settings
+Four pages. You can open them from the title or while the game is paused.
+## Picture
+| Picture | Automatic, or Laptop up to 4K |
+| Full screen | On or off |
+| Brightness | Ten steps |
+| Darken scenery behind heavy fire | Makes shots easier to see |
+| Show frame rate | For the curious |
+## Sound
+Music, effects, voices and menus each have their own level.
+## Help
++ hand One hand: Always firing. All you do is move.
++ clock Game speed: Down to half. Goals still count.
++ eye Shot colors: High contrast, for busy screens. Each kind has its own shape as well.
++ target Show my hit area: A dot on the only part of you that can be hit.
++ speech Hints and subtitles: On or off, in three sizes.
++ umbrella Shake and flashes: Turn either right down to nothing.
+# If You Are Stuck
+fig @m-help
+- **The seed never reaches the heart.** Look for the cross at the end of the line. Eat a little further.
+- **You keep getting burnt.** You are staying for one more bite. Leave when it glows.
+- **The tunnel fills in.** There is a Patcher about.
+- **She turns round in the tunnel.** Hold fire while you back out.
+- **You cannot catch the shutter.** Go closer. The seed gets there sooner.
+| Trouble | Try this |
+| It is slow | Settings, Picture, Laptop |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# What They Say
+A few words from along the way. The ending is left out.
+## Outer Grove
+- **Hob:** Catch your breath. I'll put the kettle on.
+- **Sable:** Sorted.
+- **Mudge:** Oi! That press was nearly paid off!
+- **Sable:** Who was that?
+## Resin Wall
+- **Quill:** Nice tunnel. I'll take it from here.
+- **Quill:** Fine. After you. This once.
+- **Hob:** The dam's gone. My cellar's filling up.
+## Hollow Tree
+- **Mudge:** Listen. We built it to keep frost off.
+- **Mudge:** Then the handle came off.
+- **Hob:** That's for the stairs.
+- **Sable:** So it isn't wicked. It's worried.
+## Root Core
+- **Hob:** Coldest night of the year, on its way.
+- **Quill:** All right. I'll help. Don't tell anyone.
+- **Mudge:** It's gone up top. It's wrapping the sky.
+## Blossom Sky
+- **Bib:** Sable? I followed you. I'm hungry.
+- **Sable:** Stay close, Bib. Nearly breakfast.
+- **Quill:** It's got nothing to be scared of now.
+- **Sable:** There. Let it out. It's morning.
+# Words to Know
+| Word | Meaning |
+| Amber | What everything is stuck in. Tastes of honey |
+| Beat | The ring of heat from a heart |
+| Blossom | One life |
+| Clean | A seed that touched nothing on the way in |
+| Dust | Your small shot. For pests only |
+| Heart | What you have to hit |
+| Long | A seed from eleven yards or more |
+| Moonflower | Six seconds of being a much larger moth, more or less |
+| Seed | Your big shot. Made of breakfast |
+| Shutter | A door on a heart |
+# My Best Scores
+The game keeps its own. This page is for the ones you want to remember.
+| Date | Mode | Place | Score |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

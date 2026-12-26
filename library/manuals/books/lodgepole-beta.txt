@@ -1,0 +1,223 @@
+logo GREEN HILL / BETA
+code lodgeb
+band #c9d3bd
+frame #2d4633
+deep #16211a
+icon tree
+save The game saves by itself every minute and a half, when you sleep, and when you leave.
+warn Winter can kill you. So can the wrong mushroom. The hill people are meant to be frightening, and you can leave them out of a new game or switch them off in Settings.
+= story Ten Feet by Ten
+The truck made it as far as the washout. After that it was on foot, and it was mostly at night.
+It is government land. Nobody gave you leave to build here, so you built small. No road, and no light you can see from the ridge.
+That was a few years back. Now there is the cabin, and the lake, and a black and white dog named Tick who thinks this was all his idea.
+The aspens will turn. Then it will snow. Everything you do before that, you will be glad of in January.
+= quest Get Through One Winter
+fig 10 right
+Lay in wood, food and warm clothes while the days are long. Keep the stove lit and the dog fed when they are not.
+There is a journal in your pack with a short list of what to do next. Nobody will hurry you through it except the weather.
+$ New to this? Start in summer, on Gentle. Winter is the hard way in.
+# Before You Start
++ snow Start in: Any of the four seasons.
++ sun How long: Sixteen days, forty days, four months, six months, or a full year of 365 days. The story fits inside one year, whatever you choose.
++ heart How hard: Gentle, Honest or Brutal. It changes how fast you tire, hunger and bleed.
++ map Free roam: No hunger and no danger. Set the season, the hour and the weather, and go for a walk.
++ gears Settings: Picture size up to 4K, detail, mouse speed and how long a day takes.
+# A Year of It
+Every month brings something of its own, and one thing that wants doing. Look in the journal.
+After the first few days you can **let the days go by**. It is on the bed. Say how long, and what you will mostly do: wood, fish and hunt, garden, or mend and rest. You eat what is on the shelf and you burn what is in the pile.
+- If you run out of either one, you will wake up knowing it.
+- If something happens, you will be told.
+- Watch for the second week of January.
+$ Twelve days of food and sixty pieces of wood is a good way to meet the snow.
+# Hands and Feet
+controls
+& Do what the prompt says: Two prompts can show at once. The second one has its own button.
+& Use what you are holding: Hold it to draw the bow, cast farther or wind up the spear, then let go.
+& Crouch: Deer and hares hear you half as far.
+## On a phone
+Swipe over the picture to look round. Hold the phone sideways for the widest view.
+# Staying Alive
+Eight bars, in the corner of the picture. They stay faint while they are fine.
+| Bar | What it wants |
+| Health | Everything else to be all right |
+| Warmth | The stove, dry clothes, a fur coat |
+| Energy | Sleep. Coffee helps for a while |
+| Spirits | Tick, a fire, a hot meal, somebody to talk to |
+| Water | Boiled. Creek water can make you sick |
+| Carbs | Berries, roots, beans, skillet bread |
+| Fat | Bear, trout, rendered fat |
+| Protein | Meat, fish, mushrooms |
+! Wet is worse than cold. Get out of the rain, or stand by a fire until you dry.
+## Hurt or sick
+- **Look yourself over** after tall grass or still water. Ticks and leeches do not announce themselves.
+- **A cut** bleeds until you dress it. Leave it and it goes bad.
+- **A sprain** slows you down. Splint it.
+- **A snakebite** wants antivenin, and sitting still.
+- **Cabin fever** comes of staying in too long. You will have to sleep outside to shake it.
+! These are game rules, not medicine. The plants in here are not advice.
+# Wood
+fig 12 right
+- Take the axe to a tree until it falls. Stand to one side.
+- Cut the fallen trunk into logs.
+- Carry logs to the chopping block in the yard and split them.
+- Stack firewood on the porch. You can feed the stove straight from the stack.
+$ Fifty split pieces on the porch is a good sight in the last week of autumn.
+# Food
++ leaf Gathering: Huckleberries ripen in summer. Fireweed greens and cattail roots come earlier.
++ fire Cooking: Raw meat is a gamble. Three things fit on the stove or a campfire. Take them off when they are done, or they burn.
++ sun Drying: Hang raw meat or fish on a rack for about a day. Beside a fire it smokes in half that.
++ heart Hot meals: A cooked meal keeps you going for hours. Stew and chowder do it longest.
+! In this game the brown mushrooms are food and the red ones with white flecks are not. Never go by that in a real forest.
+# Fishing
+Your pole is in your pack from the first morning, with a few grubs. There are more under the bark of rotten logs.
+1. Hold to cast farther. Let go.
+2. Wait. When the float goes under, click.
+3. Hold to pull him in. When he runs, let go, or the line breaks.
+$ Sunrise and sunset are best. In winter, chop a hole in the ice first.
+A spear works in the shallows too, and a willow basket staked in the creek fishes by itself.
+# Building
+fig 17
+Open the notebook, mark a thing out on the ground, then carry the pieces to it a few at a time.
+| To | Build |
+| Sleep out | Lean-to, debris hut, snow shelter, bough bed |
+| Keep things out | Palisade, gate, stakes, can line, torch post |
+| Eat and drink | Rain catcher, charcoal filter, garden bed, scarecrow, hen house, deadfall |
+| Make things | Tanning frame, charcoal clamp, forge, workbench, bear cache, bird feeder, porch chair |
+$ Sleep outside with a fire or behind a wall. Cans on a wire wake you up sooner.
+## Looking after what you have
+- A dull axe takes twice the swings. Hone it on a stone, or file it.
+- A dirty gun does not always go off. Fat and a rag.
+- Raw meat keeps about a day in the heat and all winter in the cold.
+- You get better at whatever you do a lot of.
+# Trapping
+- Look for droppings and small tracks along the brush at the edge of a meadow, or by the creek. That is a hare run.
+- Set the snare right on it, from your pack. The prompt tells you how good the spot is.
+- Hares move at dusk and in the dark. Stay away, and look every morning. Something else will if you do not.
+- Rest a run for a few days after a catch.
+# Hunting
+- Deer smell you before they see you. The wind shows while you hold the bow. Come at them with it in your face.
+- Crouch, and stop when a head comes up.
+- Aim just behind the shoulder. A gut shot spoils meat and means a long walk.
+- Follow the blood, or send Tick to follow it. You can get most of your arrows back.
+- Somebody left a rifle in this valley, and a duck gun, and shells for both.
+- For ducks, float decoys off the blind, get low and blow the call. Shoot in front of them.
+- Quail run before they fly. Pick one bird.
+- At night, a lantern and a gig will get you a frog supper.
+# Tick
+fig 0 right
+He is not a pet so much as a partner with opinions.
+- **Whistle** and he comes. **Stay** and he sits where he is.
+- **Send him tracking** and he leads you to deer or hare, and points when you are close. Hares he may catch himself.
+- **Throw him a stick** when you both need it.
+- **Feed him** dog food, raw meat, fish or dried meat. A hungry dog is a slow one.
+- **When he goes stiff,** look where he is looking.
+He will fight wolves for you. If he goes down, get to him with a bandage.
+# The Third Night
+fig 23 right
+Shut the door. It will not help, but shut it.
+On the third night somebody comes for the dog. In the morning there is a collar, and there are five signs to follow, each one farther up than the last. Take your time over them. Bring a light, and something he likes to eat.
+- **Look at the ground,** and then look at the trees at about the height of your own head. Somebody tall has been along here.
+- **Whistle.** Listen to what whistles back.
+- There is a hard way to get him back and an easy one. The easy one takes longer.
+! With the hill people switched off he only wanders, and he is easier to find.
+# The Mare
+fig 21
+You also have a horse. She has not told you her name.
+- **Lead her** with the halter, or **get up** and ride. W walks, hold Run to canter.
+- She carries what you cannot. Stand next to her and you can carry forty kilograms more.
+- **Feed her** a carrot, an apple, corn or greens, and see what that does for the two of you.
+- She does not care for ice. She is right about that.
+$ In the first winter keep an ear out for her at night.
+# What You Remember
+fig 28
+Some nights you dream, and you are in it. You can walk around. There was a cubicle, and then there was a bed you worked in, and then there was mail you did not open. There was a bridge. There was a truck. And there was a summer when you and the dog built a cabin, and you will build it again, one log at a time.
+They come back in order. Your journal keeps them under **What you remember**, and you can walk through any of them again. **Skip this memory** is in the pause menu.
+$ Notice what fits you in those rooms and what does not.
+# What Else Lives Here
+fig 14
+- **Deer** graze in the meadows and run when they hear or smell you.
+- **Hares** go white in winter.
+- **Wolves** come in the dark, and for raw meat. They will not come close to a fire.
+- **The bear** keeps to itself and sleeps through winter. If it stands up, back away slowly.
+- **Rattlesnakes** sun themselves on rock and warn you first. Black widows do not.
+# The Ones on the Hill
+fig 18 right
+Some nights there is somebody at the edge of the trees. They come in two sizes, much too big and much too small.
+- The tall ones do not move while you are looking at them.
+- The little ones come in threes, for food and shiny things.
+- The big one cannot turn quickly. Put something between you.
+- None of them like a fire, a torch or a flare.
+$ On the second evening look at your own front door. After dark, turn on what you find there.
+It is a long story and there are four ways it can end. After any of them you can go on living here, and there is one more thing to find out. It will be left on your porch.
+# Farther Out
+fig 19
+Forty-four places are out there, in two valleys, and your map starts nearly empty.
+- **Harrow** was a town. Go in the daytime.
+- **The gorge** has fixed ropes down to the bottom. Tick finds his own way round.
+- **Below ground** take a light, go softly, and do not whistle.
+- **The drowned wood, the burn, the old radio station.** Look in everything.
+# The Runoff
+fig 30
+There used to be a coal company up north of the lake. It left in 1921 and it did not take its water with it.
+Nothing grows there. The ground is black, the ponds are orange, and the heap has been on fire inside for a hundred years. It is the first question mark on your map.
+- **Do not drink it.** Do not stand in it either.
+- **There is a shack,** and there is smoke coming out of the pipe. If you walk up to it they will all come out at once.
+- Look behind you, too. Look at the water.
+- They stop where the grass starts.
+$ If you get the door to yourself there is a strongbox. There is good coal in the tipped-over cart, and it burns twice as long as wood.
+# Over the Hill
+fig 2 right
+The road does not stop at the old truck. It goes up, and over, and down into Swift River country, which is as big as the valley you know. Everybody there left in October of 1962. Almost everybody.
+- **The roadhouse** has a generator out back. It wants a can of fuel, and there is a pump.
+- **The Tolliver place** has a garden that never stopped, an orchard, bees and a few hens.
+- **Camp Loon** has a bell, a piano, a rope over the water and two good canoes.
+- **The mill** will saw a log if you give it some water.
+- **The Kettles** are hot enough to cook in. One of them is just right for a bath. Watch where you step.
+- **The bald rock** has a telescope on it. Go at night.
+$ There is a lamp on the island. If you light it, light it three nights running.
+# The Garden
+fig 3 right
+Build a bed, look at a bare spot in the row, and plant one thing in it. A potato makes potatoes. An ear of corn makes corn.
+1. Water the bed when the ground is dry.
+2. Pull the weeds. The plant beside one hardly grows.
+3. Look at a ripe plant and pick it. Tomatoes, beans and squash will bear again.
+- A scarecrow keeps the deer off.
+- Hard frost kills everything but the roots.
+- Crouch to catch a hen. Bring her home to a hen house and feed her, and there will be eggs.
+# Things to Ride
+| Get in | And then |
+| Canoe | W paddles, A and D turn. Come in close to climb out |
+| Handcar | W pumps, S brakes |
+| The basket | Walk forward to haul on the rope |
+| Swing | Lean into it with W, then jump |
+Tick rides in all of them but the swing.
+$ The wreck by your own lake can be patched with three lumps of pitch and some cloth.
+# Birds
+Twenty-five kinds live here. Stand still and they come back. The first good look at each goes in your journal.
+- Loons on the lakes, a heron in the shallows, an osprey that dives for its supper.
+- Cranes in the good grass by the farm.
+- A dipper that walks under the creek on purpose.
+- At dusk in the fall, look up.
+# Company
+Being alone out here wears on you as surely as the cold does. When your spirits are low the color goes out of things.
+There is paper on the table. After a while there may be something else to talk to as well. It does not talk back.
+# Things to Make
+| Make | From |
+| Cord | 4 plant fiber |
+| Bow | 3 sticks, 2 cord |
+| Four arrows | 2 sticks, 1 stone, 1 fiber |
+| Fishing pole | 2 sticks, 1 cord |
+| Campfire | 4 sticks, 4 stones |
+| Snare | 2 sticks, 1 cord |
+| Fish basket | 5 sticks, 5 fiber, 1 cord |
+| Spear | 2 sticks, 1 stone, 1 cord |
+| Two pemmican | 2 dried meat, 1 fat, 3 berries |
+| Drying rack | 6 sticks, 1 cord |
+| Two torches | 2 sticks, 1 pitch, 2 fiber |
+| Snowshoes | 4 sticks, 2 cord, 1 hide |
+| Fur coat | 3 hides, 2 cord |
+## Last words of advice
+- Dry grass and fireweed both give you fiber. You will want a lot of it.
+- Rendered fat fills the lantern.
+- Look up at sunset. The lake is right there.
+- If the picture runs slowly, choose a smaller size or less detail in Settings.

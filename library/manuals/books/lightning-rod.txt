@@ -1,0 +1,912 @@
+logo LIGHTNING / ROD
+code rod
+band #8fcbe0
+frame #3f6f8f
+deep #1b3a52
+icon bolt
+save The game saves itself at every place and every rest.
+warn This game has flashing light and a shaking picture. Both can be turned down in Settings, under Help.
+pic m-goals.webp Pennants to Earn
+pic m-help.webp How to play, inside the game
+pic m-scores.webp High scores
+pic m-settings.webp Settings
+pic m-slots.webp Save slots
+pic m-watch.webp Choosing a mode, how hard, and what to bring
+pic title.webp The title screen
+pic z0.webp Dry Lake
+pic z0w0.webp Wave 1, Dry Lake
+pic z0w1.webp Wave 2, Dry Lake
+pic z0w2.webp Wave 3, Dry Lake
+pic z0w3.webp Wave 4, Dry Lake
+pic z0w4.webp Wave 5, Dry Lake
+pic z0w5.webp Wave 6, Dry Lake
+pic z0w6.webp Wave 7, Dry Lake
+pic z0w7.webp Wave 8, Dry Lake
+pic z0w8.webp The Tea Kettle
+pic z0w9.webp Old Barometer
+pic z1.webp Tower Rows
+pic z1w0.webp Wave 1, Tower Rows
+pic z1w1.webp Wave 2, Tower Rows
+pic z1w2.webp Wave 3, Tower Rows
+pic z1w3.webp Wave 4, Tower Rows
+pic z1w4.webp Wave 5, Tower Rows
+pic z1w5.webp Wave 6, Tower Rows
+pic z1w6.webp Wave 7, Tower Rows
+pic z1w7.webp Wave 8, Tower Rows
+pic z1w8.webp Cass Vane
+pic z1w9.webp The Switchyard
+pic z2.webp Dust Wall
+pic z2w0.webp Wave 1, Dust Wall
+pic z2w1.webp Wave 2, Dust Wall
+pic z2w2.webp Wave 3, Dust Wall
+pic z2w3.webp Wave 4, Dust Wall
+pic z2w4.webp Wave 5, Dust Wall
+pic z2w5.webp Wave 6, Dust Wall
+pic z2w6.webp Wave 7, Dust Wall
+pic z2w7.webp Wave 8, Dust Wall
+pic z2w8.webp The Winch
+pic z2w9.webp The Long Harrow
+pic z3.webp Night Front
+pic z3w0.webp Wave 1, Night Front
+pic z3w1.webp Wave 2, Night Front
+pic z3w2.webp Wave 3, Night Front
+pic z3w3.webp Wave 4, Night Front
+pic z3w4.webp Wave 5, Night Front
+pic z3w5.webp Wave 6, Night Front
+pic z3w6.webp Wave 7, Night Front
+pic z3w7.webp Wave 8, Night Front
+pic z3w8.webp Cass Vane
+pic z3w9.webp The Lamplighter
+pic z4.webp Storm Heart
+pic z4w0.webp Wave 1, Storm Heart
+pic z4w1.webp Wave 2, Storm Heart
+pic z4w2.webp Wave 3, Storm Heart
+pic z4w3.webp Wave 4, Storm Heart
+pic z4w4.webp Wave 5, Storm Heart
+pic z4w5.webp Wave 6, Storm Heart
+pic z4w6.webp Wave 7, Storm Heart
+pic z4w7.webp Wave 8, Storm Heart
+pic z4w8.webp The Four Winds
+pic z4w9.webp The Rainmaker
+= story A Calm Day for a Picnic
+Gran's picnic is today. The sandwiches are cut, the blanket is out, and the sky has gone the color of a bruise.
+Out on the dry salt lake the old weather towers have woken up. Nobody has touched them for years. Now they are throwing lightning about as if they were paid by the bolt.
+Juna Skye has a small airship called the Dandelion. She does not have a gun. She has a lightning rod on a rope, and a feeling that it might swing.
+It does swing. That turns out to be the whole trick.
+-- Who is who
+@ plane Juna Skye: Pilot of the Dandelion. One calm day for Gran's picnic.
+@ radio Bram: Wireless keeper on the shore. Juna home for supper.
+@ flag Cass Vane: Storm racer. To get there first.
+@ drill Boss Tunnock: Head of the mole crews. To finish the job and go home.
+= quest Fly the Shot
+fig @z0w1 right
+The rod hangs under the airship and **leans the way you fly**. Fly right and it leans right. Stop, and it holds that lean.
+So you do not aim at a tower. You fly past it, let go, and the bolt goes where the rod is pointing.
+$ Your aim: switch off the towers in five places, find out who woke them, and get to the picnic.
+~ Dry Lake
+~ Tower Rows
+~ Dust Wall
+~ Night Front
+~ Storm Heart
+~ Gran's picnic
+= part Learning the Ropes @z0w3
+The controls, the screen, and your first few minutes.
+# Starting the Game
+Open Lightning Rod from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type {ROD} and press {Enter}. There is nothing to install.
+screen @title The title screen.
+1 20,11 Begin: The story, from the start. Later it says Carry on.
+2 20,29 New flight: Pick a mode, how hard, a tip and a charm.
+3 20,40 Pennants: Your 40 goals.
+4 20,62 High scores, settings, saves: And how to play, further down.
+5 70,28 The Dandelion: You. Watch how the rod hangs.
+# In a Hurry?
+fig @z0w0
+- {Left} {Right} {Up} {Down} fly. {Space} fires. {Shift} slows you down for fine aim.
+- The rod leans the way you fly and stays there when you stop.
+- The dotted line shows where the bolt will land.
+- Bolts from straight above are stopped by umbrellas and mirrors. Slant one in under the edge.
+- Only the small light in your basket can be hit.
+- When the gauge is full, {E} lets the thunder go.
+$ Choose Easy for a first go. You have 7 pennants instead of 5, and every warning lasts a third longer.
+# Controls
+| Do this | Keys | Mouse | Controller | Touch |
+| Fly | Arrows or {W} {A} {S} {D} | Slide | Stick | Drag |
+| Fire | {Space} or {Z} | Hold left | [A] | By itself |
+| Slow aim | {Shift} or {X} | | | |
+| Thunderclap | {E} or {C} | Right button | [X] | Second finger |
+| Pause | {Esc} | | Menu | |
+## Slow aim
+Hold it and the airship moves at less than half speed. The rod still leans, only gently. Use it for the last little bit, not for getting about.
+! Every key and button can be changed under Settings, Controls.
+# On a Phone or Tablet
+fig @z0w2
+Drag anywhere on the picture. The airship moves as your finger moves, so your hand need not cover it. It fires by itself.
++ hand One finger: Fly.
++ bolt Second finger: Thunderclap, when the gauge is full.
+- Touch speed is under Settings, Controls. A faster setting means shorter drags.
+- The size of the letters follows the screen. Hold it sideways for the widest view.
+- If it runs slowly, choose Laptop under Settings, Picture. It plays exactly the same.
+# Two on One Screen
+fig @m-watch
+Choose two players before you start. You share one score and the same pennants.
+Player one uses the letter keys and player two the arrow keys, or take a controller each.
+- Bosses are about a third tougher when there are two of you.
+- Take a side each and keep to it. Most trouble comes from both going for the same thing.
+- There is a goal for beating a boss together.
+# What Is on the Screen
+screen @z1w3 In the middle of a wave.
+1 24,97 Pennants: One for each life. They hang on the rope.
+2 50,96 Gauge: The needle climbs with your chain. Later on it shows how close you are to thunder.
+3 62,97 Score: Your points, with the chain beside them.
+4 27,42 The Dandelion: The lamp in the basket is the only part that can be hit.
+5 25,72 A live wire: Bolts run along it.
+Bram talks to you from the top left corner. During a boss, a row of lights on the right shows how much is left of it. When the thunder is ready a yellow button says so, bottom right.
+# How the Rod Works
+fig @z0w0
+Think of a bucket on a rope. When you move, it swings out behind. When you stop, an ordinary bucket would swing back. This one does not. It stays.
+| You do this | The rod does this |
+| Fly right | Leans right |
+| Keep flying right | Leans further, up to about 55 degrees |
+| Stop | Holds exactly where it is |
+| Fly left | Comes back through the middle and out the other side |
+## Practice
+- Fly right for half a second and stop. Fire. See where it lands.
+- Now fly right for a whole second and stop. It lands much further along.
+- Set the lean first. Then go up and down to move the landing spot, without changing the lean at all.
+$ Height is your fine adjustment. Higher means the slant reaches further.
+# Slanted Shots
+fig @z0w2
+A bolt that comes in at a good slant is called **steep** in the game. It does three things for you.
+- It goes in **under** an umbrella or a mirror.
+- It hits harder.
+- It scores more, and a long one scores more again.
+Bram will say so when you do it well. He does not say much otherwise.
+! The best place to be is off to one side and high up, with the rod leaning back across the middle.
+# Chains
+Knock things out without a break and the number beside your score goes up, to eight.
+| Every 6 knocked out | One more on the multiplier |
+| It lasts | 2 seconds after the last hit |
+| The most | x8 |
+Losing a pennant ends the chain.
+- Finish a group before you start on the next.
+- Hitting a boss keeps the chain alive, so save it for one.
+- The Little bell charm gives you another second.
+# Thunder
+fig @z3w1
+From Night Front on, the gauge fills as you knock things out. After 24 it is full.
+Let it go and a thunderclap rolls right across the screen. It clears every shot and hits everything.
+- Do not save it for ever. A full gauge fills nothing more.
+- The best time is when you cannot see the salt for shots.
+- It hits bosses hard, shields and all.
+# New Tips
+fig @z0w5
+Now and then a red balloon floats down. Pop it and a new tip for the rod drops out. Catch it.
+- The **same** tip twice makes it stronger.
+- A different tip changes how the bolt behaves and starts again from the beginning.
+- With the Horseshoe charm they drift toward you.
+! If you are happy with what you have, let the balloon go by.
+# Your First Flight, Step by Step
+fig @z0
+- Choose Play, Story, Easy, Copper tip. Juna and Bram have a few words first.
+- **Wave 1.** Four Vanes walk in from the side. They are weak and slow.
+- Do not chase them. Fly a little to the right, stop, and look at the dotted line.
+- Now move up or down until the line touches the first one. Hold {Space}.
+- Let them walk into it. Four down, and you have hardly moved.
+fig @z0w1
+- **Wave 2** adds Hoppers. They spring from place to place. Fire at where one is going to land.
+- **Wave 3** brings the first Brollies. Fire straight down and the umbrella stops it. So fly off to the side, high up, and slant one in under the edge.
+fig @z0w2
+- That is the lesson of the whole game. Everything after this is that, in worse weather.
+$ If you are hit you get a couple of seconds when nothing can touch you. Use them to get back up high.
+# Getting Ready: the New Flight Page
+fig @m-watch
+This page lets you set everything up yourself instead of carrying on with the story.
++ cards Mode: Story, endless, boss rush, score attack or practice.
++ gauge How hard: Easy, Normal, Hard and Brutal.
++ bolt What you fire: Copper tip, Forked tip, Iron tip and Seeker tip. More of them open as you clear places.
++ star A charm: One small advantage. There are 5, and goals open them.
++ people Players: One, or two on the same screen.
+- It remembers what you chose last time.
+- Practice is the place to try a new difficulty. Nothing you do there counts, good or bad.
+# Saving and Scores
+fig @m-slots
+There are three save slots, so three people can share one computer.
+- Each slot has its own story and its own goals.
+- To start again from nothing, clear the slot on this page.
+- When the first screen says **Carry on**, there is a story in progress.
+fig @m-scores
+The high scores are kept on this device, with a page for each mode. When you make the list you sign it with three letters.
+# How to Fight a Boss
+fig @z0w9
+There are ten, two in each place. The bar with the name shows how much is left.
+- **Look first.** Spend ten seconds only dodging. Every one of them repeats itself.
+- **Learn the warning.** Anything heavy is shown before it comes: a line, a glow or a cry.
+- **Find the soft part.** If your shots only ring, you are hitting armor.
+- **Stay a little longer each time.** Most hits come from one shot too many.
+- **Things change** as it gets weaker. When they do, go back to only dodging for a moment.
+$ A boss keeps your chain alive while you are hitting it. Arrive with a long one.
+# A Plan for the First Week
+fig @z2w3
+You do not have to do it this way. But if you like a list:
+| Day | Try |
+| 1 | Dry Lake, on Easy, as far as The Tea Kettle |
+| 2 | The whole of Dry Lake, and Old Barometer |
+| 3 | Tower Rows. Take a charm with you |
+| 4 | Score attack, three times. See how the number moves |
+| 5 | Dust Wall, and look for what is hidden there |
+| 6 | Night Front. It is a big step up. Practice it first |
+| 7 | Storm Heart, and home |
+Then begin again on Normal. It is a different game when you know what is coming.
+= part What You Will Meet @z1w5
+Every kind, what it does, and what to do about it.
+# The Weather Towers
+Points are before your chain is counted.
+| Name | Points | Takes | First seen |
+| Vane | 100 | 1 hit | Dry Lake |
+| Brolly | 180 | 2 hits | Dry Lake |
+| Bellows | 220 | 3 hits | Dry Lake |
+| Hopper | 160 | 1 hit | Dry Lake |
+| Auger | 300 | 3 hits | Dust Wall |
+| Spinner | 260 | 3 hits | Tower Rows |
+| Kite | 240 | 2 hits | Dry Lake |
+| Coil | 200 | 2 hits | Tower Rows |
+| Mortar | 260 | 3 hits | Tower Rows |
+| Mirror | 320 | 3 hits | Night Front |
+On Easy they take a quarter less. On Hard and Brutal they take a little more.
+# Who Turns Up Where
+How many of each there are in the eight waves of each place, on Normal.
+| | Lake | Rows | Wall | Front | Heart |
+| Vane | 22 | 12 | 3 | 15 | – |
+| Brolly | 12 | 14 | 3 | – | 5 |
+| Bellows | 3 | – | 6 | 4 | 3 |
+| Hopper | 15 | 5 | 12 | 7 | 9 |
+| Auger | – | – | 16 | 3 | 11 |
+| Spinner | – | 10 | 2 | 4 | 9 |
+| Kite | 7 | 3 | 14 | 8 | 8 |
+| Coil | – | 14 | – | 10 | 10 |
+| Mortar | – | 5 | 3 | 8 | 6 |
+| Mirror | – | – | – | 12 | 10 |
+- A dash means it does not come here by itself.
+- With two players, and on later rounds, there are more.
+# One by One
+## Vane
+fig @z0w0 right
+A plain little tower on legs. It marches or walks up and down and drops a shot now and then.
+- **Worth** 100 points, 1 hit
+- **First seen** in wave 1 of Dry Lake
+- **What to do:** Anything works. Use it to build a chain.
+## Brolly
+fig @z0w2 right
+Carries an umbrella. Bolts from above splash off it.
+- **Worth** 180 points, 2 hits
+- **First seen** in wave 3 of Dry Lake
+- **What to do:** Slant one in under the edge.
+## Bellows
+fig @z0w6 right
+Fat, slow, and blows a whole cloud of shots at once.
+- **Worth** 220 points, 3 hits
+- **First seen** in wave 7 of Dry Lake
+- **What to do:** Get it before it breathes out. You have eight beats.
+## Hopper
+fig @z0w1 right
+Springs about on a coil and never stands still for long.
+- **Worth** 160 points, 1 hit
+- **First seen** in wave 2 of Dry Lake
+- **What to do:** Watch the hop and fire at the landing.
+## Auger
+fig @z2w0 right
+Digs along under the salt and comes up beneath you.
+- **Worth** 300 points, 3 hits
+- **First seen** in wave 1 of Dust Wall
+- **What to do:** Look for the hump. Wait at a slant and hit it as it comes up.
+## Spinner
+fig @z1w2 right
+Turns all the time and throws a thin stream of shots round in a circle.
+- **Worth** 260 points, 3 hits
+- **First seen** in wave 3 of Tower Rows
+- **What to do:** Move the same way it turns.
+## Kite
+fig @z0w4 right
+The only one in the air. It flies a figure of eight and can be level with you.
+- **Worth** 240 points, 2 hits
+- **First seen** in wave 5 of Dry Lake
+- **What to do:** Lead it. It always comes back through the middle.
+## Coil
+fig @z1w1 right
+Comes in pairs, with an arc of lightning between the two.
+- **Worth** 200 points, 2 hits
+- **First seen** in wave 2 of Tower Rows
+- **What to do:** Never fly through the middle. Hit one and the arc goes out.
+## Mortar
+fig @z1w4 right
+Throws heavy shots up in a curve.
+- **Worth** 260 points, 3 hits
+- **First seen** in wave 5 of Tower Rows
+- **What to do:** Look up. They come down where you were, so keep moving.
+## Mirror
+fig @z3w0 right
+Sends straight bolts back at you.
+- **Worth** 320 points, 3 hits
+- **First seen** in wave 1 of Night Front
+- **What to do:** Only a slant gets past it. If you cannot slant it, leave it alone.
+= part The Five Places @z3w9
+Every wave and every boss, in order.
+# How a Place Is Laid Out
+fig @z2
+| Step | What happens |
+| Waves 1 to 5 | Five waves |
+| Rest | A quiet moment and something to catch |
+| First boss | A smaller one |
+| Waves 6 to 8 | Three harder waves |
+| Second boss | The big one |
+The music and the game keep the same time. When the music gets busy, so will you.
+! A wave does not wait for ever. If anything is left after a while it comes to find you.
+# Dry Lake
+fig @z0
+**White salt, wet patches.** Flat, white and quiet, or it was. This is where you learn to lean.
+- **Bram:** The rod leans the way you fly.
+- **Juna:** So I fly the shot. Got it.
+## Use the place
+- The dark patches are wet. A bolt that hits one bounces back up and goes on.
+- Bounce one up under a Brolly. It never sees it coming.
++ chest Hidden here: A picnic basket. Somebody left it in the third wave. Knock it open and Gran gets her sandwiches back.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 4 | Vane | 400 |
+| 2 | 7 | Vane and Hopper | 820 |
+| 3 | 6 | Brolly and Vane | 840 |
+| 4 | 7 | Hopper and Brolly | 1,160 |
+| 5 | 8 | Kite and Vane | 1,220 |
+| 6 | 8 | Brolly and Hopper | 1,360 |
+| 7 | 8 | Bellows and Vane | 1,160 |
+| 8 | 11 | Kite, Brolly and Hopper | 2,140 |
+Points are before your chain is counted.
+## Wave 1
+fig @z0w0
+_Fly past, then let go. It holds._
+Four Vanes in a row. Set a small lean and let them walk into it.
+- **4 Vanes** marching across
+## Wave 2
+fig @z0w1 right
+Hoppers join in. Keep the lean and change your height.
+- **5 Vanes** walking up and down
+- **2 Hoppers** hopping, 6 beats in
+## Wave 3
+fig @z0w2 right
+_That brolly stops rain. Slant it under._
+Your first Brollies. Go to one side, go high, slant it.
+- **3 Brollies** walking up and down
+- **3 Vanes** marching across, 5 beats in
+- A balloon with a new tip comes down
+## Wave 4
+fig @z0w3
+_Wet salt bounces. Try it._
+Try the wet patches. One good bounce can take two.
+- **5 Hoppers** hopping
+- **2 Brollies** walking up and down, 4 beats in
+## Wave 5
+fig @z0w4 right
+Kites! They are up here with you. Fire a little ahead.
+- **3 Kites** flying in a figure of eight
+- **5 Vanes** marching across, 3 beats in
+### First boss: The Tea Kettle
+fig @z0w8
+" Bram: Is that a kettle? With legs?
+- A tea kettle, with legs, the size of a shed.
+- Its lid keeps off bolts from above. Slant in at the side.
+- When it whistles, get out of the way of the steam.
+## Wave 6
+fig @z0w5 right
+Eight things, none of them hard. Finish the Brollies while the Hoppers are far off.
+- **4 Brollies** spread out along the ground
+- **4 Hoppers** hopping, 3 beats in
+- A balloon with a new tip comes down
+## Wave 7
+fig @z0w6
+Three Bellows. Go for the nearest at once.
+- **3 Bellows** spread out along the ground
+- **5 Vanes** walking up and down, 3 beats in
+## Wave 8
+fig @z0w7 right
+Kites first, then umbrellas, then whatever is left hopping.
+- **4 Kites** flying in a figure of eight
+- **3 Brollies** walking up and down, 2 beats in
+- **4 Hoppers** hopping, 6 beats in
+### Boss: Old Barometer
+fig @z0w9
+" Tunnock: Pressure's up, lads. Walk her out!
+- A great round dial with a needle, and a weight hanging on each side.
+- The glass is shielded from above. Slant shots at it.
+- Break the two weights first. Each is worth points, and there is less to dodge without them.
+# Tower Rows
+fig @z1
+**Low sun, live wires.** Row after row of towers with the sun low behind them, and wires strung between.
+- **Bram:** The wires are live. Hit one and watch.
+- **Juna:** That's lunch money for three towers.
+## Use the place
+- The wires are live. Hit one and the bolt runs along it to every tower it touches.
+- It is worth waiting for two or three to stand under the same wire.
++ chest Hidden here: The second basket: lemonade. It is in the third wave again.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 7 | Brolly and Vane | 940 |
+| 2 | 7 | Coil and Vane | 1,100 |
+| 3 | 6 | Spinner and Brolly | 1,320 |
+| 4 | 9 | Coil and Hopper | 1,600 |
+| 5 | 7 | Mortar and Brolly | 1,500 |
+| 6 | 7 | Spinner and Kite | 1,760 |
+| 7 | 8 | Coil and Mortar | 1,720 |
+| 8 | 12 | Brolly, Spinner and Vane | 2,000 |
+Points are before your chain is counted.
+## Wave 1
+fig @z1w0
+Umbrellas spread out evenly. Work from one end.
+- **3 Brollies** spread out along the ground
+- **4 Vanes** walking up and down, 3 beats in
+## Wave 2
+fig @z1w1 right
+_Pair of coils. Don't cross the arc._
+Coils. Do not cross the arc. Hit either one of a pair.
+- **4 Coils** in pairs
+- **3 Vanes** marching across, 4 beats in
+## Wave 3
+fig @z1w2 right
+A Spinner drifts across. Go round with it.
+- **3 Spinners** walking up and down
+- **3 Brollies** spread out along the ground, 4 beats in
+- A balloon with a new tip comes down
+## Wave 4
+fig @z1w3
+Coils and Hoppers. Deal with the Coils first or you have nowhere to go.
+- **4 Coils** in pairs
+- **5 Hoppers** hopping, 3 beats in
+## Wave 5
+fig @z1w4 right
+Mortars throw high. Never stop for long.
+- **3 Mortars** spread out along the ground
+- **4 Brollies** walking up and down, 3 beats in
+### First boss: Cass Vane
+fig @z1w8
+" Cass: Race you. Loser goes home.
+- Cass is a racer in a machine as quick as yours. No shield at all.
+- She weaves, stops and fires. Hit her when she stops.
+- She is not wicked, only competitive.
+## Wave 6
+fig @z1w5 right
+Four Spinners and Kites. Stay high and at the edge.
+- **4 Spinners** spread out along the ground
+- **3 Kites** flying in a figure of eight, 3 beats in
+- A balloon with a new tip comes down
+## Wave 7
+fig @z1w6
+Six Coils is three arcs. Break the middle one and stand there.
+- **6 Coils** in pairs
+- **2 Mortars** walking up and down, 5 beats in
+## Wave 8
+fig @z1w7 right
+A bit of everything. Use the wires, that is what they are for.
+- **4 Brollies** spread out along the ground
+- **3 Spinners** walking up and down, 3 beats in
+- **5 Vanes** marching across, 6 beats in
+### Boss: The Switchyard
+fig @z1w9
+" Tunnock: Throw every switch we've got!
+- A wide frame with a covered core in the middle and six glass insulators on its arms.
+- You cannot hurt the core while they are up. Break the insulators, three on each side.
+- Use slow aim. They are small.
+# Dust Wall
+fig @z2
+**Mind the gap.** Two walls of dust close in from the sides and move about. There is a gap, and you are in it.
+- **Juna:** Bram, the wall is moving.
+- **Bram:** It's dust. Stay in the gap.
+## Use the place
+- Watch the edges, not the towers. The walls shift slowly but they do not stop.
+- With less room to fly sideways, use height to aim.
++ chest Hidden here: Plum jam, in the third wave.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 6 | Auger and Vane | 1,200 |
+| 2 | 5 | Kite | 1,200 |
+| 3 | 6 | Bellows and Auger | 1,560 |
+| 4 | 9 | Hopper and Spinner | 1,640 |
+| 5 | 7 | Kite and Auger | 1,860 |
+| 6 | 8 | Mortar and Hopper | 1,580 |
+| 7 | 8 | Auger and Brolly | 2,040 |
+| 8 | 10 | Kite, Bellows and Auger | 2,460 |
+Points are before your chain is counted.
+## Wave 1
+fig @z2w0
+_It digs. Watch for the hump._
+Augers dig. Follow the hump and be ready.
+- **3 Augers** digging
+- **3 Vanes** marching across, 4 beats in
+## Wave 2
+fig @z2w1 right
+Five Kites in a narrow space. Stay below them and fire up at a slant.
+- **5 Kites** flying in a figure of eight
+## Wave 3
+fig @z2w2 right
+Bellows are slow and Augers are not. Look down.
+- **3 Bellows** spread out along the ground
+- **3 Augers** digging, 3 beats in
+- A balloon with a new tip comes down
+## Wave 4
+fig @z2w3
+Seven Hoppers. Big chain, if you keep calm.
+- **7 Hoppers** hopping
+- **2 Spinners** walking up and down, 5 beats in
+## Wave 5
+fig @z2w4 right
+Kites above and Augers below. Take the Kites.
+- **4 Kites** flying in a figure of eight
+- **3 Augers** digging, 4 beats in
+### First boss: The Winch
+fig @z2w8
+" Bram: Kites on a winch. Cut in low.
+- A winch on the ground with three kites on strings.
+- The kites do the shooting. Knock them down and the winch is alone.
+- It sends up more. Work quickly.
+## Wave 6
+fig @z2w5 right
+Mortars in the dust. Move with the gap.
+- **3 Mortars** spread out along the ground
+- **5 Hoppers** hopping, 3 beats in
+- A balloon with a new tip comes down
+## Wave 7
+fig @z2w6
+Five Augers. They come up one after another, so do not hurry.
+- **5 Augers** digging
+- **3 Brollies** walking up and down, 5 beats in
+## Wave 8
+fig @z2w7 right
+Three kinds at three heights. Clear the air first.
+- **5 Kites** flying in a figure of eight
+- **3 Bellows** spread out along the ground, 3 beats in
+- **2 Augers** digging, 8 beats in
+### Boss: The Long Harrow
+fig @z2w9
+" Bram: Something long under the salt.
+- Something long, under the salt. It leaps out, arches over, and dives back in.
+- The head is worth the most. The rest comes apart piece by piece.
+- See where it goes in. It comes out on the other side.
+# Night Front
+fig @z3
+**Moonlight and thunder.** Dark, with a moon and a great deal of thunder. This is where you get to use some of it yourself.
+- **Bram:** Save the thunder. You'll need it.
+- **Juna:** I can't see the picnic from here.
+## Use the place
+- Knock things out to fill the gauge. When it is full, let it go.
+- Each flash of lightning shows you the whole field. Look then.
++ chest Hidden here: The blanket, in the third wave.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 8 | Mirror and Vane | 1,460 |
+| 2 | 8 | Mortar and Hopper | 1,680 |
+| 3 | 8 | Coil and Kite | 1,760 |
+| 4 | 6 | Spinner and Mirror | 1,680 |
+| 5 | 12 | Vane and Mortar | 1,520 |
+| 6 | 7 | Mirror and Auger | 2,180 |
+| 7 | 11 | Bellows, Kite and Hopper | 2,320 |
+| 8 | 11 | Coil, Mirror and Mortar | 2,680 |
+Points are before your chain is counted.
+## Wave 1
+fig @z3w0
+_That one sends it back._
+Mirrors send it back. Slant, or leave them.
+- **3 Mirrors** walking up and down
+- **5 Vanes** marching across, 3 beats in
+## Wave 2
+fig @z3w1 right
+Four Mortars. Stay moving and pick them off from one side.
+- **4 Mortars** spread out along the ground
+- **4 Hoppers** hopping, 3 beats in
+## Wave 3
+fig @z3w2 right
+Coils on the ground and Kites in the air. Go between, high up.
+- **4 Coils** in pairs
+- **4 Kites** flying in a figure of eight, 3 beats in
+- A balloon with a new tip comes down
+## Wave 4
+fig @z3w3
+Spinners first. The Mirrors only hurt if you shoot them badly.
+- **4 Spinners** spread out along the ground
+- **2 Mirrors** walking up and down, 4 beats in
+## Wave 5
+fig @z3w4 right
+Ten Vanes marching. This is a present. Take it.
+- **10 Vanes** marching across
+- **2 Mortars** spread out along the ground, 6 beats in
+### First boss: Cass Vane
+fig @z3w8
+" Cass: I'm not scared. Are you scared?
+- Cass again, a quarter faster and with new tricks.
+- Keep your distance and let her come to you.
+- Your thunder works on her too.
+## Wave 6
+fig @z3w5 right
+Mirrors all along the field. Long slants, from the edge.
+- **4 Mirrors** spread out along the ground
+- **3 Augers** digging, 4 beats in
+- A balloon with a new tip comes down
+## Wave 7
+fig @z3w6
+Bellows, Kites and Hoppers. A good moment for thunder.
+- **4 Bellows** spread out along the ground
+- **4 Kites** flying in a figure of eight, 3 beats in
+- **3 Hoppers** hopping, 6 beats in
+## Wave 8
+fig @z3w7 right
+Coils, Mirrors and Mortars. Save the thunder for this.
+- **6 Coils** in pairs
+- **3 Mirrors** walking up and down, 4 beats in
+- **2 Mortars** spread out along the ground, 8 beats in
+### Boss: The Lamplighter
+fig @z3w9
+" Tunnock: Light her up!
+- A tall machine with a lamp in each hand.
+- It is covered while the lamps are lit. Put out both.
+- The beams sweep slowly. Follow one round instead of running from it.
+# Storm Heart
+fig @z4
+**It strikes where you are.** The storm itself. Every so often it strikes, and it strikes where you were a moment ago.
+- **Juna:** It strikes wherever I am.
+- **Bram:** Then be somewhere useful. And leave.
+## Use the place
+- There is a mark on the ground before each strike. Leave it.
+- Better still, stop over a tower, wait for the mark, and then leave.
++ chest Hidden here: Birthday cake, in the third wave. Nobody told you whose birthday it was.
+## The place in numbers
+| Wave | How many | Kinds | Worth |
+| 1 | 6 | Spinner and Auger | 1,680 |
+| 2 | 7 | Mirror and Coil | 1,760 |
+| 3 | 8 | Mortar and Kite | 2,000 |
+| 4 | 10 | Brolly and Hopper | 1,700 |
+| 5 | 8 | Auger and Spinner | 2,280 |
+| 6 | 7 | Mirror and Bellows | 1,940 |
+| 7 | 12 | Coil, Kite and Mortar | 2,680 |
+| 8 | 13 | Spinner, Mirror, Auger and Hopper | 3,280 |
+Points are before your chain is counted.
+## Wave 1
+fig @z4w0
+Spinners and Augers together. Keep to a side.
+- **3 Spinners** spread out along the ground
+- **3 Augers** digging, 3 beats in
+## Wave 2
+fig @z4w1 right
+Mirrors and Coils. Lead the storm onto the Mirrors.
+- **3 Mirrors** walking up and down
+- **4 Coils** in pairs, 3 beats in
+## Wave 3
+fig @z4w2 right
+Heavy shots coming down and Kites coming round. Keep going.
+- **4 Mortars** spread out along the ground
+- **4 Kites** flying in a figure of eight, 3 beats in
+- A balloon with a new tip comes down
+## Wave 4
+fig @z4w3
+Five Brollies. Slants, or let the storm do it.
+- **5 Brollies** spread out along the ground
+- **5 Hoppers** hopping, 3 beats in
+## Wave 5
+fig @z4w4 right
+Augers come up where the storm goes down. Stay high.
+- **5 Augers** digging
+- **3 Spinners** walking up and down, 4 beats in
+### First boss: The Four Winds
+fig @z4w8
+" Bram: Four of them. One for each wind.
+- Four of them, one for each wind, each with its own strength.
+- They are shielded except at a good long slant.
+- They change places. Pick one and stay with it until it stops.
+## Wave 6
+fig @z4w5 right
+Mirrors in a row, Bellows walking behind them.
+- **4 Mirrors** spread out along the ground
+- **3 Bellows** walking up and down, 3 beats in
+- A balloon with a new tip comes down
+## Wave 7
+fig @z4w6
+Six Coils. Break the arcs, then look up.
+- **6 Coils** in pairs
+- **4 Kites** flying in a figure of eight, 3 beats in
+- **2 Mortars** spread out along the ground, 6 beats in
+## Wave 8
+fig @z4w7 right
+Everything at once. You have done each of these before.
+- **3 Spinners** spread out along the ground
+- **3 Mirrors** walking up and down, 2 beats in
+- **3 Augers** digging, 5 beats in
+- **4 Hoppers** hopping, 8 beats in
+### Boss: The Rainmaker
+fig @z4w9
+" Bram: That's the Rainmaker. Lean into it.
+- Three rings of parts turning round a covered middle.
+- Break a hole through the rings, all three, at the same place.
+- Then it needs a really long slant. Fly right to the edge.
+- It is stuck on, and that is not its fault. Lean into it.
+= part More Ways to Play @z4w9
+Modes, extras, goals and settings.
+# Modes
+fig @m-watch
++ book Story: Five places, ten bosses and an ending. You can begin at any place you have reached.
++ sun Endless: Waves from everywhere, one after another, for as long as you last.
++ skull Boss rush: All ten bosses against the clock.
++ hourglass Score attack: Three minutes. Make them count.
++ compass Practice: Any place, over and over. Nothing you do here is scored.
+## After the ending
+The story goes round again by night, and after that in a storm. Things get quicker each time, and a few of them learn new habits.
+# How Hard?
+| | Easy | Normal | Hard | Brutal |
+| Pennants | 7 | 5 | 4 | 3 |
+| Speed of shots | 66% | 92% | 114% | 120% |
+| How often they fire | 45% | 82% | 135% | 150% |
+| How tough they are | 75% | 100% | 115% | 115% |
+| Warning time | 135% | 100% | 90% | 80% |
+| Points | 60% | 100% | 150% | 220% |
+- **Easy.** More pennants, slower shots.
+- **Normal.** The flight as it was meant.
+- **Hard.** They aim ahead of you.
+- **Brutal.** New habits: they guard, dodge and answer back.
+! There is no shame in Easy. You see every place and the whole story.
+You have three continues in the story and in boss rush. A continue keeps you where you are, and your score starts over.
+# Rod Tips
+You choose one before you start, and can catch others on the way.
++ bolt Copper tip: One clean bolt. Fast and honest. Yours from the start.
++ fan Forked tip: Splits wide. Good for crowds. Yours to start with once you have cleared Dry Lake.
++ hammer Iron tip: Slow, heavy, goes through. Yours to start with once you have cleared Tower Rows.
++ target Seeker tip: Bends toward the nearest tower. Yours to start with once you have cleared Dust Wall.
+$ The Forked tip is easiest to learn with. The Iron tip is best against bosses.
+# Something on the Hook
+You can carry one on each flight. Meeting goals opens more of them.
+* spare Empty hook: Nothing. Just nerve. Yours from the start.
+* needle Patch kit: Start with one more pennant. Opens at 2 goals.
+* bell Little bell: Chains last a second longer. Opens at 5 goals.
+* horse Horseshoe: New tips drift toward you. Opens at 9 goals.
+* gear Brass gimbal: The rod leans a little further. Opens at 14 goals.
+* bottle Storm jar: Thunder charges faster. Opens at 20 goals.
+! No charm is best. Take the one that covers what you are worst at.
+# Points
+fig @z3w4
+| For this | You get |
+| Knocking out a tower | Its points, times your chain |
+| A steep slant | More |
+| A long slant, from nine yards or further | More again |
+| Breaking a part off a boss | 600, times your chain |
+| A shot that nearly hits you | A little |
+Points also depend on how hard you are playing. Easy pays three fifths, Hard half as much again, and Brutal more than double.
+## Where the big scores come from
+- Wave five of Night Front. Ten Vanes in a line.
+- Bosses with many parts, taken with a full chain.
+- Never letting the two seconds run out.
+# Pennants to Earn
+fig @m-goals
+There are 40. Tick them off here as the game does.
+## The first evening
+~ **Switched off**: Knock out ten towers
+~ **Nice lean**: Land 25 slanted shots
+~ **Good rhythm**: Reach a x4 chain
+~ **New tip**: Catch a rod tip
+~ **Dry Lake is calm**: Beat Old Barometer
+~ **The rows are quiet**: Beat the Switchyard
+~ **The dust settles**: Beat the Long Harrow
+~ **Lights out**: Beat the Lamplighter
+~ **Calm air**: Beat the Rainmaker
+~ **Sandwiches**: Find the basket on the lake
+~ **Lemonade**: Find the basket in the rows
+~ **Plum jam**: Find the basket in the dust
+~ **Blanket**: Find the basket in the dark
+~ **Birthday cake**: Find the basket in the storm
+## Getting good
+~ **Slantwise**: Land 2,500 slanted shots
+~ **Demolition crew**: Knock out 1,500 towers
+~ **In time**: Reach the top chain
+~ **Not a scratch**: Clear a place without losing a pennant
+~ **Feather touch**: Clear ten places without a loss
+~ **Full fork**: Bring the forked tip to full
+~ **Heavy metal**: Bring the iron tip to full
+~ **Good nose**: Bring the seeker tip to full
+~ **Thunderclap**: Let the thunder go
+~ **Loud neighbor**: Let it go 50 times
+~ **Skipping stones**: Knock out 50 towers off wet salt
+~ **Live wire**: Knock out 100 towers with a wire
+~ **Lead the storm**: Make the storm hit 40 towers
+~ **Close shave**: Graze 1,000 shots
+## For the wall
+~ **Long slant**: Hit from 9 metres at a slant 200 times
+~ **One ticket**: Finish the story with no continue
+~ **Hard flight**: Finish the story on hard
+~ **Worst weather**: Finish the story on brutal
+~ **Two pilots**: Beat a boss with a friend
+~ **Boss rush**: Finish the boss rush
+~ **Express**: Boss rush in under seven minutes
+~ **Three minutes**: Score 300,000 in score attack
+~ **Night flight**: Reach the night loop
+~ **Storm flight**: Reach the storm loop
+~ **Sky high**: Score 4,000,000 in one run
+~ **Every last one**: Knock out 15,000 towers
+# Settings
+fig @m-settings
+Four pages. You can open them from the title or while the game is paused.
+## Picture
+| Picture | Automatic, or Laptop up to 4K |
+| Full screen | On or off |
+| Brightness | Ten steps |
+| Darken scenery behind heavy fire | Makes shots easier to see |
+| Show frame rate | For the curious |
+## Sound
+Music, effects, voices and menus each have their own level.
+## Help
++ hand One hand: Always firing. All you do is move.
++ clock Game speed: Down to half. Goals still count.
++ eye Shot colors: High contrast, for busy screens. Each kind has its own shape as well.
++ target Show my hit area: A dot on the only part of you that can be hit.
++ speech Hints and subtitles: On or off, in three sizes.
++ umbrella Shake and flashes: Turn either right down to nothing.
+# If You Are Stuck
+fig @m-help
+- **You cannot hit what you aim at.** You are aiming. Do not. Set the lean, then move up and down.
+- **The umbrellas stop everything.** Go higher and further to the side.
+- **You keep getting hit.** Watch the light in your basket, not the airship. The balloon cannot be hurt.
+- **Everything is too quick.** Settings, Help, Game speed.
+- **A boss will not go down.** It has a cover. Slant, or break the parts around it first.
+| Trouble | Try this |
+| It is slow | Settings, Picture, Laptop |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# What They Say
+A few words from along the way. The ending is left out.
+## Dry Lake
+- **Juna:** It's nearly pretty out here.
+- **Bram:** Kettle's on. Bigger one ahead.
+- **Juna:** Tea's off.
+- **Juna:** One down. Moles, Bram. There were moles.
+## Tower Rows
+- **Cass:** You're slow, Skye.
+- **Juna:** You're early, Cass.
+- **Cass:** Lucky lean.
+- **Juna:** That cost me my good paint.
+## Dust Wall
+- **Juna:** They weren't aiming at me.
+- **Bram:** They're aiming at the clouds.
+- **Juna:** Mind the string.
+- **Tunnock:** We only wanted rain, miss.
+## Night Front
+- **Juna:** Maybe I should go home, Bram.
+- **Bram:** Gran says finish your vegetables.
+- **Cass:** Fine. I'll hold the lamp for you.
+- **Juna:** I can see the shore again.
+## Storm Heart
+- **Cass:** The big one's stuck on. We can't stop it.
+- **Juna:** I can. I've got the rod.
+- **Juna:** Quiet, all of you.
+# Words to Know
+| Word | Meaning |
+| Beat | One tick of the music. Things happen on it |
+| Chain | Towers knocked out without a break |
+| Dandelion | Your airship |
+| Lean | How far the rod hangs to one side |
+| Pennant | One life |
+| Slant | A bolt that comes in from the side |
+| Steep | A good slant |
+| Thunderclap | Clears the screen, when the gauge is full |
+| Ticket | A continue. One ticket means none used |
+| Tip | What is on the end of the rod |
+# My Best Scores
+The game keeps its own. This page is for the ones you want to remember.
+| Date | Mode | Place | Score |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

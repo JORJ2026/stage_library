@@ -1,0 +1,934 @@
+logo ICEBREAKER / DRIFT
+code ice
+band #8fc4d6
+frame #3d6f86
+deep #17394a
+icon rocket
+save The game saves by itself at every wave. There are three saves, and each keeps a backup.
+warn This game has bright flashes and a shaking picture. Both can be turned down in Settings.
+pic m-goals.webp Goals
+pic m-loadout.webp Modes and loadout
+pic m-scores.webp High scores
+pic m-settings.webp Settings: Picture
+pic m-settings2.webp Settings: Controls
+pic m-settings3.webp Settings: Help
+pic m-slots.webp Three saves
+pic s-opening.webp Bad news on the radio
+pic s-s1.webp After the Outer Ring
+pic s-s2.webp After Blue Shards
+pic s-s3.webp After the Wreck Cluster
+pic s-s4.webp After the Ember Veil
+pic title.webp The title screen
+pic z0-0.webp First Cut, Outer Ring
+pic z0-1.webp Slipstream, Outer Ring
+pic z0-2.webp Gapped Wall, Outer Ring
+pic z0-3.webp Gnats, Outer Ring
+pic z0-4.webp Twin Lines, Outer Ring
+pic z0-5.webp Dumbbells, Outer Ring
+pic z0-6.webp Closing Ring, Outer Ring
+pic z0-7.webp Haul Route, Outer Ring
+pic z0-boss.webp The Toll Gate
+pic z0-in.webp Outer Ring
+pic z0-mini.webp Dessa Krell in Outer Ring
+pic z1-0.webp Prism Lesson, Blue Shards
+pic z1-1.webp Geodes, Blue Shards
+pic z1-2.webp Lantern and Thorn, Blue Shards
+pic z1-3.webp Shard Rain, Blue Shards
+pic z1-4.webp Two Walls, Blue Shards
+pic z1-5.webp Orbiters, Blue Shards
+pic z1-6.webp Crossed Guard, Blue Shards
+pic z1-7.webp Pinwheel, Blue Shards
+pic z1-boss.webp The Prism Choir
+pic z1-in.webp Blue Shards
+pic z1-mini.webp Dessa Krell in Blue Shards
+pic z2-0.webp Broken Hull, Wreck Cluster
+pic z2-1.webp Clamps, Wreck Cluster
+pic z2-2.webp Live Cables, Wreck Cluster
+pic z2-3.webp Welders, Wreck Cluster
+pic z2-4.webp The Corridor, Wreck Cluster
+pic z2-5.webp Pendulums, Wreck Cluster
+pic z2-6.webp Scrap Storm, Wreck Cluster
+pic z2-7.webp Crusher, Wreck Cluster
+pic z2-boss.webp The Long Haul
+pic z2-in.webp Wreck Cluster
+pic z2-mini.webp Dessa Krell in Wreck Cluster
+pic z3-0.webp Spark, Gas Veil
+pic z3-1.webp Siphons, Gas Veil
+pic z3-2.webp Heavy Fire, Gas Veil
+pic z3-3.webp Blind Stream, Gas Veil
+pic z3-4.webp Chain Fire, Gas Veil
+pic z3-5.webp Crossfire, Gas Veil
+pic z3-6.webp Burning Ring, Gas Veil
+pic z3-7.webp Lantern Wall, Gas Veil
+pic z3-boss.webp Mother Lamp
+pic z3-in.webp Gas Veil
+pic z3-mini.webp Dessa Krell in Gas Veil
+pic z4-0.webp Heartbeat, Moon Core
+pic z4-1.webp Riders, Moon Core
+pic z4-2.webp Nested Shells, Moon Core
+pic z4-3.webp Falling Moon, Moon Core
+pic z4-4.webp Every Flag, Moon Core
+pic z4-5.webp Slingshot, Moon Core
+pic z4-6.webp Clockwork, Moon Core
+pic z4-7.webp Last Shift, Moon Core
+pic z4-boss.webp The Hollow Heart
+pic z4-in.webp Moon Core
+pic z4-mini.webp The Walking Stone
+= story Bring Her Home
+There used to be a moon here. Somebody drilled it, and it broke, and the pieces shut the only road home.
+Wren Pell is on the far side with her heaters failing. Her brother Oren has a small ship, a good cutter and a radio with Tull on the other end of it.
+He is an otter. He does not have a plan. He has a direction.
+-- The people on the radio
+@ rocket Oren Pell: A otter. Bring his sister's ship home.
+@ radio Tull: A walrus. Get Oren back in one piece.
+@ mask Dessa Krell: A raccoon. Own the ring, then get out alive.
+@ heart Wren Pell: Another otter. Land before the heaters quit.
+-- The people in the way
+@ gate Gatekeeper Brisk: A hedgehog. Collect the toll.
+@ bell Sister Vesper: A bat. Keep the crystals singing.
+@ train Conductor Motts: A mole. Run on time.
+@ lantern Keeper Umber: A bear. Never let the lamp go out.
+@ drill Foreman Ramsey: A ram. Finish the drill, whatever it costs.
+= quest Open the Lane
+fig @z0-0 right
+Fly through five places, cut what is in the way, and beat what is guarding the end of each.
+Your shots do not just break rocks. They **cut** them, along the line you fired. Learn that and the rest follows.
+$ Your aim: open the lane from the Outer Ring to the Moon Core so that Wren can land.
+~ Outer Ring
+~ Blue Shards
+~ Wreck Cluster
+~ Gas Veil
+~ Moon Core
+~ Home
+= part Before You Launch @s-opening
+The controls, the screen, and your first cut.
+# Starting the Game
+Open Icebreaker Drift from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type its name and press {Enter}.
+screen @title The title screen.
+1 25,25 The ship: Yours. It wears the paint you chose.
+2 12,52 Play: The campaign, from the beginning. If you have a run in progress, Continue is above it.
+3 14,66 The rest: Modes and loadout, Goals, High scores, Settings, Saves and Credits.
+! The first load takes a little while. After that the browser remembers most of it.
+# In a Hurry?
+fig @z0-1
+- {A} and {D} turn. {W} thrusts. {Space} cuts. {K} jumps.
+- You keep moving after you let go of the throttle. That is the drift.
+- To stop, turn round and thrust the other way.
+- Rocks split along your shot, so choose the angle.
+- When you are about to be hit, jump. The later you leave it, the better.
+$ Pick Easy for your first run. Five ships, slower rocks, longer warnings.
+# Controls
+| Do this | Keys | Controller | Touch |
+| Turn | {A} {D} or {Left} {Right} | Left stick | Left slider |
+| Thrust | {W} or {Up} | [RT] | Big button |
+| Cut | {Space} | [A] | Cut button |
+| Emergency jump | {K} | [X] | Jump button |
+| Pause | {Esc} | Menu | |
+## Turning
+A quick tap turns the ship a little, for aiming. Hold it and the turn speeds up over a fifth of a second, for getting out of trouble. Tap to aim, hold to run.
+## Thrust
+There is hardly any drag out here. A short burst is enough to cross the whole screen if you give it time.
+## With a mouse
+Settings, Controls, Steer with the mouse. The ship points at the pointer. The left button cuts and the right button thrusts.
+! Every key can be changed, for both players, on the same page.
+# On a Phone or Tablet
+fig @z0-2
+Hold it sideways. Slide on the left to turn. On the right are the big button for thrust, the cut button and the jump button.
+- The buttons can be made larger or smaller in Settings, Controls.
+- Under Settings, Help, turn on **Cut by itself** and there is one button fewer to think about.
+- If it runs slowly, set Detail to Laptop. It looks a little softer and plays the same.
+## Two players on one screen
+Choose two players in the loadout. Player two uses the arrow keys, {Enter} to cut and the right {Shift} to jump, or a second controller. You share one set of ships and one chain.
+# What Is on the Screen
+screen @z0-6 The middle of a wave.
+1 6,6 Score: Points, already multiplied by your chain.
+2 95,6 Chain: How many things you have broken in a row, and what it multiplies by.
+3 4,88 Ships: How many you have left.
+4 50,36 You: The dot in the middle of the ship is the only part that can be hit.
+- **Edge markers** point to things just outside the picture.
+- **A colored line** across the screen is where a shot is about to go.
+- **The radio** is Tull, mostly. Listen to him. He has done this before.
+# Drifting
+fig @z0-4
+Letting go of the throttle is the most useful thing you can do.
+While you drift, the ship can point anywhere. So fly past a rock, turn to face it, and cut it from the side as you go by. A shot fired sideways to your direction of travel is a **drift shot**.
+| A drift shot | |
+| Hits | half as hard again |
+| Scores | half as much again |
+| Needs | some speed, and at least 48 degrees between your nose and your path |
+## Practice
+- Thrust for one second. Let go.
+- Turn a quarter turn to the left.
+- Hold cut and watch yourself slide along like a man in a sideways chair.
+$ When you feel out of control, you are probably just going too fast. Turn round and give one short burst.
+# Cutting
+fig @z0-0
+A rock splits along the line of your shot, and the two halves fly apart to either side of that line.
+- **Through the middle** gives two equal halves. That is a clean cut, and it breaks more at once.
+- **Near the edge** chips a bit off. It takes longer and leaves more bits.
+- Halves fly **sideways**. So never cut a rock when you are beside the line. Be on it.
+| Size | Points | To break it |
+| Small | 130 | One shot |
+| Middling | 70 | Two |
+| Big | 40 | Four |
+| Huge | 300 | Twelve |
+Shots counted for plain ice, with the Wedge.
+## Kinds of rock
+- **Ice.** The common sort. One shot starts a crack along your line.
+- **Slab.** Flat and a little tougher.
+- **Geode.** Breaks open with something bright inside.
+- **Iron.** More than twice as hard to cut as ice. Go round it if you can.
+- **Magnet.** Pulls things toward it, you included.
+- **Crystal.** Soft. It breaks at the first touch.
+- **Ember.** Still hot from the core.
+- **Wreck.** Bits of ships. They tumble oddly, because they are not round.
+# The Emergency Jump
+fig @z2-0
+Press jump and the ship is somewhere else, a few lengths further on, with everything close by swept away.
+| About the jump | |
+| Takes to refill | 7.5 seconds |
+| Safe afterward | half a second |
+| Lights gas | yes, at both ends |
+## The last-second save
+Jump when you are less than half a second from being hit and the game calls it a save. It gives you back half the jump at once.
+$ So do not jump early. Jump late. It feels wrong and it is right.
+## The brink
+When something is about to hit you, time slows for a moment. That is your sign. It happens once every five seconds on Normal, more often on Easy, and never on Brutal.
+# Shaving Past
+fig @z4-3
+Fly very close to something without touching it, at speed, and you have shaved it. It is worth 25 points and fills a little of your jump.
+- You need to be moving. Sitting next to a rock counts for nothing.
+- Fifteen shaves refill a whole jump.
+- A close pass by a big rock is the easiest. It moves slowly and you can see it coming.
+! Do not go looking for shaves. They come to people who fly well.
+# Chains
+Break things without a long pause and the chain grows. Every 8 links adds one to the number your points are multiplied by.
+| Chain | Points times |
+| 0 | 1 |
+| 8 | 2 |
+| 16 | 3 |
+| 24 | 4 |
+| 40 | 6 |
+| 64 | 9 |
+| 120 or more | 16 |
+It lasts 2 seconds after the last thing you broke. Losing a ship ends it.
+- Small rocks are good for this. Leave a few for the gap between two big ones.
+- With a long chain, aim matters less than never stopping.
+# Your First Run, Step by Step
+fig @s-opening
+- Choose Play. Oren gets some bad news. {Esc} skips it, but it is short.
+- **Outer Ring.** The current moves everything slowly, you too. Do nothing for a moment and feel it.
+- Hints appear one at a time: turn, thrust, cut, drift, jump. Each goes away when you have done it.
+- **First Cut.** Three big rocks. Turn to face one, tap to line up with its middle, and hold cut.
+- It splits. Do not follow the halves. Turn to the next big one.
+fig @z0-1
+- **Slipstream.** Seven in a row. Thrust once, across them, then turn and fire as you slide past.
+fig @z0-2
+- **Gapped Wall.** Find the hole before you find the throttle.
+fig @z0-3
+- **Gnats.** The first things that want to hit you. Turn, fire, turn, fire. Keep a slow drift going so they overshoot.
+$ After the fifth wave there is a rest. Something shiny floats about. Go and fetch it.
+= part Everything Out There @z3-boss
+Ships, gas, crystals and other things to avoid or use.
+# Rival Ships
+Krell's company has been here longer than you have. Every ship shows what it is going to do before it does it.
+| Ship | Points | Toughness | Speed |
+| Gnat | 120 | Weak | Very quick |
+| Hauler | 500 | Tough | Slow |
+| Lancer | 350 | Middling | Very quick |
+| Warden | 600 | Tough | Quick |
+| Sting | 400 | Weak | Quick |
+| Clamp | 300 | Middling | Very quick |
+| Welder | 450 | Middling | Quick |
+| Siphon | 450 | Middling | Very quick |
+| Howler | 900 | Tough | Slow |
+| Coremite | 350 | Weak | Quick |
+Break one and its plush pilot floats out. Scoop them up. It is worth points, it is a goal, and it is the decent thing to do.
+# The Ten Ships
+## Gnat
+fig @z0-3 right
+Small, quick and never alone. It can only turn so fast, so it swings past and comes round again.
+- **At the controls:** nobody. It is a drone
+- **First met:** Gnats, Outer Ring
+- **What to do:** Let it go by, then shoot it from behind.
+## Hauler
+fig @z0-7 right
+A slow cargo ship. It drops things behind it.
+- **At the controls:** a mole
+- **First met:** Haul Route, Outer Ring
+- **What to do:** Attack from the front, and do not fly through its wake.
+## Lancer
+fig @z0-5 right
+Circles you at a distance, then holds still. A line appears, and three needles fly down it.
+- **At the controls:** a badger
+- **First met:** Dumbbells, Outer Ring
+- **What to do:** Leave the line and it cannot hit you. It is standing still, so hit it then.
+## Warden
+fig @z1-2 right
+A big shield of a ship. It keeps itself between you and its partner, and fires three slow beads.
+- **At the controls:** a bear
+- **First met:** Lantern and Thorn, Blue Shards
+- **What to do:** Go around. It is slower to turn than you are.
+## Sting
+fig @z1-2 right
+Hides behind a Warden and fires four needles in a row.
+- **At the controls:** a bat
+- **First met:** Lantern and Thorn, Blue Shards
+- **What to do:** Break its cover first, or get to the side.
+## Clamp
+fig @z2-1 right
+Plays dead among the rocks. Come close and it rattles, then springs and holds on to your ship.
+- **At the controls:** a hedgehog
+- **First met:** Clamps, Wreck Cluster
+- **What to do:** If it has you, spin. Keep turning hard one way until it flies off. You have about three and a half seconds.
+## Welder
+fig @z2-3 right
+Mends the others and throws a spinning bar.
+- **At the controls:** a mole
+- **First met:** Welders, Wreck Cluster
+- **What to do:** Always first. Nothing else dies while it is working.
+## Siphon
+fig @z3-1 right
+Sweeps round you in wide curves and leaves a burning trail.
+- **At the controls:** a ram
+- **First met:** Siphons, Gas Veil
+- **What to do:** Stay outside its curve and fire across it.
+## Howler
+fig @z3-2 right
+A slow gun platform. It charges, sprays beads in a spiral for three seconds, then has to rest.
+- **At the controls:** a bear
+- **First met:** Heavy Fire, Gas Veil
+- **What to do:** Circle with the spiral, and hit it in the rest.
+## Coremite
+fig @z4-1 right
+A bug that crawls onto a rock and drives it at you.
+- **At the controls:** nobody. It is a drone
+- **First met:** Riders, Moon Core
+- **What to do:** Cut the rock. The bug is easy without it.
+# Dessa Krell
+fig @z0-mini
+A raccoon with papers for the whole ring. She turns up in the middle of the first four places with something new each time.
+| Where | What she brings |
+| Outer Ring | A volley of shots |
+| Blue Shards | Copies of herself. Only one of them is real |
+| Wreck Cluster | A grapple, to pull you about |
+| Ember Veil | Gas |
+- She weaves round you in a wide circle. Turn with her and fire ahead of her nose.
+- When she is nearly beaten she gets quicker.
+- She is worth 4,000 points each time.
+! Remember her at the end. You will have a choice to make, and there are two endings.
+fig @z4-mini
+In the Moon Core it is not Krell but the Walking Stone: a hill with a crew inside. It is slow. So are you, if you stop to stare.
+# Things That Are Not Rocks
++ prism Prism: One shot goes in, three come out. Keep one between you and a crowd.
++ fire Gas cloud: Burns if anything hot touches it. It hurts everyone, so light it from far off. Clouds near each other go up together.
++ bolt Live cable: On and off to a steady beat. Cross when it is dark.
++ wall Old hull: You bounce off. No harm done.
++ bomb Mine: Slows down, stops, bursts into fire.
++ planet The core: Pulls everything in, then pushes it out. Your ship and your shots both feel it.
+# Things to Pick Up
+During a wave something floats in every 40 to 60 seconds. It stays 14 seconds.
++ bolt Wedge: One clean blade. The all-rounder.
++ fan Fan: Many light blades. Good up close.
++ sword Long Cut: Slow, heavy, goes right through.
++ target Seekers: Small blades that turn to follow.
++ spare Power cell: Your cutter goes up one level, to five at most, and your jump fills.
++ shield Armor plate: Takes one hit for you. You can carry two.
++ rocket Ship: One more, up to six.
++ page Company log: One is hidden in each place. They tell you what Krell's bosses were doing here.
+$ Picking up the cutter you already have makes it stronger. Changing cutter is not always better.
+! When you lose a ship your cutter drops one level.
+= part The Five Places @z4-boss
+Every wave, in order.
+# How a Place Is Laid Out
+fig @z1-in
+Each of the five goes the same way.
+| Step | What happens |
+| 1 to 5 | Five waves |
+| Rest | Seven quiet seconds and something to pick up |
+| Rival | Krell, or whatever is there instead |
+| 6 to 8 | Three harder waves |
+| Boss | In three parts |
+The game saves at every step. If you leave, you come back to the same one.
+A wave goes on to the next when its time is up or the screen is clear, whichever comes first. The space is a ring: fly off one side and you come back on the other.
+# Outer Ring
+fig @z0-in
+**The current carries everything. Use it.**
+- Tull: _Morning, Oren. Ring is thick today._
+- Oren: _Then let's thin it out._
+The whole field moves slowly one way. Go with it and you save thrust. Go against it to stand still.
+## The secret
+A company log is hidden in this place. Finding it lets you read what really went on.
+## Wave 1: First Cut
+fig @z0-0 right
+Five big rocks. Turn first, then fire, and watch which way they split: along your shot, every time.
+- 3 big rocks drifting in on their own
+- After 7 seconds, 2 big rocks drifting in on their own
+## Wave 2: Slipstream
+fig @z0-1 right
+_Ride the current. It does half the work._
+Do not fly at the line. Drift beside it and cut across.
+- A line of 7 rocks, one behind another
+- After 6 seconds, a line of 7 rocks, one behind another
+## Wave 3: Gapped Wall
+fig @z0-2 right
+There is always a gap. Line up with it early and coast through.
+- A wall of 13 rocks with a gap 3 wide
+- After 7 seconds, a wall of 13 rocks with a gap 3 wide
+## Wave 4: Gnats
+fig @z0-3 right
+_Small ones. Krell's scouts._
+They come from all sides. Keep moving, and turn to face the biggest group.
+- 4 Gnats
+- After 3 seconds, 2 big rocks drifting in on their own
+- After 7 seconds, 5 Gnats
+## Wave 5: Twin Lines
+fig @z0-4 right
+Cut one line at its middle and fly through the hole you made.
+- Two twisting lines of small rocks
+- After 5 seconds, 4 Gnats
+- After 9 seconds, two twisting lines of rocks
+### Krell
+fig @z0-mini
+" Dessa: This ring is mine, otter. I have papers.
+" Oren: I have a cutter.
+She arrives after the rest. She fires in volleys. Move sideways, not back.
+## Wave 6: Dumbbells
+fig @z0-5 right
+The pairs swing. Shoot the near one as it goes away from you.
+- 3 pairs of rocks spinning round each other
+- After 6 seconds, 1 Lancer
+- After 8 seconds, 3 pairs of big rocks spinning round each other
+## Wave 7: Closing Ring
+fig @z0-6 right
+The ring gets smaller. Pick a gap and go before it is tight.
+- A ring of 14 rocks closing in, with 2 gaps
+- After 9 seconds, 6 Gnats
+## Wave 8: Haul Route
+fig @z0-7 right
+_Haulers. Watch what they drop._
+Take the Lancers first. The Haulers are slow and will still be there.
+- 2 Haulers
+- After 2 seconds, a line of 8 rocks, one behind another
+- After 8 seconds, 2 Lancers
+### Boss: The Toll Gate
+fig @z0-boss
+" Exact change only! No exceptions!
+A great wheel of armor with six lamps on the rim.
+- **The lamps.** Every other lamp fires a beam straight out. Slip between two beams and break the lamps one at a time.
+- **The halves.** The wheel opens and shuts like a jaw. The middle is bare now. Get in while it is open, fire, and get out.
+- **The scrap.** It comes apart and tries to ram you. A line shows where it will go.
+Worth 15,000 points.
+# Blue Shards
+fig @z1-in
+**Shoot a prism. One cut becomes three.**
+- Tull: _Shoot the crystals. See what happens._
+Five prisms hang here to begin with, and more arrive. Soft blue crystal everywhere.
+## The secret
+A company log is hidden in this place. Finding it lets you read what really went on.
+## Wave 1: Prism Lesson
+fig @z1-0 right
+Put a prism between you and the rocks. One shot goes in, three come out.
+- 3 prisms
+- After 1 seconds, 4 big rocks drifting in on their own (crystal)
+## Wave 2: Geodes
+fig @z1-1 right
+Cut your way to the middle. The geode is worth the trouble.
+- A clump of 9 with a geode in the middle
+- After 7 seconds, a clump of 9 with a geode in the middle
+## Wave 3: Lantern and Thorn
+fig @z1-2 right
+_The big one shields the little one._
+The big ship hides the small one. Fly around, not at.
+- A Warden covering a Sting
+- After 6 seconds, a line of 6 rocks, one behind another (crystal)
+- After 8 seconds, a Warden covering a Sting
+## Wave 4: Shard Rain
+fig @z1-3 right
+Small and quick. Hold fire down and keep a slow drift going.
+- A rain of 26 small rocks (crystal)
+- After 5 seconds, 4 Gnats
+## Wave 5: Two Walls
+fig @z1-4 right
+Two walls close from two sides. Leave early, sideways.
+- Two walls of rocks closing like scissors (crystal)
+- After 8 seconds, 2 Stings
+### Krell
+fig @z1-mini
+" Dessa: Which one is me? Guess.
+She arrives after the rest. Copies! The real one is the one that shoots back.
+## Wave 6: Orbiters
+fig @z1-5 right
+Shoot the small ones off first and the big one is easy.
+- 9 small rocks circling one big one (crystal)
+- After 6 seconds, 11 small rocks circling one big one (crystal)
+## Wave 7: Crossed Guard
+fig @z1-6 right
+Two Wardens now. Get behind either and the whole guard comes apart.
+- 2 Wardens, each covering a Sting
+- After 5 seconds, 5 Gnats
+## Wave 8: Pinwheel
+fig @z1-7 right
+Turn with the wheel, not against it.
+- A pinwheel with 4 arms (crystal)
+- After 8 seconds, 2 Lancers
+- After 9 seconds, a clump of 8 with a geode in the middle
+### Boss: The Prism Choir
+fig @z1-boss
+" Hush. You are out of tune.
+Five arms of glass round one singer.
+- **The notes.** The tips of the arms fire in turn, always in the same order. Follow one arm round and break its tip.
+- **The pinwheels.** The arms come loose and turn all around you. Stay in the middle and shoot the core past them.
+- **The spiral.** It spins fast and pours out beads. Fly round with the spiral, not across it.
+Worth 20,000 points.
+# Wreck Cluster
+fig @z2-in
+**Dead hulls, live cables. Bounce, do not stop.**
+- Oren: _Whose ships are these?_
+- Tull: _Don't stop to read the names._
+Hulls that never went home. You can bounce off them, and so can everything else.
+## The secret
+A company log is hidden in this place. Finding it lets you read what really went on.
+## Wave 1: Broken Hull
+fig @z2-0 right
+Wrecks bounce you. A bounce does no harm. Stopping does.
+- 4 big rocks drifting in on their own (wreck)
+- After 6 seconds, a line of 6 rocks, one behind another (wreck)
+## Wave 2: Clamps
+fig @z2-1 right
+_If one grabs you, spin!_
+Some of that junk is not junk. Anything that rattles is about to jump.
+- 3 Clamps
+- After 6 seconds, 2 big rocks drifting in on their own (wreck)
+- After 7 seconds, 3 Clamps
+## Wave 3: Live Cables
+fig @z2-2 right
+_Live cables. Count the beats._
+The cables are off, then on, to a count. Cross on the off beat.
+- 3 live cables
+- After 3 seconds, 5 Gnats
+- After 9 seconds, 1 Lancer
+## Wave 4: Welders
+fig @z2-3 right
+Welders first. Everything else heals while they live.
+- 2 Welders
+- After 4 seconds, 2 Lancers
+- After 8 seconds, 1 Welder
+## Wave 5: The Corridor
+fig @z2-4 right
+A long lane, ten yards wide. Do not touch the throttle until you are lined up.
+- Two rows of rocks with a lane between them (wreck)
+- After 8 seconds, 2 Clamps
+### Krell
+fig @z2-mini
+" Dessa: I didn't leave them. My bosses did.
+She arrives after the rest. Her line pulls you toward her. Turn and thrust against it, or use it to get close.
+## Wave 6: Pendulums
+fig @z2-5 right
+The weights swing on a steady count. Go behind, never in front.
+- 3 swinging weights (iron)
+- After 6 seconds, 2 Welders
+## Wave 7: Scrap Storm
+fig @z2-6 right
+Keep to the edge of the storm and let it blow past.
+- A rain of 20 rocks (wreck)
+- After 2 seconds, 3 Clamps
+- After 9 seconds, 2 big rocks drifting in on their own (iron)
+## Wave 8: Crusher
+fig @z2-7 right
+Iron walls. You will not cut through in time, so go around the end.
+- Two walls of rocks closing like scissors (iron)
+- After 3 seconds, 2 live cables
+- After 6 seconds, 3 Lancers
+### Boss: The Long Haul
+fig @z2-boss
+" All aboard! Next stop, you!
+A train with no track.
+- **The guns.** It circles you. Five of the cars have guns. Take them from behind.
+- **The coils.** It wraps round you and tightens. The bare pins between the cars are the weak places.
+- **The furnace.** The cars are gone and the engine charges. It must turn round after each charge, and the fire door is at the back.
+Worth 25,000 points.
+# Gas Veil
+fig @z3-in
+**Light the gas. It eats their fire.**
+- Tull: _Gas burns, Oren. Make it burn them._
+Dark red and full of gas. You see less, so use the edge markers.
+## The secret
+A company log is hidden in this place. Finding it lets you read what really went on.
+## Wave 1: Spark
+fig @z3-0 right
+Light a cloud with one shot and stay well away from it.
+- 4 gas clouds
+- After 1 seconds, 8 Gnats
+- After 8 seconds, 8 Gnats
+## Wave 2: Siphons
+fig @z3-1 right
+Siphons leave fire behind them, and fire lights gas. Let them do your work.
+- 2 Siphons
+- After 5 seconds, 3 big rocks drifting in on their own
+- After 8 seconds, 2 Siphons
+## Wave 3: Heavy Fire
+fig @z3-2 right
+_Too much fire? Light a cloud._
+When the Howler starts to spin, get a cloud between you and light it.
+- 3 gas clouds
+- After 0.5 seconds, 1 Howler
+- After 8 seconds, 1 Howler
+- After 8 seconds, 2 gas clouds
+## Wave 4: Blind Stream
+fig @z3-3 right
+You cannot see far in here. Listen, and watch the edge markers.
+- 9 comets, one after another
+- After 4 seconds, 1 Siphon
+## Wave 5: Chain Fire
+fig @z3-4 right
+Light the first cloud and the rest go by themselves. Get out before you do.
+- 6 gas clouds
+- After 1 seconds, a shoal of 22 small rocks
+- After 8 seconds, 7 Gnats
+### Krell
+fig @z3-mini
+" Dessa: Turn back. I mean it kindly.
+She arrives after the rest. She fights among the gas. Light it when she flies through.
+## Wave 6: Crossfire
+fig @z3-5 right
+Too many things to watch. The Stings do the harm, so begin there.
+- 1 Howler
+- After 1 seconds, a Warden covering a Sting
+- After 2 seconds, 3 gas clouds
+- After 9 seconds, 3 Stings
+## Wave 7: Burning Ring
+fig @z3-6 right
+The ring is hot. Put a cloud in its way.
+- A ring of 16 rocks closing in, with 2 gaps (ember)
+- After 5 seconds, 3 gas clouds
+- After 8 seconds, 3 Siphons
+## Wave 8: Lantern Wall
+fig @z3-7 right
+Rows of rock keep coming down. Slip between them and take the Howlers from the side.
+- 5 rows of rock coming down like a curtain
+- After 1 seconds, 4 gas clouds
+- After 6 seconds, 2 Howlers
+### Boss: The Lamp
+fig @z3-boss
+" No one puts out my light.
+The keeper of the gas, and he does not want visitors.
+- **The bell.** Shots do nothing to it. Wait until a cloud drifts under it, then light the cloud. Four of those and the bell cracks.
+- **The pipes.** The core is open, with four turning arms around it. Shoot between them.
+- **The dark.** The lights go out and only the core glows. Stay close enough to see it.
+Worth 30,000 points.
+# Moon Core
+fig @z4-in
+**It beats. Ride the pull.**
+- Oren: _It's beating._
+- Tull: _Ride the pull. Fire on the push._
+The middle of what used to be the moon. It pulls, then pushes, over and over.
+## The secret
+A company log is hidden in this place. Finding it lets you read what really went on.
+## Wave 1: Heartbeat
+fig @z4-0 right
+You feel the pull, then the push. Fly on the pull, shoot on the push.
+- A line of 8 rocks, one behind another (ember)
+- After 6 seconds, a clump of 9 with a magnet in the middle (ember)
+## Wave 2: Riders
+fig @z4-1 right
+_Bugs in the rocks. They steer!_
+The rocks are steered. Cut them and the driver falls off.
+- 4 big rocks drifting in on their own (ember)
+- After 1 seconds, 3 Coremites
+- After 9 seconds, 3 Coremites
+## Wave 3: Nested Shells
+fig @z4-2 right
+Three shells. Make a hole in each and go through all three in one line.
+- 3 rings of rock, one inside another (ember)
+- After 9 seconds, 2 Lancers
+## Wave 4: Falling Moon
+fig @z4-3 right
+Shadows show where the comets land. Look down as often as up.
+- 8 comets, one after another
+- After 2 seconds, 2 huge rocks drifting in on their own (ember)
+## Wave 5: Every Flag
+fig @z4-4 right
+Everyone you have fought sends somebody. Welders are absent, for once.
+- A Warden covering a Sting
+- After 2 seconds, 1 Hauler
+- After 5 seconds, 2 Lancers
+- After 9 seconds, 1 Howler
+- After 11 seconds, 2 Clamps
+### The Walking Stone
+fig @z4-mini
+" Tull: That hill is walking.
+A hill, walking. It takes a great many shots. Keep your distance and keep firing.
+## Wave 6: Slingshot
+fig @z4-5 right
+Let the big rock swing you round. You come out faster than you went in.
+- 8 rocks circling one big one (ember)
+- After 5 seconds, 6 comets, one after another
+- After 8 seconds, 3 Coremites
+## Wave 7: Clockwork
+fig @z4-6 right
+Three hands go round. Move with them, just behind one.
+- 3 long hands of rock, turning (iron)
+- After 5 seconds, 3 Stings
+## Wave 8: Last Shift
+fig @z4-7 right
+_Pell, the drill won't stop. Help me._
+The longest wave there is. Save your jump for the last ring.
+- A ring of 15 rocks closing in, with 3 gaps (ember)
+- After 5 seconds, 1 Howler
+- After 8 seconds, 2 Siphons
+- After 11 seconds, a rain of 16 small rocks (ember)
+### Boss: The Hollow Heart
+fig @z4-boss
+" One more metre and we are rich!
+The thing they were drilling for.
+- It beats. When it draws in, everything goes toward it. When it pushes, your shots fly further.
+- There are three parts to it, and each one is quicker than the last.
+- What comes after is a race. We will not spoil it, except to say: do not stop to look back.
+Worth 50,000 points.
+= part Ways to Fly @z1-boss
+Modes, ships, goals and settings.
+# Modes
+fig @m-loadout
++ flag Campaign: Five places, five bosses, one lane. You can start in any place you have reached.
++ sun Endless: Mixed waves that never stop, with a boss after every second place.
++ hourglass Score Attack: Three minutes. The course is the same every time, so you can learn it.
++ skull Boss Rush: Every rival and every boss in a row.
+## One credit
+Switch this on in the loadout for a campaign with no continues. It earns a badge beside your score.
+## After the ending
+You can fly it again, faster. Each loop is an eighth quicker with more of everything.
+# How Hard?
+| | Easy | Normal | Hard | Brutal |
+| Ships | 5 | 4 | 3 | 2 |
+| Continues | 9 | 5 | 1 | 0 |
+| Speed | 82% | 100% | 113% | 118% |
+| How many | 75% | 100% | 120% | 125% |
+| Warning time | 135% | 100% | 86% | 80% |
+| How often they fire | 70% | 90% | 125% | 140% |
+| Armor to start | One | One | None | None |
+- **Hard:** they aim at where you are going.
+- **Brutal:** they flank and bluff, and time never slows for you.
+- A continue keeps you exactly where you were and halves your score.
+- An extra ship comes at every 250,000 points.
+# Your Ship
+## Cutters
++ bolt Wedge: One clean blade. The all-rounder. Yours from the start.
++ fan Fan: Many light blades. Good up close. Drift for 15 minutes in all.
++ sword Long Cut: Slow, heavy, goes right through. Land 300 clean cuts.
++ target Seekers: Small blades that turn to follow. Bend 1,000 shots through prisms.
+## Paint
+Paint changes nothing but how you feel about it.
+| Paint | How to earn it |
+| Small Mercy | Yours from the start |
+| Second Kettle | Cut 500 rocks |
+| Moss | Find 5 company logs |
+| Plum Cake | Break 1,000 rival ships |
+| Bee | Make 25 last-second saves |
+| Frost | Shave past 250 things |
+| Brick | Break 1,500 things with drift shots |
+| Midnight | Cut 10,000 rocks |
+| Custard | Scoop up 60 plush crew |
+# Saves and Scores
+fig @m-slots
+There are three saves, each with a four-letter name of its own.
+- The game saves at every wave. You never have to remember to do it.
+- Each save keeps one backup, in case something goes wrong with the first.
+- Every save has its own goals, paint and cutters.
+- **Save and leave**, in the pause menu, brings you back to the same wave.
+fig @m-scores
+There is a table of high scores for each of the four modes. It shows how far you got, how hard you were playing, and whether you did it on one credit.
+# Settings
+fig @m-settings
+## Picture
+| Detail | Automatic, or from Laptop 720p to Ultra 4K |
+| Lower detail when it slows | Leave this on |
+| Brightness, Screen shake, Flashes | Each on its own slider |
+| Show my hit area | The dot on your ship |
+| Edge markers | Arrows to things just out of sight |
+fig @m-settings2
+## Controls
+- Every key, for both players. Choose one and press the new key.
+- **Turn speed.** Slower is easier to aim with.
+- **Thrust: tap on, tap off.** Kinder to a tired hand.
+- **Vibration** and the size of the touch buttons.
+fig @m-settings3
+## Help
++ clock Game speed: Down to 60%. Everything slows down, you included.
++ target Smaller hit area: Harder to hit.
++ hand Cut by itself: The cutter fires without a button. With mouse steering you can play one-handed.
++ boot Ship slows by itself: A little or a lot. Good for a first day.
++ speech Subtitles: Three sizes.
+# Goals
+fig @m-goals
+There are 60. Play earns them. Nothing is sold.
+## Cutting and flying
+~ Cut 50 rocks
+~ Cut 500 rocks
+~ Cut 2,500 rocks
+~ Cut 10,000 rocks
+~ Land 25 clean cuts
+~ Land 300 clean cuts
+~ Land 60 clean cuts in one run
+~ Land 1,500 clean cuts
+~ Shave past 20 things
+~ Shave past 250 things
+~ Shave 60 in one run
+~ Shave past 1,500 things
+~ Make 1 last-second save
+~ Make 25 last-second saves
+~ Make 10 saves in one run
+~ Make 150 last-second saves
+~ Drift for 1 minute
+~ Drift for 15 minutes
+~ Drift for 1 hour
+~ Break 100 things with drift shots
+~ Break 1,500 things with drift shots
+## Ships, crew and odd jobs
+~ Break 25 rival ships
+~ Break 250 rival ships
+~ Break 1,000 rival ships
+~ Scoop up 5 plush crew
+~ Scoop up 60 plush crew
+~ Scoop up 12 crew in one run
+~ Scoop up 300 plush crew
+~ Light 10 gas clouds
+~ Light 150 gas clouds
+~ Bend 50 shots through prisms
+~ Bend 1,000 shots through prisms
+~ Spin off a clamp
+~ Spin off 20 clamps
+~ Find 1 company log
+~ Find 5 company logs
+~ Reach a chain of 50
+~ Reach a chain of 150
+~ Reach a chain of 300
+~ Beat 1 boss
+~ Beat 5 bosses
+~ Beat 30 bosses
+## The long road
+~ Clear 25 waves
+~ Clear 300 waves
+~ Clear 12 waves without losing a ship
+~ Open the lane
+~ Tow Krell home
+~ Open the lane on Hard
+~ Open the lane on Brutal
+~ One credit: open the lane with no continues
+~ Open the lane on a second loop
+~ Finish Boss Rush
+~ Boss Rush in under 6 minutes
+~ Score 250,000 in Score Attack
+~ Score 1,000,000 in Score Attack
+~ Reach wave 20 in Endless
+~ Reach wave 40 in Endless
+~ Score 1,000,000 in one run
+~ Score 5,000,000 in one run
+~ Fly for 10 hours
+# How to Fight a Boss
+fig @z0-boss
+Every one of the five comes in three parts, with a short pause between.
+- **Look first.** For ten seconds do not shoot at all. Fly round it and see what it does.
+- **Find the soft bit.** Armor rings when you hit it and does not break. Lamps, tips, guns and pins do.
+- **Keep a jump.** Each part begins with something new, and a jump forgives not knowing.
+- **Pick up what drops.** A fresh cutter level is worth more here than anywhere.
+- **Drift past it.** Go by at an angle with your nose turned in, firing. Then come round again.
+$ A boss does not run out of patience. You are allowed to take your time.
+# Playing for Points
+fig @z4-4
+Getting home is one thing. Getting home with a big number is another.
+- The chain is everything. At 120 links each small rock is worth over 2,000.
+- Break big rocks into small ones, then take the small ones in one sweep.
+- Fly fast past things you do not need to hit. Shaves pay on their own.
+- A last-second save pays as well, and more with a long chain.
+- A geode full of small rocks, cut behind a prism, adds a great many links at once.
+- Hard and Brutal send more rocks, and more rocks are more links.
+| Small rock, worth | |
+| With no chain | 130 |
+| At 40 links | 780 |
+| At 120 links | 2,080 |
+# Your First Hour
+fig @z1-in
+Nobody opens the lane on the first evening. Here is a fair way to go about it.
+| When | Try to |
+| First ten minutes | Reach the rest in the Outer Ring |
+| Twenty | Beat Krell once |
+| Half an hour | Break three lamps on the Toll Gate |
+| Three quarters | See the Blue Shards |
+| An hour | Use a jump on purpose, late, and grin |
+- You can start in any place you have reached, so nothing is lost.
+- If a wave beats you three times, go and play Score Attack for three minutes. It clears the head.
+# If You Are Stuck
+fig @z2-1
+- **You keep hitting rocks.** You are going too fast. Short bursts, and turn round to brake.
+- **You are swamped with bits.** Aim for the middle of a rock, and finish one before you start the next.
+- **You never have a jump ready.** You are jumping early. Wait for time to slow.
+- **A clamp has you.** Spin. Hold one turn and do not let go.
+- **You cannot hurt the Lamp.** Nobody can. Light the gas under the bell.
+- **You are lost.** Stop shooting for a moment. Fly in a slow circle and look at the edge markers.
+| Trouble | Try this |
+| It is slow | Settings, Picture, Detail, Laptop |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# A Plan for the First Week
+fig @z2-in
+| Day | Try |
+| 1 | The Outer Ring on Easy, up to the Toll Gate |
+| 2 | The Outer Ring again, on Normal |
+| 3 | Blue Shards. Watch what a prism does to one shot |
+| 4 | Score Attack, three times. Write the scores down |
+| 5 | Wreck Cluster, for the clamps and cables |
+| 6 | Gas Veil. Light the clouds. Do not sit in them |
+| 7 | Moon Core, and home |
+- You can start in any place you have reached, so a bad evening costs you nothing.
+- Same course every time in Score Attack. That makes it the honest way to see whether you are getting better.
+# Questions
+fig @z4-in
+## Why does the ship keep going when I let go?
+There is nothing out there to stop it. Turn round and thrust the other way.
+## Can I stop dead?
+Nearly. Short bursts against the way you are going. Or turn on **Ship slows by itself** in Settings, under Help.
+## Which cutter is best?
+The one you already have, once it is at level three or four. Picking up the same one again makes it stronger.
+## Does a continue cost me anything?
+Half your score. You stay exactly where you were.
+## Can two of us play?
+Yes, on one screen. Choose Two under Players in the loadout.
+## I only have one good hand. Can I play?
+Yes. Turn on **Cut by itself** and steer with the mouse.
+## Can I have fewer flashes?
+Settings, Picture. Flashes and screen shake each have a slider of their own.
+## What happens at the end?
+You bring her home. Then you can do it again, an eighth faster.
+# Words to Know
+| Word | Meaning |
+| Brink | Time slowing down just before you are hit |
+| Chain | Things broken in a row |
+| Clean cut | Through the middle, or near enough |
+| Cutter | Your gun, though Oren would not call it that |
+| Drift | Moving without thrust |
+| Drift shot | A shot fired sideways to the way you are going |
+| Lane | The way home |
+| Loop | A second campaign, faster |
+| Plate | Armor for one hit |
+| Save | A jump at the last moment |
+| Shave | A very near miss |
+# My Best Runs
+The game keeps its own table. This one is for the stories.
+| Date | Mode | Reached | Score |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |
+| . | . | . | . |

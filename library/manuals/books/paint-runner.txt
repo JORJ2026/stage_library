@@ -1,0 +1,789 @@
+logo PAINT / RUNNER
+code pnt
+band #cfd3d6
+frame #8fa3b5
+deep #a3201c
+icon paint
+save Your levels, drops and best times are kept in this browser.
+warn The paint in this game comes off when you leave the level. Real paint does not. Please do not learn anything from this.
+pic m-badges.webp The Badges screen
+pic m-levels.webp Choosing a level
+pic m-pause.webp The menu, in the middle of a level
+pic m-settings.webp Settings, from the title screen
+pic map1-1.webp Map of First Coat, part 1 of 3
+pic map1-2.webp Map of First Coat, part 2 of 3
+pic map1-3.webp Map of First Coat, part 3 of 3
+pic map2-1.webp Map of Bounce House, part 1 of 2
+pic map2-2.webp Map of Bounce House, part 2 of 2
+pic map3-1.webp Map of Red Line, part 1 of 4
+pic map3-2.webp Map of Red Line, part 2 of 4
+pic map3-3.webp Map of Red Line, part 3 of 4
+pic map3-4.webp Map of Red Line, part 4 of 4
+pic map4-1.webp Map of Speed & Spring, part 1 of 4
+pic map4-2.webp Map of Speed & Spring, part 2 of 4
+pic map4-3.webp Map of Speed & Spring, part 3 of 4
+pic map4-4.webp Map of Speed & Spring, part 4 of 4
+pic map5-1.webp Map of Stick Around, part 1 of 2
+pic map5-2.webp Map of Stick Around, part 2 of 2
+pic map6-1.webp Map of Tri-Color, part 1 of 3
+pic map6-2.webp Map of Tri-Color, part 2 of 3
+pic map6-3.webp Map of Tri-Color, part 3 of 3
+pic map7-1.webp Map of Metal Works, part 1 of 3
+pic map7-2.webp Map of Metal Works, part 2 of 3
+pic map7-3.webp Map of Metal Works, part 3 of 3
+pic map8-1.webp Map of Masterpiece, part 1 of 3
+pic map8-2.webp Map of Masterpiece, part 2 of 3
+pic map8-3.webp Map of Masterpiece, part 3 of 3
+pic mir1-1.webp First Coat in the mirror, part 1 of 3
+pic mir1-2.webp First Coat in the mirror, part 2 of 3
+pic mir1-3.webp First Coat in the mirror, part 3 of 3
+pic mir2-1.webp Bounce House in the mirror, part 1 of 2
+pic mir2-2.webp Bounce House in the mirror, part 2 of 2
+pic mir3-1.webp Red Line in the mirror, part 1 of 4
+pic mir3-2.webp Red Line in the mirror, part 2 of 4
+pic mir3-3.webp Red Line in the mirror, part 3 of 4
+pic mir3-4.webp Red Line in the mirror, part 4 of 4
+pic mir4-1.webp Speed & Spring in the mirror, part 1 of 4
+pic mir4-2.webp Speed & Spring in the mirror, part 2 of 4
+pic mir4-3.webp Speed & Spring in the mirror, part 3 of 4
+pic mir4-4.webp Speed & Spring in the mirror, part 4 of 4
+pic mir5-1.webp Stick Around in the mirror, part 1 of 2
+pic mir5-2.webp Stick Around in the mirror, part 2 of 2
+pic mir6-1.webp Tri-Color in the mirror, part 1 of 3
+pic mir6-2.webp Tri-Color in the mirror, part 2 of 3
+pic mir6-3.webp Tri-Color in the mirror, part 3 of 3
+pic mir7-1.webp Metal Works in the mirror, part 1 of 3
+pic mir7-2.webp Metal Works in the mirror, part 2 of 3
+pic mir7-3.webp Metal Works in the mirror, part 3 of 3
+pic mir8-1.webp Masterpiece in the mirror, part 1 of 3
+pic mir8-2.webp Masterpiece in the mirror, part 2 of 3
+pic mir8-3.webp Masterpiece in the mirror, part 3 of 3
+pic mirror.webp The same level in the mirror
+pic p1-1.webp First Coat, part 1
+pic p1-2.webp First Coat, part 2
+pic p1-3.webp First Coat, part 3
+pic p2-1.webp Bounce House, part 1
+pic p2-2.webp Bounce House, part 2
+pic p3-1.webp Red Line, part 1
+pic p3-2.webp Red Line, part 2
+pic p3-3.webp Red Line, part 3
+pic p3-4.webp Red Line, part 4
+pic p4-1.webp Speed & Spring, part 1
+pic p4-2.webp Speed & Spring, part 2
+pic p4-3.webp Speed & Spring, part 3
+pic p4-4.webp Speed & Spring, part 4
+pic p5-1.webp Stick Around, part 1
+pic p5-2.webp Stick Around, part 2
+pic p6-1.webp Tri-Color, part 1
+pic p6-2.webp Tri-Color, part 2
+pic p6-3.webp Tri-Color, part 3
+pic p7-1.webp Metal Works, part 1
+pic p7-2.webp Metal Works, part 2
+pic p7-3.webp Metal Works, part 3
+pic p8-1.webp Masterpiece, part 1
+pic p8-2.webp Masterpiece, part 2
+pic p8-3.webp Masterpiece, part 3
+pic title.webp The title screen
+= story A Room With Nothing In It
+It was white. The floor was white and so were the walls, and it was not possible to say where one stopped and the other started.
+There was a bucket.
+What was in the bucket was blue, and the blue was springy. It landed on the floor and the floor became a trampoline. After that, the room was never going to be tidy again.
+-- What is in the bucket
+@ spring Blue: Bouncy. Cheerful. Does not know when to stop.
+@ bolt Red: Fast. In a hurry to get to the edge.
+@ hand Green: Sticky. Would like you to stay.
+= quest Finish the Picture
+fig 2
+Get to the frame at the end of each canvas. Between you and the frame there is a great deal of white, and it does nothing at all until you paint it.
+There are eight canvases, with three drops to find in each.
+$ The levels show you where to go. How you get there is up to you.
+~ First Coat
+~ Bounce House
+~ Red Line
+~ Speed & Spring
+~ Stick Around
+~ Tri-Color
+~ Metal Works
+~ Masterpiece
+= part Opening the Bucket @p1-1
+The controls, three colors, and what happens when they meet.
+# Starting the Game
+fig @title
+Open Paint Runner from the arcade, from its banner, or from its box on the shelf. At the DOS prompt, type its name and press {Enter}.
++ flag Play: Goes on from the canvas you have reached.
++ map Levels: Any canvas you have opened, and your medals.
++ brush The white room: Nothing to win, all the paint you want.
++ gears Menu: Sound, picture, controls and the way out.
+# Controls
+| Do this | Controller | Keys and mouse |
+| Run | Left stick or D-pad | {A} {D} or arrows |
+| Jump | [A] | {Space} |
+| Paint | [X] or [RT]. The right stick aims | Click to aim and throw, or {K} |
+| Change color | [LB] [RB] | {Q} {E}, {1} {2} {3}, or right click |
+| Climb a green wall | Up and down | {W} {S} |
+| Land on blue without bouncing | Hold down | Hold {S} |
+| Back to the last easel | View | {R} |
+| Menu | Start | {Esc} |
+## Aiming
+With a mouse, paint goes where you point. Without one, it goes the way you are facing and a little down, which is usually the floor just ahead of you. That is where you want it.
+! You can throw while you run, while you jump and while you hang on a wall.
+# What Is on the Screen
+screen 1
+1 8,4 Level: The name, your time and the drops you have found.
+2 50,14 Note: A word of advice, when there is something new.
+3 50,56 You: The one with paint on.
+4 54,45 A drop: Go and get it.
+5 73,45 Paint: This is red, so it is fast.
+6 50,94 Colors: The bright one is in your hand.
+7 97,4 Menu: And the way out.
+# Blue Is Bouncy
+fig @p1-1
+Land on blue and it throws you up, about three times as high as a jump.
+- It works from any side. A blue wall throws you off sideways.
+- Hold **down** as you land and you stay put.
+- A blue patch two squares wide is easier to hit than one. Paint a bit more than you need.
+## Practice
+In First Coat there is a blue patch ready for you. Bounce on it until you can choose where you come down.
+# Red Is Fast
+fig @p3-1
+Run on red and you go more than twice as fast. Jump at the end of it and you take that speed with you.
+- Keep **holding forward** in the air. If you let go, the speed goes.
+- You need a run-up. Five or six squares of red is about right.
+- Paint back toward yourself from the edge. The edge is the part that matters.
+! Red works in both directions. If you turn round on it you will leave in both directions, too.
+# Green Is Sticky
+fig @p5-1
+Jump at a green wall and you hang there. Hold up to climb, down to go down, and jump to leave.
+- While you hang on a wall, **paint shoots straight up it**. So you can paint the next bit as you climb.
+- It works on ceilings. Nobody will tell you that until Stick Around.
+- On the **floor** it slows you to a walk. That is useful on top of a thin pillar.
+# Mixing Them
+fig @p4-2
+One color at a time gets you about halfway. After that you want two.
++ bolt Red into blue: Run fast, land on the blue, go a long way up **and** a long way along.
++ spring Blue into green: Bounce up beside a green wall and catch it on the way.
++ hand Green into red: Climb up, and run off the top at full speed.
+$ Paint first, then go back and run. Doing both at once is for later.
+# Metal, Thorns and Falling
+fig @p7-1
+- **Gray metal** will not take paint. Look for what will. There is always something.
+- **Thorns** cannot be painted either, and they do not care what color you are.
+- If you fall you are back at your last **easel**. The paint you have thrown stays where it is.
+- The clock keeps going. It does not mind.
+# Your First Ten Minutes
+fig @p1-1
+- Choose Play. The room is white and so are you.
+- Run right and jump over the block. No paint yet.
+- There is a blue patch on the floor. Fall on it. Up you go.
+- Bounce again, and steer in the air. The first drop is straight above.
+fig @p1-2
+- Jump the gap and touch the easel. That is your place saved.
+- Now there is a wall too tall to jump. Aim at the floor in front of it and throw. That is your first bit of painting.
+- Take two steps back, jump, and land on the blue. You are on top of the wall, and so is the second drop.
+fig @p1-3
+- Down the other side. Paint wherever you like now. There is one more drop, over the thin pillar.
+- Walk into the frame.
+- Go back in and do it again without looking at this book.
+# A Plan for the First Week
+fig @m-levels
+| Day | Try |
+| 1 | First Coat and Bounce House |
+| 2 | Red Line. Practice the run-up until it bores you |
+| 3 | Speed & Spring. It is the one where it all starts to make sense |
+| 4 | A day in the white room |
+| 5 | Stick Around. Do the ceiling slowly |
+| 6 | Tri-Color and Metal Works |
+| 7 | Masterpiece |
+- Stop while it is still going well.
+- Start each day with the last one you finished, not the next one. It warms up your hands.
+= part Eight Pictures @p6-2
+Every canvas, square by square, with every drop.
+# How to Read the Maps
+fig @map1-1
+These maps are drawn from the real levels, square for square. Nothing has been moved.
++ paint Drop: Three in every canvas.
++ page Easel: Saves your place.
++ spikes Red points: Thorns.
+| Color | What it is |
+| Light brown | Plaster. You can paint it |
+| Gray | Metal. You cannot |
+| Blue, red, green | Painted already, to start you off |
+- Each shaded patch is five squares across and five high.
+- Maps overlap a little, so the right edge of one is the left edge of the next.
+- The mirror levels are the same maps held up to a mirror.
+# The Canvases at a Glance
+| | Canvas | Par | Drops | Easels |
+| 1 | First Coat | 35 seconds | 3 | 1 |
+| 2 | Bounce House | 45 seconds | 3 | 1 |
+| 3 | Red Line | 45 seconds | 3 | 2 |
+| 4 | Speed & Spring | 55 seconds | 3 | 2 |
+| 5 | Stick Around | 70 seconds | 3 | 2 |
+| 6 | Tri-Color | 75 seconds | 3 | 2 |
+| 7 | Metal Works | 70 seconds | 3 | 3 |
+| 8 | Masterpiece | 110 seconds | 3 | 3 |
+Par is a time to beat, not a limit. Nothing happens if you go over it.
+In all there are 24 drops to find.
+# What Each One Has
+Counted from the levels themselves.
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Drops | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| Easels | 1 | 1 | 2 | 2 | 2 | 2 | 3 | 3 |
+| Thorns | – | 7 | – | – | 11 | 11 | 18 | 15 |
+| Metal squares | – | – | – | – | – | – | 193 | 5 |
+| Blue to start | 3 | – | – | – | – | – | – | – |
+| Red to start | – | – | 8 | – | – | – | – | – |
+| Green to start | – | – | – | – | 10 | – | – | – |
+| Squares long | 60 | 70 | 80 | 90 | 70 | 100 | 90 | 120 |
+- **1** is First Coat.
+- **2** is Bounce House.
+- **3** is Red Line.
+- **4** is Speed & Spring.
+- **5** is Stick Around.
+- **6** is Tri-Color.
+- **7** is Metal Works.
+- **8** is Masterpiece.
+$ If you are choosing where to practice, look for the canvas with the most of what troubles you.
+# First Coat
+fig @p1-1
+One color and very little to trip over. Most of the floor is yours to paint.
+| About this one | |
+| Paint | Blue |
+| Par | 35 seconds |
+| Length | 60 squares |
+| Drops | 3 |
+$ New here: blue.
+## First Coat, part 1 of 3
+fig @map1-1
+On this map: 1 drop.
+" Blue paint is BOUNCY. Land on blue to spring up high - paint the floor by the tall wall!
+- Hop over the block. You do not need paint for it.
+- There is a blue patch on the floor already. Bounce on it and take the drop right above.
+- Then a gap. An ordinary jump will do.
+## First Coat, part 2 of 3
+fig @map1-2
+On this map: 1 drop and 1 easel.
+- Easel. Now there is a tall wall, and no blue patch.
+- So make one. Paint the floor in front of the wall, step back, and jump on it.
+- The second drop is on top.
+fig @p1-2
+## First Coat, part 3 of 3
+fig @map1-3
+On this map: 2 drops.
+- Go down the other side. There is a thin pillar with a drop above it.
+- Paint the floor next to it, or paint the top of the block and bounce across.
+- Then walk to the frame.
+fig @p1-3
+### First Coat from left to right
+| Square | What is there |
+| 3 | Start |
+| 17 | A drop, very high up |
+| 22 to 24 | A gap, 3 squares wide |
+| 26 | Easel |
+| 39 | A drop, one jump up |
+| 48 | A drop, one jump up |
+| 57 | The frame |
+### All the drops in First Coat
+~ 1. Square 17 along, very high up
+~ 2. Square 39 along, one jump up
+~ 3. Square 48 along, one jump up
+# Bounce House
+fig @p2-1
+More blue, and the first thorns. The tops of the pillars are the way across.
+| About this one | |
+| Paint | Blue |
+| Par | 45 seconds |
+| Length | 70 squares |
+| Drops | 3 |
+$ New here: stopping on blue.
+## Bounce House, part 1 of 2
+fig @map2-1
+On this map: 2 drops and thorns.
+" Hold DOWN as you land on blue to stop bouncing. Paint pillar tops to reach high ledges.
+- Paint the floor and bounce onto the big block.
+- From there, throw blue onto the two thin pillars. Bounce from one to the next and take the drop between them.
+- The third bounce needs to be the high one. Hold down to steady yourself on the last pillar first.
+## Bounce House, part 2 of 2
+fig @map2-2
+On this map: 1 drop.
+- The wall is behind you. Drop down.
+- One more block to bounce over, and one more pillar with a drop on it.
+- You can leave the drop. You will not, though.
+fig @p2-2
+### Bounce House from left to right
+| Square | What is there |
+| 3 | Start |
+| 15 to 17 | Thorns |
+| 18 | A drop, one jump up |
+| 20 to 22 | Thorns |
+| 25 | Thorns |
+| 31 | A drop, one jump up |
+| 38 | Easel |
+| 59 | A drop, one jump up |
+| 67 | The frame |
+### All the drops in Bounce House
+~ 1. Square 18 along, one jump up
+~ 2. Square 31 along, one jump up
+~ 3. Square 59 along, one jump up
+# Red Line
+fig @p3-1
+Long, low and wide open. The gaps are too wide for anybody who is not in a hurry.
+| About this one | |
+| Paint | Blue, red |
+| Par | 45 seconds |
+| Length | 80 squares |
+| Drops | 3 |
+$ New here: red.
+## Red Line, part 1 of 4
+fig @map3-1
+On this map: 1 drop and 1 easel.
+" Red paint is FAST. Sprint across red and keep holding forward to leap wide gaps.
+- There is a red strip to start you off. Run along it, hold forward, and jump at the very end.
+- The drop is right in the middle of the gap. If you go fast enough you get it without trying.
+## Red Line, part 2 of 4
+fig @map3-2
+On this map: 1 easel.
+- Easel. The next strip is yours to paint.
+- Paint from the edge back toward the easel. Then go back to the easel and run.
+fig @p3-2
+## Red Line, part 3 of 4
+fig @map3-3
+On this map: 1 drop and 1 easel.
+- A pillar in the way, with a drop on it. You still have blue. Use it.
+- Another easel on the far side.
+fig @p3-3
+## Red Line, part 4 of 4
+fig @map3-4
+On this map: 1 drop.
+- The last gap, with the last drop in the middle. A good long strip and a good long jump.
+fig @p3-4
+### Red Line from left to right
+| Square | What is there |
+| 3 | Start |
+| 13 to 20 | A gap, 8 squares wide |
+| 17 | A drop, over a drop |
+| 22 | Easel |
+| 35 to 42 | A gap, 8 squares wide |
+| 52 | A drop, one jump up |
+| 55 | Easel |
+| 61 to 69 | A gap, 9 squares wide |
+| 65 | A drop, over a drop |
+| 77 | The frame |
+### All the drops in Red Line
+~ 1. Square 17 along, over a drop
+~ 2. Square 52 along, one jump up
+~ 3. Square 65 along, over a drop
+# Speed & Spring
+fig @p4-1
+Both colors, and gaps that are too high as well as too far.
+| About this one | |
+| Paint | Blue, red |
+| Par | 55 seconds |
+| Length | 90 squares |
+| Drops | 3 |
+$ New here: red and blue together.
+## Speed & Spring, part 1 of 4
+fig @map4-1
+On this map: 1 drop and 1 easel.
+" Too high AND too far? Paint a red runway that ends in a blue launch pad.
+- A wide gap. Red all the way to the edge.
+- The drop hangs low, in the middle. Jump a little late.
+## Speed & Spring, part 2 of 4
+fig @map4-2
+On this map: 1 drop.
+- Now it is too far **and** too high. Paint a red run, and a blue patch at the very end of it.
+- Run, and step on the blue without jumping. It does the jumping.
+- The drop is above the block.
+fig @p4-2
+## Speed & Spring, part 3 of 4
+fig @map4-3
+On this map: 1 drop and 1 easel.
+- Easel. A pillar with a drop, the same as before.
+- Go round it or over it. Over is quicker.
+fig @p4-3
+## Speed & Spring, part 4 of 4
+fig @map4-4
+On this map: nothing but the way ahead.
+- The last gap is red only. Do not put blue at the end, or you will be a long way up when you want to be a long way along.
+fig @p4-4
+### Speed & Spring from left to right
+| Square | What is there |
+| 3 | Start |
+| 11 to 18 | A gap, 8 squares wide |
+| 14 | A drop, over a drop |
+| 20 | Easel |
+| 27 to 34 | A gap, 8 squares wide |
+| 41 | A drop, one jump up |
+| 48 | Easel |
+| 57 | A drop, one jump up |
+| 66 to 73 | A gap, 8 squares wide |
+| 87 | The frame |
+### All the drops in Speed & Spring
+~ 1. Square 14 along, over a drop
+~ 2. Square 41 along, one jump up
+~ 3. Square 57 along, one jump up
+# Stick Around
+fig @p5-1
+It is tall instead of long. The walls are the way up.
+| About this one | |
+| Paint | Blue, red, green |
+| Par | 70 seconds |
+| Length | 70 squares |
+| Drops | 3 |
+$ New here: green.
+## Stick Around, part 1 of 2
+fig @map5-1
+On this map: 2 drops and 2 easels.
+" Green paint is STICKY. Jump onto a green wall, hold UP to climb. While clinging, PAINT shoots up the wall.
+- One wall is green already. Jump at it and hold up. The drop is beside you as you go.
+- Easel. Then down, and another tall wall with no paint on it.
+- Stand at the foot, paint as high as you can, jump on, and paint the rest as you climb.
+- The second drop is just under the ledge at the top.
+## Stick Around, part 2 of 2
+fig @map5-2
+On this map: 1 drop and thorns.
+- Thorns below, a ceiling above. The drop is stuck to the underneath of it.
+- Paint the ceiling green, jump up and hang on. Go along hand over hand.
+- From the far block it is a drop down and a stroll.
+fig @p5-2
+### Stick Around from left to right
+| Square | What is there |
+| 3 | Start |
+| 10 | A drop, high up |
+| 13 | Easel |
+| 32 | Easel |
+| 34 | A drop, one jump up |
+| 37 to 47 | Thorns |
+| 42 | A drop, very high up |
+| 67 | The frame |
+### All the drops in Stick Around
+~ 1. Square 10 along, high up
+~ 2. Square 34 along, one jump up
+~ 3. Square 42 along, very high up
+# Tri-Color
+fig @p6-1
+All three at once, and a chance to use each of them properly.
+| About this one | |
+| Paint | Blue, red, green |
+| Par | 75 seconds |
+| Length | 100 squares |
+| Drops | 3 |
+$ New here: changing color in a hurry.
+## Tri-Color, part 1 of 3
+fig @map6-1
+On this map: 1 drop and 1 easel.
+" All three paints. Switch colours with Q/E, 1-3, LB/RB or the swatches.
+- A gap with a drop in it. Red.
+- Easel. Then a tall wall. Green, or a blue patch if you like showing off.
+## Tri-Color, part 2 of 3
+fig @map6-2
+On this map: 2 drops, 1 easel and thorns.
+- The first drop is over the edge of the tall block. Look up.
+- Come down to the easel. Now a low ceiling over a bed of thorns, with a drop between the two.
+- Green on the ceiling. Take it slowly.
+fig @p6-2
+## Tri-Color, part 3 of 3
+fig @map6-3
+On this map: nothing but the way ahead.
+- One long gap. Red.
+- Then nothing at all. Enjoy it, there is not much of it about.
+fig @p6-3
+### Tri-Color from left to right
+| Square | What is there |
+| 3 | Start |
+| 11 to 18 | A gap, 8 squares wide |
+| 14 | A drop, over a drop |
+| 20 | Easel |
+| 35 | A drop, one jump up |
+| 43 | Easel |
+| 46 to 56 | Thorns |
+| 51 | A drop, one jump up |
+| 76 to 83 | A gap, 8 squares wide |
+| 97 | The frame |
+### All the drops in Tri-Color
+~ 1. Square 14 along, over a drop
+~ 2. Square 35 along, one jump up
+~ 3. Square 51 along, one jump up
+# Metal Works
+fig @p7-1
+Somebody has been here before you with sheets of gray metal. You can paint less than half of it.
+| About this one | |
+| Paint | Blue, red, green |
+| Par | 70 seconds |
+| Length | 90 squares |
+| Drops | 3 |
+$ New here: looking before you throw.
+## Metal Works, part 1 of 3
+fig @map7-1
+On this map: 1 drop, 1 easel and thorns.
+" Grey metal can't be painted. Look for paintable surfaces nearby and plan ahead.
+- Metal floor. No paint will stay on it. The **side** of the block is plaster, though. Green.
+- A drop above, an easel on top.
+- Then thorns. The far part of the block top is plaster too, so there is your red.
+## Metal Works, part 2 of 3
+fig @map7-2
+On this map: 1 drop, 1 easel and thorns.
+- Easel. There is one strip of plaster in the floor, right in front of a metal pillar.
+- Paint that blue. Bounce up and over, by way of the drop.
+- More thorns after it. Jump late.
+fig @p7-2
+## Metal Works, part 3 of 3
+fig @map7-3
+On this map: 1 easel.
+- A plaster block with the last easel on it. Down the far side is metal all the way.
+- Walk to the frame. You have earned a walk.
+fig @p7-3
+### Metal Works from left to right
+| Square | What is there |
+| 3 | Start |
+| 14 | A drop, one jump up |
+| 17 | Easel |
+| 22 to 34 | Thorns |
+| 36 | Easel |
+| 45 | A drop, one jump up |
+| 57 to 61 | Thorns |
+| 61 | A drop, very high up |
+| 64 | Easel |
+| 87 | The frame |
+### All the drops in Metal Works
+~ 1. Square 14 along, one jump up
+~ 2. Square 45 along, one jump up
+~ 3. Square 61 along, very high up
+# Masterpiece
+fig @p8-1
+The final canvas. It has a bit of everything in it, and it is the longest.
+| About this one | |
+| Paint | Blue, red, green |
+| Par | 110 seconds |
+| Length | 120 squares |
+| Drops | 3 |
+$ New here: nothing. Go and show it what you know.
+## Masterpiece, part 1 of 3
+fig @map8-1
+On this map: 2 easels, 2 drops and thorns.
+" The final canvas. Everything you've learned, all at once.
+- Red over the gap, with a drop in the middle.
+- Easel, then two steps up. Blue for the first. Green for the second, past a drop halfway.
+- There is an easel right at the top. Take a moment.
+## Masterpiece, part 2 of 3
+fig @map8-2
+On this map: 1 drop, thorns and 1 easel.
+- The longest ceiling in the game, over the longest bed of thorns. The drop is underneath.
+- Green, all the way along. Paint ahead of yourself.
+- If you fall, the paint is still there. It gets easier each time.
+- Then a high block, and down the other side to an easel.
+fig @p8-2
+## Masterpiece, part 3 of 3
+fig @map8-3
+On this map: nothing but the way ahead.
+- One wide gap, with a bit of metal on the far side. So the run-up has to be good.
+- One thin pillar. Then the frame.
+- Stand back and have a look at it. It is a mess. It is a very good mess.
+fig @p8-3
+### Masterpiece from left to right
+| Square | What is there |
+| 3 | Start |
+| 11 to 18 | A gap, 8 squares wide |
+| 14 | A drop, over a drop |
+| 20 | Easel |
+| 34 | A drop, high up |
+| 36 | Easel |
+| 39 to 53 | Thorns |
+| 46 | A drop, very high up |
+| 62 | Easel |
+| 81 to 88 | A gap, 8 squares wide |
+| 117 | The frame |
+### All the drops in Masterpiece
+~ 1. Square 14 along, over a drop
+~ 2. Square 34 along, high up
+~ 3. Square 46 along, very high up
+= part The Rest of the Studio @p5-2
+The white room, the mirror, the ghost and the badges.
+# The White Room
+fig @title
+An open space with blocks, walls and nothing to win. Go there when a level has annoyed you.
+- Find out how high a bounce takes you. It is always the same, so once you know it, you know it.
+- See how long a red strip has to be before you stop getting faster.
+- Paint a word.
+- Cover a whole wall in green and walk up it as if you did that every day.
+# The Mirror World
+fig @mirror
+When you have finished a canvas you can play it the other way round.
+- Drops, easels and par are the same.
+- Aiming is the part that catches people out. Your hand still wants to throw to the right.
+- There are two badges for it.
+# Racing Your Ghost
+Finish a canvas and the game remembers your run. Next time a dark figure runs the same way beside you.
+- It shows you, not your paint. If it crosses a gap where you see nothing painted, that is because you have not painted it yet.
+- It is mostly quicker than you on the bits where you stood and thought.
+- Beat it and it takes on your new time.
+# Making Better Time
+fig @p8-2
+- Paint while you run. There is no need to stop.
+- Never use more than you need. One good patch is quicker than five.
+- Go through a drop, not to it.
+- Falling costs less than you think, because the paint stays.
+| Canvas | Par | A good first aim |
+| First Coat | 35 | 55 |
+| Bounce House | 45 | 70 |
+| Red Line | 45 | 70 |
+| Speed & Spring | 55 | 85 |
+| Stick Around | 70 | 110 |
+| Tri-Color | 75 | 115 |
+| Metal Works | 70 | 110 |
+| Masterpiece | 110 | 170 |
+# Mirror Maps
+The same canvases, turned round. The start is on the right now, and the frame is on the left.
+## First Coat, mirrored
+fig @mir1-3
+fig @mir1-2
+fig @mir1-1
+## Bounce House, mirrored
+fig @mir2-2
+fig @mir2-1
+## Red Line, mirrored
+fig @mir3-4
+fig @mir3-3
+fig @mir3-2
+fig @mir3-1
+## Speed & Spring, mirrored
+fig @mir4-4
+fig @mir4-3
+fig @mir4-2
+fig @mir4-1
+## Stick Around, mirrored
+fig @mir5-2
+fig @mir5-1
+## Tri-Color, mirrored
+fig @mir6-3
+fig @mir6-2
+fig @mir6-1
+## Metal Works, mirrored
+fig @mir7-3
+fig @mir7-2
+fig @mir7-1
+## Masterpiece, mirrored
+fig @mir8-3
+fig @mir8-2
+fig @mir8-1
+# Twelve Badges
+fig @m-badges
+They light up by themselves.
+~ **Framed**: Finish a canvas.
+~ **Not one fall**: Finish a level without falling.
+~ **Under par**: Beat the par time on a level.
+~ **Ahead of yourself**: Beat your own ghost.
+~ **Every canvas filled**: Finish all 8 canvases.
+~ **Top marks**: Earn the highest medal on every level.
+~ **Wrong way round**: Finish a mirror level.
+~ **Both sides of the glass**: Finish every mirror level.
+~ **Gravity always wins**: Fall 100 times.
+- The ghost only appears when you have finished a level once.
+- Finishing without a single fall is easier on the short ones.
+# Medals
+| Medal | For |
+| Framed | Finishing |
+| Fast hand | Finishing within par |
+| Masterpiece | Within par, with all the drops, in the same run |
+Keep your own record here. Tick a medal when you have it.
+~ First Coat: Framed
+~ First Coat: Fast hand
+~ First Coat: Masterpiece
+~ Bounce House: Framed
+~ Bounce House: Fast hand
+~ Bounce House: Masterpiece
+~ Red Line: Framed
+~ Red Line: Fast hand
+~ Red Line: Masterpiece
+~ Speed & Spring: Framed
+~ Speed & Spring: Fast hand
+~ Speed & Spring: Masterpiece
+~ Stick Around: Framed
+~ Stick Around: Fast hand
+~ Stick Around: Masterpiece
+~ Tri-Color: Framed
+~ Tri-Color: Fast hand
+~ Tri-Color: Masterpiece
+~ Metal Works: Framed
+~ Metal Works: Fast hand
+~ Metal Works: Masterpiece
+~ Masterpiece: Framed
+~ Masterpiece: Fast hand
+~ Masterpiece: Masterpiece
+# Settings and the Menu
+fig @m-pause
+Press {Esc}, or Start on a controller, while you are playing. The game stops while the menu is open.
+| In the menu | What it does |
+| Resume | Carry on |
+| Restart level | This canvas, clean, from the beginning |
+| Levels | Choose another one |
+| Title screen | Back to the front |
+| Sound | Off, quiet, normal or loud |
+| Look speed | Slow, normal or fast |
+| Up and down | Normal or inverted |
+| Screen shake and blur | On or off |
+| Ghost of your best run | On or off |
+| Controls | A list of every key and button |
+| Take a photo | Saves the view, without the buttons on top |
+| Picture quality | Automatic, high, medium or low |
+| Full screen | Fills the screen |
+| Back to DOS | Leaves the game |
+fig @m-settings
+**Settings** on the title screen opens the same list, without the level.
+- The ghost can be switched off if you would rather be alone.
+- If things feel slow, try Picture quality on Low.
+# Questions
+fig @p2-1
+## Can I run out of paint?
+No. Use as much as you like. The bucket does not have a bottom that anybody has found.
+## Can I take paint off?
+Not off, but you can put another color over it.
+## Does it matter if I paint too much?
+Only if it is in your way. Blue where you wanted to stop is the usual trouble.
+## Do I need all three drops?
+No. You need them, and a good time, for the top medal.
+## What happens to my paint when I fall?
+It stays. When you leave the canvas it is washed off.
+## Is there only one way to do each canvas?
+No. If you found another way, it was the right way.
+# If You Are Stuck
+- **You do not get far enough.** The red has to go right up to the edge. Look at the last square.
+- **You do not get high enough.** Every bounce goes the same height, however hard you land. So put the blue somewhere higher.
+- **You bounce and bounce.** Hold down.
+- **Nothing sticks.** That is metal. Look at the wall beside it.
+- **A drop is out of reach.** It never is. You are the wrong color.
+| Trouble | Try this |
+| No sound | Click or press a key once. Browsers keep quiet until you do |
+| The controller does nothing | Press a button on it. The browser only notices it then |
+| My game is gone | Use the same browser on the same device. Private windows forget everything |
+# Words to Know
+| Word | Meaning |
+| Bucket | Three colors, never empty |
+| Canvas | A level |
+| Coat | One layer. A new color covers the old one |
+| Drop | Three in each canvas |
+| Easel | Saves your place |
+| Frame | The way out |
+| Ghost | Your own best run |
+| Metal | The gray part. No paint |
+| Plaster | The pale part. Paint |
+| Run-up | Five or six squares of red |
+# My Best Times
+| Level | Par | First time | Best time |
+| First Coat | 35 | . | . |
+| Bounce House | 45 | . | . |
+| Red Line | 45 | . | . |
+| Speed & Spring | 55 | . | . |
+| Stick Around | 70 | . | . |
+| Tri-Color | 75 | . | . |
+| Metal Works | 70 | . | . |
+| Masterpiece | 110 | . | . |
+## In the mirror
+| Level | Par | First time | Best time |
+| First Coat | 35 | . | . |
+| Bounce House | 45 | . | . |
+| Red Line | 45 | . | . |
+| Speed & Spring | 55 | . | . |
+| Stick Around | 70 | . | . |
+| Tri-Color | 75 | . | . |
+| Metal Works | 70 | . | . |
+| Masterpiece | 110 | . | . |
