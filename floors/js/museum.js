@@ -3,6 +3,7 @@
 // Produced by Jack Orville Rose Jr.
 import * as THREE from 'three';
 import { stickerOf } from './mascot.js';
+import { decorate, paletteOf } from './decor.js';
 
 const W = 13, D = 9, H = 7, TAU = Math.PI * 2;
 const TL = new THREE.TextureLoader(); TL.setCrossOrigin('anonymous');
@@ -128,6 +129,8 @@ export class Museum {
     this.vitrine(-6.9, -3.3, 1, 'trophy', sticker); this.vitrine(6.9, -3.3, -1, 'book', sticker); this.vitrine(-6.9, 3.5, 1, 'figure', sticker); this.vitrine(6.9, 3.5, -1, 'pins', sticker);
     // ---------------------------------------------------------------- bunting with the game's tags
     this.bunting(-4.8, [...(g.tags || []), ...(g.genres || [])]); this.bunting(2.6, [...(g.categories || []), ...(g.keywords || []).slice(0, 8)]);
+    // dress the floor in the game's own look, then take the poster's colours once it has come in
+    say?.('Decorating'); decorate(this); hero.userData.ready.then(t => { if (t.image && !t.image.getContext) this.recolour?.(paletteOf(t.image)); });
     await timeout(Promise.all(this.waits), 5000);
   }
 
@@ -166,7 +169,7 @@ export class Museum {
     const steel = this.std({ color: '#b9bec6', roughness: .22, metalness: 1 }), brass = this.std({ color: '#d6ae5c', roughness: .28, metalness: 1 });
     this.boxm(.22, 3.4, .16, brass, -1.31, 1.7, .08, g); this.boxm(.22, 3.4, .16, brass, 1.31, 1.7, .08, g); this.boxm(2.84, .26, .16, brass, 0, 3.47, .08, g);
     const car = this.mesh(new THREE.PlaneGeometry(2.4, 3.3), new THREE.MeshBasicMaterial({ color: C('#ffe2b0').multiplyScalar(1.3) }), 0, 1.65, -.02, g);
-    this.doorL = this.boxm(1.2, 3.3, .05, steel, -.6, 1.65, .04, g); this.doorR = this.boxm(1.2, 3.3, .05, steel, .6, 1.65, .04, g); this.doorK = 1; this.doorT = 1;
+    this.doorL = this.boxm(1.2, 3.3, .05, steel, -.6, 1.65, .05, g); this.doorR = this.boxm(1.2, 3.3, .05, steel, .6, 1.65, .05, g); this.doorK = 1; this.doorT = 1;
     const dial = this.paint(512, 200, (c, w, h) => { c.fillStyle = '#0d0b10'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffb23a'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 128px Archivo, sans-serif'; c.fillText(String(this.n), w / 2, h * .55); c.font = '800 60px Archivo, sans-serif'; if (this.n < this.of) c.fillText('▲', 52, h * .5); c.fillText('▼', w - 52, h * .5); });
     this.mesh(new THREE.PlaneGeometry(1.1, .43), this.std({ map: dial, emissive: '#ffffff', emissiveMap: dial, emissiveIntensity: 1.4, roughness: .3 }), 0, 3.95, .03, g);
     const nm = this.paint(1024, 120, (c, w, h) => { c.fillStyle = '#d6ae5c'; c.fillRect(0, 0, w, h); c.fillStyle = '#3a2808'; c.textAlign = 'center'; c.textBaseline = 'middle'; this.font(c, `Floor ${this.n} · ${this.g.title}`, w * .9, 70, 800, 'Archivo'); c.fillText(`Floor ${this.n} · ${this.g.title}`, w / 2, h * .54); });
