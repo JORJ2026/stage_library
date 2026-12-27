@@ -1,0 +1,488 @@
+{
+ "millrace": {
+  "kind": "plush",
+  "from": "its own plush toys",
+  "figures": [
+   {
+    "file": "millrace-juno.glb",
+    "name": "juno",
+    "size": [
+     0.764,
+     1.2,
+     0.859
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   },
+   {
+    "file": "millrace-pike.glb",
+    "name": "pike",
+    "size": [
+     0.682,
+     1.2,
+     0.651
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   },
+   {
+    "file": "millrace-fenn.glb",
+    "name": "fenn",
+    "size": [
+     0.757,
+     1.2,
+     0.517
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   }
+  ],
+  "rig": {
+   "legL": "legL",
+   "legR": "legR",
+   "armL": "armL",
+   "armR": "armR",
+   "foreL": "foreL",
+   "foreR": "foreR",
+   "head": "head"
+  },
+  "rest": {
+   "armL": [
+    0.1,
+    0,
+    -0.35
+   ],
+   "armR": [
+    0.1,
+    0,
+    0.35
+   ],
+   "foreL": [
+    -0.25,
+    0,
+    0
+   ],
+   "foreR": [
+    -0.25,
+    0,
+    0
+   ]
+  },
+  "wave": {
+   "armR": [
+    -0.2,
+    0,
+    -2.3
+   ],
+   "foreR": [
+    0,
+    0,
+    -0.4
+   ]
+  },
+  "swing": {
+   "leg": [
+    1,
+    0,
+    0,
+    0.7
+   ],
+   "arm": [
+    1,
+    0,
+    0,
+    0.6
+   ]
+  }
+ },
+ "ironbeam-rescue": {
+  "kind": "plush",
+  "from": "its own plush toys",
+  "figures": [
+   {
+    "file": "ironbeam-rescue-nell.glb",
+    "name": "nell",
+    "size": [
+     0.505,
+     1.2,
+     0.746
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   },
+   {
+    "file": "ironbeam-rescue-otis.glb",
+    "name": "otis",
+    "size": [
+     0.514,
+     1.2,
+     0.453
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   },
+   {
+    "file": "ironbeam-rescue-barnaby.glb",
+    "name": "barnaby",
+    "size": [
+     0.517,
+     1.2,
+     0.414
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   }
+  ],
+  "rig": {
+   "legL": "legL",
+   "legR": "legR",
+   "armL": "armL",
+   "armR": "armR",
+   "foreL": "foreL",
+   "foreR": "foreR",
+   "head": "head"
+  },
+  "rest": {
+   "armL": [
+    0.1,
+    0,
+    -0.35
+   ],
+   "armR": [
+    0.1,
+    0,
+    0.35
+   ],
+   "foreL": [
+    -0.25,
+    0,
+    0
+   ],
+   "foreR": [
+    -0.25,
+    0,
+    0
+   ]
+  },
+  "wave": {
+   "armR": [
+    -0.3,
+    0,
+    -1.45
+   ],
+   "foreR": [
+    -0.2,
+    0,
+    -0.55
+   ]
+  },
+  "swing": {
+   "leg": [
+    1,
+    0,
+    0,
+    0.7
+   ],
+   "arm": [
+    1,
+    0,
+    0,
+    0.6
+   ]
+  }
+ },
+ "workbench-war": {
+  "kind": "plush",
+  "from": "its own plush toys",
+  "figures": [
+   {
+    "file": "workbench-war-olive.glb",
+    "name": "olive",
+    "size": [
+     0.758,
+     1.2,
+     0.42
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   },
+   {
+    "file": "workbench-war-rafe.glb",
+    "name": "rafe",
+    "size": [
+     0.897,
+     1.2,
+     0.701
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   },
+   {
+    "file": "workbench-war-nana.glb",
+    "name": "nana",
+    "size": [
+     0.754,
+     1.2,
+     0.466
+    ],
+    "bones": [
+     "hips",
+     "spine",
+     "chest",
+     "head",
+     "armL",
+     "foreL",
+     "handL",
+     "armR",
+     "foreR",
+     "handR",
+     "legL",
+     "shinL",
+     "footL",
+     "legR",
+     "shinR",
+     "footR",
+     "earL",
+     "earR",
+     "tail0",
+     "tail1",
+     "tail2",
+     "tail3"
+    ]
+   }
+  ],
+  "rig": {
+   "legL": "legL",
+   "legR": "legR",
+   "armL": "armL",
+   "armR": "armR",
+   "foreL": "foreL",
+   "foreR": "foreR",
+   "head": "head"
+  },
+  "rest": {
+   "armL": [
+    0.1,
+    0,
+    -0.35
+   ],
+   "armR": [
+    0.1,
+    0,
+    0.35
+   ],
+   "foreL": [
+    -0.25,
+    0,
+    0
+   ],
+   "foreR": [
+    -0.25,
+    0,
+    0
+   ]
+  },
+  "wave": {
+   "armR": [
+    -0.3,
+    0,
+    -1.45
+   ],
+   "foreR": [
+    -0.2,
+    0,
+    -0.55
+   ]
+  },
+  "swing": {
+   "leg": [
+    1,
+    0,
+    0,
+    0.7
+   ],
+   "arm": [
+    1,
+    0,
+    0,
+    0.6
+   ]
+  }
+ }
+}

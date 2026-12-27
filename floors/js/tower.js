@@ -6,7 +6,7 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-import { makeMascot } from './mascot.js';
+import { makeMascot, forgetFigures } from './mascot.js';
 import { order, kindOf } from './list.js';
 import { Museum } from './museum.js';
 
@@ -21,12 +21,13 @@ const KEY = 'game-library'; let log = {}; try { log = JSON.parse(localStorage.ge
 const say = (t, f) => { $('load-line').textContent = t; $('load-bar').style.transform = `scaleX(${f})`; };
 
 // ------------------------------------------------------------------ the list of floors
-let floors = [], cast = null;
+let floors = [], cast = null, cast3d = {};
 async function lists() {
   let j; try { j = await (await fetch('games.json')).json(); } catch (e) { j = await (await fetch(LIB + 'games.json')).json(); }
   const fix = g => { for (const k of ['path', 'cover', 'hero']) g[k] = rebase(g[k]); if (g.manual) g.manual = rebase(g.manual); if (g.spine?.font) g.spine = { ...g.spine, font: rebase(g.spine.font) }; g.shots = (g.shots || []).map(s => [rebase(s[0]), s[1]]); return g; };
   let extra = []; try { extra = (await (await fetch('extra.json')).json()).games.map(g => ({ ...g, path: new URL(g.path, location.href).href, cover: new URL(g.cover, location.href).href, hero: new URL(g.hero, location.href).href, shots: g.shots.map(s => [new URL(s[0], location.href).href, s[1]]) })); } catch (e) { console.warn('no extra floors', e); }
   floors = order(j.games.filter(g => kindOf(g) === 'game').map(fix), extra.map(fix));
+  try { cast3d = await (await fetch('cast3d/index.json')).json(); } catch (e) { cast3d = {}; }
   try { const c = await (await fetch(LIB + 'arcade/assets/cast.json')).json(); const img = new Image(); img.decoding = 'async'; img.src = LIB + 'arcade/assets/cast.webp'; await img.decode(); cast = { ...c, img, at: new Map(c.ids.map((d, i) => [d, i])), big: new Set(Object.values(c.life || {}).flat()) }; } catch (e) { console.warn('no cast', e); }
 }
 
@@ -93,10 +94,10 @@ const toHall = () => { try { const s = sessionStorage.getItem('floors-from'); if
 async function go(n, how = 'lift') {
   if (n === 0 && how !== 'first') { toHall(); return; } n = clamp(n, 1, floors.length); if (busy || (here && here.n === n)) return; busy = true; card(null); glide = null;
   const g = floors[n - 1]; $('f-no').textContent = n; $('f-name').textContent = g.title; history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(g.id));
-  if (here) { here.doors(0); await new Promise(r => setTimeout(r, 380)); $('fade').classList.add('on'); await new Promise(r => setTimeout(r, 260)); here.dispose(); scene.remove(here.group); here = null; }
+  if (here) { here.doors(0); await new Promise(r => setTimeout(r, 380)); $('fade').classList.add('on'); await new Promise(r => setTimeout(r, 260)); here.dispose(); scene.remove(here.group); here = null; forgetFigures(); }
   const m = new Museum({ R, pmrem, g, n, of: floors.length, cast, LIB, low: PHONE });
   await m.build(t => ready ? 0 : say(t, .55 + .4 * Math.random()));
-  m.mascots = []; const many = PHONE ? 2 : 3; for (let i = 0; i < many; i++) { const k = await makeMascot({ g, cast, LIB, seed: n * 7 + i, size: [1.18, .92, 1.36][i], keep: o => m.keep(o) }); if (!k) break; k.place(m, i); m.group.add(k.rig); m.mascots.push(k); }
+  m.mascots = []; const many = PHONE ? 2 : 3; for (let i = 0; i < many; i++) { const k = await makeMascot({ g, cast, cast3d, LIB, seed: n * 7 + i, size: [1.18, .92, 1.36][i], keep: o => m.keep(o) }); if (!k) break; k.place(m, i); m.group.add(k.rig); m.mascots.push(k); }
   scene.add(m.group); scene.environment = m.env; scene.background = m.fogColor; scene.fog = new THREE.Fog(m.fogColor, ...(m.fogRange || [18, 46])); here = m; at = n;
   Object.assign(me, { x: 0, z: m.box[3] - 1.3, yaw: 0, pitch: -.04 }); look(); m.doors(0, true); R.compile(scene, camera);
   $('fade').classList.remove('on'); setTimeout(() => { m.doors(1); ding(); }, how === 'first' ? 500 : 180);
