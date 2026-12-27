@@ -12,7 +12,9 @@ const load = src => new Promise((ok, no) => { const i = new Image(); i.decoding 
 let last = null;
 const GL = new GLTFLoader(), MODELS = new Map();
 /** one of the game's own characters, baked from its code into cast3d/; shared by every copy on the floor */
-function figure(file) { if (!MODELS.has(file)) MODELS.set(file, GL.loadAsync(new URL('../cast3d/' + file, import.meta.url).href).then(g => g.scene).catch(e => { console.warn('no figure', file, e); return null; })); return MODELS.get(file); }
+function figure(file) { if (!MODELS.has(file)) MODELS.set(file, GL.loadAsync(new URL('../cast3d/' + file, import.meta.url).href).then(g => ({ scene: g.scene, clips: g.animations || [] })).catch(e => { console.warn('no figure', file, e); return null; })); return MODELS.get(file); }
+// a walk clip that moves the body forward is held in place, since the floor moves the figure itself
+const STILL = new WeakMap(); function inPlace(c, root = 'hips') { if (STILL.has(c)) return STILL.get(c); const k = c.clone(); for (const tr of k.tracks) if (tr.name === root + '.position') { const v = tr.values, x0 = v[0], z0 = v[2]; for (let i = 0; i < v.length; i += 3) { v[i] = x0; v[i + 2] = z0; } } STILL.set(c, k); return k; }
 export const forgetFigures = keep => { for (const k of [...MODELS.keys()]) if (!keep?.includes(k)) MODELS.delete(k); };
 
 /** The game's character as a canvas cropped to it, and where its shoulders and feet are. Null if it has none. */
@@ -66,13 +68,14 @@ export function outline(c, n = 128) {
 
 export async function makeMascot({ g, cast, LIB, seed, size = 1.1, keep, cast3d }) {
   const own = cast3d?.[g.id] || cast3d?.[g.mascot] || cast3d?.[g.remasterOf];
-  let model = null, fig = null; if (own?.figures?.length) { fig = own.figures[seed % own.figures.length]; const src = await figure(fig.file); if (src) model = skinClone(src); }
+  let model = null, fig = null, mixer = null; const acts = {}; if (own?.figures?.length) { fig = own.figures[seed % own.figures.length]; var src = await figure(fig.file); if (src) model = skinClone(src.scene); }
   const s = model ? null : await stickerOf(g, cast, LIB); if (!model && !s) return null;
   let rnd = seed * 9301 + 49297; const R = () => (rnd = (rnd * 9301 + 49297) % 233280) / 233280;
   let Hh = size, Ww, LEG = 0, legs = [], arms = [], solid = true, rig, flip, hop, B = {};
   if (model) { // the game's own character: its bones are posed for walking and waving
     const k = size / (fig.size?.[1] || 1.2); model.scale.setScalar(k); Ww = (fig.size?.[0] || .7) * k; rig = new THREE.Group(); flip = new THREE.Group(); hop = new THREE.Group(); rig.add(flip); flip.add(hop); hop.add(model);
     model.traverse(q => { if (q.isMesh) { q.castShadow = true; q.receiveShadow = true; q.frustumCulled = false; } }); for (const [key, name] of Object.entries(own.rig || {})) { const b = model.getObjectByName(name); if (b) B[key] = b; }
+    if (own.clips && src.clips.length) { mixer = new THREE.AnimationMixer(model); for (const [key, name] of Object.entries(own.clips)) { const c = THREE.AnimationClip.findByName(src.clips, name); if (c) { acts[key] = mixer.clipAction(inPlace(c, own.root)); acts[key].play(); acts[key].time = R() * c.duration; } } if (!acts.idle && !acts.walk) mixer = null; }
   } else {
     const asp = s.w / s.h; Ww = Hh * asp; if (Ww > 1.75) { Ww = 1.75; Hh = Ww / asp; } if (Hh < .6) { Hh = .6; Ww = Hh * asp; }
     LEG = Math.min(.42, Math.max(.26, .16 * Hh + .14));
@@ -109,7 +112,10 @@ export async function makeMascot({ g, cast, LIB, seed, size = 1.1, keep, cast3d 
   function target(H) { for (let i = 0; i < 30; i++) { const x = H.box[0] + 1 + R() * (H.box[1] - H.box[0] - 2), z = H.box[2] + 1 + R() * (H.box[3] - H.box[2] - 2.6); if (Math.hypot(x - me_.x, z - me_.z) > 2.2 && free(x, z, H) && clear(me_.x, me_.z, x, z, H)) { me_.tx = x; me_.tz = z; return true; } } return false; }
   function place(H, i) { const S = [[-3.6, 5.6], [4.2, -1.2], [-9.6, -6.6], [9.8, 6.2]]; let [x, z] = S[i % S.length]; for (let k = 0; !free(x, z, H) && k < 40; k++) { x = -10 + R() * 20; z = -7 + R() * 14; } me_.x = x; me_.z = z; rig.position.set(x, 0, z); }
   function hello(force) { if (me_.state === 'wave' || (!force && me_.cool > 0)) return; me_.state = 'wave'; me_.t = 2.8; me_.cool = 8 + R() * 6; words(force && me_.said ? HI[(me_.said++) % HI.length] : me_.said++ ? HI[Math.floor(R() * HI.length)] : `Welcome to ${g.title.length > 18 ? 'my floor' : g.title}!`); M.chirp = true; }
-  function pose(w, ph, t) { // rest pose, plus a stride, plus a wave of the right arm, all as the game's own rig takes them
+  function pose(w, ph, t, dt) {
+    if (mixer) { // the game's own idle and walk, blended, with the wave on top
+      if (acts.idle) acts.idle.setEffectiveWeight(acts.walk ? 1 - w : 1); if (acts.walk) { acts.walk.setEffectiveWeight(acts.idle ? w : 1); acts.walk.timeScale = me_.speed / (own.pace || .8); } mixer.update(dt || 0);
+      const WV = own.wave || {}, wk = me_.waveK; if (wk > .001) for (const [key, v] of Object.entries(WV)) { const b = B[key]; if (!b) continue; const wig = key === 'armR' ? Math.sin(t * 10) * .35 : key === 'foreR' ? Math.sin(t * 10 + 1) * .3 : 0; b.rotation.set(b.rotation.x + v[0] * wk, b.rotation.y + v[1] * wk, b.rotation.z + (v[2] + wig) * wk); } return; } // rest pose, plus a stride, plus a wave of the right arm, all as the game's own rig takes them
     const R0 = own.rest || {}, WV = own.wave || {}, SW = own.swing || { leg: [1, 0, 0, .7], arm: [1, 0, 0, .6] }, wk = me_.waveK, e = [0, 0, 0];
     for (const [key, b] of Object.entries(B)) { const r = R0[key] || [0, 0, 0]; e[0] = r[0]; e[1] = r[1]; e[2] = r[2]; const sd = /L$/.test(key) ? 1 : -1, sw = /^leg/.test(key) ? SW.leg : /^arm/.test(key) ? SW.arm : null;
       if (sw) { const a = Math.sin(ph) * sw[3] * w * sd * (/^arm/.test(key) ? -1 : 1); e[0] += sw[0] * a; e[1] += sw[1] * a; e[2] += sw[2] * a; }
@@ -134,7 +140,7 @@ export async function makeMascot({ g, cast, LIB, seed, size = 1.1, keep, cast3d 
     // flip like a paper puppet when walking the other way across your view, and face you to wave
     const side = vx * Math.cos(ry) - vz * Math.sin(ry); if (waving) me_.face = 1; else if (Math.abs(side) > .12) me_.face = side > 0 ? 1 : -1; me_.faceK += (me_.face - me_.faceK) * (1 - Math.exp(-dt * 9)); flip.scale.x = solid ? 1 : Math.abs(me_.faceK) < .06 ? .06 * Math.sign(me_.faceK || 1) : me_.faceK;
     const w = me_.walkK, ph = me_.ph, hopUp = waving ? Math.max(0, Math.sin(t * 7)) * .05 : 0; hop.position.y = LEG + Math.abs(Math.sin(ph)) * .05 * w + hopUp; hop.rotation.z = Math.sin(ph) * .07 * w + Math.sin(t * 1.7 + seed) * .015;
-    if (model) pose(w, ph, t); else legs.forEach((l, k) => { const s2 = Math.sin(ph + k * Math.PI); if (solid) { l.rotation.x = s2 * .55 * w; l.rotation.z = 0; } else l.rotation.z = s2 * .32 * w; l.position.y = LEG + .05 + Math.max(0, s2) * .05 * w; });
+    if (model) pose(w, ph, t, dt); else legs.forEach((l, k) => { const s2 = Math.sin(ph + k * Math.PI); if (solid) { l.rotation.x = s2 * .55 * w; l.rotation.z = 0; } else l.rotation.z = s2 * .32 * w; l.position.y = LEG + .05 + Math.max(0, s2) * .05 * w; });
     if (!model) { arms[0].rotation.z = -(.42 + (solid ? 0 : .2 * Math.sin(ph) * w)) - .05 * Math.sin(t * 1.3 + seed); if (solid) arms[0].rotation.x = -Math.sin(ph) * .5 * w; arms[1].rotation.x = solid ? Math.sin(ph) * .5 * w * (1 - me_.waveK) : 0; }
     if (!model) { const rest = .42 - (solid ? 0 : .2 * Math.sin(ph) * w), up = 2.55 + .42 * Math.sin(t * 10); arms[1].rotation.z = rest + (up - rest) * me_.waveK; }
     bubble.material.opacity = Math.min(1, me_.waveK * 1.4); bubble.visible = bubble.material.opacity > .02;

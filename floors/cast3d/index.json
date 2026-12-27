@@ -528,5 +528,43 @@
     0.5
    ]
   }
+ },
+ "seven-lanterns": {
+  "kind": "skin",
+  "from": "assets/hero.glb",
+  "figures": [
+   {
+    "file": "seven-lanterns-hero.glb",
+    "name": "hero",
+    "size": [
+     0.59,
+     1.77,
+     0.45
+    ]
+   }
+  ],
+  "rig": {
+   "armR": "armR",
+   "foreR": "foreR",
+   "head": "head"
+  },
+  "clips": {
+   "idle": "idle",
+   "walk": "walk"
+  },
+  "root": "hips",
+  "pace": 0.8,
+  "wave": {
+   "armR": [
+    0,
+    0,
+    -2
+   ],
+   "foreR": [
+    0,
+    0,
+    -0.8
+   ]
+  }
  }
 }
