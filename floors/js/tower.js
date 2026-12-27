@@ -97,7 +97,7 @@ async function go(n, how = 'lift') {
   if (here) { here.doors(0); await new Promise(r => setTimeout(r, 380)); $('fade').classList.add('on'); await new Promise(r => setTimeout(r, 260)); here.dispose(); scene.remove(here.group); here = null; }
   const m = new Museum({ R, pmrem, g, n, of: floors.length, cast, LIB, low: PHONE });
   await m.build(t => ready ? 0 : say(t, .55 + .4 * Math.random()));
-  m.mascots = []; const many = PHONE ? 2 : 3; for (let i = 0; i < many; i++) { const k = await makeMascot({ g, cast, LIB, seed: n * 7 + i, size: [1.18, .92, 1.36][i], keep: m.keep }); if (!k) break; k.place(m, i); m.group.add(k.rig); m.mascots.push(k); }
+  m.mascots = []; const many = PHONE ? 2 : 3; for (let i = 0; i < many; i++) { const k = await makeMascot({ g, cast, LIB, seed: n * 7 + i, size: [1.18, .92, 1.36][i], keep: o => m.keep(o) }); if (!k) break; k.place(m, i); m.group.add(k.rig); m.mascots.push(k); }
   scene.add(m.group); scene.environment = m.env; scene.background = m.fogColor; scene.fog = new THREE.Fog(m.fogColor, 18, 46); here = m; at = n;
   Object.assign(me, { x: 0, z: m.box[3] - 1.3, yaw: 0, pitch: -.04 }); look(); m.doors(0, true); R.compile(scene, camera);
   $('fade').classList.remove('on'); setTimeout(() => { m.doors(1); ding(); }, how === 'first' ? 500 : 180);
