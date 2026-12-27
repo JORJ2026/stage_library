@@ -92,7 +92,7 @@ $('leave').addEventListener('click', leave); addEventListener('pagehide', count)
 const toHall = () => { try { const s = sessionStorage.getItem('floors-from'); if (s) sessionStorage.setItem('arcade-spot', s); } catch (e) { } $('fade').classList.add('on'); setTimeout(() => { location.href = '../library/arcade.html' + location.search; }, 260); };
 async function go(n, how = 'lift') {
   if (n === 0 && how !== 'first') { toHall(); return; } n = clamp(n, 1, floors.length); if (busy || (here && here.n === n)) return; busy = true; card(null); glide = null;
-  const g = floors[n - 1]; $('f-no').textContent = n; $('f-name').textContent = g.title; history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(g.id)); try { sessionStorage.setItem('floors-at', g.id); } catch (e) { }
+  const g = floors[n - 1]; $('f-no').textContent = n; $('f-name').textContent = g.title; history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(g.id));
   if (here) { here.doors(0); await new Promise(r => setTimeout(r, 380)); $('fade').classList.add('on'); await new Promise(r => setTimeout(r, 260)); here.dispose(); scene.remove(here.group); here = null; }
   const m = new Museum({ R, pmrem, g, n, of: floors.length, cast, LIB, low: PHONE });
   await m.build(t => ready ? 0 : say(t, .55 + .4 * Math.random()));
@@ -101,20 +101,20 @@ async function go(n, how = 'lift') {
   Object.assign(me, { x: 0, z: m.box[3] - 1.3, yaw: 0, pitch: -.04 }); look(); m.doors(0, true); R.compile(scene, camera);
   $('fade').classList.remove('on'); setTimeout(() => { m.doors(1); ding(); }, how === 'first' ? 500 : 180);
   const a = $('arrive'); a.firstElementChild.textContent = `Floor ${n} of ${floors.length}`; a.lastElementChild.textContent = g.title; a.classList.add('on'); clearTimeout(go.t); go.t = setTimeout(() => a.classList.remove('on'), 2600);
-  for (const b of $('floors').querySelectorAll('button')) b.toggleAttribute('aria-current', +b.value === n);
+  for (const b of $('floors').querySelectorAll('button')) b.toggleAttribute('aria-current', +b.value === n); document.body.classList.remove('choosing');
   busy = false;
 }
 const step = d => go(clamp(at + d, 0, floors.length));
 const lift = $('lift');
 function openLift() { lift.hidden = false; $('q').value = ''; list(); setTimeout(() => { $('q').focus(); $('floors').querySelector('[aria-current]')?.scrollIntoView({ block: 'center' }); }, 30); }
-const closeLift = () => { lift.hidden = true; canvas.focus(); };
+const closeLift = () => { if (!here && !busy) { toHall(); return; } lift.hidden = true; canvas.focus(); };
 function list() {
   const q = plain($('q').value), hit = floors.filter(g => !q || plain(g.title + ' ' + (g.tags || []).join(' ') + ' ' + g.floor).includes(q));
   const hall = !q || 'arcade hall ground floor g 0 lobby'.includes(q) ? '<button value="0"><i>G</i><span><b>The arcade hall</b><small>Ground floor, with a machine for every game</small></span></button>' : '';
   $('floors').innerHTML = hall + (hit.length ? hit.map(g => `<button value="${g.floor}"${g.floor === at ? ' aria-current="true"' : ''}><i>${g.floor}</i><img loading="lazy" alt="" src="${esc(g.cover)}"><span><b>${esc(g.title)}</b><small>${esc((g.categories || [])[0] || (g.genres || [])[0] || '')}${g.remadeAs ? ' · original' : g.remasterOf ? ' · remaster' : ''}</small></span></button>`).join('') : hall ? '' : '<p>No floor has that name.</p>');
 }
-$('q').addEventListener('input', list); $('q').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape') closeLift(); if (e.key === 'Enter') { const b = $('floors').querySelector('button'); if (b) { closeLift(); go(+b.value); } } });
-$('floors').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { closeLift(); go(+b.value); } });
+$('q').addEventListener('input', list); $('q').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape') closeLift(); if (e.key === 'Enter') { const b = $('floors').querySelector('button'); if (b) { lift.hidden = true; go(+b.value); } } });
+$('floors').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { lift.hidden = true; go(+b.value); } });
 $('lift-close').addEventListener('click', closeLift); $('b-lift').addEventListener('click', () => { sound(); openLift(); });
 $('f-up').addEventListener('click', () => { sound(); step(1); }); $('f-down').addEventListener('click', () => { sound(); step(-1); });
 $('b-sound').addEventListener('click', () => sound(!soundOn)); $('c-play').addEventListener('click', () => act(near));
@@ -149,9 +149,9 @@ window.floorsDebug = { me, go, get here() { return here; }, get floors() { retur
 (async () => {
   if (!boot()) { document.body.insertAdjacentHTML('beforeend', '<div id="nogl"><h1>This browser has no 3D graphics</h1><p>The floors need WebGL. The <a href="../library/steam.html">Steam view</a> and the <a href="../library/index.html">shelf</a> have every game.</p></div>'); $('load').remove(); return; }
   say('Reading the floor guide', .15); await lists(); say('Calling the lift', .4); sound();
-  const want = decodeURIComponent(location.hash.slice(1)) || Q.get('floor') || (() => { try { return sessionStorage.getItem('floors-at'); } catch (e) { return ''; } })();
-  const g = floors.find(f => f.id === want) || floors[0]; list();
-  await go(g.floor, 'first');
+  // straight to a game's floor when the link names one; otherwise you choose where the lift goes first
+  const want = decodeURIComponent(location.hash.slice(1)) || Q.get('floor'), g = floors.find(f => f.id === want); list();
+  if (g) await go(g.floor, 'first'); else { ready = true; document.body.classList.add('ready', 'choosing'); openLift(); for (;;) { await new Promise(r => setTimeout(r, 120)); if (here) break; } }
   $('hint').textContent = matchMedia('(pointer:coarse)').matches ? 'Move with the stick and drag to look round. Tap anything on show to walk up to it. ▲ and ▼ ride the lift.' : 'Walk with W A S D or the arrow keys and drag to look round. Click anything on show to walk up to it. ▲ ▼ or Page Up and Page Down ride the lift, F picks a floor.';
   $('hint').hidden = false; setTimeout(() => $('hint').classList.add('gone'), 9000); ready = true; document.body.classList.add('ready'); last = performance.now(); if (!Q.has('hold')) requestAnimationFrame(loop);
 })();
