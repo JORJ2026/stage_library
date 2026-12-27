@@ -7,6 +7,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { makeMascot } from './mascot.js';
+import { order, kindOf } from './list.js';
 import { Museum } from './museum.js';
 
 const $ = i => document.getElementById(i), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -14,7 +15,6 @@ const Q = new URLSearchParams(location.search), LIB = new URL('../library/', loc
 // The games' own pages are on jorj1989f.github.io. Anywhere else (a test copy of this site) their art is still fetched from there.
 const PAGES = 'https://jorj1989f.github.io/', rebase = u => { if (typeof u !== 'string' || !u) return u; const a = new URL(u, LIB).href, m = a.match(/\/(JORJ1989F\d+\/.*)$/i); return m && !a.startsWith(PAGES) ? PAGES + m[1] : a; };
 const PHONE = matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) < 700;
-const kindOf = g => g.kind === 'app' || g.kind === 'game' ? g.kind : g.action ? 'app' : 'game';
 const plain = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 // the same record of play time as the shelf and the arcade
 const KEY = 'game-library'; let log = {}; try { log = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { } const save = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { } }, rec = id => log[id] || (log[id] = { secs: 0, runs: 0, last: 0, fav: false });
@@ -25,10 +25,8 @@ let floors = [], cast = null;
 async function lists() {
   let j; try { j = await (await fetch('games.json')).json(); } catch (e) { j = await (await fetch(LIB + 'games.json')).json(); }
   const fix = g => { for (const k of ['path', 'cover', 'hero']) g[k] = rebase(g[k]); if (g.manual) g.manual = rebase(g.manual); if (g.spine?.font) g.spine = { ...g.spine, font: rebase(g.spine.font) }; g.shots = (g.shots || []).map(s => [rebase(s[0]), s[1]]); return g; };
-  const list = j.games.filter(g => kindOf(g) === 'game').map(fix), have = new Set(list.map(g => g.id));
-  try { const x = await (await fetch('extra.json')).json(); for (const g of x.games) if (!have.has(g.id)) { list.push(fix({ ...g, path: new URL(g.path, location.href).href, cover: new URL(g.cover, location.href).href, hero: new URL(g.hero, location.href).href, shots: g.shots.map(s => [new URL(s[0], location.href).href, s[1]]) })); have.add(g.id); } } catch (e) { console.warn('no extra floors', e); }
-  floors = list.sort((a, b) => a.title.replace(/^[^a-z0-9]+/i, '').localeCompare(b.title.replace(/^[^a-z0-9]+/i, ''), 'en', { numeric: true, sensitivity: 'base' }));
-  floors.forEach((g, i) => g.floor = i + 1);
+  let extra = []; try { extra = (await (await fetch('extra.json')).json()).games.map(g => ({ ...g, path: new URL(g.path, location.href).href, cover: new URL(g.cover, location.href).href, hero: new URL(g.hero, location.href).href, shots: g.shots.map(s => [new URL(s[0], location.href).href, s[1]]) })); } catch (e) { console.warn('no extra floors', e); }
+  floors = order(j.games.filter(g => kindOf(g) === 'game').map(fix), extra.map(fix));
   try { const c = await (await fetch(LIB + 'arcade/assets/cast.json')).json(); const img = new Image(); img.decoding = 'async'; img.src = LIB + 'arcade/assets/cast.webp'; await img.decode(); cast = { ...c, img, at: new Map(c.ids.map((d, i) => [d, i])), big: new Set(Object.values(c.life || {}).flat()) }; } catch (e) { console.warn('no cast', e); }
 }
 
@@ -91,8 +89,9 @@ function leave() { if (!live) return; count(); clearInterval(tick); live.f.remov
 $('leave').addEventListener('click', leave); addEventListener('pagehide', count); addEventListener('message', e => { if (!live || e.source !== live.f.contentWindow || !e.data) return; if (e.data.type === 'library:exit') leave(); });
 
 // ------------------------------------------------------------------ the lift
+const toHall = () => { try { const s = sessionStorage.getItem('floors-from'); if (s) sessionStorage.setItem('arcade-spot', s); } catch (e) { } $('fade').classList.add('on'); setTimeout(() => { location.href = '../library/arcade.html' + location.search; }, 260); };
 async function go(n, how = 'lift') {
-  n = clamp(n, 1, floors.length); if (busy || (here && here.n === n)) return; busy = true; card(null); glide = null;
+  if (n === 0 && how !== 'first') { toHall(); return; } n = clamp(n, 1, floors.length); if (busy || (here && here.n === n)) return; busy = true; card(null); glide = null;
   const g = floors[n - 1]; $('f-no').textContent = n; $('f-name').textContent = g.title; history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(g.id)); try { sessionStorage.setItem('floors-at', g.id); } catch (e) { }
   if (here) { here.doors(0); await new Promise(r => setTimeout(r, 380)); $('fade').classList.add('on'); await new Promise(r => setTimeout(r, 260)); here.dispose(); scene.remove(here.group); here = null; }
   const m = new Museum({ R, pmrem, g, n, of: floors.length, cast, LIB, low: PHONE });
@@ -105,13 +104,14 @@ async function go(n, how = 'lift') {
   for (const b of $('floors').querySelectorAll('button')) b.toggleAttribute('aria-current', +b.value === n);
   busy = false;
 }
-const step = d => go(clamp(at + d, 1, floors.length));
+const step = d => go(clamp(at + d, 0, floors.length));
 const lift = $('lift');
 function openLift() { lift.hidden = false; $('q').value = ''; list(); setTimeout(() => { $('q').focus(); $('floors').querySelector('[aria-current]')?.scrollIntoView({ block: 'center' }); }, 30); }
 const closeLift = () => { lift.hidden = true; canvas.focus(); };
 function list() {
   const q = plain($('q').value), hit = floors.filter(g => !q || plain(g.title + ' ' + (g.tags || []).join(' ') + ' ' + g.floor).includes(q));
-  $('floors').innerHTML = hit.length ? hit.map(g => `<button value="${g.floor}"${g.floor === at ? ' aria-current="true"' : ''}><i>${g.floor}</i><img loading="lazy" alt="" src="${esc(g.cover)}"><span><b>${esc(g.title)}</b><small>${esc((g.categories || [])[0] || (g.genres || [])[0] || '')}${g.remadeAs ? ' · original' : g.remasterOf ? ' · remaster' : ''}</small></span></button>`).join('') : '<p>No floor has that name.</p>';
+  const hall = !q || 'arcade hall ground floor g 0 lobby'.includes(q) ? '<button value="0"><i>G</i><span><b>The arcade hall</b><small>Ground floor, with a machine for every game</small></span></button>' : '';
+  $('floors').innerHTML = hall + (hit.length ? hit.map(g => `<button value="${g.floor}"${g.floor === at ? ' aria-current="true"' : ''}><i>${g.floor}</i><img loading="lazy" alt="" src="${esc(g.cover)}"><span><b>${esc(g.title)}</b><small>${esc((g.categories || [])[0] || (g.genres || [])[0] || '')}${g.remadeAs ? ' · original' : g.remasterOf ? ' · remaster' : ''}</small></span></button>`).join('') : hall ? '' : '<p>No floor has that name.</p>');
 }
 $('q').addEventListener('input', list); $('q').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape') closeLift(); if (e.key === 'Enter') { const b = $('floors').querySelector('button'); if (b) { closeLift(); go(+b.value); } } });
 $('floors').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { closeLift(); go(+b.value); } });
