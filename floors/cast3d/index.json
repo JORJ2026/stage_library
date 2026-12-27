@@ -484,5 +484,49 @@
     0.6
    ]
   }
+ },
+ "cardboard-hero": {
+  "kind": "parts",
+  "from": "its own model code",
+  "figures": [
+   {
+    "file": "cardboard-hero-hero.glb",
+    "name": "hero",
+    "size": [
+     1.059,
+     1.2,
+     0.915
+    ]
+   }
+  ],
+  "rig": {
+   "armL": "armL",
+   "armR": "armR",
+   "legL": "legL",
+   "legR": "legR",
+   "head": "head"
+  },
+  "rest": {},
+  "wave": {
+   "armR": [
+    0,
+    0,
+    -2.5
+   ]
+  },
+  "swing": {
+   "leg": [
+    1,
+    0,
+    0,
+    0.6
+   ],
+   "arm": [
+    1,
+    0,
+    0,
+    0.5
+   ]
+  }
  }
 }
