@@ -23,10 +23,17 @@ export async function stickerOf(g, cast, LIB) {
 }
 async function find(g, cast, LIB) {
   if (OWN[g.id]) return cut(await load(new URL('../' + OWN[g.id], import.meta.url).href));
-  if (!cast) return null; const ids = [g.mascot, g.id]; let b = g.id; while (/-(4k|beta|remastered|x|2d)$/.test(b)) { b = b.replace(/-(4k|beta|remastered|x|2d)$/, ''); ids.push(b); }
-  const id = ids.find(d => d && cast.at.has(d)); if (!id) return null;
+  if (!cast) return badge(g); const ids = [g.mascot, g.id]; let b = g.id; while (/-(4k|beta|remastered|x|2d)$/.test(b)) { b = b.replace(/-(4k|beta|remastered|x|2d)$/, ''); ids.push(b); }
+  const id = ids.find(d => d && cast.at.has(d)); if (!id) return badge(g);
   if (cast.big.has(id)) try { return cut(await load(`${LIB}arcade/assets/cast/${id}.webp`)); } catch (e) { }
   const i = cast.at.get(id), n = cast.img.width / cast.cols, c = document.createElement('canvas'); c.width = c.height = n; c.getContext('2d').drawImage(cast.img, (i % cast.cols) * n, Math.floor(i / cast.cols) * n, n, n, 0, 0, n, n); return cut(c);
+}
+/** a game with no cut-out yet: a round badge cut from the middle of its box art, with a white edge like the others */
+async function badge(g) {
+  if (!g.cover) return null; const i = await new Promise(ok => { const m = new Image(); m.crossOrigin = 'anonymous'; m.onload = () => ok(m); m.onerror = () => ok(null); m.src = g.cover; }); if (!i) return null;
+  const n = 300, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'), s = Math.min(i.width, i.height) * .8;
+  x.beginPath(); x.arc(n / 2, n / 2, n / 2 - 2, 0, Math.PI * 2); x.fillStyle = '#fff'; x.fill(); x.save(); x.beginPath(); x.arc(n / 2, n / 2, n / 2 - 14, 0, Math.PI * 2); x.clip(); x.drawImage(i, (i.width - s) / 2, (i.height - s) * .38, s, s, 14, 14, n - 28, n - 28); x.restore();
+  try { return cut(c); } catch (e) { return null; }
 }
 /** crop to what is solid, and find the shoulders (the widest point in the upper half) and the feet (the bottom edge) */
 function cut(src) {
